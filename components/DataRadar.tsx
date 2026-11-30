@@ -20,7 +20,7 @@ import {
   type TransferLink,
 } from "@/lib/map/transferLinks";
 import type { Service } from "@/constants/protectData";
-import { hasExodusReport, type Playstore } from "@/lib/playstore";
+import { reportFor, type Playstore } from "@/lib/playstore";
 
 type Lang = "fr" | "en";
 
@@ -258,8 +258,8 @@ export default function DataRadar({
       const entries = await Promise.all(
         selectedServices.map(async (s) => {
           const manual = available.has(s.slug) ? await fetchJson<ManualData>(`/data/manual/${s.slug}.json`) : null;
-          const exodus = manual && hasExodusReport(manual)
-            ? await fetchJson<{ trackers?: number[] }>(`/data/compare/${s.slug}.json`)
+          const exodus = manual?.playstore
+            ? reportFor(manual, await fetchJson<{ handle?: string; trackers?: number[] }>(`/data/compare/${s.slug}.json`))
             : null;
           return [s.slug, {
             hq: manual?.country_code || s.country_code,

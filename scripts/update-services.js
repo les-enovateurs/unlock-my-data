@@ -164,7 +164,8 @@ function transformToServiceFormat(slug, manualData, compareData) {
         url_export: baseData.url_export || additional.url_export || '',
         last_update_breach: baseData.last_update_breach || null,
         country_code: baseData.country_code || additional.country_code || '',
-        exodus: Boolean(baseData.playstore?.exodus),
+        // Same rule as reportFor (lib/playstore.ts): a report of another package does not count.
+        exodus: Boolean(baseData.playstore?.id && additional.handle === baseData.playstore.id),
         better_alternative: baseData.better_alternative || false,
         better_alternative_explication_fr: baseData.better_alternative_explication_fr || '',
         better_alternative_explication_en: baseData.better_alternative_explication_en || '',

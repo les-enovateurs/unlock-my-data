@@ -1,4 +1,4 @@
-import { appFormValue, hasExodusReport, isValidAppLink, playstoreIdFromLink, withPlaystore } from "../playstore";
+import { appFormValue, isValidAppLink, playstoreIdFromLink, reportFor, withPlaystore } from "../playstore";
 
 describe("playstoreIdFromLink", () => {
   test("reads the id of a product link, with or without extra params", () => {
@@ -17,17 +17,19 @@ describe("playstoreIdFromLink", () => {
 });
 
 describe("withPlaystore", () => {
-  const fiche = { name: "Qwant", playstore: { id: "com.qwant.liberty", name: "Qwant", name_en: "Qwant EN", exodus: true } };
+  const fiche = { name: "Qwant", playstore: { id: "com.qwant.liberty", name: "Qwant", name_en: "Qwant EN" } };
+
+  const report = { handle: "com.qwant.liberty" };
 
   test("keeps name_en and the report of the same package", () => {
     const saved = withPlaystore(fiche, { name: "Qwant – Moteur", link: appFormValue(fiche).link });
-    expect(saved.playstore).toEqual({ id: "com.qwant.liberty", name: "Qwant – Moteur", name_en: "Qwant EN", exodus: true });
-    expect(hasExodusReport(saved)).toBe(true);
+    expect(saved.playstore).toEqual({ id: "com.qwant.liberty", name: "Qwant – Moteur", name_en: "Qwant EN" });
+    expect(reportFor(saved, report)).toBe(report);
   });
 
-  test("drops the report when the package changes, so the updater rescans", () => {
+  test("ignores the report of a previous package", () => {
     const saved = withPlaystore(fiche, { name: "Qwant", link: "com.qwant.other" });
-    expect(hasExodusReport(saved)).toBe(false);
+    expect(reportFor(saved, report)).toBeNull();
   });
 
   test("removes the app when the link is cleared, and the edit-only `app` key", () => {

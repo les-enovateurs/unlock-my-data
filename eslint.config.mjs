@@ -16,7 +16,6 @@ const config = [
       "doc/**",
       "docs/**",
       "design/**",
-      "design-3/**",
       "prez/**",
       "prez-umd/**",
       "reports/**",
