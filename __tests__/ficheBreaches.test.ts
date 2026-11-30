@@ -26,6 +26,16 @@ describe("mergeBreaches", () => {
         expect(out.map((b) => `${b.source}:${b.date}`)).toEqual(["contributor:2026-01-21", "blf:2024-02-02"]);
     });
 
+    it("merges a contributor report into the Have I Been Pwned breach it names", () => {
+        const out = mergeBreaches("Bouygues", "fr",
+            [{ title: "Bouygues", breachDate: "2025-08-04", pwnCount: 5, dataClasses: ["IBAN"] }],
+            null,
+            [{ date: "2025-08-04", type: "x", proof_url: "https://p", media_link: "https://m", contributor: "Charlotte", replaces_breach_date: "2025-08-04" }],
+            id);
+        expect(out).toHaveLength(1);
+        expect(out[0]).toMatchObject({ source: "hibp", count: 5, classes: ["IBAN"], links: ["https://m", "https://p"], contributor: "Charlotte" });
+    });
+
     it("falls back to French when the English label is missing", () => {
         const [leak] = mergeBreaches("X", "en", [], null, [{ date: "2025-01-01", type: "nom" }], id);
         expect(leak.desc).toBe("nom");

@@ -30,8 +30,7 @@
   "updated_by": "Jérémy Pastouret",
   "playstore": {
     "id": "com.infomil.bill",
-    "name": "Mon E.Leclerc",
-    "exodus": true
+    "name": "Mon E.Leclerc"
   },
   "data_breaches": [
     {

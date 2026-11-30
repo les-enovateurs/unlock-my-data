@@ -50,5 +50,29 @@
   "playstore": {
     "id": "com.meilleurtaux.android",
     "name": "Meilleurtaux – Expert finances"
-  }
+  },
+  "data_breaches": [
+    {
+      "date": "2024-09-30",
+      "sensitive": false,
+      "data_types": [
+        "nom, prénom",
+        "date de naissance",
+        "pays de naissance",
+        "adresse postale",
+        "numéro de téléphone",
+        "situation professionnelle",
+        "situation familiale",
+        "revenus"
+      ],
+      "links": [
+        "https://www.numerama.com/cyberguerre/1817354-le-site-meilleurtaux-a-subi-une-cyberattaque-attention-aux-tentatives-de-phishing.html"
+      ],
+      "source": "https://bonjourlafuite.eu.org/",
+      "source_name": "Bonjour la Fuite",
+      "processor": "Meilleurtaux",
+      "verified_by_manual": true,
+      "manual_contributor": "wassym"
+    }
+  ]
 }

@@ -75,5 +75,26 @@
   "playstore": {
     "id": "fr.acoss.amme",
     "name": "AutoEntrepreneur Urssaf"
-  }
+  },
+  "data_breaches": [
+    {
+      "date": "2026-01-19",
+      "volume": "12 millions de salarié·es",
+      "sensitive": false,
+      "data_types": [
+        "Nom, prénom",
+        "Date de naissance",
+        "SIRET employeur",
+        "Date d’embauche"
+      ],
+      "links": [
+        "https://www.20minutes.fr/faits_divers/4196942-20260119-urssaf-victime-acces-frauduleux-donnees-12-millions-salaries-potentiellement-concernes"
+      ],
+      "source": "https://bonjourlafuite.eu.org/",
+      "source_name": "Bonjour la Fuite",
+      "processor": "URSSAF",
+      "verified_by_manual": true,
+      "manual_contributor": "wassym"
+    }
+  ]
 }

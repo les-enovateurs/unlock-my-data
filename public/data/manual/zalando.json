@@ -36,8 +36,7 @@
   "updated_by": "Charlotte",
   "playstore": {
     "id": "de.zalando.mobile",
-    "name": "Zalando – la mode en ligne",
-    "exodus": true
+    "name": "Zalando – la mode en ligne"
   },
   "policy_analysis": "policy-analysis/zalando.json"
 }

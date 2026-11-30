@@ -1,8 +1,8 @@
 {
   "app_name": "myChronopost",
   "handle": "com.dpdgroup.chatbot.chronopost.prod",
-  "version": "3.74.13",
-  "report_date": "2026-01-16T21:51:00.000Z",
+  "version": "3.83.13",
+  "report_date": "2026-11-21T11:36:03.000Z",
   "permissions": [
     "android.permission.ACCESS_ADSERVICES_AD_ID",
     "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",

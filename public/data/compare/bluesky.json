@@ -17,7 +17,6 @@
   ],
   "permissions": [
     "android.permission.ACCESS_COARSE_LOCATION",
-    "android.permission.ACCESS_FINE_LOCATION",
     "android.permission.ACCESS_NETWORK_STATE",
     "android.permission.CAMERA",
     "android.permission.FOREGROUND_SERVICE",
@@ -33,7 +32,6 @@
     "android.permission.READ_MEDIA_VISUAL_USER_SELECTED",
     "android.permission.READ_PHONE_STATE",
     "android.permission.RECEIVE_BOOT_COMPLETED",
-    "android.permission.RECORD_AUDIO",
     "android.permission.SYSTEM_ALERT_WINDOW",
     "android.permission.VIBRATE",
     "android.permission.WAKE_LOCK",
@@ -58,7 +56,7 @@
     "me.everything.badger.permission.BADGE_COUNT_WRITE",
     "xyz.blueskyweb.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
   ],
-  "version": "1.133.0",
-  "report_date": "2026-10-07T10:41:27.000Z",
+  "version": "1.138.0",
+  "report_date": "2026-11-21T11:34:53.000Z",
   "slug_playstore": "xyz.blueskyweb.app"
 }

@@ -37,8 +37,7 @@
   "created_by": "Olivier Brevet",
   "playstore": {
     "id": "org.iggymedia.periodtracker",
-    "name": "Flo : règles, ovulation, cycle",
-    "exodus": true
+    "name": "Flo : règles, ovulation, cycle"
   },
   "policy_analysis": "policy-analysis/flo-health-inc.json"
 }

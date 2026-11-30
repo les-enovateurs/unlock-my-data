@@ -42,8 +42,7 @@
   "updated_at": "2026-10-26",
   "playstore": {
     "id": "com.mondialrelay.mobile",
-    "name": "Mondial Relay, suivi de colis",
-    "exodus": true
+    "name": "Mondial Relay, suivi de colis"
   },
   "data_breaches": [
     {

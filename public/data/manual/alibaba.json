@@ -32,8 +32,7 @@
   "updated_by": "Charlotte Leriche",
   "playstore": {
     "id": "com.alibaba.intl.android.apps.poseidon",
-    "name": "Alibaba.com - B2B marketplace",
-    "exodus": true
+    "name": "Alibaba.com - B2B marketplace"
   },
   "alternatives": [
     "rue-du-commerce",

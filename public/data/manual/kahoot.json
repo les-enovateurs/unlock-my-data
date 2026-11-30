@@ -29,8 +29,7 @@
   "created_by": "Virginie",
   "playstore": {
     "id": "no.mobitroll.kahoot.android",
-    "name": "Kahoot! Quiz & Jeux éducatifs",
-    "exodus": true
+    "name": "Kahoot! Quiz & Jeux éducatifs"
   },
   "alternatives": [
     "moodle"

@@ -1,14 +1,15 @@
 {
   "app_name": "Kahoot!",
   "handle": "no.mobitroll.kahoot.android",
-  "version": "6.7.6",
-  "report_date": "2026-10-07T10:55:59.000Z",
+  "version": "6.7.9.1",
+  "report_date": "2026-11-26T08:29:00.000Z",
   "permissions": [
     "android.permission.ACCESS_NETWORK_STATE",
     "android.permission.ACCESS_WIFI_STATE",
     "android.permission.BROADCAST_CLOSE_SYSTEM_DIALOGS",
     "android.permission.CAMERA",
     "android.permission.FOREGROUND_SERVICE",
+    "android.permission.FOREGROUND_SERVICE_DATA_SYNC",
     "android.permission.INTERNET",
     "android.permission.POST_NOTIFICATIONS",
     "android.permission.READ_EXTERNAL_STORAGE",

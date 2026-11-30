@@ -1,0 +1,21 @@
+{
+  "app_name": "Urssaf",
+  "handle": "fr.acoss.amme",
+  "version": "6.8.4",
+  "report_date": "2026-11-22T13:00:44.000Z",
+  "permissions": [
+    "android.permission.ACCESS_NETWORK_STATE",
+    "android.permission.CAMERA",
+    "android.permission.INTERNET",
+    "android.permission.READ_CALENDAR",
+    "android.permission.READ_EXTERNAL_STORAGE",
+    "android.permission.RECORD_AUDIO",
+    "android.permission.USE_BIOMETRIC",
+    "android.permission.USE_FINGERPRINT",
+    "android.permission.WAKE_LOCK",
+    "android.permission.WRITE_CALENDAR",
+    "android.permission.WRITE_EXTERNAL_STORAGE",
+    "com.google.android.c2dm.permission.RECEIVE",
+    "fr.acoss.amme.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+  ]
+}

@@ -33,8 +33,7 @@
   "updated_by": "Jérémy Pastouret",
   "playstore": {
     "id": "net.ilius.android.dating.ourtime",
-    "name": "DisonsDemain-Rencontres 50+",
-    "exodus": true
+    "name": "DisonsDemain-Rencontres 50+"
   },
   "policy_analysis": "policy-analysis/disons-demain.json"
 }

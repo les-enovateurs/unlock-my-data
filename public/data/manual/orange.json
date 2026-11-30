@@ -62,5 +62,20 @@
   "playstore": {
     "id": "com.orange.orangeetmoi",
     "name": "Orange et moi France"
-  }
+  },
+  "data_breaches": [
+    {
+      "date": "2025-07-25",
+      "sensitive": false,
+      "data_types": [],
+      "links": [
+        "https://newsroom.orange.com/le-groupe-orange-annonce-avoir-depose-plainte-lundi-28-juillet-pour-atteinte-a-un-de-ses-systemes-dinformation?lang=fra"
+      ],
+      "source": "https://bonjourlafuite.eu.org/",
+      "source_name": "Bonjour la Fuite",
+      "processor": "Orange",
+      "verified_by_manual": true,
+      "manual_contributor": "wassym"
+    }
+  ]
 }

@@ -35,8 +35,7 @@
   "updated_by": "Charlotte",
   "playstore": {
     "id": "com.google.android.gm",
-    "name": "Gmail",
-    "exodus": true
+    "name": "Gmail"
   },
   "alternatives": [
     "proton-mail"

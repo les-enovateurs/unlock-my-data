@@ -1,8 +1,8 @@
 {
   "app_name": "Catalogue Cerba",
   "handle": "org.cerba.catalogue",
-  "version": "6.13.3",
-  "report_date": "2026-09-11T13:42:35.000Z",
+  "version": "7.1.17",
+  "report_date": "2026-11-04T19:34:02.000Z",
   "permissions": [
     "android.permission.ACCESS_ADSERVICES_AD_ID",
     "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
@@ -15,7 +15,6 @@
     "android.permission.READ_EXTERNAL_STORAGE",
     "android.permission.USE_BIOMETRIC",
     "android.permission.USE_FINGERPRINT",
-    "android.permission.VIBRATE",
     "android.permission.WAKE_LOCK",
     "android.permission.WRITE_EXTERNAL_STORAGE",
     "com.google.android.c2dm.permission.RECEIVE",

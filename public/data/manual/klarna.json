@@ -42,8 +42,7 @@
   "updated_by": "Charlotte Leriche",
   "playstore": {
     "id": "com.myklarnamobile",
-    "name": "Klarna",
-    "exodus": true
+    "name": "Klarna"
   },
   "details_required_documents_en": "ID Card",
   "response_delay_en": "1 month in accordance with the GDPR",

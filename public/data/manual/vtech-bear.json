@@ -30,8 +30,7 @@
   "status": "published",
   "playstore": {
     "id": "com.vtech.p6232.gbeng",
-    "name": "VTech Bear",
-    "exodus": true
+    "name": "VTech Bear"
   },
   "confidentiality_policy_url_fr": "https://www.vtech-jouets.com/politique-de-confidentialite",
   "review": [

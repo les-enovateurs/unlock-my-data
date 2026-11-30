@@ -30,8 +30,7 @@
   "status": "published",
   "playstore": {
     "id": "com.vtech.mobile.kidiconnect.frfre",
-    "name": "VTech KidiConnect (FR)",
-    "exodus": true
+    "name": "VTech KidiConnect (FR)"
   },
   "confidentiality_policy_url_fr": "https://www.vtech-jouets.com/politique-de-confidentialite",
   "review": [

@@ -38,8 +38,7 @@
   "updated_by": "Jérémy Pastouret",
   "playstore": {
     "id": "com.hm.goe",
-    "name": "H&M",
-    "exodus": true
+    "name": "H&M"
   },
   "enforcement_aliases": [
     "H&M Hennes & Mauritz Online Shop A.B. & Co. KG",

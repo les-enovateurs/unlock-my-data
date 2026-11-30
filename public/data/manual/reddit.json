@@ -30,8 +30,7 @@
   "updated_by": "Unlock My Data Team",
   "playstore": {
     "id": "com.reddit.frontpage",
-    "name": "Reddit",
-    "exodus": true
+    "name": "Reddit"
   },
   "alternatives": [
     "mastodon"

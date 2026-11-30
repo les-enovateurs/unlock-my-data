@@ -29,8 +29,7 @@
   "updated_by": "Charlotte L",
   "playstore": {
     "id": "io.quivive.app",
-    "name": "Quivive-app",
-    "exodus": true
+    "name": "Quivive-app"
   },
   "status": "published",
   "details_required_documents_en": "You must provide proof of your identity and explain the circumstances in which you provided us with your personal data (date of the complaint and/or reason)."

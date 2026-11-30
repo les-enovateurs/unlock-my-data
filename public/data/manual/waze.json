@@ -28,8 +28,7 @@
   "updated_by": "Unlock My Data Team",
   "playstore": {
     "id": "com.waze",
-    "name": "Waze",
-    "exodus": true
+    "name": "Waze"
   },
   "alternatives": [
     "osmand"

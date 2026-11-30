@@ -1,8 +1,8 @@
 {
   "app_name": "ALDI France",
   "handle": "fr.aldi.android",
-  "version": "5.10.0",
-  "report_date": "2026-05-24T20:38:00.000Z",
+  "version": "5.14.0-2609101013",
+  "report_date": "2026-10-25T14:46:24.000Z",
   "permissions": [
     "android.permission.ACCESS_ADSERVICES_AD_ID",
     "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",

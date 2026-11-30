@@ -44,5 +44,26 @@
   "better_alternative": false,
   "created_at": "2026-11-19",
   "created_by": "wassym",
-  "status": "draft"
+  "status": "draft",
+  "data_breaches": [
+    {
+      "date": "2026-10-06",
+      "sensitive": true,
+      "data_types": [
+        "Nom, prénom",
+        "Adresse postale",
+        "Numéro de téléphone",
+        "Date de naissance",
+        "Numéro de sécurité sociale",
+        "Numéro d’adhérent",
+        "Coordonnées bancaires"
+      ],
+      "links": [
+        "https://bonjourlafuite.eu.org/img/mgel.png"
+      ],
+      "source": "https://bonjourlafuite.eu.org/",
+      "source_name": "Bonjour la Fuite",
+      "processor": "MGEL"
+    }
+  ]
 }

@@ -49,8 +49,7 @@
   "updated_by": ";(",
   "playstore": {
     "id": "com.alibaba.aliexpresshd",
-    "name": "AliExpress : shopping en ligne",
-    "exodus": true
+    "name": "AliExpress : shopping en ligne"
   },
   "better_alternative": false,
   "alternatives": [

@@ -31,8 +31,7 @@
   "updated_by": "Charlotte L",
   "playstore": {
     "id": "com.smashco.smash",
-    "name": "Smash : envoi de fichiers",
-    "exodus": true
+    "name": "Smash : envoi de fichiers"
   },
   "status": "published"
 }

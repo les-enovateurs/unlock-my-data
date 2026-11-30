@@ -1,7 +1,7 @@
 // Android app of a fiche (#446). It replaced the `app` + `exodus` pair; the
 // forms still edit a name + link, turned into `playstore` on save.
 
-export type Playstore = { id: string; name?: string; name_en?: string; exodus?: boolean };
+export type Playstore = { id: string; name?: string; name_en?: string };
 
 export type AppValue = { name?: string; link?: string };
 
@@ -29,8 +29,12 @@ export const PLAYSTORE_LINK_PATTERN = String.raw`https://play\.google\.com/store
 export const playstoreUrl = (id: string): string =>
   `https://play.google.com/store/apps/details?id=${encodeURIComponent(id)}`;
 
-/** The report lives at /data/compare/<slug>.json for every fiche that has one. */
-export const hasExodusReport = (fiche: FicheApp): boolean => Boolean(fiche.playstore?.exodus);
+/**
+ * The report at /data/compare/<slug>.json, if it describes the fiche's current package.
+ * A changed package leaves the old report on disk until the next scan; it must not show.
+ */
+export const reportFor = <R extends { handle?: string }>(fiche: FicheApp, report: R | null | undefined): R | null =>
+  report && fiche.playstore?.id && report.handle === fiche.playstore.id ? report : null;
 
 /** A link the forms accept: empty, or one we can read a package id from. */
 export const isValidAppLink = (link?: string): boolean => !link?.trim() || Boolean(playstoreIdFromLink(link));
@@ -51,8 +55,6 @@ export function withPlaystore<T extends FicheApp>(fiche: T & { app?: AppValue },
       ...playstore,
       id,
       name: app.name?.trim() || undefined,
-      // A report describes one package: changing the app invalidates it.
-      ...(playstore?.exodus && playstore.id === id ? { exodus: true } : { exodus: undefined }),
     },
   } as T;
 }

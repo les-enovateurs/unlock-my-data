@@ -1,8 +1,8 @@
 {
   "app_name": "Alibaba.com",
   "handle": "com.alibaba.intl.android.apps.poseidon",
-  "version": "26.35.2",
-  "report_date": "2026-10-18T04:41:00.000Z",
+  "version": "26.41.2",
+  "report_date": "2026-11-28T08:00:48.000Z",
   "permissions": [
     "android.permission.ACCESS_ADSERVICES_AD_ID",
     "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",

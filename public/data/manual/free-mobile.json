@@ -39,8 +39,7 @@
   "updated_by": "Charlotte L",
   "playstore": {
     "id": "fr.free.moncomptefree",
-    "name": "Free",
-    "exodus": true
+    "name": "Free"
   },
   "status": "published",
   "details_required_documents_en": "last name, first name, phone number, or contract number",

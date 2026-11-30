@@ -49,8 +49,7 @@
   "updated_by": "Jérémy Pastouret",
   "playstore": {
     "id": "com.bereal.ft",
-    "name": "com.bereal.ft",
-    "exodus": true
+    "name": "com.bereal.ft"
   },
   "policy_analysis": "policy-analysis/bereal.json"
 }

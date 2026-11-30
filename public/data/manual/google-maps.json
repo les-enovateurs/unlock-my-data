@@ -28,8 +28,7 @@
   "created_by": "Unlock My Data Team",
   "playstore": {
     "id": "com.google.android.apps.maps",
-    "name": "Google Maps",
-    "exodus": true
+    "name": "Google Maps"
   },
   "alternatives": [
     "osmand"

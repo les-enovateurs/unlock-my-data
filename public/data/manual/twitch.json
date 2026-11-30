@@ -35,8 +35,7 @@
   "updated_by": "Charlotte Leriche",
   "playstore": {
     "id": "tv.twitch.android.app",
-    "name": "Twitch",
-    "exodus": true
+    "name": "Twitch"
   },
   "confidentiality_policy_url_fr": "https://www.twitch.tv/p/legal/privacy-notice/",
   "policy_analysis": "policy-analysis/twitch.json",

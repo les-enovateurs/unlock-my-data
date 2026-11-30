@@ -39,8 +39,7 @@
   "created_by": "Jérémy Pastouret",
   "playstore": {
     "id": "com.anthropic.claude",
-    "name": "Claude by Anthropic",
-    "exodus": true
+    "name": "Claude by Anthropic"
   },
   "alternatives": [
     "mistral"

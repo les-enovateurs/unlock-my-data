@@ -27,8 +27,7 @@
   "created_by": "Charlotte Leriche",
   "playstore": {
     "id": "ai.perplexity.app.android",
-    "name": "Perplexity - Ask Anything",
-    "exodus": true
+    "name": "Perplexity - Ask Anything"
   },
   "alternatives": [
     "qwant",

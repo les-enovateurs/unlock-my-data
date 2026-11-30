@@ -52,5 +52,25 @@
   "playstore": {
     "id": "com.generali.android.sinistres.activities",
     "name": "Mon Generali - Appli assurance"
-  }
+  },
+  "data_breaches": [
+    {
+      "date": "2026-06-03",
+      "sensitive": true,
+      "data_types": [
+        "Nom, prénom",
+        "Date de naissance",
+        "Rang de naissance",
+        "Numéro de sécurité sociale",
+        "Numéro de contrat",
+        "Nom de l’assureur"
+      ],
+      "links": [
+        "https://bonjourlafuite.eu.org/img/generali.png"
+      ],
+      "source": "https://bonjourlafuite.eu.org/",
+      "source_name": "Bonjour la Fuite",
+      "processor": "Generali"
+    }
+  ]
 }

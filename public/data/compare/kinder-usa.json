@@ -1,8 +1,8 @@
 {
   "app_name": "Applaydu",
   "handle": "com.ferrero.applayduGP",
-  "version": "7.0.1",
-  "report_date": "2026-09-17T15:33:00.000Z",
+  "version": "7.1.4",
+  "report_date": "2026-11-27T08:09:54.000Z",
   "permissions": [
     "android.permission.ACCESS_NETWORK_STATE",
     "android.permission.BLUETOOTH",

@@ -33,8 +33,7 @@
   "created_by": "Solène",
   "playstore": {
     "id": "com.spotify.music",
-    "name": "Spotify : Musique & Podcasts",
-    "exodus": true
+    "name": "Spotify : Musique & Podcasts"
   },
   "alternatives": [
     "deezer"

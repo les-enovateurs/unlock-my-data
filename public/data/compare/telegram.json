@@ -1,10 +1,9 @@
 {
   "app_name": "Telegram",
   "handle": "org.telegram.messenger",
-  "version": "12.10.5",
-  "report_date": "2026-10-07T11:16:24.000Z",
+  "version": "13.3.1",
+  "report_date": "2026-11-25T08:40:35.000Z",
   "permissions": [
-    "android.permission.ACCESS_BACKGROUND_LOCATION",
     "android.permission.ACCESS_COARSE_LOCATION",
     "android.permission.ACCESS_FINE_LOCATION",
     "android.permission.ACCESS_MEDIA_LOCATION",

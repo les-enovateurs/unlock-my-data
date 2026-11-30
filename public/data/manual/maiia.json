@@ -35,8 +35,7 @@
   "created_by": "Olivier Brevet",
   "playstore": {
     "id": "com.cegedim.maiia.patient",
-    "name": "Maiia - Téléconsultation & RDV",
-    "exodus": true
+    "name": "Maiia - Téléconsultation & RDV"
   },
   "policy_analysis": "policy-analysis/maiia.json"
 }

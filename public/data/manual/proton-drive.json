@@ -43,8 +43,7 @@
   "updated_by": "Jérémy Pastouret",
   "playstore": {
     "id": "me.proton.android.drive",
-    "name": "Proton Drive",
-    "exodus": true
+    "name": "Proton Drive"
   },
   "confidentiality_policy_url_fr": "https://protonmail.com/privacy-policy",
   "policy_analysis": "policy-analysis/proton-drive.json"

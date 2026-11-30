@@ -55,5 +55,28 @@
   "better_alternative": false,
   "created_at": "2026-11-24",
   "created_by": "wassym",
-  "status": "draft"
+  "status": "draft",
+  "data_breaches": [
+    {
+      "date": "2026-10-09",
+      "sensitive": false,
+      "data_types": [
+        "Nom, prénom",
+        "Adresse postale",
+        "Adresse email",
+        "Numéro de téléphone",
+        "Date de naissance",
+        "Numéro de carte de fidélité",
+        "Solde de points"
+      ],
+      "links": [
+        "https://bonjourlafuite.eu.org/img/quick.png"
+      ],
+      "source": "https://bonjourlafuite.eu.org/",
+      "source_name": "Bonjour la Fuite",
+      "processor": "Quick",
+      "verified_by_manual": true,
+      "manual_contributor": "wassym"
+    }
+  ]
 }

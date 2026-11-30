@@ -39,7 +39,6 @@
   "status": "published",
   "playstore": {
     "id": "net.transfernow.mobile",
-    "name": "TransferNow",
-    "exodus": true
+    "name": "TransferNow"
   }
 }

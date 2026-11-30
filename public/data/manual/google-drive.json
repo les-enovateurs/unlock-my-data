@@ -31,8 +31,7 @@
   "updated_by": "Charlotte Leriche",
   "playstore": {
     "id": "com.google.android.apps.docs",
-    "name": "Google Drive",
-    "exodus": true
+    "name": "Google Drive"
   },
   "alternatives": [
     "proton-drive"

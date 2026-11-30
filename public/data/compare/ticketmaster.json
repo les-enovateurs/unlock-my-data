@@ -1,8 +1,8 @@
 {
   "app_name": "Ticketmaster",
   "handle": "com.ticketmaster.mobile.android.na",
-  "version": "302.1",
-  "report_date": "2026-10-07T11:17:19.000Z",
+  "version": "305.2",
+  "report_date": "2026-11-11T08:54:58.000Z",
   "permissions": [
     "android.permission.ACCESS_ADSERVICES_AD_ID",
     "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",

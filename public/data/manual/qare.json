@@ -8,7 +8,9 @@
     {
       "type": "email",
       "value": "dpo@qare.io",
-      "purposes": ["export"]
+      "purposes": [
+        "export"
+      ]
     }
   ],
   "easy_access_data": 4,
@@ -32,8 +34,27 @@
   "created_by": "Mailin San Justo",
   "playstore": {
     "id": "com.karmamobile",
-    "name": "Qare",
-    "exodus": true
+    "name": "Qare"
   },
-  "policy_analysis": "policy-analysis/qare.json"
+  "policy_analysis": "policy-analysis/qare.json",
+  "data_breaches": [
+    {
+      "date": "2026-10-31",
+      "sensitive": true,
+      "data_types": [
+        "nom",
+        "prénom",
+        "e-mail",
+        "numéro de téléphone",
+        "sexe",
+        "date de naissance"
+      ],
+      "links": [
+        "https://bonjourlafuite.eu.org/img/2026-11-12_Qare.png"
+      ],
+      "source": "https://bonjourlafuite.eu.org/",
+      "source_name": "Bonjour la Fuite",
+      "processor": "Qare"
+    }
+  ]
 }

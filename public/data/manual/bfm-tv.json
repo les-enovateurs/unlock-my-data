@@ -34,7 +34,6 @@
   "policy_analysis": "policy-analysis/bfm-tv.json",
   "playstore": {
     "id": "com.nextradiotv.bfmtvandroid",
-    "name": "BFM : TV, news, radio en live",
-    "exodus": true
+    "name": "BFM : TV, news, radio en live"
   }
 }

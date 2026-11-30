@@ -14,8 +14,7 @@
   "created_by": "Unlock My Data Team",
   "playstore": {
     "id": "org.joinmastodon.android",
-    "name": "Mastodon",
-    "exodus": true
+    "name": "Mastodon"
   },
   "confidentiality_policy_url_fr": "https://mastodon.social/terms",
   "policy_analysis": "policy-analysis/mastodon.json"

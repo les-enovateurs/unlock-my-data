@@ -47,8 +47,7 @@
   "updated_by": "Unlock My Data Team",
   "playstore": {
     "id": "com.disney.disneyplus",
-    "name": "Disney+",
-    "exodus": true
+    "name": "Disney+"
   },
   "data_breaches": [
     {

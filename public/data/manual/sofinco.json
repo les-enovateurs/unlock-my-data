@@ -74,5 +74,22 @@
   "playstore": {
     "id": "fr.sofinco.android",
     "name": "Sofinco"
-  }
+  },
+  "data_breaches": [
+    {
+      "date": "2026-06-03",
+      "sensitive": false,
+      "data_types": [
+        "Numéro client",
+        "Adresse email",
+        "Numéro de téléphone"
+      ],
+      "links": [
+        "https://bonjourlafuite.eu.org/img/sofinco.jpeg"
+      ],
+      "source": "https://bonjourlafuite.eu.org/",
+      "source_name": "Bonjour la Fuite",
+      "processor": "Sofinco"
+    }
+  ]
 }

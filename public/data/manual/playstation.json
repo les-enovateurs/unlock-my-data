@@ -38,8 +38,7 @@
   "updated_by": "Jérémy Pastouret",
   "playstore": {
     "id": "com.scee.psxandroid",
-    "name": "PlayStation App",
-    "exodus": true
+    "name": "PlayStation App"
   },
   "vulnerabilities": [
     {

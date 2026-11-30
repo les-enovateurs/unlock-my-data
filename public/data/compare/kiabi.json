@@ -1,8 +1,8 @@
 {
   "app_name": "Kiabi",
   "handle": "com.pictime.kiabi.activity",
-  "version": "8.5.9",
-  "report_date": "2026-02-08T23:43:00.000Z",
+  "version": "8.7.29",
+  "report_date": "2026-11-25T08:31:56.000Z",
   "permissions": [
     "android.permission.ACCESS_ADSERVICES_AD_ID",
     "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
@@ -25,9 +25,8 @@
     "com.google.android.c2dm.permission.RECEIVE",
     "com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE",
     "com.google.android.gms.permission.AD_ID",
-    "com.huawei.appmarket.service.commondata.permission.GET_COMMON_DATA",
-    "com.pictime.kiabi.activity.batch.permission.INTERNAL_BROADCAST",
     "com.pictime.kiabi.activity.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+    "com.pictime.kiabi.activity.batch.permission.INTERNAL_BROADCAST",
     "com.samsung.android.mapsagent.permission.READ_APP_INFO"
   ],
   "trackers": [

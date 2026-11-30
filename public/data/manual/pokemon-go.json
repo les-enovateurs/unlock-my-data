@@ -37,8 +37,7 @@
   "created_by": "Eléonore Le Meut",
   "playstore": {
     "id": "com.nianticlabs.pokemongo",
-    "name": "Pokémon GO",
-    "exodus": true
+    "name": "Pokémon GO"
   },
   "confidentiality_policy_url_fr": "https://explore.scopely.com/privacy",
   "policy_analysis": "policy-analysis/pokemon-go.json"

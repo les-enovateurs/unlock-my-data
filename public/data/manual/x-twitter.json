@@ -37,8 +37,7 @@
   "updated_by": "Charlotte",
   "playstore": {
     "id": "com.twitter.android",
-    "name": "X (anciennement Twitter)",
-    "exodus": true
+    "name": "X (anciennement Twitter)"
   },
   "alternatives": [
     "mastodon"

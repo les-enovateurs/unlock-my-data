@@ -7,14 +7,36 @@
   ],
   "7": [
     {
+      "name": "BFM",
+      "slug": "bfm-tv"
+    },
+    {
+      "name": "Deezer",
+      "slug": "deezer"
+    },
+    {
       "name": "Marmiton",
       "slug": "marmiton"
     }
   ],
+  "11": [
+    {
+      "name": "BFM",
+      "slug": "bfm-tv"
+    }
+  ],
   "12": [
+    {
+      "name": "ASOS",
+      "slug": "asos"
+    },
     {
       "name": "Badoo",
       "slug": "badoo"
+    },
+    {
+      "name": "Bankin'",
+      "slug": "bankin"
     },
     {
       "name": "BERSHKA",
@@ -35,6 +57,10 @@
     {
       "name": "Bumble",
       "slug": "bumble"
+    },
+    {
+      "name": "Candy Crush Saga",
+      "slug": "candy-crush"
     },
     {
       "name": "Canva",
@@ -61,6 +87,14 @@
       "slug": "flo-health-inc"
     },
     {
+      "name": "Fortnite",
+      "slug": "fortnite"
+    },
+    {
+      "name": "Genshin Impact",
+      "slug": "genshin-impact"
+    },
+    {
       "name": "Grindr",
       "slug": "grindr"
     },
@@ -71,6 +105,10 @@
     {
       "name": "Jow",
       "slug": "jowfr"
+    },
+    {
+      "name": "Kiabi",
+      "slug": "kiabi"
     },
     {
       "name": "Klarna",
@@ -87,6 +125,10 @@
     {
       "name": "ManoMano",
       "slug": "mano-mano"
+    },
+    {
+      "name": "Mariages.net",
+      "slug": "mariages-net"
     },
     {
       "name": "Medadom",
@@ -141,6 +183,10 @@
       "slug": "shein"
     },
     {
+      "name": "Sofinco",
+      "slug": "sofinco"
+    },
+    {
       "name": "Ticketmaster",
       "slug": "ticketmaster"
     },
@@ -151,9 +197,17 @@
     {
       "name": "Tinder",
       "slug": "tinder"
+    },
+    {
+      "name": "Too Good To Go",
+      "slug": "too-good-to-go"
     }
   ],
   "17": [
+    {
+      "name": "ASOS",
+      "slug": "asos"
+    },
     {
       "name": "Badoo",
       "slug": "badoo"
@@ -179,6 +233,10 @@
       "slug": "canva"
     },
     {
+      "name": "Deezer",
+      "slug": "deezer"
+    },
+    {
       "name": "Deliveroo",
       "slug": "deliveroo"
     },
@@ -199,6 +257,22 @@
       "slug": "heetch"
     },
     {
+      "name": "Kickstarter",
+      "slug": "kickstarter"
+    },
+    {
+      "name": "McDo+",
+      "slug": "mcdonalds"
+    },
+    {
+      "name": "N26",
+      "slug": "n26"
+    },
+    {
+      "name": "Ornikar",
+      "slug": "ornikar"
+    },
+    {
       "name": "Qare",
       "slug": "qare"
     },
@@ -211,8 +285,16 @@
       "slug": "tf1"
     },
     {
+      "name": "Too Good To Go",
+      "slug": "too-good-to-go"
+    },
+    {
       "name": "Vinted",
       "slug": "vinted"
+    },
+    {
+      "name": "Wise",
+      "slug": "wise"
     },
     {
       "name": "X",
@@ -251,6 +333,10 @@
   ],
   "23": [
     {
+      "name": "BFM",
+      "slug": "bfm-tv"
+    },
+    {
       "name": "Bonjour RATP",
       "slug": "ratp-smart-system"
     },
@@ -267,6 +353,10 @@
       "slug": "fnac"
     },
     {
+      "name": "Kiabi",
+      "slug": "kiabi"
+    },
+    {
       "name": "leboncoin",
       "slug": "leboncoin"
     },
@@ -281,6 +371,18 @@
     {
       "name": "Mon E.Leclerc",
       "slug": "leclerc"
+    },
+    {
+      "name": "Mondial Relay",
+      "slug": "mondial-relay"
+    },
+    {
+      "name": "SNCF Connect",
+      "slug": "sncf-connect"
+    },
+    {
+      "name": "Super U",
+      "slug": "super-u"
     }
   ],
   "27": [
@@ -289,8 +391,28 @@
       "slug": "action"
     },
     {
+      "name": "ALDI France",
+      "slug": "aldi"
+    },
+    {
       "name": "Amazon Shopping",
       "slug": "amazon"
+    },
+    {
+      "name": "App-Elles",
+      "slug": "app-elles"
+    },
+    {
+      "name": "ASOS",
+      "slug": "asos"
+    },
+    {
+      "name": "Auchan",
+      "slug": "auchan"
+    },
+    {
+      "name": "Bankin'",
+      "slug": "bankin"
     },
     {
       "name": "Basic-Fit",
@@ -303,6 +425,14 @@
     {
       "name": "BERSHKA",
       "slug": "bershka"
+    },
+    {
+      "name": "BFM",
+      "slug": "bfm-tv"
+    },
+    {
+      "name": "Biogroup",
+      "slug": "biogroup"
     },
     {
       "name": "BlaBlaCar",
@@ -329,12 +459,20 @@
       "slug": "boursorama"
     },
     {
+      "name": "Bouygues",
+      "slug": "bouygues-telecom"
+    },
+    {
       "name": "Canva",
       "slug": "canva"
     },
     {
       "name": "Carrefour",
       "slug": "carrefour"
+    },
+    {
+      "name": "Carte Vitale",
+      "slug": "carte-vitale"
     },
     {
       "name": "Catalogue Cerba",
@@ -345,8 +483,16 @@
       "slug": "decathlon-coach"
     },
     {
+      "name": "Deezer",
+      "slug": "deezer"
+    },
+    {
       "name": "Deliveroo",
       "slug": "deliveroo"
+    },
+    {
+      "name": "Direct Assurance",
+      "slug": "direct-assurance"
     },
     {
       "name": "EliteSingles",
@@ -367,6 +513,10 @@
     {
       "name": "Free mobile",
       "slug": "free-mobile"
+    },
+    {
+      "name": "Genshin Impact",
+      "slug": "genshin-impact"
     },
     {
       "name": "GOG",
@@ -401,6 +551,14 @@
       "slug": "jowfr"
     },
     {
+      "name": "Kiabi",
+      "slug": "kiabi"
+    },
+    {
+      "name": "Kickstarter",
+      "slug": "kickstarter"
+    },
+    {
       "name": "L'Identité Numérique",
       "slug": "identite-numerique"
     },
@@ -425,12 +583,24 @@
       "slug": "lydia"
     },
     {
+      "name": "Macif",
+      "slug": "macif"
+    },
+    {
       "name": "ManoMano",
       "slug": "mano-mano"
     },
     {
+      "name": "Mariages.net",
+      "slug": "mariages-net"
+    },
+    {
       "name": "Marmiton",
       "slug": "marmiton"
+    },
+    {
+      "name": "McDo+",
+      "slug": "mcdonalds"
     },
     {
       "name": "Medadom",
@@ -439,6 +609,10 @@
     {
       "name": "Meetic",
       "slug": "meetic"
+    },
+    {
+      "name": "Meilleurtaux",
+      "slug": "meilleurtaux"
     },
     {
       "name": "Miko",
@@ -453,12 +627,20 @@
       "slug": "mon-espace-sante"
     },
     {
-      "name": "MONSHERIF",
-      "slug": "monsherif"
+      "name": "Mondial Relay",
+      "slug": "mondial-relay"
+    },
+    {
+      "name": "myChronopost",
+      "slug": "chronopost"
     },
     {
       "name": "MyFitnessPal",
       "slug": "myfitnesspal"
+    },
+    {
+      "name": "N26",
+      "slug": "n26"
     },
     {
       "name": "Nintendo Switch App",
@@ -471,6 +653,10 @@
     {
       "name": "Opodo",
       "slug": "opodo"
+    },
+    {
+      "name": "Orange et moi",
+      "slug": "orange"
     },
     {
       "name": "Ourtime",
@@ -517,8 +703,20 @@
       "slug": "smash"
     },
     {
+      "name": "SNCF Connect",
+      "slug": "sncf-connect"
+    },
+    {
       "name": "Spotify",
       "slug": "spotify"
+    },
+    {
+      "name": "Suno (Songkick)",
+      "slug": "suno"
+    },
+    {
+      "name": "Super U",
+      "slug": "super-u"
     },
     {
       "name": "TF1+",
@@ -531,6 +729,18 @@
     {
       "name": "Ticketmaster",
       "slug": "ticketmaster"
+    },
+    {
+      "name": "Too Good To Go",
+      "slug": "too-good-to-go"
+    },
+    {
+      "name": "TransferNow",
+      "slug": "transfernow"
+    },
+    {
+      "name": "Trello",
+      "slug": "trello"
     },
     {
       "name": "Twitch",
@@ -549,8 +759,24 @@
       "slug": "vinted"
     },
     {
+      "name": "WanderSafe",
+      "slug": "wandersafe"
+    },
+    {
       "name": "Waze",
       "slug": "waze"
+    },
+    {
+      "name": "Wise",
+      "slug": "wise"
+    },
+    {
+      "name": "Withings",
+      "slug": "withings"
+    },
+    {
+      "name": "Wizz Air",
+      "slug": "wizz-air"
     },
     {
       "name": "X",
@@ -597,13 +823,25 @@
       "slug": "grindr"
     }
   ],
-  "38": [
+  "41": [
     {
-      "name": "Bolt",
-      "slug": "bolt"
+      "name": "BFM",
+      "slug": "bfm-tv"
     }
   ],
   "45": [
+    {
+      "name": "Bouygues",
+      "slug": "bouygues-telecom"
+    },
+    {
+      "name": "Direct Assurance",
+      "slug": "direct-assurance"
+    },
+    {
+      "name": "Kiabi",
+      "slug": "kiabi"
+    },
     {
       "name": "L'Identité Numérique",
       "slug": "identite-numerique"
@@ -617,8 +855,16 @@
       "slug": "mon-espace-sante"
     },
     {
+      "name": "myChronopost",
+      "slug": "chronopost"
+    },
+    {
       "name": "Rue du Commerce",
       "slug": "rue-du-commerce"
+    },
+    {
+      "name": "Super U",
+      "slug": "super-u"
     },
     {
       "name": "TF1+",
@@ -641,6 +887,10 @@
       "slug": "airbnb-inc"
     },
     {
+      "name": "BFM",
+      "slug": "bfm-tv"
+    },
+    {
       "name": "BlaBlaCar",
       "slug": "blablacar"
     },
@@ -649,8 +899,16 @@
       "slug": "canva"
     },
     {
+      "name": "Deezer",
+      "slug": "deezer"
+    },
+    {
       "name": "Discord",
       "slug": "discord"
+    },
+    {
+      "name": "Fortnite",
+      "slug": "fortnite"
     },
     {
       "name": "Instagram",
@@ -661,12 +919,28 @@
       "slug": "messenger"
     },
     {
+      "name": "Mondial Relay",
+      "slug": "mondial-relay"
+    },
+    {
       "name": "Opodo",
       "slug": "opodo"
     },
     {
+      "name": "Ornikar",
+      "slug": "ornikar"
+    },
+    {
+      "name": "Shared",
+      "slug": "shared"
+    },
+    {
       "name": "Threads",
       "slug": "threads"
+    },
+    {
+      "name": "WanderSafe",
+      "slug": "wandersafe"
     },
     {
       "name": "ZARA",
@@ -687,7 +961,11 @@
       "slug": "airbnb-inc"
     },
     {
-      "name": "AliExpress",
+      "name": "ALDI France",
+      "slug": "aldi"
+    },
+    {
+      "name": "Alibaba.com",
       "slug": "alibaba"
     },
     {
@@ -695,8 +973,28 @@
       "slug": "aliexpress"
     },
     {
+      "name": "App-Elles",
+      "slug": "app-elles"
+    },
+    {
+      "name": "Aroma-Zone",
+      "slug": "aroma-zone"
+    },
+    {
+      "name": "ASOS",
+      "slug": "asos"
+    },
+    {
+      "name": "Auchan",
+      "slug": "auchan"
+    },
+    {
       "name": "Badoo",
       "slug": "badoo"
+    },
+    {
+      "name": "Bankin'",
+      "slug": "bankin"
     },
     {
       "name": "Basic-Fit",
@@ -709,6 +1007,14 @@
     {
       "name": "BERSHKA",
       "slug": "bershka"
+    },
+    {
+      "name": "BFM",
+      "slug": "bfm-tv"
+    },
+    {
+      "name": "Biogroup",
+      "slug": "biogroup"
     },
     {
       "name": "BlaBlaCar",
@@ -767,8 +1073,16 @@
       "slug": "decathlon-coach"
     },
     {
+      "name": "Deezer",
+      "slug": "deezer"
+    },
+    {
       "name": "Deliveroo",
       "slug": "deliveroo"
+    },
+    {
+      "name": "Direct Assurance",
+      "slug": "direct-assurance"
     },
     {
       "name": "Disney+",
@@ -803,6 +1117,10 @@
       "slug": "free-mobile"
     },
     {
+      "name": "Genshin Impact",
+      "slug": "genshin-impact"
+    },
+    {
       "name": "GOG",
       "slug": "gogcom"
     },
@@ -835,6 +1153,14 @@
       "slug": "jowfr"
     },
     {
+      "name": "Kiabi",
+      "slug": "kiabi"
+    },
+    {
+      "name": "Kickstarter",
+      "slug": "kickstarter"
+    },
+    {
       "name": "Klarna",
       "slug": "klarna"
     },
@@ -849,10 +1175,6 @@
     {
       "name": "leboncoin",
       "slug": "leboncoin"
-    },
-    {
-      "name": "LesMartines",
-      "slug": "les-martines"
     },
     {
       "name": "Lidl Plus",
@@ -875,8 +1197,16 @@
       "slug": "google-maps"
     },
     {
+      "name": "Mariages.net",
+      "slug": "mariages-net"
+    },
+    {
       "name": "Marmiton",
       "slug": "marmiton"
+    },
+    {
+      "name": "McDo+",
+      "slug": "mcdonalds"
     },
     {
       "name": "Medadom",
@@ -885,6 +1215,10 @@
     {
       "name": "Meetic",
       "slug": "meetic"
+    },
+    {
+      "name": "Meilleurtaux",
+      "slug": "meilleurtaux"
     },
     {
       "name": "Miko",
@@ -899,16 +1233,32 @@
       "slug": "mon-espace-sante"
     },
     {
-      "name": "MONSHERIF",
-      "slug": "monsherif"
+      "name": "Mon Generali",
+      "slug": "generali"
+    },
+    {
+      "name": "Mondial Relay",
+      "slug": "mondial-relay"
+    },
+    {
+      "name": "myChronopost",
+      "slug": "chronopost"
     },
     {
       "name": "MyFitnessPal",
       "slug": "myfitnesspal"
     },
     {
+      "name": "N26",
+      "slug": "n26"
+    },
+    {
       "name": "Nintendo Switch App",
       "slug": "nintendo"
+    },
+    {
+      "name": "Nipto",
+      "slug": "nipto"
     },
     {
       "name": "OkCupid",
@@ -917,6 +1267,10 @@
     {
       "name": "Opodo",
       "slug": "opodo"
+    },
+    {
+      "name": "Orange et moi",
+      "slug": "orange"
     },
     {
       "name": "Ourtime",
@@ -955,6 +1309,10 @@
       "slug": "ryanair"
     },
     {
+      "name": "Shared",
+      "slug": "shared"
+    },
+    {
       "name": "Shazam",
       "slug": "shazam"
     },
@@ -975,12 +1333,24 @@
       "slug": "snapchat"
     },
     {
+      "name": "SNCF Connect",
+      "slug": "sncf-connect"
+    },
+    {
       "name": "Spotify",
       "slug": "spotify"
     },
     {
       "name": "Strava",
       "slug": "strava"
+    },
+    {
+      "name": "Suno (Songkick)",
+      "slug": "suno"
+    },
+    {
+      "name": "Super U",
+      "slug": "super-u"
     },
     {
       "name": "Temu",
@@ -1003,6 +1373,22 @@
       "slug": "tinder"
     },
     {
+      "name": "Too Good To Go",
+      "slug": "too-good-to-go"
+    },
+    {
+      "name": "TransferNow",
+      "slug": "transfernow"
+    },
+    {
+      "name": "Trello",
+      "slug": "trello"
+    },
+    {
+      "name": "Tribee",
+      "slug": "tribee"
+    },
+    {
       "name": "Uber",
       "slug": "uber"
     },
@@ -1015,8 +1401,24 @@
       "slug": "vinted"
     },
     {
+      "name": "WanderSafe",
+      "slug": "wandersafe"
+    },
+    {
       "name": "WeChat",
       "slug": "wechat"
+    },
+    {
+      "name": "Wise",
+      "slug": "wise"
+    },
+    {
+      "name": "Withings",
+      "slug": "withings"
+    },
+    {
+      "name": "Wizz Air",
+      "slug": "wizz-air"
     },
     {
       "name": "X",
@@ -1037,8 +1439,20 @@
   ],
   "52": [
     {
+      "name": "ALDI France",
+      "slug": "aldi"
+    },
+    {
+      "name": "Aroma-Zone",
+      "slug": "aroma-zone"
+    },
+    {
       "name": "BeReal.",
       "slug": "bereal"
+    },
+    {
+      "name": "BFM",
+      "slug": "bfm-tv"
     },
     {
       "name": "BlaBlaCar",
@@ -1053,12 +1467,20 @@
       "slug": "boursorama"
     },
     {
+      "name": "Bouygues",
+      "slug": "bouygues-telecom"
+    },
+    {
       "name": "Copilot",
       "slug": "copilot"
     },
     {
       "name": "Decat' Coach",
       "slug": "decathlon-coach"
+    },
+    {
+      "name": "Deezer",
+      "slug": "deezer"
     },
     {
       "name": "Doctolib",
@@ -1101,8 +1523,24 @@
       "slug": "lidl"
     },
     {
+      "name": "McDo+",
+      "slug": "mcdonalds"
+    },
+    {
       "name": "Mon E.Leclerc",
       "slug": "leclerc"
+    },
+    {
+      "name": "Mondial Relay",
+      "slug": "mondial-relay"
+    },
+    {
+      "name": "N26",
+      "slug": "n26"
+    },
+    {
+      "name": "Ornikar",
+      "slug": "ornikar"
     },
     {
       "name": "PayPal",
@@ -1111,6 +1549,14 @@
     {
       "name": "Qare",
       "slug": "qare"
+    },
+    {
+      "name": "Shared",
+      "slug": "shared"
+    },
+    {
+      "name": "SNCF Connect",
+      "slug": "sncf-connect"
     },
     {
       "name": "Temu",
@@ -1153,6 +1599,10 @@
   ],
   "56": [
     {
+      "name": "Mariages.net",
+      "slug": "mariages-net"
+    },
+    {
       "name": "Spotify",
       "slug": "spotify"
     },
@@ -1181,8 +1631,16 @@
       "slug": "claude"
     },
     {
+      "name": "Deezer",
+      "slug": "deezer"
+    },
+    {
       "name": "Deliveroo",
       "slug": "deliveroo"
+    },
+    {
+      "name": "Kickstarter",
+      "slug": "kickstarter"
     },
     {
       "name": "Lydia",
@@ -1191,6 +1649,14 @@
     {
       "name": "Miko",
       "slug": "miko"
+    },
+    {
+      "name": "N26",
+      "slug": "n26"
+    },
+    {
+      "name": "Trello",
+      "slug": "trello"
     }
   ],
   "65": [
@@ -1201,6 +1667,10 @@
     {
       "name": "Badoo",
       "slug": "badoo"
+    },
+    {
+      "name": "BFM",
+      "slug": "bfm-tv"
     },
     {
       "name": "BlaBlaCar",
@@ -1237,12 +1707,16 @@
   ],
   "66": [
     {
-      "name": "AliExpress",
+      "name": "Alibaba.com",
       "slug": "alibaba"
     },
     {
       "name": "AliExpress",
       "slug": "aliexpress"
+    },
+    {
+      "name": "ASOS",
+      "slug": "asos"
     },
     {
       "name": "Badoo",
@@ -1281,6 +1755,10 @@
       "slug": "duolingo"
     },
     {
+      "name": "Genshin Impact",
+      "slug": "genshin-impact"
+    },
+    {
       "name": "Grindr",
       "slug": "grindr"
     },
@@ -1295,6 +1773,10 @@
     {
       "name": "Jow",
       "slug": "jowfr"
+    },
+    {
+      "name": "Kickstarter",
+      "slug": "kickstarter"
     },
     {
       "name": "Mon E.Leclerc",
@@ -1321,6 +1803,10 @@
       "slug": "ryanair"
     },
     {
+      "name": "Shared",
+      "slug": "shared"
+    },
+    {
       "name": "SHEIN",
       "slug": "shein"
     },
@@ -1337,6 +1823,10 @@
       "slug": "tiktok"
     },
     {
+      "name": "TrainMe",
+      "slug": "trainme"
+    },
+    {
       "name": "Vinted",
       "slug": "vinted"
     }
@@ -1347,12 +1837,20 @@
       "slug": "airbnb-inc"
     },
     {
-      "name": "AliExpress",
+      "name": "Alibaba.com",
       "slug": "alibaba"
     },
     {
       "name": "AliExpress",
       "slug": "aliexpress"
+    },
+    {
+      "name": "Aroma-Zone",
+      "slug": "aroma-zone"
+    },
+    {
+      "name": "ASOS",
+      "slug": "asos"
     },
     {
       "name": "Badoo",
@@ -1391,12 +1889,20 @@
       "slug": "canva"
     },
     {
+      "name": "Deezer",
+      "slug": "deezer"
+    },
+    {
       "name": "Deliveroo",
       "slug": "deliveroo"
     },
     {
       "name": "Duolingo",
       "slug": "duolingo"
+    },
+    {
+      "name": "Genshin Impact",
+      "slug": "genshin-impact"
     },
     {
       "name": "Grindr",
@@ -1419,8 +1925,12 @@
       "slug": "jowfr"
     },
     {
-      "name": "LesMartines",
-      "slug": "les-martines"
+      "name": "Kickstarter",
+      "slug": "kickstarter"
+    },
+    {
+      "name": "Mariages.net",
+      "slug": "mariages-net"
     },
     {
       "name": "Meetic",
@@ -1453,6 +1963,10 @@
     {
       "name": "Ryanair",
       "slug": "ryanair"
+    },
+    {
+      "name": "Shared",
+      "slug": "shared"
     },
     {
       "name": "SHEIN",
@@ -1483,8 +1997,24 @@
       "slug": "tiktok"
     },
     {
+      "name": "Too Good To Go",
+      "slug": "too-good-to-go"
+    },
+    {
+      "name": "TrainMe",
+      "slug": "trainme"
+    },
+    {
       "name": "Vinted",
       "slug": "vinted"
+    },
+    {
+      "name": "WanderSafe",
+      "slug": "wandersafe"
+    },
+    {
+      "name": "Wise",
+      "slug": "wise"
     }
   ],
   "68": [
@@ -1513,6 +2043,10 @@
     {
       "name": "Mon E.Leclerc",
       "slug": "leclerc"
+    },
+    {
+      "name": "TrainMe",
+      "slug": "trainme"
     }
   ],
   "70": [
@@ -1525,12 +2059,20 @@
       "slug": "airbnb-inc"
     },
     {
-      "name": "AliExpress",
+      "name": "Alibaba.com",
       "slug": "alibaba"
     },
     {
       "name": "AliExpress",
       "slug": "aliexpress"
+    },
+    {
+      "name": "Aroma-Zone",
+      "slug": "aroma-zone"
+    },
+    {
+      "name": "ASOS",
+      "slug": "asos"
     },
     {
       "name": "Badoo",
@@ -1577,6 +2119,10 @@
       "slug": "duolingo"
     },
     {
+      "name": "Genshin Impact",
+      "slug": "genshin-impact"
+    },
+    {
       "name": "Grindr",
       "slug": "grindr"
     },
@@ -1589,8 +2135,8 @@
       "slug": "jowfr"
     },
     {
-      "name": "LesMartines",
-      "slug": "les-martines"
+      "name": "Kickstarter",
+      "slug": "kickstarter"
     },
     {
       "name": "Meetic",
@@ -1629,6 +2175,10 @@
       "slug": "ryanair"
     },
     {
+      "name": "Shared",
+      "slug": "shared"
+    },
+    {
       "name": "SHEIN",
       "slug": "shein"
     },
@@ -1645,8 +2195,16 @@
       "slug": "tiktok"
     },
     {
-      "name": "Vinted",
-      "slug": "vinted"
+      "name": "Too Good To Go",
+      "slug": "too-good-to-go"
+    },
+    {
+      "name": "TrainMe",
+      "slug": "trainme"
+    },
+    {
+      "name": "WanderSafe",
+      "slug": "wandersafe"
     }
   ],
   "72": [
@@ -1737,10 +2295,6 @@
       "slug": "candy-crush"
     },
     {
-      "name": "Duolingo",
-      "slug": "duolingo"
-    },
-    {
       "name": "Grindr",
       "slug": "grindr"
     },
@@ -1793,8 +2347,16 @@
   ],
   "105": [
     {
+      "name": "ASOS",
+      "slug": "asos"
+    },
+    {
       "name": "BERSHKA",
       "slug": "bershka"
+    },
+    {
+      "name": "BFM",
+      "slug": "bfm-tv"
     },
     {
       "name": "BlaBlaCar",
@@ -1817,12 +2379,40 @@
       "slug": "carrefour"
     },
     {
+      "name": "Deezer",
+      "slug": "deezer"
+    },
+    {
+      "name": "Fortnite",
+      "slug": "fortnite"
+    },
+    {
+      "name": "McDo+",
+      "slug": "mcdonalds"
+    },
+    {
+      "name": "Mondial Relay",
+      "slug": "mondial-relay"
+    },
+    {
       "name": "Opodo",
       "slug": "opodo"
     },
     {
+      "name": "Orange et moi",
+      "slug": "orange"
+    },
+    {
+      "name": "Ornikar",
+      "slug": "ornikar"
+    },
+    {
       "name": "Ryanair",
       "slug": "ryanair"
+    },
+    {
+      "name": "Shared",
+      "slug": "shared"
     },
     {
       "name": "ZARA",
@@ -1865,6 +2455,10 @@
   ],
   "108": [
     {
+      "name": "N26",
+      "slug": "n26"
+    },
+    {
       "name": "Opodo",
       "slug": "opodo"
     },
@@ -1874,6 +2468,14 @@
     }
   ],
   "118": [
+    {
+      "name": "ASOS",
+      "slug": "asos"
+    },
+    {
+      "name": "Bankin'",
+      "slug": "bankin"
+    },
     {
       "name": "Bolt",
       "slug": "bolt"
@@ -1885,6 +2487,22 @@
     {
       "name": "Miko",
       "slug": "miko"
+    },
+    {
+      "name": "Ornikar",
+      "slug": "ornikar"
+    },
+    {
+      "name": "Shared",
+      "slug": "shared"
+    },
+    {
+      "name": "Suno (Songkick)",
+      "slug": "suno"
+    },
+    {
+      "name": "Wise",
+      "slug": "wise"
     }
   ],
   "121": [
@@ -1923,8 +2541,20 @@
   ],
   "123": [
     {
+      "name": "Auchan",
+      "slug": "auchan"
+    },
+    {
+      "name": "Bouygues",
+      "slug": "bouygues-telecom"
+    },
+    {
       "name": "Carrefour",
       "slug": "carrefour"
+    },
+    {
+      "name": "Direct Assurance",
+      "slug": "direct-assurance"
     },
     {
       "name": "France•tv",
@@ -1937,6 +2567,10 @@
     {
       "name": "Mon Espace France Travail",
       "slug": "france-travail"
+    },
+    {
+      "name": "Wizz Air",
+      "slug": "wizz-air"
     }
   ],
   "124": [
@@ -1993,9 +2627,25 @@
     {
       "name": "MyFitnessPal",
       "slug": "myfitnesspal"
+    },
+    {
+      "name": "Orange et moi",
+      "slug": "orange"
+    },
+    {
+      "name": "Too Good To Go",
+      "slug": "too-good-to-go"
+    },
+    {
+      "name": "Tribee",
+      "slug": "tribee"
     }
   ],
   "130": [
+    {
+      "name": "ASOS",
+      "slug": "asos"
+    },
     {
       "name": "Basic-Fit",
       "slug": "basic-fit"
@@ -2003,12 +2653,20 @@
   ],
   "137": [
     {
+      "name": "Macif",
+      "slug": "macif"
+    },
+    {
       "name": "Maiia",
       "slug": "maiia"
     },
     {
       "name": "Mon Espace France Travail",
       "slug": "france-travail"
+    },
+    {
+      "name": "Sofinco",
+      "slug": "sofinco"
     }
   ],
   "138": [
@@ -2059,6 +2717,10 @@
   ],
   "148": [
     {
+      "name": "ALDI France",
+      "slug": "aldi"
+    },
+    {
       "name": "TF1+",
       "slug": "tf1"
     }
@@ -2067,6 +2729,10 @@
     {
       "name": "Canva",
       "slug": "canva"
+    },
+    {
+      "name": "Mariages.net",
+      "slug": "mariages-net"
     },
     {
       "name": "Miko",
@@ -2087,6 +2753,10 @@
     {
       "name": "Tinder",
       "slug": "tinder"
+    },
+    {
+      "name": "Tribee",
+      "slug": "tribee"
     },
     {
       "name": "Twitch",
@@ -2129,6 +2799,10 @@
   ],
   "170": [
     {
+      "name": "BFM",
+      "slug": "bfm-tv"
+    },
+    {
       "name": "Marmiton",
       "slug": "marmiton"
     }
@@ -2149,8 +2823,8 @@
   ],
   "172": [
     {
-      "name": "BERSHKA",
-      "slug": "bershka"
+      "name": "ASOS",
+      "slug": "asos"
     },
     {
       "name": "IKEA",
@@ -2164,6 +2838,10 @@
     }
   ],
   "178": [
+    {
+      "name": "BFM",
+      "slug": "bfm-tv"
+    },
     {
       "name": "H&M",
       "slug": "hm-hennes-mauritz"
@@ -2225,6 +2903,22 @@
     {
       "name": "Ryanair",
       "slug": "ryanair"
+    }
+  ],
+  "193": [
+    {
+      "name": "Shared",
+      "slug": "shared"
+    },
+    {
+      "name": "Tribee",
+      "slug": "tribee"
+    }
+  ],
+  "195": [
+    {
+      "name": "BFM",
+      "slug": "bfm-tv"
     }
   ],
   "198": [
@@ -2335,6 +3029,10 @@
       "slug": "block-blast"
     },
     {
+      "name": "N26",
+      "slug": "n26"
+    },
+    {
       "name": "Netflix",
       "slug": "netflix"
     },
@@ -2357,6 +3055,14 @@
       "slug": "stade-rochelais"
     },
     {
+      "name": "ALDI France",
+      "slug": "aldi"
+    },
+    {
+      "name": "App-Elles",
+      "slug": "app-elles"
+    },
+    {
       "name": "Basic-Fit",
       "slug": "basic-fit"
     },
@@ -2377,10 +3083,6 @@
       "slug": "marmiton"
     },
     {
-      "name": "MONSHERIF",
-      "slug": "monsherif"
-    },
-    {
       "name": "Qare",
       "slug": "qare"
     },
@@ -2390,6 +3092,10 @@
     }
   ],
   "220": [
+    {
+      "name": "ALDI France",
+      "slug": "aldi"
+    },
     {
       "name": "Basic-Fit",
       "slug": "basic-fit"
@@ -2403,12 +3109,24 @@
       "slug": "lidl"
     },
     {
+      "name": "Mariages.net",
+      "slug": "mariages-net"
+    },
+    {
+      "name": "Mon Generali",
+      "slug": "generali"
+    },
+    {
       "name": "Qare",
       "slug": "qare"
     },
     {
       "name": "Ticketmaster",
       "slug": "ticketmaster"
+    },
+    {
+      "name": "Too Good To Go",
+      "slug": "too-good-to-go"
     }
   ],
   "221": [
@@ -2419,6 +3137,12 @@
     {
       "name": "Qwant",
       "slug": "qwant"
+    }
+  ],
+  "223": [
+    {
+      "name": "Mariages.net",
+      "slug": "mariages-net"
     }
   ],
   "224": [
@@ -2432,6 +3156,14 @@
     }
   ],
   "229": [
+    {
+      "name": "ALDI France",
+      "slug": "aldi"
+    },
+    {
+      "name": "ASOS",
+      "slug": "asos"
+    },
     {
       "name": "Fnac",
       "slug": "fnac"
@@ -2447,6 +3179,16 @@
     {
       "name": "Ryanair",
       "slug": "ryanair"
+    },
+    {
+      "name": "Super U",
+      "slug": "super-u"
+    }
+  ],
+  "230": [
+    {
+      "name": "BFM",
+      "slug": "bfm-tv"
     }
   ],
   "236": [
@@ -2481,8 +3223,8 @@
       "slug": "leclerc"
     },
     {
-      "name": "OneDrive",
-      "slug": "onedrive"
+      "name": "Mon Generali",
+      "slug": "generali"
     },
     {
       "name": "Teams",
@@ -2501,6 +3243,10 @@
   ],
   "244": [
     {
+      "name": "BFM",
+      "slug": "bfm-tv"
+    },
+    {
       "name": "France•tv",
       "slug": "france-television"
     },
@@ -2515,24 +3261,54 @@
       "slug": "amazon-prime-video"
     }
   ],
+  "248": [
+    {
+      "name": "Applaydu",
+      "slug": "kinder-usa"
+    }
+  ],
   "251": [
     {
       "name": "Airbnb",
       "slug": "airbnb-inc"
     },
     {
+      "name": "Applaydu",
+      "slug": "kinder-usa"
+    },
+    {
       "name": "Bolt",
       "slug": "bolt"
     },
     {
+      "name": "OneDrive",
+      "slug": "onedrive"
+    },
+    {
       "name": "Perplexity",
       "slug": "perplexity"
+    },
+    {
+      "name": "Wise",
+      "slug": "wise"
+    }
+  ],
+  "253": [
+    {
+      "name": "Shared",
+      "slug": "shared"
     }
   ],
   "264": [
     {
       "name": "Action",
       "slug": "action"
+    }
+  ],
+  "267": [
+    {
+      "name": "BFM",
+      "slug": "bfm-tv"
     }
   ],
   "268": [
@@ -2547,10 +3323,24 @@
       "slug": "rue-du-commerce"
     }
   ],
+  "299": [
+    {
+      "name": "LesMartines",
+      "slug": "les-martines"
+    },
+    {
+      "name": "N26",
+      "slug": "n26"
+    }
+  ],
   "306": [
     {
       "name": "Carrefour",
       "slug": "carrefour"
+    },
+    {
+      "name": "Direct Assurance",
+      "slug": "direct-assurance"
     },
     {
       "name": "Opodo",
@@ -2567,6 +3357,10 @@
       "slug": "amazon"
     },
     {
+      "name": "ASOS",
+      "slug": "asos"
+    },
+    {
       "name": "Badoo",
       "slug": "badoo"
     },
@@ -2577,6 +3371,10 @@
     {
       "name": "BeReal.",
       "slug": "bereal"
+    },
+    {
+      "name": "BFM",
+      "slug": "bfm-tv"
     },
     {
       "name": "BlaBlaCar",
@@ -2605,6 +3403,10 @@
     {
       "name": "Carrefour",
       "slug": "carrefour"
+    },
+    {
+      "name": "Deezer",
+      "slug": "deezer"
     },
     {
       "name": "Deliveroo",
@@ -2639,6 +3441,10 @@
       "slug": "linkedin"
     },
     {
+      "name": "Mariages.net",
+      "slug": "mariages-net"
+    },
+    {
       "name": "Marmiton",
       "slug": "marmiton"
     },
@@ -2667,6 +3473,10 @@
       "slug": "rue-du-commerce"
     },
     {
+      "name": "SNCF Connect",
+      "slug": "sncf-connect"
+    },
+    {
       "name": "TF1+",
       "slug": "tf1"
     },
@@ -2683,6 +3493,12 @@
       "slug": "x-twitter"
     }
   ],
+  "313": [
+    {
+      "name": "Wise",
+      "slug": "wise"
+    }
+  ],
   "322": [
     {
       "name": "Candy Crush Saga",
@@ -2697,6 +3513,12 @@
       "slug": "grindr"
     }
   ],
+  "325": [
+    {
+      "name": "Deezer",
+      "slug": "deezer"
+    }
+  ],
   "328": [
     {
       "name": "Badoo",
@@ -2705,6 +3527,10 @@
     {
       "name": "BeReal.",
       "slug": "bereal"
+    },
+    {
+      "name": "BFM",
+      "slug": "bfm-tv"
     },
     {
       "name": "BlaBlaCar",
@@ -2743,6 +3569,10 @@
       "slug": "myfitnesspal"
     },
     {
+      "name": "TF1+",
+      "slug": "tf1"
+    },
+    {
       "name": "TikTok",
       "slug": "tiktok"
     },
@@ -2762,10 +3592,6 @@
   "333": [
     {
       "name": "AliExpress",
-      "slug": "alibaba"
-    },
-    {
-      "name": "AliExpress",
       "slug": "aliexpress"
     },
     {
@@ -2779,9 +3605,21 @@
     {
       "name": "Loona",
       "slug": "loona"
+    },
+    {
+      "name": "Shared",
+      "slug": "shared"
+    },
+    {
+      "name": "Withings",
+      "slug": "withings"
     }
   ],
   "342": [
+    {
+      "name": "BFM",
+      "slug": "bfm-tv"
+    },
     {
       "name": "BlaBlaCar",
       "slug": "blablacar"
@@ -2801,6 +3639,10 @@
     {
       "name": "Decat' Coach",
       "slug": "decathlon-coach"
+    },
+    {
+      "name": "Deezer",
+      "slug": "deezer"
     },
     {
       "name": "Doctolib",
@@ -2823,16 +3665,40 @@
       "slug": "marmiton"
     },
     {
+      "name": "McDo+",
+      "slug": "mcdonalds"
+    },
+    {
       "name": "Medadom",
       "slug": "medadom"
+    },
+    {
+      "name": "Mon E.Leclerc",
+      "slug": "leclerc"
+    },
+    {
+      "name": "Mondial Relay",
+      "slug": "mondial-relay"
     },
     {
       "name": "Opodo",
       "slug": "opodo"
     },
     {
+      "name": "Orange et moi",
+      "slug": "orange"
+    },
+    {
       "name": "Qare",
       "slug": "qare"
+    },
+    {
+      "name": "SNCF Connect",
+      "slug": "sncf-connect"
+    },
+    {
+      "name": "Sofinco",
+      "slug": "sofinco"
     },
     {
       "name": "TF1+",
@@ -2872,19 +3738,11 @@
   "363": [
     {
       "name": "AliExpress",
-      "slug": "alibaba"
-    },
-    {
-      "name": "AliExpress",
       "slug": "aliexpress"
     },
     {
       "name": "Badoo",
       "slug": "badoo"
-    },
-    {
-      "name": "BeReal.",
-      "slug": "bereal"
     },
     {
       "name": "BlaBlaCar",
@@ -3057,6 +3915,10 @@
       "slug": "ryanair"
     },
     {
+      "name": "Shared",
+      "slug": "shared"
+    },
+    {
       "name": "Strava",
       "slug": "strava"
     },
@@ -3073,6 +3935,10 @@
       "slug": "vinted"
     },
     {
+      "name": "Withings",
+      "slug": "withings"
+    },
+    {
       "name": "Zalando",
       "slug": "zalando"
     }
@@ -3085,6 +3951,12 @@
     {
       "name": "Opodo",
       "slug": "opodo"
+    }
+  ],
+  "434": [
+    {
+      "name": "Mondial Relay",
+      "slug": "mondial-relay"
     }
   ],
   "444": [
@@ -3109,6 +3981,14 @@
   ],
   "447": [
     {
+      "name": "Action",
+      "slug": "action"
+    },
+    {
+      "name": "Aroma-Zone",
+      "slug": "aroma-zone"
+    },
+    {
       "name": "Badoo",
       "slug": "badoo"
     },
@@ -3123,6 +4003,10 @@
     {
       "name": "Bolt",
       "slug": "bolt"
+    },
+    {
+      "name": "Bouygues",
+      "slug": "bouygues-telecom"
     },
     {
       "name": "Bumble",
@@ -3197,6 +4081,18 @@
       "slug": "leclerc"
     },
     {
+      "name": "MONSHERIF",
+      "slug": "monsherif"
+    },
+    {
+      "name": "Nipto",
+      "slug": "nipto"
+    },
+    {
+      "name": "Ornikar",
+      "slug": "ornikar"
+    },
+    {
       "name": "Pokémon GO",
       "slug": "pokemon-go"
     },
@@ -3221,6 +4117,10 @@
       "slug": "strava"
     },
     {
+      "name": "Suno (Songkick)",
+      "slug": "suno"
+    },
+    {
       "name": "SwissTransfer",
       "slug": "swisstransfert"
     },
@@ -3229,13 +4129,21 @@
       "slug": "tinder"
     },
     {
+      "name": "Trello",
+      "slug": "trello"
+    },
+    {
       "name": "Twitch",
       "slug": "twitch"
+    },
+    {
+      "name": "Zalando",
+      "slug": "zalando"
     }
   ],
   "448": [
     {
-      "name": "AliExpress",
+      "name": "Alibaba.com",
       "slug": "alibaba"
     },
     {

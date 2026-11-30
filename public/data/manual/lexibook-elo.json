@@ -31,8 +31,7 @@
   "status": "published",
   "playstore": {
     "id": "com.lexibook.lexibox",
-    "name": "Lexibook ELO A.I.",
-    "exodus": true
+    "name": "Lexibook ELO A.I."
   },
   "confidentiality_policy_url_fr": "https://lexibook.ai/fr/policies/privacy-policy",
   "review": [

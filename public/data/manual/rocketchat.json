@@ -29,8 +29,7 @@
   "created_by": "Cérine Belaid",
   "playstore": {
     "id": "chat.rocket.android",
-    "name": "Rocket.Chat",
-    "exodus": true
+    "name": "Rocket.Chat"
   },
   "confidentiality_policy_url_fr": "https://docs.rocket.chat/docs/privacy-policy",
   "confidentiality_policy_url_en": "https://docs.rocket.chat/docs/privacy-policy",

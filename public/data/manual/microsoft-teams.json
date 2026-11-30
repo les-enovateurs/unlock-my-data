@@ -35,8 +35,7 @@
   "updated_by": "Unlock My Data Team",
   "playstore": {
     "id": "com.microsoft.teams",
-    "name": "Microsoft Teams",
-    "exodus": true
+    "name": "Microsoft Teams"
   },
   "alternatives": [
     "mattermost",

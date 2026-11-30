@@ -21,7 +21,7 @@ import { t } from './manual-components/i18n';
 
 import { compareVersions, findApkLabApp } from '@/lib/apkLab';
 import { toEasyAccess } from '@/constants/formOptions';
-import { hasExodusReport } from '@/lib/playstore';
+import { reportFor } from '@/lib/playstore';
 import { countryCoordinates, toTransferCode, transferCountryName } from '@/lib/map/country-coordinates';
 import { localizedCountry } from '@/lib/geo/serviceGeo';
 import { EU_COUNTRIES } from '@/constants/euCountries';
@@ -231,9 +231,9 @@ export async function buildFicheProps(slug: string, lang: string): Promise<Fiche
     // nom technique court — jamais sur une traduction improvisée.
     const label = (full: string) => permissionLabel(full, permCatalog[full]?.label, lang);
 
-    const exodus = hasExodusReport(entreprise)
+    const exodus = reportFor(entreprise, entreprise.playstore
         ? await loadJson<any>(() => import(`../../public/data/compare/${slug}.json`))
-        : null;
+        : null);
     const exodusVersion: string | undefined = exodus ? exodus.version || exodus.version_name : undefined;
     const labDoc = findApkLabApp({ slug, handle: exodus?.handle ?? entreprise.playstore?.id });
     const ours = labDoc?.static;

@@ -35,8 +35,7 @@
   "updated_by": "Jérémy Pastouret",
   "playstore": {
     "id": "com.ticketmaster.mobile.android.na",
-    "name": "Ticketmaster - Acheter tickets",
-    "exodus": true
+    "name": "Ticketmaster - Acheter tickets"
   },
   "data_breaches": [
     {

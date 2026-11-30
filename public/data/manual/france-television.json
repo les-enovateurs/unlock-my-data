@@ -47,8 +47,7 @@
   "updated_by": "Marco GIRAUD-THOMAS",
   "playstore": {
     "id": "fr.francetv.pluzz",
-    "name": "france.tv",
-    "exodus": true
+    "name": "france.tv"
   },
   "policy_analysis": "policy-analysis/france-television.json",
   "data_access_via_other": false,

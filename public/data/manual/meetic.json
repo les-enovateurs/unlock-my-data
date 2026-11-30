@@ -26,8 +26,7 @@
   "created_by": "Rokiatou",
   "playstore": {
     "id": "net.ilius.android.meetic",
-    "name": "Meetic - Amour et Rencontre",
-    "exodus": true
+    "name": "Meetic - Amour et Rencontre"
   },
   "policy_analysis": "policy-analysis/meetic.json"
 }

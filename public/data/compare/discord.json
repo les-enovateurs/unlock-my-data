@@ -1,12 +1,13 @@
 {
   "app_name": "Discord",
   "handle": "com.discord",
-  "version": "348.10 - Stable",
-  "report_date": "2026-10-07T10:47:31.000Z",
+  "version": "355.10 - Stable",
+  "report_date": "2026-11-25T08:25:10.000Z",
   "permissions": [
     "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
     "android.permission.ACCESS_NETWORK_STATE",
     "android.permission.ACCESS_WIFI_STATE",
+    "android.permission.BLUETOOTH_CONNECT",
     "android.permission.BROADCAST_STICKY",
     "android.permission.CAMERA",
     "android.permission.FOREGROUND_SERVICE",

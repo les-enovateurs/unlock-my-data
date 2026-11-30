@@ -49,8 +49,7 @@
   "updated_by": "Charlotte Leriche",
   "playstore": {
     "id": "com.epicgames.ega",
-    "name": "Epic Games",
-    "exodus": true
+    "name": "Epic Games"
   },
   "privacy_policy_quote_en": "Epic Games, Inc. is based in the United States, but we operate globally to help provide users all around the world with a better experience on the Epic Services. This means that Epic may process, store, and transfer your information outside the country where you live.",
   "response_delay_en": "1 month in accordance with the GDPR",

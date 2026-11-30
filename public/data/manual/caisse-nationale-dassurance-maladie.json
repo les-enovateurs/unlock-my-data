@@ -30,8 +30,7 @@
   "updated_by": "Jérémy Pastouret",
   "playstore": {
     "id": "fr.cnamts.it.activity",
-    "name": "Compte Ameli",
-    "exodus": true
+    "name": "Compte Ameli"
   },
   "confidentiality_policy_url_fr": "https://www.ameli.fr/assure/protection-donnees-personnelles",
   "policy_analysis": "policy-analysis/caisse-nationale-dassurance-maladie.json"

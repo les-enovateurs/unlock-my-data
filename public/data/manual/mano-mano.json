@@ -59,8 +59,7 @@
   "outside_eu_storage": true,
   "playstore": {
     "id": "com.manomano",
-    "name": "Mano Mano : bricolage et jardin",
-    "exodus": true
+    "name": "Mano Mano : bricolage et jardin"
   },
   "policy_analysis": "policy-analysis/mano-mano.json"
 }

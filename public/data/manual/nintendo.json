@@ -52,8 +52,7 @@
   "updated_by": "Charlotte Leriche",
   "playstore": {
     "id": "com.nintendo.znca",
-    "name": "Nintendo Switch App",
-    "exodus": true
+    "name": "Nintendo Switch App"
   },
   "response_delay_en": "1 month in accordance with GDPR",
   "details_required_documents_en": "ID Card",

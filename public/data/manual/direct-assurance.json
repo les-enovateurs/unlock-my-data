@@ -87,7 +87,6 @@
   ],
   "playstore": {
     "id": "com.directassurance.service.auto",
-    "name": "Direct Assurance",
-    "exodus": true
+    "name": "Direct Assurance"
   }
 }

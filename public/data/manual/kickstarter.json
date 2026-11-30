@@ -7,7 +7,10 @@
     {
       "type": "email",
       "value": "dpo@kickstarter.com",
-      "purposes": ["delete", "export"]
+      "purposes": [
+        "delete",
+        "export"
+      ]
     }
   ],
   "easy_access_data": 5,

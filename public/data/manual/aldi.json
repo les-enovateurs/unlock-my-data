@@ -26,7 +26,6 @@
   "updated_at": "2026-10-22",
   "playstore": {
     "id": "fr.aldi.android",
-    "name": "ALDI France",
-    "exodus": true
+    "name": "ALDI France"
   }
 }

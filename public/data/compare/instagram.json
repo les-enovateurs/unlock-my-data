@@ -78,6 +78,7 @@
     "com.android.launcher.permission.UNINSTALL_SHORTCUT",
     "com.android.systemui.permission.ACCESS_AFFORDANCE",
     "com.android.vending.BILLING",
+    "com.facebook.appmanager.KNOWN_SIGNED_API_ACCESS",
     "com.facebook.katana.provider.ACCESS",
     "com.facebook.services.identity.FEO2",
     "com.google.android.c2dm.permission.RECEIVE",
@@ -96,6 +97,6 @@
     "com.sonyericsson.home.permission.BROADCAST_BADGE",
     "com.sonymobile.home.permission.PROVIDER_INSERT_BADGE"
   ],
-  "version": "450.0.0.50.77",
-  "report_date": "2026-10-07T10:55:44.000Z"
+  "version": "457.0.0.55.73",
+  "report_date": "2026-11-25T08:30:50.000Z"
 }

@@ -35,8 +35,7 @@
   "status": "published",
   "playstore": {
     "id": "it.clementoni.robot.airo",
-    "name": "AIRO",
-    "exodus": true
+    "name": "AIRO"
   },
   "confidentiality_policy_url_fr": "https://clemworld.clementoni.com/en/privacy-policy-of-airo-app/",
   "review": [

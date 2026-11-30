@@ -11,5 +11,26 @@
       "contributor": "Jérémy Pastouret",
       "media_link": "https://www.tf1info.fr/justice-faits-divers/reportage-cyberattaque-fuite-de-donnees-dans-un-reseau-de-centres-de-controle-technique-pres-de-23-millions-d-automobilistes-potentiellement-concernes-2474792.html"
     }
+  ],
+  "data_breaches": [
+    {
+      "date": "2026-11-14",
+      "sensitive": false,
+      "data_types": [
+        "Nom, prénom",
+        "Adresse postale",
+        "Adresse email",
+        "Numéro de téléphone",
+        "Plaque d’immatriculation"
+      ],
+      "links": [
+        "https://bonjourlafuite.eu.org/img/securitest.png"
+      ],
+      "source": "https://bonjourlafuite.eu.org/",
+      "source_name": "Bonjour la Fuite",
+      "processor": "Securitest",
+      "verified_by_manual": true,
+      "manual_contributor": "Jérémy Pastouret"
+    }
   ]
 }

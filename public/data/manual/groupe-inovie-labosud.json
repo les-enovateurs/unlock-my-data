@@ -32,8 +32,7 @@
   "created_by": "Olivier Brevet",
   "playstore": {
     "id": "com.viskali.cbm31",
-    "name": "INOVIE CBM",
-    "exodus": true
+    "name": "INOVIE CBM"
   },
   "data_breaches": [
     {

@@ -36,8 +36,7 @@
   "updated_by": "Charlotte Leriche",
   "playstore": {
     "id": "com.heetch",
-    "name": "Heetch - Commandez un VTC 24/7",
-    "exodus": true
+    "name": "Heetch - Commandez un VTC 24/7"
   },
   "details_required_documents_en": "ID Card",
   "response_delay_en": "1 month according to the GDPR",

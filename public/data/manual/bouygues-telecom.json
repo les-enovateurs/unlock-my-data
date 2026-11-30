@@ -26,7 +26,8 @@
       "type": "Accès non autorisé aux données",
       "proof_url": "https://mag.bouyguestelecom.fr/cybersecurite/cyberattaque-fuite-de-donnees-questions/",
       "media_link": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/violation-de-donnees-personnelles-bouygues-telecom-202508",
-      "contributor": "Charlotte L"
+      "contributor": "Charlotte L",
+      "replaces_breach_date": "2025-08-04"
     }
   ],
   "url_export": "https://www.assistance.bouyguestelecom.fr/s/gestion-des-droits",
@@ -70,7 +71,6 @@
   "status": "published",
   "playstore": {
     "id": "fr.bouyguestelecom.ecm.android",
-    "name": "Bouygues Telecom",
-    "exodus": true
+    "name": "Bouygues Telecom"
   }
 }

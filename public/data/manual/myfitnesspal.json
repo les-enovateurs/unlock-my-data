@@ -34,8 +34,7 @@
   "created_by": "Rokiatou",
   "playstore": {
     "id": "com.myfitnesspal.android",
-    "name": "MyFitnessPal: Calorie Counter",
-    "exodus": true
+    "name": "MyFitnessPal: Calorie Counter"
   },
   "privacy_policy_quote_en": "MyFitnessPal is headquartered in the United States and has service providers in the United States and throughout the world. As a result, your personal information may be transferred to the United States and other countries or regions with data protection and privacy laws that differ from those in your country of residence.",
   "policy_analysis": "policy-analysis/myfitnesspal.json"

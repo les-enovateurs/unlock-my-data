@@ -29,8 +29,7 @@
   "created_by": "Cérine Belaid",
   "playstore": {
     "id": "com.mattermost.rn",
-    "name": "Mattermost",
-    "exodus": true
+    "name": "Mattermost"
   },
   "confidentiality_policy_url_fr": "https://mattermost.com/privacy-policy/",
   "policy_analysis": "policy-analysis/mattermost.json"

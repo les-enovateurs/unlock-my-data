@@ -48,8 +48,7 @@
   "updated_by": "Charlotte Leriche",
   "playstore": {
     "id": "com.indeed.android.jobsearch",
-    "name": "Indeed",
-    "exodus": true
+    "name": "Indeed"
   },
   "confidentiality_policy_url_fr": "https://fr.indeed.com/legal/privacyfaq",
   "confidentiality_policy_url_en": "https://uk.indeed.com/legal/privacyfaq",

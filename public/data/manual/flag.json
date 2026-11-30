@@ -23,8 +23,7 @@
   "updated_by": "Charlotte L",
   "playstore": {
     "id": "com.prod.flagasso",
-    "name": "Signal by FLag!",
-    "exodus": true
+    "name": "Signal by FLag!"
   },
   "status": "published"
 }

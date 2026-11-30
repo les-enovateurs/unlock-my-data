@@ -53,5 +53,43 @@
   "playstore": {
     "id": "com.macif.mobile.application.android",
     "name": "MACIF"
-  }
+  },
+  "data_breaches": [
+    {
+      "date": "2026-06-03",
+      "sensitive": true,
+      "data_types": [
+        "Nom, prénom",
+        "Date de naissance",
+        "Rang de naissance",
+        "Numéro de sécurité sociale",
+        "Numéro de contrat",
+        "Nom de l’assureur"
+      ],
+      "links": [
+        "https://bonjourlafuite.eu.org/img/macif.png"
+      ],
+      "source": "https://bonjourlafuite.eu.org/",
+      "source_name": "Bonjour la Fuite",
+      "processor": "Macif",
+      "verified_by_manual": true,
+      "manual_contributor": "wassym"
+    },
+    {
+      "date": "2026-11-12",
+      "sensitive": false,
+      "data_types": [
+        "Nom, prénom",
+        "Adresse postale",
+        "Adresse email",
+        "Date de naissance"
+      ],
+      "links": [
+        "https://bonjourlafuite.eu.org/img/macif-2.png"
+      ],
+      "source": "https://bonjourlafuite.eu.org/",
+      "source_name": "Bonjour la Fuite",
+      "processor": "Macif"
+    }
+  ]
 }

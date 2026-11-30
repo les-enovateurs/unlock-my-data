@@ -103,19 +103,23 @@
       "isVerified": true
     }
   ],
-  "deliveroo": [
+  "deezer": [
     {
-      "name": "DoorDash",
-      "title": "DoorDash",
-      "breachDate": "2022-08-02",
-      "pwnCount": 367476,
+      "name": "Deezer",
+      "title": "Deezer",
+      "breachDate": "2019-04-22",
+      "pwnCount": 229037936,
       "dataClasses": [
+        "Dates of birth",
         "Email addresses",
+        "Genders",
         "Geographic locations",
+        "IP addresses",
         "Names",
-        "Partial credit card data"
+        "Spoken languages",
+        "Usernames"
       ],
-      "description": "In August 2022, the food ordering and delivery service <a href=\"https://mashable.com/article/doordash-hack-customer-details-exposed\" target=\"_blank\" rel=\"noopener\">DoorDash disclosed a data breach that impacted a portion of their customers</a>. DoorDash attributed the breach to an unnamed \"third-party vendor\" they stated was the victim of a phishing campaign. The incident exposed 367k unique personal email addresses alongside names, post codes and partial card data, namely the brand, expiry data and last four digits of the card.",
+      "description": "In late 2022, the music streaming service <a href=\"https://restoreprivacy.com/music-service-deezer-data-breach/\" target=\"_blank\" rel=\"noopener\">Deezer disclosed a data breach that impacted over 240M customers</a>. The breach dated back to a mid-2019 backup exposed by a 3rd party partner which was subsequently sold and then broadly redistributed on a popular hacking forum. Impacted data included 229M unique email addresses, IP addresses, names, usernames, genders, DoBs and the geographic location of the customer.",
       "isVerified": true
     }
   ],
@@ -206,6 +210,20 @@
       "isVerified": true
     }
   ],
+  "kickstarter": [
+    {
+      "name": "Kickstarter",
+      "title": "Kickstarter",
+      "breachDate": "2014-02-16",
+      "pwnCount": 5176463,
+      "dataClasses": [
+        "Email addresses",
+        "Passwords"
+      ],
+      "description": "In February 2014, the crowdfunding platform <a href=\"https://www.kickstarter.com/blog/important-kickstarter-security-notice\" target=\"_blank\" rel=\"noopener\">Kickstarter announced they'd suffered a data breach</a>. The breach contained almost 5.2 million unique email addresses, usernames and salted SHA1 hashes of passwords.",
+      "isVerified": true
+    }
+  ],
   "linkedin": [
     {
       "name": "LinkedIn",
@@ -270,6 +288,23 @@
       "isVerified": true
     }
   ],
+  "passsport": [
+    {
+      "name": "PassSport",
+      "title": "Pass'Sport",
+      "breachDate": "2025-12-17",
+      "pwnCount": 6366133,
+      "dataClasses": [
+        "Email addresses",
+        "Genders",
+        "Names",
+        "Phone numbers",
+        "Physical addresses"
+      ],
+      "description": "In December 2025, <a href=\"https://www.lesnumeriques.com/societe-numerique/exclusif-cyberattaque-massive-sur-la-caf-22-millions-de-victimes-dans-une-offensive-qui-frappe-l-etat-n248336.html\" target=\"_blank\" rel=\"noopener\">data from France's Pass'Sport program was posted to a popular hacking forum</a>. Initially misattributed to CAF (the French family allowance fund), the data contained 6.5M unique email addresses affecting 3.5M households. The data also included names, phone numbers, genders and physical addresses. <a href=\"https://www.sports.gouv.fr/exfiltration-de-donnees-provenant-d-un-des-systemes-d-information-du-ministere-10048\" target=\"_blank\" rel=\"noopener\">The Ministry of Sports subsequently released a statement acknowledging the incident</a>.",
+      "isVerified": true
+    }
+  ],
   "shein": [
     {
       "name": "SHEIN",
@@ -299,23 +334,36 @@
       "isVerified": true
     }
   ],
-  "playstation": [
+  "suno": [
     {
-      "name": "Sony",
-      "title": "Sony",
-      "breachDate": "2011-06-02",
-      "pwnCount": 37103,
+      "name": "Suno",
+      "title": "Suno",
+      "breachDate": "2025-11-25",
+      "pwnCount": 55282226,
       "dataClasses": [
-        "Dates of birth",
         "Email addresses",
-        "Genders",
         "Names",
-        "Passwords",
+        "Partial credit card data",
         "Phone numbers",
         "Physical addresses",
+        "Purchases"
+      ],
+      "description": "In November 2025, <a href=\"https://www.404media.co/hack-reveals-suno-ai-music-generator-scraped-youtube-deezer-and-genius/\" target=\"_blank\" rel=\"noopener\">AI music generation tool Suno suffered a data breach that later came to light in July the following year</a>. The data contained over 55M unique email addresses. Phone numbers were also present where they had been used as the sign-up method. Although representing a small portion of the corpus, the breach also included tens of thousands of Stripe records relating to purchases, containing names, physical addresses, purchase amounts and partial credit card data including the card type, expiry date and last 4 digits. The company advised that \"Suno does not have access to customers' full credit card numbers in Stripe\".",
+      "isVerified": true
+    }
+  ],
+  "trello": [
+    {
+      "name": "Trello",
+      "title": "Trello",
+      "breachDate": "2024-01-16",
+      "pwnCount": 15111945,
+      "dataClasses": [
+        "Email addresses",
+        "Names",
         "Usernames"
       ],
-      "description": "In 2011, Sony suffered breach after breach after breach — it was a <em>very</em> bad year for them. The breaches spanned various areas of the business ranging from the PlayStation network all the way through to the motion picture arm, Sony Pictures. A SQL Injection vulnerability in <a href=\"http://www.sonypictures.com\" target=\"_blank\" rel=\"noopener\">sonypictures.com</a> lead to <a href=\"http://www.troyhunt.com/2011/06/brief-sony-password-analysis.html\" target=\"_blank\" rel=\"noopener\">tens of thousands of accounts across multiple systems being exposed</a> complete with plain text passwords.",
+      "description": "In January 2024, <a href=\"https://twitter.com/H4ckManac/status/1747527579559411959\" target=\"_blank\" rel=\"noopener\">data was scraped from Trello and posted for sale on a popular hacking forum</a>. Containing over 15M email addresses, names and usernames, the data was obtained by enumerating a publicly accessible resource using email addresses from previous breach corpuses. Trello advised that no unauthorised access had occurred.",
       "isVerified": true
     }
   ],

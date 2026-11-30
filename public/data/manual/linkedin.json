@@ -34,8 +34,7 @@
   "updated_by": "Charlotte Leriche",
   "playstore": {
     "id": "com.linkedin.android",
-    "name": "LinkedIn",
-    "exodus": true
+    "name": "LinkedIn"
   },
   "confidentiality_policy_url_fr": "https://raw.githubusercontent.com/OpenTermsArchive/pga-versions/main/LinkedIn/Privacy%20Policy.md",
   "policy_analysis": "policy-analysis/linkedin.json"

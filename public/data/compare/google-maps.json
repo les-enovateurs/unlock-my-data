@@ -1,8 +1,8 @@
 {
   "app_name": "Maps",
   "handle": "com.google.android.apps.maps",
-  "version": "26.40.00.989295350",
-  "report_date": "2026-10-07T10:53:03.000Z",
+  "version": "26.47.01.1022347503",
+  "report_date": "2026-11-27T08:07:55.000Z",
   "permissions": [
     "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
     "android.permission.ACCESS_BACKGROUND_LOCATION",

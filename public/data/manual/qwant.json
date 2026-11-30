@@ -35,8 +35,7 @@
   "updated_by": "Jérémy Pastouret",
   "playstore": {
     "id": "com.qwant.liberty",
-    "name": "Qwant – Moteur de recherche",
-    "exodus": true
+    "name": "Qwant – Moteur de recherche"
   },
   "sanctions": [
     {

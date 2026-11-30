@@ -36,8 +36,7 @@
   "updated_by": "Jérémy Pastouret",
   "playstore": {
     "id": "com.flashgap.fruitz",
-    "name": "Fruitz - App de rencontre",
-    "exodus": true
+    "name": "Fruitz - App de rencontre"
   },
   "policy_analysis": "policy-analysis/fruitz.json"
 }

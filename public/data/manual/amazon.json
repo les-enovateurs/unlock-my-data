@@ -42,8 +42,7 @@
   "updated_by": "Unlock My Data Team",
   "playstore": {
     "id": "com.amazon.mShop.android.shopping",
-    "name": "Amazon",
-    "exodus": true
+    "name": "Amazon"
   },
   "sanctions": [
     {

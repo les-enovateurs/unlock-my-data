@@ -1,0 +1,24 @@
+{
+  "app_name": "MedTimer",
+  "handle": "com.futsch1.medtimer",
+  "version": "1.26.5",
+  "report_date": "2026-11-22T01:30:00.000Z",
+  "permissions": [
+    "android.permission.ACCESS_BACKGROUND_LOCATION",
+    "android.permission.ACCESS_COARSE_LOCATION",
+    "android.permission.ACCESS_FINE_LOCATION",
+    "android.permission.ACCESS_NOTIFICATION_POLICY",
+    "android.permission.POST_NOTIFICATIONS",
+    "android.permission.RECEIVE_BOOT_COMPLETED",
+    "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS",
+    "android.permission.SCHEDULE_EXACT_ALARM",
+    "android.permission.USE_BIOMETRIC",
+    "android.permission.USE_FINGERPRINT",
+    "android.permission.USE_FULL_SCREEN_INTENT",
+    "android.permission.VIBRATE",
+    "com.futsch1.medtimer.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+    "com.futsch1.medtimer.NOTIFICATION_PROCESSED"
+  ],
+  "trackers": [],
+  "slug_playstore": "com.futsch1.medtimer"
+}

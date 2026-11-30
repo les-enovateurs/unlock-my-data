@@ -1,8 +1,8 @@
 {
   "app_name": "Slack",
   "handle": "com.Slack",
-  "version": "26.09.50.0",
-  "report_date": "2026-10-07T11:14:30.000Z",
+  "version": "26.11.30.0",
+  "report_date": "2026-11-21T13:33:39.000Z",
   "permissions": [
     "android.permission.ACCESS_NETWORK_STATE",
     "android.permission.ACCESS_NOTIFICATION_POLICY",
@@ -20,6 +20,7 @@
     "android.permission.MANAGE_OWN_CALLS",
     "android.permission.MODIFY_AUDIO_SETTINGS",
     "android.permission.POST_NOTIFICATIONS",
+    "android.permission.POST_PROMOTED_NOTIFICATIONS",
     "android.permission.READ_CONTACTS",
     "android.permission.READ_EXTERNAL_STORAGE",
     "android.permission.READ_MEDIA_AUDIO",

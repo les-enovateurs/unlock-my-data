@@ -40,8 +40,7 @@
   "updated_by": "Unlock My Data Team",
   "playstore": {
     "id": "com.tencent.mm",
-    "name": "WeChat",
-    "exodus": true
+    "name": "WeChat"
   },
   "alternatives": [
     "signal"

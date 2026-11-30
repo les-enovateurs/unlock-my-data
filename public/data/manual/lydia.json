@@ -40,8 +40,7 @@
   "updated_by": "Charlotte L",
   "playstore": {
     "id": "com.lydia.app",
-    "name": "Lydia",
-    "exodus": true
+    "name": "Lydia"
   },
   "status": "published",
   "response_delay_en": "1 month in accordance with the GDPR",

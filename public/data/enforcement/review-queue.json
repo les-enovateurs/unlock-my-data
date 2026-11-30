@@ -1,16 +1,80 @@
 {
-  "generated_at": "2026-11-04T19:32:20.880Z",
-  "total": 3409,
-  "excluded_france": 86,
-  "matched": 51,
-  "skipped_anonymised": 714,
+  "generated_at": "2026-11-30T19:10:17.784Z",
+  "total": 3446,
+  "excluded_france": 87,
+  "matched": 52,
+  "skipped_anonymised": 719,
   "a_valider": [
+    {
+      "etid": "ETid-349",
+      "controller": "Orange Espagne S.A.U.",
+      "alias": "orange",
+      "slugs": [
+        "orange"
+      ]
+    },
+    {
+      "etid": "ETid-867",
+      "controller": "ORANGE ESPAGNE, S.A.U.",
+      "alias": "orange",
+      "slugs": [
+        "orange"
+      ]
+    },
     {
       "etid": "ETid-1035",
       "controller": "Clearview AI Inc.",
       "alias": "clearview ai",
       "slugs": [
         "clearview-ai"
+      ]
+    },
+    {
+      "etid": "ETid-1056",
+      "controller": "ORANGE ESPAÑA VIRTUAL, S.L.",
+      "alias": "orange",
+      "slugs": [
+        "orange"
+      ]
+    },
+    {
+      "etid": "ETid-1057",
+      "controller": "Orange Espagne S.A.U.",
+      "alias": "orange",
+      "slugs": [
+        "orange"
+      ]
+    },
+    {
+      "etid": "ETid-1533",
+      "controller": "ORANGE ESPAGNE, S.A.U.",
+      "alias": "orange",
+      "slugs": [
+        "orange"
+      ]
+    },
+    {
+      "etid": "ETid-1701",
+      "controller": "Orange Espagne S.A.U.",
+      "alias": "orange",
+      "slugs": [
+        "orange"
+      ]
+    },
+    {
+      "etid": "ETid-1768",
+      "controller": "ORANGE ESPAGNE S.A.U.",
+      "alias": "orange",
+      "slugs": [
+        "orange"
+      ]
+    },
+    {
+      "etid": "ETid-2250",
+      "controller": "ORANGE ESPAGNE S.A.U.",
+      "alias": "orange",
+      "slugs": [
+        "orange"
       ]
     },
     {
@@ -22,11 +86,67 @@
       ]
     },
     {
+      "etid": "ETid-2514",
+      "controller": "GENERALI ESPAÑA, SOCIEDAD ANONIMA DE SEGUROS Y REASEGUROS",
+      "alias": "generali",
+      "slugs": [
+        "generali"
+      ]
+    },
+    {
+      "etid": "ETid-2541",
+      "controller": "ORANGE ESPAGNE, S.A.U.",
+      "alias": "orange",
+      "slugs": [
+        "orange"
+      ]
+    },
+    {
+      "etid": "ETid-2585",
+      "controller": "ORANGE BANK, S.A. SUCURSAL EN ESPAÑA",
+      "alias": "orange",
+      "slugs": [
+        "orange"
+      ]
+    },
+    {
+      "etid": "ETid-2686",
+      "controller": "Orange Romania SA",
+      "alias": "orange",
+      "slugs": [
+        "orange"
+      ]
+    },
+    {
+      "etid": "ETid-3223",
+      "controller": "Orange Romania SA",
+      "alias": "orange",
+      "slugs": [
+        "orange"
+      ]
+    },
+    {
       "etid": "ETid-3234",
       "controller": "Action Fit di Milano",
       "alias": "action",
       "slugs": [
         "action"
+      ]
+    },
+    {
+      "etid": "ETid-3367",
+      "controller": "ORANGE ESPAÑA VIRTUAL, S.L.",
+      "alias": "orange",
+      "slugs": [
+        "orange"
+      ]
+    },
+    {
+      "etid": "ETid-3416",
+      "controller": "Auchan România S.A.",
+      "alias": "auchan",
+      "slugs": [
+        "auchan"
       ]
     }
   ]

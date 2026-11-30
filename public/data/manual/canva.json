@@ -41,8 +41,7 @@
   "created_by": "Sam.lki",
   "playstore": {
     "id": "com.canva.editor",
-    "name": "Canva: Graphisme, Photo, Vidéo",
-    "exodus": true
+    "name": "Canva: Graphisme, Photo, Vidéo"
   },
   "policy_analysis": "policy-analysis/canva.json"
 }

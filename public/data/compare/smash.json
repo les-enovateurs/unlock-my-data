@@ -2,7 +2,7 @@
   "app_name": "Smash",
   "handle": "com.smashco.smash",
   "version": "1.3.1",
-  "report_date": "2025-07-09T06:17:00.000Z",
+  "report_date": "2026-10-23T08:42:56.000Z",
   "permissions": [
     "android.permission.ACCESS_NETWORK_STATE",
     "android.permission.FOREGROUND_SERVICE",

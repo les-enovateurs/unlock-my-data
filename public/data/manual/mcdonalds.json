@@ -8,7 +8,10 @@
     {
       "type": "email",
       "value": "donnees.personnelles@fr.mcd.com",
-      "purposes": ["delete", "export"]
+      "purposes": [
+        "delete",
+        "export"
+      ]
     }
   ],
   "easy_access_data": 4,

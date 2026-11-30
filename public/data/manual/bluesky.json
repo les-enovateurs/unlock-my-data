@@ -38,8 +38,7 @@
   "updated_by": "Charlotte.L",
   "playstore": {
     "id": "xyz.blueskyweb.app",
-    "name": "Bluesky",
-    "exodus": true
+    "name": "Bluesky"
   },
   "privacy_policy_quote_en": "We may transfer, process, and store all personal information we collect anywhere in the world. Different countries have different data protection laws.",
   "response_delay_en": "1 month in accordance with the GDPR",

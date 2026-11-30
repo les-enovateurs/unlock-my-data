@@ -37,8 +37,7 @@
   "updated_by": "Charlotte Leriche",
   "playstore": {
     "id": "com.discord",
-    "name": "Discord",
-    "exodus": true
+    "name": "Discord"
   },
   "data_breaches": [
     {

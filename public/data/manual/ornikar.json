@@ -80,5 +80,27 @@
   "playstore": {
     "id": "com.ornikar.learning",
     "name": "Code de la route 2026 & permis"
-  }
+  },
+  "data_breaches": [
+    {
+      "date": "2024-10-24",
+      "volume": "4,2 millions de personnes",
+      "sensitive": false,
+      "data_types": [
+        "nom, prénom",
+        "date de naissance",
+        "adresse email",
+        "adresse postale",
+        "numéro de téléphone"
+      ],
+      "links": [
+        "https://www.numerama.com/cyberguerre/1832130-lauto-ecole-en-ligne-ornikar-victime-dune-cyberattaque-des-infos-personnelles-ont-fuite.html"
+      ],
+      "source": "https://bonjourlafuite.eu.org/",
+      "source_name": "Bonjour la Fuite",
+      "processor": "Ornikar",
+      "verified_by_manual": true,
+      "manual_contributor": "wassym"
+    }
+  ]
 }

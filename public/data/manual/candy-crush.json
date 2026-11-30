@@ -34,8 +34,7 @@
   "created_by": "Solène",
   "playstore": {
     "id": "com.king.candycrushsaga",
-    "name": "Candy Crush Saga",
-    "exodus": true
+    "name": "Candy Crush Saga"
   },
   "confidentiality_policy_url_fr": "https://www.king.com/privacyPolicy",
   "policy_analysis": "policy-analysis/candy-crush.json"

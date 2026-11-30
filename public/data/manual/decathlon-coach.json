@@ -8,7 +8,10 @@
     {
       "type": "email",
       "value": "support@decathloncoach.com",
-      "purposes": ["delete", "export"]
+      "purposes": [
+        "delete",
+        "export"
+      ]
     }
   ],
   "easy_access_data": 5,
@@ -35,10 +38,33 @@
   "updated_by": "Charlotte.L",
   "playstore": {
     "id": "com.geonaute.geonaute",
-    "name": "Decathlon Coach- appli sport",
-    "exodus": true
+    "name": "Decathlon Coach- appli sport"
   },
   "details_required_documents_en": "Any information that allows us to verify that the person making the request is indeed the individual whose data is being processed (Decathlon card number, most recent order number, date of birth provided, etc.)",
   "response_delay_en": "1 month in accordance with GDPR",
-  "policy_analysis": "policy-analysis/decathlon-coach.json"
+  "policy_analysis": "policy-analysis/decathlon-coach.json",
+  "data_breaches": [
+    {
+      "date": "2026-11-24",
+      "volume": "163 646 fiches, 255 011 suivis de commandes",
+      "sensitive": false,
+      "data_types": [
+        "Nom, prénom",
+        "Adresse postale",
+        "Adresse email",
+        "Numéro de téléphone",
+        "Numéro de commande",
+        "Information sur la commande",
+        "Statut du colis",
+        "Numéro de suivi"
+      ],
+      "links": [
+        "https://bonjourlafuite.eu.org/img/decathlon.png",
+        "https://www.cyberattaque.org/decathlon-plus-de-163-000-fiches-clients-diffusees-par-un-hacker-des-livraisons-a-venir-exposees/"
+      ],
+      "source": "https://bonjourlafuite.eu.org/",
+      "source_name": "Bonjour la Fuite",
+      "processor": "Decathlon"
+    }
+  ]
 }

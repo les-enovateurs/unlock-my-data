@@ -1,8 +1,8 @@
 {
   "app_name": "impots.gouv",
   "handle": "fr.gouv.finances.smartphone.android",
-  "version": "7.6",
-  "report_date": "2026-09-10T07:48:38.000Z",
+  "version": "7.8",
+  "report_date": "2026-10-19T16:52:05.000Z",
   "permissions": [
     "android.permission.ACCESS_FINE_LOCATION",
     "android.permission.ACCESS_NETWORK_STATE",

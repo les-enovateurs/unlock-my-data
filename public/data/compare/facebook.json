@@ -1,8 +1,8 @@
 {
   "app_name": "@7F1400BD",
   "handle": "com.facebook.katana",
-  "version": "581.0.0.45.58",
-  "report_date": "2026-10-07T10:49:02.000Z",
+  "version": "588.0.0.42.55",
+  "report_date": "2026-11-19T09:08:32.000Z",
   "permissions": [
     "android.permission.ACCESS_ADSERVICES_AD_ID",
     "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
@@ -70,6 +70,7 @@
     "com.amazon.device.messaging.permission.RECEIVE",
     "com.android.launcher.permission.INSTALL_SHORTCUT",
     "com.android.vending.BILLING",
+    "com.facebook.appmanager.KNOWN_SIGNED_API_ACCESS",
     "com.facebook.appmanager.UNPROTECTED_API_ACCESS",
     "com.facebook.katana.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
     "com.facebook.katana.permission.CREATE_SHORTCUT",

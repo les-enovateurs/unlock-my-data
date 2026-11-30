@@ -1,8 +1,8 @@
 {
   "app_name": "Umay",
   "handle": "com.gardetoncorps.android",
-  "version": "2.164",
-  "report_date": "2026-10-07T11:46:02.000Z",
+  "version": "2.176",
+  "report_date": "2026-11-23T09:33:31.000Z",
   "permissions": [
     "android.permission.ACCESS_ADSERVICES_AD_ID",
     "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
