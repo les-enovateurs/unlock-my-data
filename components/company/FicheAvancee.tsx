@@ -1894,6 +1894,7 @@ function TabFuites({ p, t }: { p: FicheProps; t: ReturnType<typeof useT> }) {
                                     {b.source === "hibp" ? t("srcHibp")
                                         : b.source === "blf" ? t("srcBlf")
                                             : b.contributor ? t("srcContributor", { name: b.contributor }) : t("srcContributorAnon")}
+                                    {b.source === "hibp" && b.contributor && <> · {t("srcContributor", { name: b.contributor })}</>}
                                     {b.links.map((url, i) => (
                                         <span key={url}> · <a href={url} target="_blank" rel="noreferrer" className="underline hover:text-umd-indigo-700">{t("linkN", { n: i + 1 })}</a></span>
                                     ))}
