@@ -2142,5 +2142,109 @@
       "estimated_at": "2026-11-28",
       "source": "https://api.ecologits.ai/v1beta/estimations"
     }
+  },
+  "medtimer-rappel-de-pilules": {
+    "name": "MedTimer: Rappel de pilules",
+    "agent": "Claude Opus 5.5",
+    "created_by": "Jérémy Pastouret",
+    "created_at": "2026-11-30",
+    "policy_url": "https://doc-hosting.flycricket.io/medtimer-privacy-policy/ebc3e7a7-ae94-478a-b67a-39579abee015/privacy",
+    "text_sha256": "2ddd85c4bec336e1477ed64e331fe8c6389a330afadebcefe5b36746312037cc",
+    "live_check": {
+      "at": "2026-11-30T18:32:28+00:00",
+      "reachable": false,
+      "error": "bot wall or landing page / bot wall or landing page"
+    },
+    "archive_url": "https://web.archive.org/web/20261130183339/https://doc-hosting.flycricket.io/medtimer-privacy-policy/ebc3e7a7-ae94-478a-b67a-39579abee015/privacy",
+    "quotes": [
+      {
+        "quote": "All medication schedules and app settings are stored locally on your device.",
+        "quote_en": "All medication schedules and app settings are stored locally on your device.",
+        "topic": "biometrie",
+        "plain": {
+          "fr": "Vos médicaments et vos horaires de prise restent sur votre téléphone.",
+          "en": "Your medicines and dose times stay on your phone."
+        }
+      },
+      {
+        "quote": "Location data is processed locally on your device via Google Play Services APIs to determine when you arrive at or leave a specified area so that reminder notifications can be snoozed or triggered accordingly.",
+        "quote_en": "Location data is processed locally on your device via Google Play Services APIs to determine when you arrive at or leave a specified area so that reminder notifications can be snoozed or triggered accordingly.",
+        "topic": "collecte_cachee",
+        "plain": {
+          "fr": "Si vous l'activez, l'appli suit votre position, même en arrière-plan, pour décaler un rappel quand vous arrivez quelque part ou en partez.",
+          "en": "If you turn it on, the app follows your location, even in the background, to move a reminder when you arrive somewhere or leave."
+        }
+      },
+      {
+        "quote": "Location processing conducted by system APIs is subject to Google's Privacy Policy.",
+        "quote_en": "Location processing conducted by system APIs is subject to Google's Privacy Policy.",
+        "topic": "collecte_cachee",
+        "plain": {
+          "fr": "Le suivi de position passe par les services de Google, qui appliquent leur propre politique.",
+          "en": "Location tracking goes through Google's services, which apply their own policy."
+        }
+      },
+      {
+        "quote": "MedTimer does not require user registration or accounts, and does not collect any other personal identifiable information.",
+        "quote_en": "MedTimer does not require user registration or accounts, and does not collect any other personal identifiable information.",
+        "topic": "partage_commercial",
+        "plain": {
+          "fr": "Pas de compte à créer : l'appli dit ne rien collecter d'autre qui permette de vous identifier.",
+          "en": "No account to create: the app says it collects nothing else that identifies you."
+        }
+      },
+      {
+        "quote": "We do not operate external servers to store or process your data.",
+        "quote_en": "We do not operate external servers to store or process your data.",
+        "topic": "partage_commercial",
+        "plain": {
+          "fr": "Le développeur n'a pas de serveur où vos données seraient envoyées.",
+          "en": "The developer has no server your data would be sent to."
+        }
+      },
+      {
+        "quote": "We do not share your personal data with any third parties.",
+        "quote_en": "We do not share your personal data with any third parties.",
+        "topic": "partage_commercial",
+        "plain": {
+          "fr": "L'appli dit ne partager vos données avec personne.",
+          "en": "The app says it shares your data with no one."
+        }
+      }
+    ],
+    "en": {
+      "policy_url": "https://doc-hosting.flycricket.io/medtimer-privacy-policy/ebc3e7a7-ae94-478a-b67a-39579abee015/privacy",
+      "text_sha256": "2ddd85c4bec336e1477ed64e331fe8c6389a330afadebcefe5b36746312037cc",
+      "live_check": {
+        "at": "2026-11-30T18:33:56+00:00",
+        "reachable": false,
+        "error": "bot wall or landing page / bot wall or landing page"
+      },
+      "archive_url": "https://web.archive.org/web/20261130183339/https://doc-hosting.flycricket.io/medtimer-privacy-policy/ebc3e7a7-ae94-478a-b67a-39579abee015/privacy"
+    },
+    "usage": {
+      "models": {
+        "claude-opus-5-5": {
+          "output_tokens": 15207
+        }
+      },
+      "sessions": 1,
+      "impact": {
+        "energy_kwh": [
+          0.0461,
+          0.0892
+        ],
+        "gwp_kgco2eq": [
+          0.0185,
+          0.0351
+        ],
+        "water_l": [
+          0.15,
+          0.358
+        ]
+      },
+      "estimated_at": "2026-11-30",
+      "source": "https://api.ecologits.ai/v1beta/estimations"
+    }
   }
 }

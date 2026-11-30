@@ -9,7 +9,7 @@
   "data_access_via_postal": false,
   "data_access_via_form": false,
   "data_access_via_email": true,
-  "data_access_via_other": true,
+  "data_access_via_other": false,
   "sanctioned_by_cnil": false,
   "data_transfer_policy": false,
   "better_alternative": false,
@@ -19,17 +19,17 @@
   "contacts": [
     {
       "type": "email",
-      "value": "support@medtimer.me",
+      "value": "florian.fetz@googlemail.com",
       "purposes": ["delete", "export"]
     }
   ],
   "details_required_documents_en": "Not mentioned",
-  "confidentiality_policy_url_en": "https://medtimer.me/privacy",
-  "privacy_policy_quote_fr": "Nous conservons vos données aussi longtemps que votre compte est actif. Vous pouvez supprimer définitivement votre compte et toutes les données associées à tout moment à partir de *Paramètres → Supprimer* le *compte* à l'intérieur du App. La suppression supprime vos médicaments, vos horaires, vos journaux, vos photos et votre profil. Notez que L'annulation d'un abonnement est traitée séparément via les paramètres de votre compte App Store.",
-  "data_access_type": "via le compte ou via mail",
-  "privacy_policy_quote_en": "We keep your data for as long as your account is active. You can permanently delete your account and all associated data at any time from *Settings → Delete Account* inside the app. Deletion removes your medications, schedules, logs, photos, and profile. Note that cancelling a subscription is handled separately through your App Store account settings.",
-  "updated_by": "Charlotte L",
-  "updated_at": "2026-11-02",
+  "confidentiality_policy_url_en": "https://doc-hosting.flycricket.io/medtimer-privacy-policy/ebc3e7a7-ae94-478a-b67a-39579abee015/privacy",
+  "privacy_policy_quote_fr": "Les données de localisation ne sont ni stockées, ni enregistrées, ni transmises à des serveurs externes, ni partagées avec des tiers. Elles sont traitées temporairement dans la mémoire de votre appareil, uniquement le temps nécessaire au fonctionnement du geofencing. MedTimer ne demande ni inscription ni compte, et ne collecte aucune autre information personnelle identifiable.",
+  "data_access_type": "via mail",
+  "privacy_policy_quote_en": "Location data is not stored, logged, transmitted to any external servers, or shared with third parties . It is processed temporarily in-memory on your device only for as long as needed to operate the geofencing functionality. MedTimer does not require user registration or accounts, and does not collect any other personal identifiable information.",
+  "updated_by": "Jérémy Pastouret",
+  "updated_at": "2026-11-30",
   "playstore": {
     "id": "com.futsch1.medtimer",
     "name": "MedTimer: Rappel de pilules"
