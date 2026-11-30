@@ -102,10 +102,8 @@ jobs:
             node scripts/validate-data.js
           fi
 
-      # Report-only until the FR/EN pairs are clean: drop continue-on-error then.
       - name: Check FR/EN pairs
         run: npm run check-data
-        continue-on-error: true
 
   lint:
     name: Lint

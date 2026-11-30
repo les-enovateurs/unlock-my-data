@@ -4,8 +4,7 @@
  * schemas/service.schema.json, cross-references resolve, and FR/EN pairs
  * have the same keys and are written in the right language.
  *
- * Exits 1 on any finding. CI blocks on `--schema-only` (parsing, schema,
- * slug index); the FR/EN language checks are still report-only.
+ * Exits 1 on any finding; CI blocks on it.
  */
 import fs from 'fs';
 import path from 'path';
@@ -64,6 +63,9 @@ export function checkPair(fr, en, at, report) {
   }
 }
 
+// Verbatim policy excerpts: an English-only policy is quoted as-is in both languages.
+const VERBATIM_KEYS = new Set(['quote', 'privacy_policy_quote_fr']);
+
 export function findPairs(node, at, report) {
   if (Array.isArray(node)) {
     node.forEach((item, i) => findPairs(item, `${at}[${i}]`, report));
@@ -77,7 +79,7 @@ export function findPairs(node, at, report) {
   }
   for (const key of Object.keys(node)) {
     const frKey = key.endsWith('_fr') ? key : key.endsWith('_en') ? null : key;
-    if (!frKey) continue;
+    if (!frKey || VERBATIM_KEYS.has(frKey)) continue;
     const enKey = frKey.replace(/_fr$/, '') + '_en';
     if (enKey in node) {
       checkPair(node[frKey], node[enKey], `${at}.${frKey}`, report);

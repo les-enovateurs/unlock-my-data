@@ -19,6 +19,9 @@ test('findPairs flags wrong language, untranslated text and key drift', () => {
       response_delay_fr: 'Un mois pour les demandes',
       response_delay_en: 'Un mois pour les demandes de la plupart des clients',
       i18n: { fr: { a: 'x', b: 'y' }, en: { a: 'x', c: 'z' } },
+      quotes: [{ quote: 'We share your data with the partners of the group', quote_en: 'We share your data with the partners of the group' }],
+      privacy_policy_quote_fr: 'We share your data with the partners of the group',
+      privacy_policy_quote_en: 'We share your data with the partners of the group',
     },
     'fiche',
     (rule, where) => findings.push(`${rule} @ ${where}`)
