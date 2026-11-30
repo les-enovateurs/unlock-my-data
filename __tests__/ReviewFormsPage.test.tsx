@@ -91,7 +91,7 @@ describe("ReviewFormsPage", () => {
   });
 
   it("shows details_required_documents_autre when 'Autre' is selected and hides _en field", async () => {
-    // Create a service with "Autre" selected for details_required_documents
+    // Create a service with "Autre" selected for details_required_documents_fr
     global.fetch = jest.fn().mockImplementation((url) => {
       if (typeof url === 'string' && url.includes('/data/manual/')) {
         return Promise.resolve({
@@ -99,7 +99,7 @@ describe("ReviewFormsPage", () => {
           json: async () => ({
             slug: "test-service-autre",
             name: "Test Service Autre",
-            details_required_documents: "Autre",
+            details_required_documents_fr: "Autre",
             details_required_documents_autre: "Custom documents info",
             details_required_documents_en: "Should not be visible"
           })
