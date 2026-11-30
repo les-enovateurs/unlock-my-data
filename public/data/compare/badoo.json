@@ -1,8 +1,8 @@
 {
   "app_name": "Badoo",
   "handle": "com.badoo.mobile",
-  "version": "5.486.0",
-  "report_date": "2026-10-07T10:38:13.000Z",
+  "version": "5.494.0",
+  "report_date": "2026-11-30T08:01:21.000Z",
   "permissions": [
     "android.permission.ACCESS_ADSERVICES_AD_ID",
     "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
@@ -28,10 +28,6 @@
     "android.permission.POST_NOTIFICATIONS",
     "android.permission.READ_APP_BADGE",
     "android.permission.READ_BASIC_PHONE_STATE",
-    "android.permission.READ_EXTERNAL_STORAGE",
-    "android.permission.READ_MEDIA_IMAGES",
-    "android.permission.READ_MEDIA_VIDEO",
-    "android.permission.READ_MEDIA_VISUAL_USER_SELECTED",
     "android.permission.READ_PHONE_NUMBERS",
     "android.permission.READ_PHONE_STATE",
     "android.permission.RECORD_AUDIO",

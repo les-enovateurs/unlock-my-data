@@ -1,8 +1,8 @@
 {
   "app_name": "Deliveroo",
   "handle": "com.deliveroo.orderapp",
-  "version": "3.292.1",
-  "report_date": "2026-10-07T10:47:09.000Z",
+  "version": "3.299.1",
+  "report_date": "2026-11-24T08:08:34.000Z",
   "permissions": [
     "android.permission.ACCESS_ADSERVICES_AD_ID",
     "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
@@ -27,7 +27,8 @@
     "com.deliveroo.orderapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
     "com.google.android.c2dm.permission.RECEIVE",
     "com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE",
-    "com.google.android.gms.permission.AD_ID"
+    "com.google.android.gms.permission.AD_ID",
+    "com.google.android.providers.gsf.permission.READ_GSERVICES"
   ],
   "trackers": [
     12,

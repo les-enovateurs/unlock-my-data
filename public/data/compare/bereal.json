@@ -1,8 +1,8 @@
 {
   "app_name": "BeReal.",
   "handle": "com.bereal.ft",
-  "version": "3.97.0",
-  "report_date": "2026-10-07T10:39:08.000Z",
+  "version": "3.101.1",
+  "report_date": "2026-11-26T08:23:21.000Z",
   "permissions": [
     "android.permission.ACCESS_ADSERVICES_AD_ID",
     "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
@@ -58,7 +58,6 @@
     312,
     328,
     347,
-    363,
     370
   ],
   "slug_playstore": "com.bereal.ft"

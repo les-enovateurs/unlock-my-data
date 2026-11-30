@@ -1,8 +1,8 @@
 {
   "app_name": "Loona",
   "handle": "com.keyitech.loona",
-  "version": "2.9.1",
-  "report_date": "2026-09-18T10:42:28.000Z",
+  "version": "3.0.1",
+  "report_date": "2026-11-04T19:49:39.000Z",
   "permissions": [
     "android.permission.ACCESS_BACKGROUND_LOCATION",
     "android.permission.ACCESS_COARSE_LOCATION",

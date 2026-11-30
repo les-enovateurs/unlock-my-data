@@ -1,8 +1,8 @@
 {
   "app_name": "Mondial Relay",
   "handle": "com.mondialrelay.mobile",
-  "version": "1.30.0",
-  "report_date": "2026-10-22T18:56:00.000Z",
+  "version": "1.30.0 (1300003)",
+  "report_date": "2026-10-25T15:06:03.000Z",
   "permissions": [
     "android.permission.ACCESS_ADSERVICES_AD_ID",
     "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",

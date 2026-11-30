@@ -1,8 +1,8 @@
 {
   "app_name": "Booking.com",
   "handle": "com.booking",
-  "version": "69.8",
-  "report_date": "2026-10-07T10:43:27.000Z",
+  "version": "71.0",
+  "report_date": "2026-11-18T08:06:16.000Z",
   "permissions": [
     "android.permission.ACCESS_ADSERVICES_AD_ID",
     "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
@@ -13,6 +13,7 @@
     "android.permission.ACCESS_WIFI_STATE",
     "android.permission.AUTHENTICATE_ACCOUNTS",
     "android.permission.CAMERA",
+    "android.permission.DETECT_SCREEN_RECORDING",
     "android.permission.FOREGROUND_SERVICE",
     "android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION",
     "android.permission.GET_ACCOUNTS",
@@ -43,7 +44,6 @@
     "com.booking.permission.AFFILIATE_ID_RESPONSE",
     "com.booking.permission.C2D_MESSAGE",
     "com.booking.permission.RECEIVER",
-    "com.google.android.apps.aicore.service.BIND_SERVICE",
     "com.google.android.c2dm.permission.RECEIVE",
     "com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE",
     "com.google.android.gms.permission.AD_ID",

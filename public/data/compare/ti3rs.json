@@ -1,16 +1,31 @@
 {
   "app_name": "TI3RS",
   "handle": "com.ti3rs.app",
-  "version": "1.1.2",
-  "report_date": "2024-10-11T20:21:00.000Z",
+  "version": "1.14.0",
+  "report_date": "2026-10-07T20:09:30.000Z",
   "permissions": [
     "android.permission.ACCESS_NETWORK_STATE",
     "android.permission.INTERNET",
     "android.permission.POST_NOTIFICATIONS",
+    "android.permission.RECORD_AUDIO",
+    "android.permission.USE_BIOMETRIC",
+    "android.permission.USE_FINGERPRINT",
     "android.permission.WAKE_LOCK",
+    "com.anddoes.launcher.permission.UPDATE_COUNT",
     "com.android.vending.BILLING",
     "com.google.android.c2dm.permission.RECEIVE",
-    "com.ti3rs.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+    "com.htc.launcher.permission.READ_SETTINGS",
+    "com.htc.launcher.permission.UPDATE_SHORTCUT",
+    "com.huawei.android.launcher.permission.CHANGE_BADGE",
+    "com.huawei.android.launcher.permission.READ_SETTINGS",
+    "com.huawei.android.launcher.permission.WRITE_SETTINGS",
+    "com.majeur.launcher.permission.UPDATE_BADGE",
+    "com.sec.android.provider.badge.permission.READ",
+    "com.sec.android.provider.badge.permission.WRITE",
+    "com.sonyericsson.home.permission.BROADCAST_BADGE",
+    "com.sonymobile.home.permission.PROVIDER_INSERT_BADGE",
+    "com.ti3rs.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+    "com.vivo.notification.permission.BADGE_ICON"
   ],
   "trackers": [
     27

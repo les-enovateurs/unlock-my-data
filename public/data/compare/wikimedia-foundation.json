@@ -1,8 +1,8 @@
 {
   "app_name": "Wikipedia",
   "handle": "org.wikipedia",
-  "version": "50610-r-2026-10-06",
-  "report_date": "2026-10-07T11:24:56.000Z",
+  "version": "50619-r-2026-11-18",
+  "report_date": "2026-11-22T13:01:37.000Z",
   "permissions": [
     "android.permission.ACCESS_COARSE_LOCATION",
     "android.permission.ACCESS_FINE_LOCATION",

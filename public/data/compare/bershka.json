@@ -1,8 +1,8 @@
 {
   "app_name": "BERSHKA",
   "handle": "com.inditex.ecommerce.bershka",
-  "version": "11.16.0",
-  "report_date": "2026-10-07T10:39:29.000Z",
+  "version": "11.18.2",
+  "report_date": "2026-11-19T09:00:46.000Z",
   "permissions": [
     "android.permission.ACCESS_ADSERVICES_AD_ID",
     "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
@@ -59,14 +59,13 @@
     "me.everything.badger.permission.BADGE_COUNT_WRITE"
   ],
   "trackers": [
-    444,
     12,
-    67,
-    70,
     27,
     49,
+    67,
+    70,
     105,
-    172
+    444
   ],
   "slug_playstore": "com.inditex.ecommerce.bershka"
 }

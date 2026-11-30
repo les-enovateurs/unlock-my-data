@@ -1,14 +1,15 @@
 {
   "app_name": "Proton Drive",
   "handle": "me.proton.android.drive",
-  "version": "3.1.0",
-  "report_date": "2026-10-07T11:06:18.000Z",
+  "version": "3.4.0",
+  "report_date": "2026-11-26T08:34:42.000Z",
   "permissions": [
     "android.permission.ACCESS_MEDIA_LOCATION",
     "android.permission.ACCESS_NETWORK_STATE",
     "android.permission.CAMERA",
     "android.permission.FOREGROUND_SERVICE",
     "android.permission.FOREGROUND_SERVICE_DATA_SYNC",
+    "android.permission.HIDE_OVERLAY_WINDOWS",
     "android.permission.INTERNET",
     "android.permission.POST_NOTIFICATIONS",
     "android.permission.READ_EXTERNAL_STORAGE",

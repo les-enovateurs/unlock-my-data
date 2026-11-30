@@ -1,8 +1,8 @@
 {
   "app_name": "Bolt",
   "handle": "ee.mtakso.client",
-  "version": "CA.228.0",
-  "report_date": "2026-10-07T10:42:22.000Z",
+  "version": "CA.235.0",
+  "report_date": "2026-11-27T08:03:09.000Z",
   "permissions": [
     "android.permission.ACCESS_COARSE_LOCATION",
     "android.permission.ACCESS_FINE_LOCATION",
@@ -45,7 +45,6 @@
   "trackers": [
     17,
     27,
-    38,
     49,
     66,
     67,

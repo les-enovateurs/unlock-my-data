@@ -1,8 +1,8 @@
 {
   "app_name": "Zoom",
   "handle": "us.zoom.videomeetings",
-  "version": "7.2.1.43844",
-  "report_date": "2026-10-07T11:28:48.000Z",
+  "version": "7.2.5.45052",
+  "report_date": "2026-11-11T09:08:01.000Z",
   "permissions": [
     "android.permission.ACCESS_COARSE_LOCATION",
     "android.permission.ACCESS_FINE_LOCATION",

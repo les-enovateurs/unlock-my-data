@@ -1,8 +1,8 @@
 {
   "app_name": "Ourtime",
   "handle": "net.ilius.android.dating.ourtime",
-  "version": "26.17.00",
-  "report_date": "2026-09-23T10:23:18.000Z",
+  "version": "26.21.00",
+  "report_date": "2026-11-19T09:06:53.000Z",
   "permissions": [
     "android.permission.ACCESS_ADSERVICES_AD_ID",
     "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
@@ -14,6 +14,7 @@
     "android.permission.CAMERA",
     "android.permission.FOREGROUND_SERVICE",
     "android.permission.GET_ACCOUNTS",
+    "android.permission.HIDE_OVERLAY_WINDOWS",
     "android.permission.INTERNET",
     "android.permission.MANAGE_OWN_CALLS",
     "android.permission.POST_NOTIFICATIONS",

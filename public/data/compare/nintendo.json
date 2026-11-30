@@ -1,8 +1,8 @@
 {
   "app_name": "Nintendo Switch App",
   "handle": "com.nintendo.znca",
-  "version": "3.5.0",
-  "report_date": "2026-09-11T18:48:27.000Z",
+  "version": "3.6.1",
+  "report_date": "2026-11-20T09:08:31.000Z",
   "permissions": [
     "android.permission.ACCESS_ADSERVICES_AD_ID",
     "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",

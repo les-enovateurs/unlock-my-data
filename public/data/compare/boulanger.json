@@ -1,8 +1,8 @@
 {
   "app_name": "Boulanger",
   "handle": "fr.boulanger.application",
-  "version": "26.10.0",
-  "report_date": "2026-09-10T07:54:01.000Z",
+  "version": "26.12.2",
+  "report_date": "2026-11-18T08:07:07.000Z",
   "permissions": [
     "android.net.conn.CONNECTIVITY_CHANGE",
     "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",

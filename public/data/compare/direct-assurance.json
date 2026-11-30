@@ -1,8 +1,8 @@
 {
   "app_name": "Direct Assurance",
   "handle": "com.directassurance.service.auto",
-  "version": "6.9",
-  "report_date": "2026-09-29T07:23:00.000Z",
+  "version": "6.10",
+  "report_date": "2026-10-25T14:48:03.000Z",
   "permissions": [
     "android.permission.ACCESS_ADSERVICES_AD_ID",
     "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
@@ -12,7 +12,6 @@
     "android.permission.ACCESS_WIFI_STATE",
     "android.permission.CALL_PHONE",
     "android.permission.CAMERA",
-    "android.permission.FOREGROUND_SERVICE",
     "android.permission.INTERNET",
     "android.permission.POST_NOTIFICATIONS",
     "android.permission.READ_EXTERNAL_STORAGE",
@@ -26,16 +25,16 @@
     "android.permission.WRITE_EXTERNAL_STORAGE",
     "com.directassurance.service.auto.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
     "com.directassurance.service.auto.POST_NOTIFICATIONS",
-    "com.google.android.c2dm.permission.RECEIVE",
     "com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE",
     "com.google.android.gms.permission.AD_ID",
     "com.google.android.providers.gsf.permission.READ_GSERVICES"
   ],
   "trackers": [
     27,
-    49,
     45,
-    123
+    49,
+    123,
+    306
   ],
   "slug_playstore": "com.directassurance.service.auto"
 }

@@ -1,8 +1,8 @@
 {
   "app_name": "Vinted",
   "handle": "fr.vinted",
-  "version": "26.38.0",
-  "report_date": "2026-10-07T11:23:52.000Z",
+  "version": "26.44.0",
+  "report_date": "2026-11-11T09:03:20.000Z",
   "permissions": [
     "android.permission.ACCESS_ADSERVICES_AD_ID",
     "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
@@ -46,7 +46,6 @@
     65,
     66,
     67,
-    70,
     72,
     83,
     90,

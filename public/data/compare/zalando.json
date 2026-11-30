@@ -1,8 +1,8 @@
 {
   "app_name": "Zalando",
   "handle": "de.zalando.mobile",
-  "version": "26.18.1",
-  "report_date": "2026-10-07T11:27:17.000Z",
+  "version": "26.21.1",
+  "report_date": "2026-11-11T09:06:35.000Z",
   "permissions": [
     "android.permission.ACCESS_ADSERVICES_AD_ID",
     "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
@@ -35,7 +35,8 @@
     27,
     49,
     52,
-    412
+    412,
+    447
   ],
   "slug_playstore": "de.zalando.mobile"
 }

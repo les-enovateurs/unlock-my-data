@@ -1,8 +1,8 @@
 {
   "app_name": "Prime Video",
   "handle": "com.amazon.avod.thirdpartyclient",
-  "version": "3.0.475.1447",
-  "report_date": "2026-10-07T10:37:37.000Z",
+  "version": "3.0.482.2447",
+  "report_date": "2026-11-29T09:02:00.000Z",
   "permissions": [
     "amazon.permission.COLLECT_METRICS",
     "amazon.permission.USE_TCOMM",

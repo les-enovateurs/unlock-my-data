@@ -1,8 +1,8 @@
 {
   "app_name": "happn",
   "handle": "com.ftw_and_co.happn",
-  "version": "2026.19.0",
-  "report_date": "2026-10-07T10:53:42.000Z",
+  "version": "2026.21.1",
+  "report_date": "2026-11-04T19:41:52.000Z",
   "permissions": [
     "android.permission.ACCESS_ADSERVICES_AD_ID",
     "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
@@ -23,6 +23,8 @@
     "android.permission.POST_NOTIFICATIONS",
     "android.permission.READ_EXTERNAL_STORAGE",
     "android.permission.RECEIVE_BOOT_COMPLETED",
+    "android.permission.USE_BIOMETRIC",
+    "android.permission.USE_FINGERPRINT",
     "android.permission.VIBRATE",
     "android.permission.WAKE_LOCK",
     "android.permission.WRITE_EXTERNAL_STORAGE",

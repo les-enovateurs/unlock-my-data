@@ -1,8 +1,8 @@
 {
   "app_name": "Rakuten",
   "handle": "com.ebates",
-  "version": "13.18.1",
-  "report_date": "2026-10-07T11:08:04.000Z",
+  "version": "13.22.0",
+  "report_date": "2026-11-21T13:28:06.000Z",
   "permissions": [
     "android.permission.ACCESS_ADSERVICES_AD_ID",
     "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",

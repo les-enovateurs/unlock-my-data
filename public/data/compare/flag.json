@@ -2,7 +2,7 @@
   "app_name": "SIGNAL",
   "handle": "com.prod.flagasso",
   "version": "2.1.0",
-  "report_date": "2026-08-29T09:45:00.000Z",
+  "report_date": "2026-10-07T20:06:51.000Z",
   "permissions": [
     "android.permission.ACCESS_ADSERVICES_AD_ID",
     "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",

@@ -1,8 +1,8 @@
 {
   "app_name": "Candy Crush Saga",
   "handle": "com.king.candycrushsaga",
-  "version": "1.338.0.2",
-  "report_date": "2026-10-07T10:44:27.000Z",
+  "version": "1.341.2.1",
+  "report_date": "2026-11-18T08:07:52.000Z",
   "permissions": [
     "android.permission.ACCESS_ADSERVICES_AD_ID",
     "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
@@ -17,13 +17,17 @@
     "android.permission.WAKE_LOCK",
     "com.amazon.privacypass.ATTEST",
     "com.android.vending.BILLING",
+    "com.android.vending.CHECK_LICENSE",
     "com.applovin.array.apphub.permission.BIND_APPHUB_SERVICE",
     "com.google.android.c2dm.permission.RECEIVE",
     "com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE",
     "com.google.android.gms.permission.AD_ID",
-    "com.king.candycrushsaga.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+    "com.huawei.appmarket.service.commondata.permission.GET_COMMON_DATA",
+    "com.king.candycrushsaga.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+    "com.samsung.android.mapsagent.permission.READ_APP_INFO"
   ],
   "trackers": [
+    12,
     17,
     34,
     49,

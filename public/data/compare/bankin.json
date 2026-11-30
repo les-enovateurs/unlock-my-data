@@ -1,0 +1,39 @@
+{
+  "app_name": "Bankin'",
+  "handle": "com.bankeen",
+  "version": "4.84.0",
+  "report_date": "2026-11-24T19:29:00.000Z",
+  "permissions": [
+    "android.permission.ACCESS_ADSERVICES_AD_ID",
+    "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
+    "android.permission.ACCESS_NETWORK_STATE",
+    "android.permission.ACCESS_WIFI_STATE",
+    "android.permission.FOREGROUND_SERVICE",
+    "android.permission.INTERNET",
+    "android.permission.POST_NOTIFICATIONS",
+    "android.permission.READ_CONTACTS",
+    "android.permission.READ_EXTERNAL_STORAGE",
+    "android.permission.READ_PHONE_STATE",
+    "android.permission.READ_SYNC_SETTINGS",
+    "android.permission.RECEIVE_BOOT_COMPLETED",
+    "android.permission.RECORD_AUDIO",
+    "android.permission.USE_BIOMETRIC",
+    "android.permission.USE_FINGERPRINT",
+    "android.permission.VIBRATE",
+    "android.permission.WAKE_LOCK",
+    "com.android.vending.BILLING",
+    "com.bankeen.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+    "com.bankeen.permission.WRITE_SCHEDULE",
+    "com.google.android.c2dm.permission.RECEIVE",
+    "com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE",
+    "com.google.android.gms.permission.AD_ID",
+    "com.samsung.android.mapsagent.permission.READ_APP_INFO"
+  ],
+  "trackers": [
+    12,
+    27,
+    49,
+    118
+  ],
+  "slug_playstore": "com.bankeen"
+}

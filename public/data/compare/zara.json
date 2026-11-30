@@ -1,8 +1,8 @@
 {
   "app_name": "ZARA",
   "handle": "com.inditex.zara",
-  "version": "18.25.0",
-  "report_date": "2026-10-07T11:27:47.000Z",
+  "version": "18.31.2",
+  "report_date": "2026-11-23T09:38:03.000Z",
   "permissions": [
     "android.permission.ACCESS_ADSERVICES_AD_ID",
     "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
@@ -17,7 +17,6 @@
     "android.permission.HIGH_SAMPLING_RATE_SENSORS",
     "android.permission.INTERNET",
     "android.permission.MODIFY_AUDIO_SETTINGS",
-    "android.permission.NETWORK_SETUP_WIZARD",
     "android.permission.NFC",
     "android.permission.POST_NOTIFICATIONS",
     "android.permission.READ_APP_BADGE",

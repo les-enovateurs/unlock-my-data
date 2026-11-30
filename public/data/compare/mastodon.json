@@ -3,6 +3,7 @@
   "app_name": "Mastodon",
   "trackers": [],
   "permissions": [
+    "android.permission.ACCESS_LOCAL_NETWORK",
     "android.permission.FOREGROUND_SERVICE",
     "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
     "android.permission.INTERNET",
@@ -12,6 +13,6 @@
     "com.google.android.c2dm.permission.RECEIVE",
     "org.joinmastodon.android.permission.C2D_MESSAGE"
   ],
-  "version": "2.13.3",
-  "report_date": "2026-09-11T16:34:57.000Z"
+  "version": "2.13.8",
+  "report_date": "2026-11-19T09:17:44.000Z"
 }
