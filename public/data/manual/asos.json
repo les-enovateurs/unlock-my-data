@@ -60,5 +60,23 @@
   "playstore": {
     "id": "com.asos.app",
     "name": "ASOS"
-  }
+  },
+  "data_breaches": [
+    {
+      "date": "2026-10-09",
+      "sensitive": false,
+      "data_types": [
+        "Noms et coordonnées",
+        "Informations non personnelles"
+      ],
+      "links": [
+        "https://bonjourlafuite.eu.org/img/asos.png"
+      ],
+      "source": "https://bonjourlafuite.eu.org/",
+      "source_name": "Bonjour la Fuite",
+      "processor": "ASOS",
+      "verified_by_manual": true,
+      "manual_contributor": "wassym"
+    }
+  ]
 }

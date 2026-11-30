@@ -29,8 +29,7 @@
   "updated_by": "Charlotte Leriche",
   "playstore": {
     "id": "com.snapchat.android",
-    "name": "Snapchat",
-    "exodus": true
+    "name": "Snapchat"
   },
   "alternatives": [
     "mastodon"

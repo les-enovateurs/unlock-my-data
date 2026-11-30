@@ -49,8 +49,7 @@
   "updated_by": "Charlotte",
   "playstore": {
     "id": "com.airbnb.android",
-    "name": "Airbnb",
-    "exodus": true
+    "name": "Airbnb"
   },
   "policy_analysis": "policy-analysis/airbnb-inc.json"
 }

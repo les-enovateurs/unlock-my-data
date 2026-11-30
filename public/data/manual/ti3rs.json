@@ -36,8 +36,7 @@
   "updated_by": "Charlotte L",
   "playstore": {
     "id": "com.ti3rs.app",
-    "name": "Ti3rs",
-    "exodus": true
+    "name": "Ti3rs"
   },
   "status": "published"
 }

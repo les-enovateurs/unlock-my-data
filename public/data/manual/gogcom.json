@@ -46,8 +46,7 @@
   "updated_by": "Charlotte Leriche",
   "playstore": {
     "id": "io.chthonic.gog.client",
-    "name": "Good Old GOG",
-    "exodus": true
+    "name": "Good Old GOG"
   },
   "details_required_documents_en": "Account email address confirmation",
   "response_delay_en": "1 month according to the GDPR",

@@ -35,7 +35,6 @@
   "status": "published",
   "playstore": {
     "id": "fr.resonantes.app_elles",
-    "name": "App-Elles",
-    "exodus": true
+    "name": "App-Elles"
   }
 }

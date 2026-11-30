@@ -8,7 +8,10 @@
     {
       "type": "email",
       "value": "drip@mailbox.org",
-      "purposes": ["delete", "export"]
+      "purposes": [
+        "delete",
+        "export"
+      ]
     }
   ],
   "easy_access_data": 3,

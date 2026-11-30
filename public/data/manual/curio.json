@@ -29,8 +29,7 @@
   "status": "published",
   "playstore": {
     "id": "com.curiomobileapp",
-    "name": "Curio: Interactive Toys",
-    "exodus": true
+    "name": "Curio: Interactive Toys"
   },
   "confidentiality_policy_url_fr": "https://heycurio.com/privacy",
   "review": [

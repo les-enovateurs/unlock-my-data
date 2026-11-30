@@ -128,8 +128,7 @@
   ],
   "playstore": {
     "id": "com.basicfit.trainingApp",
-    "name": "Basic-Fit",
-    "exodus": true
+    "name": "Basic-Fit"
   },
   "response_delay_en": "1 month in accordance with the GDPR",
   "transfer_destination_countries": [

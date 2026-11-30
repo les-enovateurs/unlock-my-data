@@ -38,8 +38,7 @@
   "updated_by": "Charlotte.L",
   "playstore": {
     "id": "fr.tf1.mytf1",
-    "name": "TF1+ : Streaming, TV en Direct",
-    "exodus": true
+    "name": "TF1+ : Streaming, TV en Direct"
   },
   "details_required_documents_en": "ID Card",
   "response_delay_en": "1 month in accordance with the GDPR",

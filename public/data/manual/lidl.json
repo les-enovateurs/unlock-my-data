@@ -32,8 +32,7 @@
   "created_by": "Alex64121",
   "playstore": {
     "id": "com.lidl.eci.lidlplus",
-    "name": "Lidl plus",
-    "exodus": true
+    "name": "Lidl plus"
   },
   "policy_analysis": "policy-analysis/lidl.json"
 }

@@ -41,8 +41,7 @@
   "updated_by": "Charlotte Leriche",
   "playstore": {
     "id": "com.paypal.android.p2pmobile",
-    "name": "Paypal - Transfert d'argent",
-    "exodus": true
+    "name": "Paypal - Transfert d'argent"
   },
   "data_breaches": [
     {

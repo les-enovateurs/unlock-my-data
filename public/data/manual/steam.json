@@ -38,8 +38,7 @@
   "created_by": "Eléonore Le Meut",
   "playstore": {
     "id": "com.valvesoftware.android.steam.community",
-    "name": "Steam",
-    "exodus": true
+    "name": "Steam"
   },
   "confidentiality_policy_url_fr": "https://store.steampowered.com/privacy_agreement/?l=english",
   "policy_analysis": "policy-analysis/steam.json",

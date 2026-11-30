@@ -37,8 +37,7 @@
   "updated_by": "Jérémy Pastouret",
   "playstore": {
     "id": "com.ubercab",
-    "name": "Uber - VTC rapide et facile",
-    "exodus": true
+    "name": "Uber - VTC rapide et facile"
   },
   "privacy_policy_quote_en": "Uber manages and processes user data globally. Consequently, your personal data may be processed in countries, including the United States, whose data protection laws may differ from those of your country of residence or location.",
   "policy_analysis": "policy-analysis/uber.json",

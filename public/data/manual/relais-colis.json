@@ -64,5 +64,60 @@
   "better_alternative": false,
   "created_at": "2026-11-24",
   "created_by": "wassym",
-  "status": "draft"
+  "status": "draft",
+  "data_breaches": [
+    {
+      "date": "2026-01-12",
+      "volume": "9 926 266 clients",
+      "sensitive": false,
+      "data_types": [
+        "Nom, prénom",
+        "Enseigne",
+        "Adresse postale",
+        "Adresse mail",
+        "Numéro de téléphone"
+      ],
+      "links": [
+        "https://bonjourlafuite.eu.org/img/relaiscolis.png"
+      ],
+      "source": "https://bonjourlafuite.eu.org/",
+      "source_name": "Bonjour la Fuite",
+      "processor": "Relais Colis",
+      "verified_by_manual": true,
+      "manual_contributor": "wassym"
+    },
+    {
+      "date": "2026-01-15",
+      "sensitive": false,
+      "data_types": [
+        "Adresse mail"
+      ],
+      "links": [
+        "https://bonjourlafuite.eu.org/img/relaiscolis-2.jpg"
+      ],
+      "source": "https://bonjourlafuite.eu.org/",
+      "source_name": "Bonjour la Fuite",
+      "processor": "Relais Colis",
+      "verified_by_manual": true,
+      "manual_contributor": "wassym"
+    },
+    {
+      "date": "2026-02-10",
+      "sensitive": false,
+      "data_types": [
+        "Nom, prénom",
+        "Adresse postale",
+        "Adresse email",
+        "Numéro de téléphone"
+      ],
+      "links": [
+        "https://www.01net.com/actualites/nouvelle-fuite-de-donnees-chez-relais-colis-infos-personnelles-compromises.html"
+      ],
+      "source": "https://bonjourlafuite.eu.org/",
+      "source_name": "Bonjour la Fuite",
+      "processor": "Relais Colis",
+      "verified_by_manual": true,
+      "manual_contributor": "wassym"
+    }
+  ]
 }

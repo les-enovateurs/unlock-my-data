@@ -37,8 +37,7 @@
   "updated_by": "Jérémy Pastouret",
   "playstore": {
     "id": "com.grindrapp.android",
-    "name": "Grindr- social gay et le chat",
-    "exodus": true
+    "name": "Grindr- social gay et le chat"
   },
   "policy_analysis": "policy-analysis/grindr.json",
   "enforcement_aliases": [

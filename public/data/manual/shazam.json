@@ -41,8 +41,7 @@
   "updated_by": "Jérémy Pastouret",
   "playstore": {
     "id": "com.shazam.android",
-    "name": "Shazam",
-    "exodus": true
+    "name": "Shazam"
   },
   "policy_analysis": "policy-analysis/shazam.json"
 }

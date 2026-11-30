@@ -35,8 +35,7 @@
   "updated_by": "Charlotte Leriche",
   "playstore": {
     "id": "org.cerba.catalogue",
-    "name": "Catalogue Cerba",
-    "exodus": true
+    "name": "Catalogue Cerba"
   },
   "data_breaches": [
     {

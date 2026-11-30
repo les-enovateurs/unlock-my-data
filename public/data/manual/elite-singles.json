@@ -34,8 +34,7 @@
   "updated_by": "dominique_usa",
   "playstore": {
     "id": "com.elitesingles.dating",
-    "name": "EliteSingles: Elevated Dating",
-    "exodus": true
+    "name": "EliteSingles: Elevated Dating"
   },
   "policy_analysis": "policy-analysis/elite-singles.json"
 }

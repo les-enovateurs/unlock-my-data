@@ -38,8 +38,7 @@
   "updated_by": "Charlotte Leriche",
   "playstore": {
     "id": "com.instagram.barcelona",
-    "name": "Threads",
-    "exodus": true
+    "name": "Threads"
   },
   "details_required_documents_en": "Be logged in to your account or ID card if request submit by mail",
   "response_delay_en": "1 month in accordance with the GDPR",

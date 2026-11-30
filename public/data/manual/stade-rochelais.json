@@ -68,8 +68,7 @@
   ],
   "playstore": {
     "id": "fr.phonelabs.fr.phonelabs.asr",
-    "name": "Stade Rochelais",
-    "exodus": true
+    "name": "Stade Rochelais"
   },
   "policy_analysis": "policy-analysis/stade-rochelais.json",
   "details_required_documents_en": "last name, first name, email address, phone number, year of birth, ID card",

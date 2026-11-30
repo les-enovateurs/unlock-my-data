@@ -20,7 +20,10 @@
     {
       "type": "email",
       "value": "florian.fetz@googlemail.com",
-      "purposes": ["delete", "export"]
+      "purposes": [
+        "delete",
+        "export"
+      ]
     }
   ],
   "details_required_documents_en": "Not mentioned",

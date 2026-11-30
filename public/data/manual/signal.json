@@ -39,8 +39,7 @@
   "updated_by": "Solène",
   "playstore": {
     "id": "org.thoughtcrime.securesms",
-    "name": "Signal",
-    "exodus": true
+    "name": "Signal"
   },
   "better_alternative": true,
   "better_alternative_explication_fr": "Contrairement à WhatsApp, qui est régulièrement ciblé par des vulnérabilités 'zéro-clic' permettant le déploiement de logiciels espions sans interaction de l'utilisateur (cf. Rapport CERT-FR, sec. 2.2), cette messagerie offre une alternative plus sécurisée et moins exposée à ces attaques critiques.\\n\\n[Source : Menaces sur les téléphones mobiles - CERT-FR (26 nov. 2025)](https://www.cert.ssi.gouv.fr/uploads/CERTFR-2025-CTI-012.pdf)",

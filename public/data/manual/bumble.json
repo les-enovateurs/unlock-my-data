@@ -41,8 +41,7 @@
   "updated_by": "Charlotte",
   "playstore": {
     "id": "com.bumble.app",
-    "name": "Bumble : appli de rencontre",
-    "exodus": true
+    "name": "Bumble : appli de rencontre"
   },
   "policy_analysis": "policy-analysis/bumble.json"
 }

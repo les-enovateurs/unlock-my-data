@@ -15,8 +15,7 @@
   "created_by": "Unlock My Data Team",
   "playstore": {
     "id": "com.rueducommerce.mobile",
-    "name": "Rue du Commerce",
-    "exodus": true
+    "name": "Rue du Commerce"
   },
   "confidentiality_policy_url_fr": "https://marketplace.rueducommerce.com/politique-de-confidentialite/",
   "policy_analysis": "policy-analysis/rue-du-commerce.json",

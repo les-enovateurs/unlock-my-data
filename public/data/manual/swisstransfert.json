@@ -43,8 +43,7 @@
   "updated_by": "Charlotte L",
   "playstore": {
     "id": "com.infomaniak.swisstransfer",
-    "name": "Infomaniak SwissTransfer",
-    "exodus": true
+    "name": "Infomaniak SwissTransfer"
   },
   "status": "published"
 }

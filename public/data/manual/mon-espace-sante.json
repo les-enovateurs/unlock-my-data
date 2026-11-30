@@ -26,8 +26,7 @@
   "created_by": "Olivier Brevet",
   "playstore": {
     "id": "fr.assurancemaladie.monespacesante",
-    "name": "Mon espace santé",
-    "exodus": true
+    "name": "Mon espace santé"
   },
   "policy_analysis": "policy-analysis/mon-espace-sante.json"
 }

@@ -40,8 +40,7 @@
   "updated_by": "Unlock My Data Team",
   "playstore": {
     "id": "fr.vinted",
-    "name": "Vinted",
-    "exodus": true
+    "name": "Vinted"
   },
   "sanctions": [
     {

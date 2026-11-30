@@ -31,8 +31,7 @@
   "created_by": "Zeks77",
   "playstore": {
     "id": "com.rockstargames.gtavc.de",
-    "name": "Rockstar Games",
-    "exodus": true
+    "name": "Rockstar Games"
   },
   "confidentiality_policy_url_fr": "https://www.take2games.com/privacy",
   "policy_analysis": "policy-analysis/rockstar-games.json"

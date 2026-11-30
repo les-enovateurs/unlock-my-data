@@ -47,5 +47,37 @@
   "better_alternative": false,
   "created_at": "2026-11-24",
   "created_by": "wassym",
-  "status": "draft"
+  "status": "draft",
+  "data_breaches": [
+    {
+      "date": "2026-10-01",
+      "sensitive": true,
+      "data_types": [
+        "Nom, prénom",
+        "Genre",
+        "Date de naissance",
+        "Numéro de sécurité sociale",
+        "Code patient",
+        "Données liées à la prise en charge",
+        "Dates et commentaires des visites",
+        "Nom des médecins prescripteurs",
+        "Date de fin de prescription",
+        "Données d’installation et de livraison de matériel",
+        "Télésuivi",
+        "Données de santé",
+        "Thérapie",
+        "Observance",
+        "Donnés de facturation",
+        "Code LPP"
+      ],
+      "links": [
+        "https://bonjourlafuite.eu.org/img/orkyn.png"
+      ],
+      "source": "https://bonjourlafuite.eu.org/",
+      "source_name": "Bonjour la Fuite",
+      "processor": "Orkyn",
+      "verified_by_manual": true,
+      "manual_contributor": "wassym"
+    }
+  ]
 }

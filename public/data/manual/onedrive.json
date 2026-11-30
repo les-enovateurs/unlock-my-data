@@ -17,8 +17,7 @@
   "created_by": "Unlock My Data Team",
   "playstore": {
     "id": "com.microsoft.skydrive",
-    "name": "Microsoft OneDrive",
-    "exodus": true
+    "name": "Microsoft OneDrive"
   },
   "alternatives": [
     "proton-drive"

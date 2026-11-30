@@ -35,8 +35,7 @@
   "created_by": "Rokiatou",
   "playstore": {
     "id": "com.ftw_and_co.happn",
-    "name": "Happn : appli de rencontre",
-    "exodus": true
+    "name": "Happn : appli de rencontre"
   },
   "policy_analysis": "policy-analysis/happn.json"
 }

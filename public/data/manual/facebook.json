@@ -46,8 +46,7 @@
   "updated_by": "Zeks77",
   "playstore": {
     "id": "com.facebook.katana",
-    "name": "Facebook",
-    "exodus": true
+    "name": "Facebook"
   },
   "alternatives": [
     "mastodon"

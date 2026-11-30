@@ -46,8 +46,7 @@
   "updated_by": "Charlotte Leriche",
   "playstore": {
     "id": "com.ingka.ikea.app",
-    "name": "IKEA",
-    "exodus": true
+    "name": "IKEA"
   },
   "confidentiality_policy_url_fr": "https://www.ikea.com/fr/fr/customer-service/privacy-policy",
   "confidentiality_policy_url_en": "https://www.ikea.com/gb/en/customer-service/privacy-policy"

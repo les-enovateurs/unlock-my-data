@@ -37,8 +37,7 @@
   "updated_by": "Charlotte L",
   "playstore": {
     "id": "com.wishop.dev.jow",
-    "name": "Jow",
-    "exodus": true
+    "name": "Jow"
   },
   "status": "published",
   "review": [

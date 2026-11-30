@@ -55,8 +55,7 @@
   "updated_by": "Charlotte Leriche",
   "playstore": {
     "id": "com.openai.chatgpt",
-    "name": "ChatGPT",
-    "exodus": true
+    "name": "ChatGPT"
   },
   "alternatives": [
     "mistral"

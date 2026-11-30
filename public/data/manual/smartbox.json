@@ -11,5 +11,23 @@
       "contributor": "Jérémy Pastouret",
       "media_link": "https://www.ledauphine.com/faits-divers-justice/2026/11/07/cyberattaque-chez-smartbox-des-noms-et-adresses-e-mail-de-clients-potentiellement-exposes"
     }
+  ],
+  "data_breaches": [
+    {
+      "date": "2026-11-03",
+      "sensitive": false,
+      "data_types": [
+        "Nom, prénom",
+        "Adresse email"
+      ],
+      "links": [
+        "https://bonjourlafuite.eu.org/img/smartbox.png"
+      ],
+      "source": "https://bonjourlafuite.eu.org/",
+      "source_name": "Bonjour la Fuite",
+      "processor": "Smartbox",
+      "verified_by_manual": true,
+      "manual_contributor": "Jérémy Pastouret"
+    }
   ]
 }

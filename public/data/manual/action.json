@@ -29,8 +29,7 @@
   "created_by": "Alex64121",
   "playstore": {
     "id": "com.action.consumerapp",
-    "name": "Action",
-    "exodus": true
+    "name": "Action"
   },
   "policy_analysis": "policy-analysis/action.json"
 }

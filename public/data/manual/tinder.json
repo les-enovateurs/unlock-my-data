@@ -27,8 +27,7 @@
   "updated_by": "Charlotte",
   "playstore": {
     "id": "com.tinder",
-    "name": "Tinder: appli de rencontre",
-    "exodus": true
+    "name": "Tinder: appli de rencontre"
   },
   "data_breaches": [
     {

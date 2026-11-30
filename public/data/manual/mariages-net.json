@@ -8,7 +8,10 @@
     {
       "type": "email",
       "value": "gdpr@mariages.net",
-      "purposes": ["delete", "export"]
+      "purposes": [
+        "delete",
+        "export"
+      ]
     }
   ],
   "easy_access_data": 2,

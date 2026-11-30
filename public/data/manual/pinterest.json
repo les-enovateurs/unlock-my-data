@@ -35,8 +35,7 @@
   "updated_by": "Charlotte Leriche",
   "playstore": {
     "id": "com.pinterest",
-    "name": "Pinterest",
-    "exodus": true
+    "name": "Pinterest"
   },
   "alternatives": [
     "mastodon"

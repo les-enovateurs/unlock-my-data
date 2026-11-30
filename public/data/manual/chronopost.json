@@ -91,7 +91,6 @@
   ],
   "playstore": {
     "id": "com.dpdgroup.chatbot.chronopost.prod",
-    "name": "myChronopost",
-    "exodus": true
+    "name": "myChronopost"
   }
 }

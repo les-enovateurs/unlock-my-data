@@ -41,8 +41,7 @@
   "updated_by": "Charlotte Leriche",
   "playstore": {
     "id": "com.poleemploi.poleemploietmoi",
-    "name": "Mon Espace France Travail",
-    "exodus": true
+    "name": "Mon Espace France Travail"
   },
   "data_breaches": [
     {

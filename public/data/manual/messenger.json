@@ -31,8 +31,7 @@
   "updated_by": "Charlotte Leriche",
   "playstore": {
     "id": "com.facebook.orca",
-    "name": "Messenger",
-    "exodus": true
+    "name": "Messenger"
   },
   "alternatives": [
     "signal"

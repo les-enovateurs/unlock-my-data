@@ -88,5 +88,26 @@
     }
   ],
   "updated_by": "wassym",
-  "updated_at": "2026-11-24"
+  "updated_at": "2026-11-24",
+  "data_breaches": [
+    {
+      "date": "2026-03-10",
+      "sensitive": false,
+      "data_types": [
+        "Nom, prénom",
+        "Date de naissance",
+        "Adresse email",
+        "Numéro de téléphone",
+        "Date de naissance"
+      ],
+      "links": [
+        "https://bonjourlafuite.eu.org/img/region-occitanie.png"
+      ],
+      "source": "https://bonjourlafuite.eu.org/",
+      "source_name": "Bonjour la Fuite",
+      "processor": "Région Occitanie",
+      "verified_by_manual": true,
+      "manual_contributor": "wassym"
+    }
+  ]
 }

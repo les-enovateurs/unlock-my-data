@@ -35,8 +35,7 @@
   "created_by": "Romane",
   "playstore": {
     "id": "com.moodle.moodlemobile",
-    "name": "Moodle Pty Ltd.",
-    "exodus": true
+    "name": "Moodle Pty Ltd."
   },
   "confidentiality_policy_url_fr": "https://moodle.com/privacy-notice",
   "policy_analysis": "policy-analysis/moodle.json"

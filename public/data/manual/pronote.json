@@ -36,8 +36,7 @@
   "created_by": "Charlotte Leriche",
   "playstore": {
     "id": "com.IndexEducation.Pronote",
-    "name": "Pronote",
-    "exodus": true
+    "name": "Pronote"
   },
   "alternatives": [
     "moodle"

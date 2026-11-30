@@ -73,5 +73,25 @@
   ],
   "privacy_policy_quote_en": "« To ensure the proper technical functioning of certain functionalities of the site, transfers of personal data, limited to what is strictly necessary, may be carried out by DILA's subcontractors. DILA has previously ensured that these transfers present an adequate and sufficient level of data protection within the meaning of the applicable regulations. »",
   "updated_by": "dominique_usa",
-  "updated_at": "2026-11-16"
+  "updated_at": "2026-11-16",
+  "data_breaches": [
+    {
+      "date": "2026-01-15",
+      "volume": "70 000 dossiers, 160 000 fichiers",
+      "sensitive": false,
+      "data_types": [
+        "Données d’identification",
+        "Pièces justificatives"
+      ],
+      "links": [
+        "https://bonjourlafuite.eu.org/img/servicepublic.jpg",
+        "https://www.journaldugeek.com/2026/01/19/cyberattaque-sur-hubee-letat-reconnait-une-fuite-de-donnees-sensibles/"
+      ],
+      "source": "https://bonjourlafuite.eu.org/",
+      "source_name": "Bonjour la Fuite",
+      "processor": "Service Public",
+      "verified_by_manual": true,
+      "manual_contributor": "wassym"
+    }
+  ]
 }

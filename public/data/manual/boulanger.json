@@ -39,8 +39,7 @@
   "updated_by": "Charlotte Leriche",
   "playstore": {
     "id": "fr.boulanger.application",
-    "name": "Boulanger - Achat & Bons Plans",
-    "exodus": true
+    "name": "Boulanger - Achat & Bons Plans"
   },
   "confidentiality_policy_url_fr": "https://www.boulanger.com/evenement/infos-legales",
   "policy_analysis": "policy-analysis/boulanger.json"

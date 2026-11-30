@@ -39,8 +39,7 @@
   "updated_by": "Charlotte Leriche",
   "playstore": {
     "id": "com.instagram.android",
-    "name": "Instagram",
-    "exodus": true
+    "name": "Instagram"
   },
   "alternatives": [
     "pixelfed"

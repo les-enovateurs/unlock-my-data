@@ -28,8 +28,7 @@
   "status": "published",
   "playstore": {
     "id": "com.keyitech.loona",
-    "name": "Loona",
-    "exodus": true
+    "name": "Loona"
   },
   "confidentiality_policy_url_fr": "https://keyirobot.com/policies/privacy-policy",
   "review": [

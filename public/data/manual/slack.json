@@ -57,8 +57,7 @@
   "created_by": "Cérine Belaid",
   "playstore": {
     "id": "com.Slack",
-    "name": "Slack",
-    "exodus": true
+    "name": "Slack"
   },
   "alternatives": [
     "mattermost",

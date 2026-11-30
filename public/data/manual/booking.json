@@ -66,8 +66,7 @@
   "updated_by": "Unlock My Data Team",
   "playstore": {
     "id": "com.booking",
-    "name": "Booking",
-    "exodus": true
+    "name": "Booking"
   },
   "data_breaches": [
     {

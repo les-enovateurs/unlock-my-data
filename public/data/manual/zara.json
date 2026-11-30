@@ -36,8 +36,7 @@
   "updated_by": "Jérémy Pastouret",
   "playstore": {
     "id": "com.inditex.zara",
-    "name": "Zara",
-    "exodus": true
+    "name": "Zara"
   },
   "policy_analysis": "policy-analysis/zara.json"
 }

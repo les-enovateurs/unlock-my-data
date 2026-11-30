@@ -54,8 +54,7 @@
   "updated_by": "Charlotte Leriche",
   "playstore": {
     "id": "com.boursorama.android.clients",
-    "name": "BoursoBank",
-    "exodus": true
+    "name": "BoursoBank"
   },
   "response_delay_en": "Automatic reply",
   "response_format_en": "PDF",

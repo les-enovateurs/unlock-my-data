@@ -41,8 +41,7 @@
   "created_by": "Unlock My Data Team",
   "playstore": {
     "id": "com.whatsapp",
-    "name": "WhatsApp",
-    "exodus": true
+    "name": "WhatsApp"
   },
   "alternatives": [
     "signal"

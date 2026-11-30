@@ -36,8 +36,7 @@
   "created_by": "Marco GIRAUD-THOMAS",
   "playstore": {
     "id": "com.strava",
-    "name": "Strava : course, vélo, rando",
-    "exodus": true
+    "name": "Strava : course, vélo, rando"
   },
   "policy_analysis": "policy-analysis/strava.json"
 }

@@ -32,8 +32,7 @@
   "updated_by": "Unlock My Data Team",
   "playstore": {
     "id": "com.netflix.mediaclient",
-    "name": "Netflix",
-    "exodus": true
+    "name": "Netflix"
   },
   "confidentiality_policy_url_fr": "https://help.netflix.com/legal/privacy",
   "policy_analysis": "policy-analysis/netflix.json",

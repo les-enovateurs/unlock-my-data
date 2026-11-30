@@ -36,8 +36,7 @@
   "updated_by": "Jérémy Pastouret",
   "playstore": {
     "id": "com.inditex.ecommerce.bershka",
-    "name": "Bershka",
-    "exodus": true
+    "name": "Bershka"
   },
   "policy_analysis": "policy-analysis/bershka.json"
 }

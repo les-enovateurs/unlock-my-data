@@ -33,8 +33,7 @@
   "status": "published",
   "playstore": {
     "id": "com.miko3.app",
-    "name": "Miko - Play, Learn, & Connect",
-    "exodus": true
+    "name": "Miko - Play, Learn, & Connect"
   },
   "confidentiality_policy_url_fr": "https://miko.ai/pages/privacy-policy",
   "review": [

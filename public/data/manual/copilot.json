@@ -31,8 +31,7 @@
   "updated_by": "Jérémy Pastouret",
   "playstore": {
     "id": "com.microsoft.copilot",
-    "name": "Microsoft Copilot IA Assistant",
-    "exodus": true
+    "name": "Microsoft Copilot IA Assistant"
   },
   "alternatives": [
     "mistral"

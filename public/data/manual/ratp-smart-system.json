@@ -38,8 +38,7 @@
   "updated_by": "Charlotte Leriche",
   "playstore": {
     "id": "com.fabernovel.ratp",
-    "name": "Bonjour RATP",
-    "exodus": true
+    "name": "Bonjour RATP"
   },
   "details_required_documents_en": "Last name, first name, email address, ID card",
   "response_delay_en": "1 mont in accordance with the GDPR",

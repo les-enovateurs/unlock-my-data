@@ -28,8 +28,7 @@
   "created_by": "Rokiatou",
   "playstore": {
     "id": "com.medadom.medadom",
-    "name": "MEDADOM | Un médecin en visio",
-    "exodus": true
+    "name": "MEDADOM | Un médecin en visio"
   },
   "privacy_policy_quote_en": "Your personal health data is hosted in France and is not transferred outside the European Union.\n\n\n\nIn certain cases, such as for the provision of support services or the sending of newsletters, Synapse may use subcontractors located outside the European Union.",
   "policy_analysis": "policy-analysis/medadom.json"

@@ -43,8 +43,7 @@
   "updated_by": "Charlotte Leriche",
   "playstore": {
     "id": "fr.laposte.lapostemobile",
-    "name": "La Poste - Services Postaux",
-    "exodus": true
+    "name": "La Poste - Services Postaux"
   },
   "data_breaches": [
     {

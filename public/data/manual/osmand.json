@@ -14,8 +14,7 @@
   "created_by": "Unlock My Data Team",
   "playstore": {
     "id": "net.osmand",
-    "name": "OsmAnd",
-    "exodus": true
+    "name": "OsmAnd"
   },
   "confidentiality_policy_url_fr": "https://wiki.osmfoundation.org/wiki/Privacy_Policy",
   "policy_analysis": "policy-analysis/osmand.json"

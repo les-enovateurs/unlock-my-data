@@ -30,8 +30,7 @@
   "updated_by": "Charlotte",
   "playstore": {
     "id": "com.google.android.youtube",
-    "name": "Youtube",
-    "exodus": true
+    "name": "Youtube"
   },
   "sanctions": [
     {

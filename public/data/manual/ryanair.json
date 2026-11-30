@@ -27,8 +27,7 @@
   "updated_by": "Unlock My Data Team",
   "playstore": {
     "id": "com.ryanair.cheapflights",
-    "name": "Ryanair",
-    "exodus": true
+    "name": "Ryanair"
   },
   "confidentiality_policy_url_fr": "https://www.ryanair.com/ie/en/corporate/privacy-policy",
   "policy_analysis": "policy-analysis/ryanair.json"

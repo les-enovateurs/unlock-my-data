@@ -31,8 +31,7 @@
   "created_by": "Ilyana",
   "playstore": {
     "id": "com.google.android.apps.bard",
-    "name": "Google Gemini",
-    "exodus": true
+    "name": "Google Gemini"
   },
   "alternatives": [
     "mistral"

@@ -39,8 +39,7 @@
   "updated_by": "dominique_usa",
   "playstore": {
     "id": "fr.gouv.finances.smartphone.android",
-    "name": "impots.gouv",
-    "exodus": true
+    "name": "impots.gouv"
   },
   "response_format_en": "PDF",
   "details_required_documents_en": "ID Card",

@@ -414,10 +414,6 @@
             "description": "Google Play Store information",
             "type": "object",
             "properties": {
-                "exodus": {
-                    "description": "Is the Exodus report available?",
-                    "type": "boolean"
-                },
                 "id": {
                     "description": "Play Store identifier",
                     "type": "string",

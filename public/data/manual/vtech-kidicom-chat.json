@@ -30,8 +30,7 @@
   "status": "published",
   "playstore": {
     "id": "com.vtech.mobile.kidichat.frfre",
-    "name": "KidiCom Chat (FR)",
-    "exodus": true
+    "name": "KidiCom Chat (FR)"
   },
   "confidentiality_policy_url_fr": "https://www.vtech-jouets.com/politique-de-confidentialite",
   "review": [

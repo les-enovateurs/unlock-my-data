@@ -82,5 +82,29 @@
     }
   ],
   "updated_by": "dominique_usa",
-  "updated_at": "2026-11-27"
+  "updated_at": "2026-11-27",
+  "data_breaches": [
+    {
+      "date": "2026-01-30",
+      "sensitive": false,
+      "data_types": [
+        "Nom, prénom",
+        "Adresse postale",
+        "Adresse mail",
+        "Numéro de téléphone",
+        "Photo d’identité",
+        "Numéro NEPH",
+        "Données de l’ASR",
+        "Signature"
+      ],
+      "links": [
+        "https://bonjourlafuite.eu.org/img/code-rousseau.jpg"
+      ],
+      "source": "https://bonjourlafuite.eu.org/",
+      "source_name": "Bonjour la Fuite",
+      "processor": "Code Rousseau",
+      "verified_by_manual": true,
+      "manual_contributor": "wassym"
+    }
+  ]
 }

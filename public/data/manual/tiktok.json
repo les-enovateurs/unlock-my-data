@@ -34,8 +34,7 @@
   "updated_by": "Charlotte Leriche",
   "playstore": {
     "id": "com.zhiliaoapp.musically",
-    "name": "TikTok",
-    "exodus": true
+    "name": "TikTok"
   },
   "confidentiality_policy_url_fr": "https://www.tiktok.com/legal/page/eea/privacy-policy/fr",
   "policy_analysis": "policy-analysis/tiktok.json",

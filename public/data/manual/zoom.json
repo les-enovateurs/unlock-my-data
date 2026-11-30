@@ -33,8 +33,7 @@
   "updated_by": "Unlock My Data Team",
   "playstore": {
     "id": "us.zoom.videomeetings",
-    "name": "Zoom",
-    "exodus": true
+    "name": "Zoom"
   },
   "confidentiality_policy_url_fr": "https://zoom.us/privacy",
   "policy_analysis": "policy-analysis/zoom.json"

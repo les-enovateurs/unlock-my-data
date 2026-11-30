@@ -50,8 +50,7 @@
   "updated_by": "Charlotte.L",
   "playstore": {
     "id": "com.comuto",
-    "name": "BlaBlaCar : Bus, Train, Covoit",
-    "exodus": true
+    "name": "BlaBlaCar : Bus, Train, Covoit"
   },
   "details_required_documents_en": "ID Card",
   "response_delay_en": "1 month in accordance with the GDPR",

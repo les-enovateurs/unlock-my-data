@@ -35,8 +35,7 @@
   "created_by": "Unlock My Data Team",
   "playstore": {
     "id": "com.amazon.avod.thirdpartyclient",
-    "name": "Prime Video",
-    "exodus": true
+    "name": "Prime Video"
   },
   "confidentiality_policy_url_fr": "https://www.amazon.fr/privacy",
   "policy_analysis": "policy-analysis/amazon-prime-video.json"

@@ -51,8 +51,7 @@
   "updated_by": "Charlotte Leriche",
   "playstore": {
     "id": "com.einnovation.temu",
-    "name": "Temu",
-    "exodus": true
+    "name": "Temu"
   },
   "alternatives": [
     "rue-du-commerce",
