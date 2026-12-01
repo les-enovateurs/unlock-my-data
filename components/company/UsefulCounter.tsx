@@ -5,11 +5,13 @@ import { ThumbsUp } from "lucide-react";
 
 const T = {
     fr: {
-        thank: "Merci",
+        ask: "Fiche utile ?",
+        thanked: "Merci !",
         label: "Fiche utile ? Remerciez les bénévoles qui l'ont rédigée",
     },
     en: {
-        thank: "Thanks",
+        ask: "Useful page?",
+        thanked: "Thanks!",
         label: "Useful page? Thank the volunteers who wrote it",
     },
 };
@@ -44,12 +46,11 @@ export default function UsefulCounter({ slug, lang }: { slug: string; lang: stri
             type="button"
             onClick={vote}
             disabled={voted}
-            aria-pressed={voted}
             title={t.label}
             className="umd-btn umd-btn-ghost umd-btn-sm disabled:cursor-default"
         >
             <ThumbsUp aria-hidden="true" fill={voted ? "currentColor" : "none"} />
-            {t.thank}
+            {voted ? t.thanked : t.ask}
         </button>
     );
 }
