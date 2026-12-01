@@ -46,7 +46,7 @@ async function digest(env) {
         const history = (await fetchJson(`${env.SITE_URL}/data/contributions-history/${slug}.json`)) ?? [];
         volunteers[slug] = [...new Set(history.map((e) => aliases[e.author?.trim()] ?? e.author?.trim()).filter(Boolean))];
     }
-    // ponytail: a failed post loses that week's digest; the all-time count is untouched.
+    // a failed post loses that week's digest; the all-time count is untouched.
     await fetch(env.MATTERMOST_WEBHOOK_URL, {
         method: "POST",
         headers: { "content-type": "application/json" },
