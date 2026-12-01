@@ -45,7 +45,6 @@ export default function UsefulCounter({ slug, lang }: { slug: string; lang: stri
             onClick={vote}
             disabled={voted}
             aria-pressed={voted}
-            aria-label={t.label}
             title={t.label}
             className="umd-btn umd-btn-ghost umd-btn-sm disabled:cursor-default"
         >
