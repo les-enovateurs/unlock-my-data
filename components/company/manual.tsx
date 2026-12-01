@@ -1,4 +1,5 @@
 import fs from 'node:fs/promises';
+import contributorAliases from "@/public/data/contributor-aliases.json";
 import path from 'node:path';
 
 import slugs from '../../public/data/manual/slugs.json';
@@ -32,6 +33,7 @@ import FicheAvancee, {
     FicheAnalysis,
     FicheApk,
     FicheApkLab,
+    FicheContributor,
     FicheDocument,
     FicheMemo,
     FichePerm,
@@ -206,6 +208,26 @@ export async function ficheLastChangeAt(slug: string): Promise<string | undefine
     const policyHistory = (publishedHistory as Record<string, PolicyChange[]>)[slug];
     return [entreprise?.updated_at, analysis?.analyzed_at, review?.updated_at, keyQuotes?.updated_at, keyQuotes?.created_at, policyHistory?.[0]?.created_at]
         .filter((d): d is string => Boolean(d)).sort().at(-1);
+}
+
+const canonicalName = (name: string) =>
+    (contributorAliases as Record<string, string>)[name?.trim()] ?? name?.trim();
+
+type ContributionEvent = { author: string; type: "create" | "update" };
+
+/** Everyone credited on the fiche, in order of first contribution, with what each did. */
+async function ficheContributors(slug: string, review: ReviewSidecar | null): Promise<FicheContributor[]> {
+    const history = (await loadJsonFile<ContributionEvent[]>(`public/data/contributions-history/${slug}.json`)) ?? [];
+    const events = [
+        ...history.map((e) => ({ name: canonicalName(e.author), role: e.type })),
+        ...(review?.reviewers ?? []).map((r) => ({ name: canonicalName(r.name), role: "review" as const })),
+    ];
+    const byName = new Map<string, Set<FicheContributor["roles"][number]>>();
+    for (const { name, role } of events) {
+        if (!name?.trim()) continue;
+        byName.set(name, (byName.get(name) ?? new Set()).add(role));
+    }
+    return [...byName].map(([name, roles]) => ({ name, roles: [...roles] }));
 }
 
 export async function buildFicheProps(slug: string, lang: string): Promise<FicheProps> {
@@ -475,8 +497,8 @@ export async function buildFicheProps(slug: string, lang: string): Promise<Fiche
         createdAt: entreprise.created_at,
         createdBy: entreprise.created_by,
         updatedAt: entreprise.updated_at,
-        lastChangeAt: await ficheLastChangeAt(slug),
         updatedBy: entreprise.updated_by,
+        contributors: await ficheContributors(slug, review),
         easy: toEasyAccess(entreprise.easy_access_data),
         needIdCard: entreprise.need_id_card,
         viaForm: entreprise.data_access_via_form,

@@ -1,0 +1,18 @@
+name = "umd-useful-counter"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+routes = [{ pattern = "unlock-my-data.com/api/useful/*", zone_name = "unlock-my-data.com" }]
+
+# Weekly thanks digest to Mattermost, Monday 08:00 UTC.
+[triggers]
+crons = ["0 8 * * 1"]
+
+[vars]
+SITE_URL = "https://unlock-my-data.com"
+
+# Secret, not here: npx wrangler secret put MATTERMOST_WEBHOOK_URL
+
+[[d1_databases]]
+binding = "DB"
+database_name = "umd-useful"
+database_id = "869a808d-fef8-4d59-94f3-10fd35875b18"
