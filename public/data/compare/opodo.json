@@ -1,8 +1,8 @@
 {
   "app_name": "Opodo",
   "handle": "com.opodo.reisen",
-  "version": "4.1521.0",
-  "report_date": "2026-11-29T09:10:52.000Z",
+  "version": "4.1523.0",
+  "report_date": "2026-12-01T09:08:36.000Z",
   "permissions": [
     "android.permission.ACCESS_ADSERVICES_AD_ID",
     "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",

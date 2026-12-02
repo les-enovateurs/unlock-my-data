@@ -1,8 +1,8 @@
 {
   "app_name": "Discord",
   "handle": "com.discord",
-  "version": "355.10 - Stable",
-  "report_date": "2026-11-25T08:25:10.000Z",
+  "version": "356.11 - Stable",
+  "report_date": "2026-12-02T09:04:03.000Z",
   "permissions": [
     "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
     "android.permission.ACCESS_NETWORK_STATE",
@@ -10,6 +10,7 @@
     "android.permission.BLUETOOTH_CONNECT",
     "android.permission.BROADCAST_STICKY",
     "android.permission.CAMERA",
+    "android.permission.DETECT_SCREEN_CAPTURE",
     "android.permission.FOREGROUND_SERVICE",
     "android.permission.FOREGROUND_SERVICE_CAMERA",
     "android.permission.FOREGROUND_SERVICE_DATA_SYNC",

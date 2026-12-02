@@ -1,8 +1,8 @@
 {
   "app_name": "Block Blast!",
   "handle": "com.block.juggle",
-  "version": "11.0.9",
-  "report_date": "2026-11-28T08:02:20.000Z",
+  "version": "11.1.0",
+  "report_date": "2026-12-02T09:01:40.000Z",
   "permissions": [
     "android.permission.ACCESS_ADSERVICES_AD_ID",
     "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",

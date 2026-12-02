@@ -1,8 +1,8 @@
 {
   "app_name": "Basic-Fit",
   "handle": "com.basicfit.trainingApp",
-  "version": "1.101.0",
-  "report_date": "2026-11-30T19:09:00.000Z",
+  "version": "1.101.1",
+  "report_date": "2026-12-02T09:00:16.000Z",
   "permissions": [
     "android.permission.ACCESS_ADSERVICES_AD_ID",
     "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",

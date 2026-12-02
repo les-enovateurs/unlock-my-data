@@ -1,8 +1,8 @@
 {
   "app_name": "PS App",
   "handle": "com.scee.psxandroid",
-  "version": "26.11.1",
-  "report_date": "2026-11-19T09:26:12.000Z",
+  "version": "26.11.2",
+  "report_date": "2026-12-01T09:08:58.000Z",
   "permissions": [
     "android.permission.ACCESS_NETWORK_STATE",
     "android.permission.ACCESS_NOTIFICATION_POLICY",

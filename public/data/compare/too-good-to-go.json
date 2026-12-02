@@ -1,8 +1,8 @@
 {
   "app_name": "Too Good To Go",
   "handle": "com.app.tgtg",
-  "version": "26.11.10",
-  "report_date": "2026-11-23T09:33:05.000Z",
+  "version": "26.11.20",
+  "report_date": "2026-12-01T09:12:52.000Z",
   "permissions": [
     "android.permission.ACCESS_ADSERVICES_AD_ID",
     "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
@@ -34,7 +34,6 @@
     "com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE",
     "com.google.android.gms.permission.AD_ID",
     "com.google.android.providers.gsf.permission.READ_GSERVICES",
-    "com.huawei.appmarket.service.commondata.permission.GET_COMMON_DATA",
     "com.samsung.android.mapsagent.permission.READ_APP_INFO"
   ],
   "trackers": [
