@@ -1,6 +1,6 @@
 ### Table des matières :
 
-**Effectif à compter du 13 novembre 2025** 
+**Date d’entrée en vigueur : 31 août 2026**
 
 Si vous souhaitez consulter les versions précédentes de cette politique, cliquez <u>ici</u>**.**
 
@@ -66,6 +66,14 @@ Vous pouvez également saisir votre prénom ou le nom de votre choix. Cela dépe
 Ces informations nous aident à obtenir un aperçu de vos activités et à améliorer notre capacité à prévoir votre cycle. Nous traitons ces données afin d'améliorer les fonctionnalités de l’application.
 
 L’importation de données est soumise aux politiques de confidentialité et aux conditions générales de <u>Google Santé Connect</u> et <u>Apple HealthKit</u>. Si vous utilisez un appareil portable pour vous connecter à Flo, veuillez également consulter ses conditions générales et ses politiques de confidentialité. La société qui commercialise votre appareil peut collecter des données d’utilisation à ses propres fins, telles que l’amélioration de ses services.
+
+- **Application Google Health (anciennement l’application Fitbit) :** Vous pouvez choisir de connecter votre compte Flo à l’application Google Health. Si vous le faites, voici comment vos données sont partagées.
+
+Partage de Flo vers l’application Google Health : si vous choisissez d’associer votre compte Flo à Google Health, nous partagerons avec Google les données relatives à votre santé et à votre cycle que vous enregistrez dans Flo (dates des règles, durée du cycle, symptômes, etc.). Nous ne le faisons qu’avec votre consentement explicite. Avant d’associer vos comptes, vous pouvez choisir les types de données à partager, et vous pouvez modifier ces choix ou dissocier vos comptes à tout moment dans Paramètres > Applications connectées.
+
+Partage de l’application Google Health vers Flo : si vous donnez votre consentement explicite, vous pouvez également partager avec Flo certaines données que vous avez enregistrées dans Google Health. Flo recevra les données que vous choisissez de partager, telles que la température, la variabilité de la fréquence cardiaque et la fréquence cardiaque au repos.
+
+Traitement de vos données par Google : une fois que vos données parviennent à Google, Google en est responsable et les traite conformément à sa Politique de confidentialité et à ses FAQ sur la confidentialité. La dissociation de vos comptes empêche tout nouveau partage de la part de Flo, mais ne supprime pas les données déjà détenues par Google. Dans ce cas, vous pouvez gérer vos consentements et vos données directement dans l’application Google Health.
 
 ### **Données à caractère personnel que nous collectons automatiquement :**
 

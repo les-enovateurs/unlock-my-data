@@ -1,8 +1,8 @@
 {
   "app_name": "Revolut",
   "handle": "com.revolut.revolut",
-  "version": "10.157",
-  "report_date": "2026-11-21T13:30:00.000Z",
+  "version": "10.158",
+  "report_date": "2026-12-02T09:19:11.000Z",
   "permissions": [
     "android.permission.ACCESS_ADSERVICES_AD_ID",
     "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",

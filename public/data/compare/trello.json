@@ -1,8 +1,8 @@
 {
   "app_name": "Trello",
   "handle": "com.trello",
-  "version": "2026.23.1.92047",
-  "report_date": "2026-11-21T14:00:27.000Z",
+  "version": "2026.24.0.91925",
+  "report_date": "2026-12-02T09:20:33.000Z",
   "permissions": [
     "android.permission.ACCESS_ADSERVICES_AD_ID",
     "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
@@ -30,6 +30,7 @@
     27,
     49,
     62,
+    412,
     447
   ]
 }

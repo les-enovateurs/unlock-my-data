@@ -6,9 +6,10 @@ Le « Système d'information France Travail », créé par l'opérateur France T
 
 France Travail traite vos données personnelles conformément aux articles R. 5312-38 et suivants du code du travail relatifs au système d’information concernant les demandeurs d’emploi et salariés mis en œuvre par France Travail.
 
-**Dans le cadre de ses missions de service public**
+### **Dans le cadre de ses missions de service public**
 
-France Travail enregistre et utilise les données personnelles des personnes à la recherche d'un emploi, d'une formation ou d'un conseil professionnel, des salariés faisant l’objet de la déclaration sociale nominative (DSN) et des représentants des employeurs, des partenaires ou des prestataires pour :- Informer, accueillir, développer les compétences professionnelles, améliorer l’employabilité, aider au reclassement, promouvoir professionnellement, accompagner les personnes en recherche d’emploi, de formation, de conseil ou en parcours d’insertion ;
+France Travail enregistre et utilise les données personnelles des personnes à la recherche d'un emploi, d'une formation ou d'un conseil professionnel, des salariés faisant l’objet de la déclaration sociale nominative (DSN) et des représentants des employeurs, des partenaires ou des prestataires pour :
+- Informer, accueillir, développer les compétences professionnelles, améliorer l’employabilité, aider au reclassement, promouvoir professionnellement, accompagner les personnes en recherche d’emploi, de formation, de conseil ou en parcours d’insertion ;
 - Inscrire sur la liste des demandeurs d’emploi et gérer cette liste ;
 - Orienter ou réorienter les demandeurs d’emploi et transmettre les informations prévues ;
 - Réaliser le diagnostic global de situation et partager ce diagnostic avec les professionnels en charge de l'accompagnement du demandeur d'emploi concerné ;
@@ -122,10 +123,10 @@ Ces données personnelles peuvent être échangées, dans la stricte limite des 
 - Employeurs lorsque vous publiez votre profil sur francetravail.fr, lorsque vous acceptez qu’un conseiller France Travail fasse la promotion de votre profil ou lorsque ces données sont nécessaires à l’attribution d’une aide ou d’une mesure pour l’emploi ;
 - Organismes de protection sociale afin de prendre en compte les périodes de chômage pour le calcul de vos droits et pour éviter les versements indus (caisse nationale d’assurance vieillesse, caisse nationale d’assurance maladie, caisse nationale d’allocations familiales, caisse centrale de la mutualité sociale agricole, AGIRC-ARRCO…). Ces échanges peuvent s’effectuer par l’intermédiaire de la Caisse nationale d’assurance vieillesse (CNAV) gestionnaire du système nationale de gestion des identifiants (SNGI), du répertoire national commun de la protection sociale (RNCPS) et du dispositif de gestion des échanges (DGE) ;
 - Services de l’Etat :
-	- Ministère de l’intérieur pour la consultation du fichier AGDREF permettant de vérifier la validité et la date d’expiration du titre de séjour des étrangers non ressortissant de l’Union européenne, conformément aux dispositions du code du travail, ainsi que l’Office français de l’immigration et l’intégration permettant notamment la mise en œuvre du contrat d’intégration républicaine ;
-- Direction générale des finances publiques, notamment pour la mise en œuvre du prélèvement à la source de l’impôt sur le revenu, l’application d’une exonération de contributions sociales sur les allocations en fonction du revenu fiscal, la vérification de la condition de ressources requise pour bénéficier de certaines allocations, pour la mise en œuvre des saisies administratives à tiers détenteur, ou pour la vérification du titulaire du compte bancaire déclaré dans la demande d’aide ou d’allocation ;
-- Direction générale à l’emploi et à la formation professionnelle (DGEFP) à des fins de statistiques et de pilotage des politiques de l’emploi ;
- 
+	
+  - Ministère de l’intérieur pour la consultation du fichier AGDREF permettant de vérifier la validité et la date d’expiration du titre de séjour des étrangers non ressortissant de l’Union européenne, conformément aux dispositions du code du travail, ainsi que l’Office français de l’immigration et l’intégration permettant notamment la mise en œuvre du contrat d’intégration républicaine ;
+  - Direction générale des finances publiques, notamment pour la mise en œuvre du prélèvement à la source de l’impôt sur le revenu, l’application d’une exonération de contributions sociales sur les allocations en fonction du revenu fiscal, la vérification de la condition de ressources requise pour bénéficier de certaines allocations, pour la mise en œuvre des saisies administratives à tiers détenteur, ou pour la vérification du titulaire du compte bancaire déclaré dans la demande d’aide ou d’allocation ;
+  - Direction générale à l’emploi et à la formation professionnelle (DGEFP) à des fins de statistiques et de pilotage des politiques de l’emploi ;
 - Des collectivités territoriales dans la stricte limite des informations dont ils ont à connaître au regard de leurs missions.
 
 **Concernant les bénéficiaires du revenu de solidarité active (RSA),** les données relatives à l’inscription comme demandeur d’emploi sont échangées avec le président du conseil départemental à des fins de suivi et de contrôle de leurs droits et devoirs.
@@ -144,7 +145,7 @@ Ces données personnelles peuvent être échangées, dans la stricte limite des 
 
 Des mesures particulières sont prises pour sécuriser l’accès des recruteurs aux données personnelles des demandeurs d’emploi. Lors de la création et de l’accès à l’espace recruteur, France Travail collecte des données de connexion (notamment l’adresse IP) et des informations relatives au terminal du recruteur. Ces données sont analysées par France Travail de manière automatisée afin de déterminer un niveau de risque de fraude associé à chaque création de compte ou accès à l’espace recruteur (les critères d’analyse sont notamment : le comportement de navigation, les données liées au terminal, les connexions…). En cas de difficulté pour créer ou accéder à l’espace recruteur, retrouvez notre assistance technique.
 
-Toutefois, **nous invitons les demandeurs d’emploi à être vigilants, à ne pas répondre à des propositions d’emploi qui leur semblent douteuses **et à se rapprocher de leur conseiller France Travail si besoin. Lorsque France Travail les informe que l’offre d’emploi est frauduleuse, les demandeurs d’emploi doivent interrompre leurs échanges avec le recruteur.
+Toutefois, **nous invitons les demandeurs d’emploi à être vigilants, à ne pas répondre à des propositions d’emploi qui leur semblent douteuses** et à se rapprocher de leur conseiller France Travail si besoin. Lorsque France Travail les informe que l’offre d’emploi est frauduleuse, les demandeurs d’emploi doivent interrompre leurs échanges avec le recruteur.
 
 Pour toute personne ne sollicitant pas son inscription sur la liste des demandeurs d'emploi ayant accompli des démarches auprès de l'opérateur France Travail en utilisant les services dématérialisés mentionnés à l'article R. 5312-39, les espaces personnels sont supprimés treize mois après la dernière connexion.
 
@@ -197,26 +198,6 @@ Votre IBAN est conservé dans le système d’information de France Travail pour
 Conformément aux articles 12 à 23 du règlement général (UE) sur la protection des données n°2016/679 du 27 avril 2016 et à la loi Informatique et libertés n°78-17 du 6 janvier 1978 modifiée, vous bénéficiez d’un droit d’accès, de rectification, de limitation, de définir des directives sur le sort des données après votre mort pour les données vous concernant. Les demandeurs d’emploi en situation de handicap disposent en outre d’un droit d’opposition concernant les données sur le handicap.
 
 Pour exercer vos droits un formulaire de demande d’exercice de droits est à votre disposition, ci-dessous, en cliquant sur le nom de votre région :
-
-- **Auvergne-Rhône-Alpes**
-- **Bourgogne-Franche-Comté**
-- **Bretagne**
-- **Centre-Val-de Loire**
-- **Corse**
-- **Grand Est**
-- **Guadeloupe**
-- **Guyane**
-- **Hauts-de-France**
-- **Ile de France**
-- **La Réunion**
-- **Martinique**
-- **Mayotte**
-- **Normandie**
-- **Nouvelle-Aquitaine**
-- **Occitanie**
-- **Pays de la Loire**
-- **Provences-Alpes-Côte d'Azur**
-- **Pas de région identifiée**
 
 - Pour les personnes inscrites sur la liste des demandeurs d’emploi, auprès de leur agence France Travail ;
 - Dans le cadre de l’offre de service dédiée à l’accompagnement des demandeurs d’emploi en situation de handicap, pour les demandeurs d’emploi concernés, auprès de leur Cap emploi ou de leur agence France Travail.
