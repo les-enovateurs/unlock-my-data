@@ -7,16 +7,7 @@ const reviewsPath = path.join(__dirname, '../public/data/reviews.json');
 const outputPath = path.join(__dirname, '../public/data/contributors-stats.json');
 
 // One person, several spellings across forms and years: credit them once.
-const NAME_ALIASES = {
-  'Unlock My Data Team': 'Jérémy Pastouret',
-  'Charlotte L': 'Charlotte Leriche',
-  'Charlotte.L': 'Charlotte Leriche',
-  'gildas.kiendrebeogo': 'Gildas Kiendrebéogo',
-  'Le Meut': 'Eléonore Le Meut',
-  'safaa_lboukili': 'LBOUKILI Safaa',
-  'manolo79': 'Manolo BREZILLON',
-  'Sam.lki': 'Samantha Luaki',
-};
+const NAME_ALIASES = require('../public/data/contributor-aliases.json');
 
 function canonicalName(name) {
   if (!name) return name;

@@ -10,7 +10,7 @@
   "confidentiality_policy_url_fr": "https://www.monespacesante.fr/protection-donnees-personnelles",
   "data_access_via_postal": true,
   "data_access_via_form": true,
-  "data_access_type": "Toutes les données sont directement disponibles dans l'espace personnel",
+  "data_access_type_fr": "Toutes les données sont directement disponibles dans l'espace personnel",
   "data_access_type_en": "All the datas related are directly enabled into the personal spce on the website",
   "data_access_via_email": true,
   "response_format_fr": "pdf",

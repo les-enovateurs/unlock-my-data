@@ -22,7 +22,7 @@
   "confidentiality_policy_url_en": "https://web.bankin.com/legal/Politique+de+confidentialite%CC%81+du+Service+Bankin%E2%80%99+-+Mars+2026.pdf",
   "data_access_via_postal": false,
   "data_access_via_form": false,
-  "data_access_type": "Envoyer un e-mail au DPO à dpo@bankin.com en indiquant l'adresse e-mail renseignée lors de la souscription au service Bankin'. Pour les données traitées par l'agrégateur Powens : dpo@powens.com.",
+  "data_access_type_fr": "Envoyer un e-mail au DPO à dpo@bankin.com en indiquant l'adresse e-mail renseignée lors de la souscription au service Bankin'. Pour les données traitées par l'agrégateur Powens : dpo@powens.com.",
   "data_access_type_en": "Send an e-mail to the DPO at dpo@bankin.com stating the e-mail address used when subscribing to the Bankin' service. For data processed by the aggregator Powens: dpo@powens.com.",
   "data_access_via_email": true,
   "data_access_via_other": false,

@@ -1,8 +1,8 @@
 {
   "app_name": "Le Chat",
   "handle": "ai.mistral.chat",
-  "version": "2.19.1",
-  "report_date": "2026-11-20T09:07:20.000Z",
+  "version": "2.20.1",
+  "report_date": "2026-12-01T09:04:42.000Z",
   "permissions": [
     "ai.mistral.chat.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
     "android.permission.ACCESS_NETWORK_STATE",

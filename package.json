@@ -39,7 +39,8 @@
     "load-apk-lab": "node ./scripts/load-apk-lab.mjs",
     "verify-policy-quotes": "node scripts/verify-policy-quotes.mjs",
     "guide-key-quotes": "node scripts/guide-key-quotes.mjs",
-    "test:policy-quotes": "node --test scripts/verify-policy-quotes.test.mjs"
+    "test:policy-quotes": "node --test scripts/verify-policy-quotes.test.mjs",
+    "test:useful-counter": "node --test workers/useful-counter/src/"
   },
   "dependencies": {
     "@mdxeditor/editor": "^4.5.0",

@@ -21,7 +21,7 @@ export const countryCoordinates: Record<string, CountryCoordinate> = Object.from
 );
 
 // Labels the fiches still store from the list countries.json replaced.
-// ponytail: delete once the fiches hold codes (#367).
+// delete once the fiches hold codes (#367).
 const LEGACY_LABELS: Record<string, string> = {
   "Ile Maurice": "mu",
   "République tchèque": "cz",

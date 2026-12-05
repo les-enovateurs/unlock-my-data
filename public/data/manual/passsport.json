@@ -18,7 +18,7 @@
   "confidentiality_policy_url_en": "https://www.pass.sports.gouv.fr/v2/politique-de-confidentialite",
   "data_access_via_postal": true,
   "data_access_via_form": true,
-  "data_access_type": "Envoie par mail, voie postale ou lien (en date de novembre 2026 celui-ci ne fonctionne plus)",
+  "data_access_type_fr": "Envoie par mail, voie postale ou lien (en date de novembre 2026 celui-ci ne fonctionne plus)",
   "data_access_type_en": "Send by email, mail, or link (as of November 2026, this link no longer works)",
   "data_access_via_email": true,
   "data_access_via_other": false,

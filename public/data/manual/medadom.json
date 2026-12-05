@@ -16,7 +16,7 @@
   "confidentiality_policy_url_fr": "https://www.medadom.com/politique-de-confidentialite",
   "data_access_via_postal": true,
   "data_access_via_form": false,
-  "data_access_type": "Envoyer un mail avec justificatif d'identité en cas de doute sur l'identité du demandeur",
+  "data_access_type_fr": "Envoyer un mail avec justificatif d'identité en cas de doute sur l'identité du demandeur",
   "data_access_type_en": "Send an email with identity proof if there is a doubt on the identity of the partie concerned",
   "data_access_via_email": true,
   "address_export": "3, place de Fontenoy - TSA 80715 - 75334 PARIS CEDEX 07.",

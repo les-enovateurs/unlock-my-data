@@ -11,12 +11,12 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import Image from "next/image";
 import {
-    AlertTriangle, ArrowLeft, ArrowRight, BadgeCheck, Building2, Calendar, Camera, Check,
+    AlertTriangle, ArrowLeft, ArrowRight, Building2, Calendar, Camera, Check,
     ChevronDown, Clock, Compass, Copy, Database,
     Download, ExternalLink, Eye, FileText, Fingerprint, Flag, FolderOpen, Globe, HeartPulse, History, IdCard,
     Landmark, Lock, Mail, MapPin, Mic, Monitor, Network, PenLine, Radar,
     Send, Shield, ShieldAlert, ShieldCheck, Smartphone, Trash2,
-    UserCheck, Users, X,
+    Users, X,
 } from "lucide-react";
 import { FICHE_TAB_LABELS, analysisExtractionFailed, ficheHref, ficheTabIds, hasPolicyAnalysis, type FicheTabId } from "./ficheTabs";
 import { ApkCompositionBar, ApkWeightChart, comparableSeries, type ApkSizePoint } from "./ApkCharts";
@@ -34,6 +34,7 @@ import PolicySourcePane from "@/components/review/PolicySourcePane";
 import { loadPolicyText, type PolicyText } from "@/components/review/policyText";
 import { resolveSpan } from "@/components/review/policyReviewModel";
 import PolicyHistory, { type PolicyChange } from "./PolicyHistory";
+import UsefulCounter from "./UsefulCounter";
 import { KeyQuoteCard, quoteIn, type KeyQuote, type KeyQuoteEntry } from "./KeyQuotes";
 
 /* ---------- Types (props prepared server-side in manual.tsx) ---------- */
@@ -216,7 +217,7 @@ export type FicheProps = {
     updatedAt?: string;
     updatedBy?: string;
     /** Latest of the fiche, its policy analysis, review and key quotes — no author attached. */
-    lastChangeAt?: string;
+    contributors: FicheContributor[];
     createdAt?: string;
     createdBy?: string;
     easy: number | null;
@@ -270,7 +271,6 @@ export type FicheProps = {
 const TR: Record<string, Record<string, string>> = {
     fr: {
         back: "Retour au catalogue",
-        updated: "Mise à jour le",
         group: "Groupe",
         getData: "Récupérer mes données",
         exposure: "Mon exposition",
@@ -353,6 +353,13 @@ const TR: Record<string, Record<string, string>> = {
         chartPart_res: "Ressources",
         chartPart_assets: "Assets",
         labChangesTitle: "Ce qui a changé d'une version à l'autre",
+        labChangesMore: "Voir les {n} autres changements",
+        labChangesAll: "Voir les {n} changements de taille",
+        contributors: "{n} bénévole mobilisé sur cette fiche",
+        contributorsP: "{n} bénévoles mobilisés sur cette fiche",
+        role_create: "Rédaction",
+        role_update: "Mise à jour",
+        role_review: "Relecture",
         labChangesSub: "Seuls les écarts que la méthode permet d'attribuer à l'application.",
         labFromTo: "version {a} → {b}",
         labBetween: "entre le {a} et le {b}",
@@ -528,7 +535,6 @@ const TR: Record<string, Record<string, string>> = {
     },
     en: {
         back: "Back to the catalog",
-        updated: "Updated on",
         group: "Group",
         getData: "Get my data",
         exposure: "My exposure",
@@ -611,6 +617,13 @@ const TR: Record<string, Record<string, string>> = {
         chartPart_res: "Resources",
         chartPart_assets: "Assets",
         labChangesTitle: "What changed between versions",
+        labChangesMore: "See the {n} other changes",
+        labChangesAll: "See the {n} size changes",
+        contributors: "{n} volunteer worked on this page",
+        contributorsP: "{n} volunteers worked on this page",
+        role_create: "Writing",
+        role_update: "Update",
+        role_review: "Review",
         labChangesSub: "Only the differences the method can attribute to the application.",
         labFromTo: "version {a} → {b}",
         labBetween: "between {a} and {b}",
@@ -1032,6 +1045,43 @@ function ApkLabSection({ lab, t, lang }: { lab: NonNullable<FicheApkLab>; t: Ret
     const hostingCaveat = ownerReserve(visible.map((d) => d.domain), lang);
     // See `lastSizeChange`: two pages of 68 carry a delta today.
 
+    // Trackers and permissions are what a reader acts on; a size-only change is detail.
+    const IMPORTANT_SHOWN = 3;
+    const isImportant = (c: LabChange) =>
+        c.trackersAdded.length + c.trackersRemoved.length + c.permsAdded.length + c.permsRemoved.length > 0;
+    const importantChanges = lab.changes.filter(isImportant).slice(0, IMPORTANT_SHOWN);
+    const otherChanges = lab.changes.filter((c) => !importantChanges.includes(c));
+    const renderChange = (c: LabChange, i: number) => (
+            <li className="umd-tl-item" key={i}>
+                <div className="umd-tl-head">
+                    <b>{t("labFromTo", { a: c.fromVersion || "?", b: c.toVersion || "?" })}</b>
+                    {/* Both observations can fall on the same day, collapsing
+                        the window to a single date. */}
+                    {c.from && c.to && (
+                        <span>{fmtDate(c.from, lang) === fmtDate(c.to, lang)
+                            ? t("labOnDay", { a: fmtDate(c.to, lang) })
+                            : t("labBetween", { a: fmtDate(c.from, lang), b: fmtDate(c.to, lang) })}</span>
+                    )}
+                </div>
+                {c.sizeDelta !== undefined && (
+                    <p className="umd-tl-size">
+                        {t(c.sizeDelta > 0 ? "labSizeUp" : "labSizeDown", { n: fmtBytes(Math.abs(c.sizeDelta), lang) })}
+                    </p>
+                )}
+                {([
+                    ["labPermsAddedTitle", c.permsAdded],
+                    ["labPermsRemovedTitle", c.permsRemoved],
+                    ["labTrkAddedTitle", c.trackersAdded],
+                    ["labTrkRemovedTitle", c.trackersRemoved],
+                ] as [string, string[]][]).filter(([, items]) => items.length > 0).map(([titleKey, items]) => (
+                    <div className="umd-tl-group" key={titleKey}>
+                        <h5>{t(titleKey)}</h5>
+                        <ul>{items.map((x) => <li key={x}>{x}</li>)}</ul>
+                    </div>
+                ))}
+            </li>
+    );
+
     return (
         <>
             {m && (
@@ -1072,38 +1122,14 @@ function ApkLabSection({ lab, t, lang }: { lab: NonNullable<FicheApkLab>; t: Ret
                     <SecHead title={t("labChangesTitle")} sub={t("labChangesSub")} />
                     {/* A timeline, not stacked cards: the rail gives the order at a glance, and
                         the headings replace "Permission added:" on every row. */}
-                    <ol className="umd-tl">
-                        {lab.changes.map((c, i) => (
-                            <li className="umd-tl-item" key={i}>
-                                <div className="umd-tl-head">
-                                    <b>{t("labFromTo", { a: c.fromVersion || "?", b: c.toVersion || "?" })}</b>
-                                    {/* Both observations can fall on the same day, collapsing
-                                        the window to a single date. */}
-                                    {c.from && c.to && (
-                                        <span>{fmtDate(c.from, lang) === fmtDate(c.to, lang)
-                                            ? t("labOnDay", { a: fmtDate(c.to, lang) })
-                                            : t("labBetween", { a: fmtDate(c.from, lang), b: fmtDate(c.to, lang) })}</span>
-                                    )}
-                                </div>
-                                {c.sizeDelta !== undefined && (
-                                    <p className="umd-tl-size">
-                                        {t(c.sizeDelta > 0 ? "labSizeUp" : "labSizeDown", { n: fmtBytes(Math.abs(c.sizeDelta), lang) })}
-                                    </p>
-                                )}
-                                {([
-                                    ["labPermsAddedTitle", c.permsAdded],
-                                    ["labPermsRemovedTitle", c.permsRemoved],
-                                    ["labTrkAddedTitle", c.trackersAdded],
-                                    ["labTrkRemovedTitle", c.trackersRemoved],
-                                ] as [string, string[]][]).filter(([, items]) => items.length > 0).map(([titleKey, items]) => (
-                                    <div className="umd-tl-group" key={titleKey}>
-                                        <h5>{t(titleKey)}</h5>
-                                        <ul>{items.map((x) => <li key={x}>{x}</li>)}</ul>
-                                    </div>
-                                ))}
-                            </li>
-                        ))}
-                    </ol>
+                    {importantChanges.length > 0 && (
+                        <ol className="umd-tl">{importantChanges.map(renderChange)}</ol>
+                    )}
+                    {otherChanges.length > 0 && (
+                        <Fold summary={t(importantChanges.length > 0 ? "labChangesMore" : "labChangesAll", { n: otherChanges.length })}>
+                            <ol className="umd-tl">{otherChanges.map(renderChange)}</ol>
+                        </Fold>
+                    )}
                 </>
             )}
 
@@ -2200,6 +2226,23 @@ function KeyQuotesSection({ entry, name, lang, action, t }: {
 
 /* ---------- Shell ---------- */
 
+type LabChange = NonNullable<FicheApkLab>["changes"][number];
+
+export type FicheContributor = { name: string; roles: ("create" | "update" | "review")[] };
+
+/** Second-level content: closed by default, native so it works without JS and with a keyboard. */
+function Fold({ summary, children }: { summary: string; children: React.ReactNode }) {
+    return (
+        <details className="group mt-4">
+            <summary className="cursor-pointer list-none inline-flex items-center gap-1.5 text-[14px] font-semibold text-umd-indigo-700 [&::-webkit-details-marker]:hidden">
+                <ChevronDown aria-hidden="true" className="w-4 h-4 transition-transform group-open:rotate-180" />
+                {summary}
+            </summary>
+            <div className="mt-4">{children}</div>
+        </details>
+    );
+}
+
 export default function FicheAvancee({ tab = "ess", ...p }: FicheProps & { tab?: FicheTabId }) {
     const t = useT(p.lang);
     const router = useRouter();
@@ -2249,9 +2292,10 @@ export default function FicheAvancee({ tab = "ess", ...p }: FicheProps & { tab?:
                         {[p.countryName, p.belongsToGroup && p.groupName ? `${t("group")} ${p.groupName}` : null].filter(Boolean).join(" · ")}
                     </p>
                 </div>
-                {p.lastChangeAt && (
-                    <span className="umd-pill umd-pill-indigo"><BadgeCheck aria-hidden="true" />{t("updated")} {fmtDate(p.lastChangeAt, lang)}</span>
-                )}
+            </div>
+            <div className="mt-5 flex flex-wrap items-center justify-between gap-x-4 gap-y-2 border-y border-umd-slate-200 py-1.5 text-[13px] text-umd-slate-600">
+                <span>{p.updatedAt && t("updatedOn", { d: fmtDate(p.updatedAt, lang), b: p.updatedBy || "—" })}</span>
+                <UsefulCounter slug={p.slug} lang={lang} />
             </div>
 
             {/* Onglets */}
@@ -2287,10 +2331,22 @@ export default function FicheAvancee({ tab = "ess", ...p }: FicheProps & { tab?:
                 </section>
             )}
 
+            {p.contributors.length > 0 && (
+                <Fold summary={t(p.contributors.length > 1 ? "contributorsP" : "contributors", { n: p.contributors.length })}>
+                    <ul className="grid grid-cols-2 sm:grid-cols-3 gap-2 m-0 p-0 list-none">
+                        {p.contributors.map((c) => (
+                            <li key={c.name} className="umd-card px-4 py-3 flex flex-col gap-0.5">
+                                <b className="text-[13.5px] break-words">{c.name}</b>
+                                <span className="text-umd-slate-600 text-[12.5px]">{c.roles.map((r) => t(`role_${r}`)).join(" · ")}</span>
+                            </li>
+                        ))}
+                    </ul>
+                </Fold>
+            )}
+
             {/* Metadata */}
             <div className="umd-meta-strip">
                 {p.createdAt && <span><History aria-hidden="true" />{t("createdOn", { d: fmtDate(p.createdAt, lang), b: p.createdBy || "—" })}</span>}
-                {p.updatedAt && <span><UserCheck aria-hidden="true" />{t("updatedOn", { d: fmtDate(p.updatedAt, lang), b: p.updatedBy || "—" })}</span>}
                 {p.apk?.analyzer === "exodus" && p.apk.reportDate && <span><Database aria-hidden="true" />{t("techSource", { d: fmtDate(p.apk.reportDate, lang) })}</span>}
                 {p.apkLab?.measures?.observedAt && (
                     <span><Database aria-hidden="true" />{t("labSource", {

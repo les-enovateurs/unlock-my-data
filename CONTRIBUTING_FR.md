@@ -25,7 +25,7 @@ Voici la liste des champs et leur explication :
 | `details_required_documents_fr`  | Détails sur les documents nécessaires pour l’accès aux données.                                                                     |
 | `data_access_via_postal`         | Booléen : l’accès aux données est-il possible par courrier postal ?                                                                 |
 | `data_access_via_form`           | Booléen : l’accès aux données est-il possible via un formulaire en ligne ?                                                          |
-| `data_access_type`               | Détails sur le type d’accès aux données (si non couvert ci-dessus).                                                                 |
+| `data_access_type_fr`            | Détails sur le type d’accès aux données (si non couvert ci-dessus).                                                                 |
 | `data_access_via_email`          | Booléen : l’accès aux données est-il possible par email ?                                                                           |
 | `response_format_en`             | Format de la réponse (file, zip, PDF, etc.).                                                                                        |
 | `response_format_fr`             | Format de la réponse (fichier, zip, PDF, etc.).                                                                                     |
@@ -123,7 +123,7 @@ Voici la liste des champs et leur explication :
      "details_required_documents_fr": "",
      "data_access_via_postal": false,
      "data_access_via_form": false,
-     "data_access_type": "",
+     "data_access_type_fr": "",
      "data_access_via_email": false,
      "response_format_en": "",
      "response_format_fr": "",

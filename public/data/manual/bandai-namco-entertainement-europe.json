@@ -1,0 +1,46 @@
+{
+  "name": "Bandai namco Entertainement Europe",
+  "logo": "/img/logos/bandai-namco-entertainement-europe.webp",
+  "country_code": "fr",
+  "belongs_to_group": true,
+  "group_name": "Bandai Namco Holdings",
+  "easy_access_data": 4,
+  "need_id_card": false,
+  "details_required_documents_fr": "Aucun",
+  "confidentiality_policy_url_fr": "https://fr.bandainamcoent.eu/privacy-policy?_gl=1%2A1pxz5bz%2A_gcl_au%2AMzEyOTUyMDUwLjE3OTYyODgwNTE.",
+  "confidentiality_policy_url_en": "https://en.bandainamcoent.eu/privacy-policy",
+  "data_access_via_postal": true,
+  "data_access_via_form": false,
+  "data_access_type_fr": "Mettre son nom et nom de famille, donner son adresse Email, mettre le sujet de la demande, expliquer sa requette (600 caractères maximum)",
+  "data_access_type_en": "Insert your name and family name, your email adress, the subject of your request and explain your query (up to 600 characters)",
+  "data_access_via_email": true,
+  "data_access_via_other": false,
+  "response_format_fr": "Mail",
+  "leaks": [
+    {
+      "date": "2026-11-16",
+      "type": "Nom, adresses, numéro de téléphone",
+      "type_en": "Name, home adress, phone number",
+      "proof_url": "https://fr.tradingview.com/news/moodys:acc23e00d50ed:0-bandai-namco-data-breach-may-affect-410-000-customers-in-japan/?mobileapp_new=true",
+      "contributor": "Master E.C"
+    }
+  ],
+  "url_export": "https://service-en.bandainamcoent.eu",
+  "address_export": "15 rue Félix Mangini 69258 Lyon cedex 09",
+  "response_delay_fr": "Cela dépend de la requête",
+  "sanctioned_by_cnil": false,
+  "data_transfer_policy": false,
+  "privacy_policy_quote_fr": "Bandai Namco Entertainement Europe traite vos données personnelles conformément à la règlementation applicable en matière de protection des données, et notamment conformément au Règlement Général sur la Protection des Données (RGPD).\n\nCette politique a pour objectif de vous communiquer des informations relatives aux opérations portant sur vos données personnelles collectées depuis les sites, mises en œuvre par Bandai Namco Entertainement Europe.\n\nVeuillez lire attentivement ce qui suit pour comprendre notre politique et nos pratiques concernant vos données à caractère personnel et la façon dont nous les traitons. Cette politique vient compléter tout document ou mention d’information renvoyant à la politique.",
+  "privacy_policy_quote_en": "Bandai Namco Entertainment Europe processes your personal data in accordance with the applicable data protection laws, including the General Data Protection Regulation (GDPR).\nThe purpose of this policy is to provide you with information on how Bandai Namco Entertainment Europe processes the personal data about you that are collected from its sites.\nPlease read it carefully to understand our privacy policy and how we handle your personal data. This policy should be read in conjunction with any document or information referring to the policy.",
+  "transfer_destination_countries": [
+    "north-america",
+    "jp"
+  ],
+  "outside_eu_storage": true,
+  "comments": "Les délais de réponses ne sont pas précis, pas de contact du responsable de la protection des données,",
+  "comments_en": "The reponse time is unclear and not written in the privacy policy, no contact for the data manager is given",
+  "better_alternative": false,
+  "created_at": "2026-12-03",
+  "created_by": "Master E.C",
+  "status": "draft"
+}

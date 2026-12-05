@@ -10,7 +10,7 @@
   "confidentiality_policy_url_en": "https://www.wizzair.com/cms/api/docs/default-source/downloadable-documents/privacy-notices/wizz-air---customer-privacy-notice---5-october-2026.pdf",
   "data_access_via_postal": false,
   "data_access_via_form": true,
-  "data_access_type": "Faire une demande sur le site renseigné ci-dessous",
+  "data_access_type_fr": "Faire une demande sur le site renseigné ci-dessous",
   "data_access_type_en": "Send a request using the website provei",
   "data_access_via_email": false,
   "data_access_via_other": false,

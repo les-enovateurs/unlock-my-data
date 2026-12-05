@@ -32,7 +32,7 @@
   "confidentiality_policy_url_fr": "https://www.generali.fr/donnees-personnelles/clause-commune/",
   "data_access_via_postal": true,
   "data_access_via_form": false,
-  "data_access_type": "Demande simple par e-mail à droitdacces@generali.fr ou par courrier à Generali France - Conformité. Un justificatif d'identité peut être demandé seulement si Generali ne parvient pas à vous identifier",
+  "data_access_type_fr": "Demande simple par e-mail à droitdacces@generali.fr ou par courrier à Generali France - Conformité. Un justificatif d'identité peut être demandé seulement si Generali ne parvient pas à vous identifier",
   "data_access_type_en": "Simple request by email to droitdacces@generali.fr or by post to Generali France - Compliance. Proof of identity may be requested only if Generali cannot identify you",
   "data_access_via_email": true,
   "data_access_via_other": false,

@@ -21,7 +21,7 @@
   "confidentiality_policy_url_fr": "https://wise.com/fr/legal/privacy-notice-personal",
   "data_access_via_postal": false,
   "data_access_via_form": false,
-  "data_access_type": "Envoyer un e-mail à privacy@wise.com pour exercer ses droits (copie des données, rectification, suppression...). Certains droits peuvent aussi s'exercer via les canaux indiqués dans la politique. Certaines données (tiers, prévention de la criminalité) sont exclues de la copie",
+  "data_access_type_fr": "Envoyer un e-mail à privacy@wise.com pour exercer ses droits (copie des données, rectification, suppression...). Certains droits peuvent aussi s'exercer via les canaux indiqués dans la politique. Certaines données (tiers, prévention de la criminalité) sont exclues de la copie",
   "data_access_type_en": "Send an email to privacy@wise.com to exercise rights (copy of data, rectification, deletion...). Some rights can also be exercised through the channels listed in the policy. Some data (third parties, crime prevention) is excluded from the copy",
   "data_access_via_email": true,
   "data_access_via_other": false,

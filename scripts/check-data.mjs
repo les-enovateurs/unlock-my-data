@@ -31,7 +31,7 @@ export function detectLanguage(text) {
     if (FR_WORDS.has(word)) fr++;
     if (EN_WORDS.has(word)) en++;
   }
-  // ponytail: stopword ratio, misses short labels; a dictionary lookup would catch those
+  // stopword ratio, misses short labels; a dictionary lookup would catch those
   if (fr + en < 3) return null;
   if (fr > en * 2) return 'fr';
   if (en > fr * 2) return 'en';

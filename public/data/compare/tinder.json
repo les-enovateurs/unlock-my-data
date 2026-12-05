@@ -1,8 +1,8 @@
 {
   "app_name": "Tinder",
   "handle": "com.tinder",
-  "version": "17.44.0",
-  "report_date": "2026-11-24T08:23:31.000Z",
+  "version": "17.45.0",
+  "report_date": "2026-12-01T09:11:24.000Z",
   "permissions": [
     "android.permission.ACCESS_ADSERVICES_AD_ID",
     "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
@@ -47,13 +47,12 @@
   ],
   "trackers": [
     12,
-    167,
-    65,
-    312,
+    29,
     49,
-    328,
-    447,
-    29
+    65,
+    167,
+    312,
+    447
   ],
   "slug_playstore": "com.tinder"
 }
