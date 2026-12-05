@@ -76,15 +76,15 @@
             "description": "Author of document creation",
             "$ref": "#/$defs/string"
         },
-        "data_access_type": {
-            "$comment": "FIXME: will become data_access_type_fr (#456)",
-            "description": "How to request data access (FR)",
-            "$ref": "#/$defs/string"
-        },
         "data_access_type_en": {
             "description": "How to request data access (EN)",
             "$ref": "#/$defs/string"
         },
+        "data_access_type_fr": {
+            "description": "How to request data access (FR)",
+            "$ref": "#/$defs/string"
+        },
+        "data_access_type": false,
         "data_access_via_email": {
             "description": "Is data access possible via email?",
             "type": "boolean"
