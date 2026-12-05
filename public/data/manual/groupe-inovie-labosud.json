@@ -17,7 +17,7 @@
   "confidentiality_policy_url_fr": "https://inovie.fr/confidentialite/",
   "data_access_via_postal": true,
   "data_access_via_form": false,
-  "data_access_type": "Email ou courrier accompagné d'un justificatif d'identité avec photographie",
+  "data_access_type_fr": "Email ou courrier accompagné d'un justificatif d'identité avec photographie",
   "data_access_type_en": "Email or simple mail with an ID certificate including a photograph",
   "data_access_via_email": true,
   "response_format_fr": "pdf",

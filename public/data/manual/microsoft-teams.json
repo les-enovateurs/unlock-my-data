@@ -9,7 +9,7 @@
   "details_required_documents_en": "You need to be logged in",
   "data_access_via_postal": false,
   "data_access_via_form": true,
-  "data_access_type": "Bouton accès automatique en mode connecté",
+  "data_access_type_fr": "Bouton accès automatique en mode connecté",
   "data_access_type_en": "Automatic access button in connected mode",
   "data_access_via_email": false,
   "response_format_fr": "Tar",

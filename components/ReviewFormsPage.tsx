@@ -99,7 +99,7 @@ const FIELD_CATEGORIES = {
       "details_required_documents_fr", "details_required_documents_autre", "details_required_documents_en",
       "data_access_via_postal", "data_access_via_form", "data_access_via_email",
       "data_access_via_other",
-      "data_access_type", "data_access_type_en",
+      "data_access_type_fr", "data_access_type_en",
       "url_export", "address_export", "response_delay_fr", "response_delay_autre", "response_delay_en",
       "response_format_fr", "response_format_autre", "response_format_en"]
   },

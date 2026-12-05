@@ -32,7 +32,7 @@
   "confidentiality_policy_url_fr": "https://www.urssaf.org/accueil/politique-de-confidentialite/politique-de-confidentialite-com.html",
   "data_access_via_postal": true,
   "data_access_via_form": false,
-  "data_access_type": "E-mail ou courrier au Délégué à la protection des données, en justifiant de son identité (article 77 du décret n°2019-536). Seules les demandes liées au RGPD / loi Informatique et Libertés sont traitées par cette adresse",
+  "data_access_type_fr": "E-mail ou courrier au Délégué à la protection des données, en justifiant de son identité (article 77 du décret n°2019-536). Seules les demandes liées au RGPD / loi Informatique et Libertés sont traitées par cette adresse",
   "data_access_type_en": "Email or letter to the Data Protection Officer, with proof of identity (article 77 of decree no. 2019-536). Only GDPR / French data protection law requests are handled at this address",
   "data_access_via_email": true,
   "data_access_via_other": false,

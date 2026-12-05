@@ -21,7 +21,7 @@
   "confidentiality_policy_url_en": "https://legal.epicgames.com/epicgames/privacy-policy?lang=en-US",
   "data_access_via_postal": true,
   "data_access_via_form": false,
-  "data_access_type": "Se connecter à son compte Epicgames sur le site web. Aller dans l'onglet \"Paramètres\". Descendre jusqu'à la section \"Téléchargement des données du compte\" et cliquer sur \"Demander le téléchargement\"",
+  "data_access_type_fr": "Se connecter à son compte Epicgames sur le site web. Aller dans l'onglet \"Paramètres\". Descendre jusqu'à la section \"Téléchargement des données du compte\" et cliquer sur \"Demander le téléchargement\"",
   "data_access_type_en": "Log in your Epicgames account on their website. Chose the \"Settings\" tab. Scroll down until the \"Download account data\" section and click on \"Request download\"",
   "data_access_via_email": true,
   "data_access_via_other": true,
@@ -48,21 +48,21 @@
   "status": "published",
   "review": [
     {
-      "field": "data_access_type",
+      "field": "data_access_type_fr",
       "message": "Je n'ai pas trouvé cette méthode dans la page privacy-policy.",
       "reviewer_name": "dominique_usa",
       "timestamp": "2026-11-09T17:29:46.706Z",
       "resolved": false
     },
     {
-      "field": "data_access_type",
+      "field": "data_access_type_fr",
       "message": "En fait je l' ai trouvé pour une demande de suppression de compte.",
       "reviewer_name": "dominique_usa",
       "timestamp": "2026-11-09T17:35:32.463Z",
       "resolved": false
     },
     {
-      "field": "data_access_type",
+      "field": "data_access_type_fr",
       "message": "Ah, je viens de le trouver dans \"support\" how do I download my account data...",
       "reviewer_name": "dominique_usa",
       "timestamp": "2026-11-09T17:37:21.765Z",

@@ -5815,14 +5815,25 @@
     "name": "Umay",
     "logo": "/img/logos/umay.webp",
     "easy_access_data": 1,
-    "contacts": [],
+    "contacts": [
+      {
+        "type": "email",
+        "value": "contact@umay.app",
+        "purposes": [
+          "export",
+          "delete"
+        ],
+        "comment_fr": "Fournir une pièce justificative d'identité",
+        "comment_en": "Provide an identity document"
+      }
+    ],
     "recipient_address": null,
     "how_to_export": "",
     "url_delete": null,
-    "need_id_card": null,
+    "need_id_card": true,
     "data_access_via_postal": null,
     "data_access_via_form": null,
-    "data_access_via_email": null,
+    "data_access_via_email": true,
     "url_export": "",
     "last_update_breach": null,
     "country_code": "fr",

@@ -32,7 +32,7 @@
   "confidentiality_policy_url_en": "https://www.viamedis.fr/politique-de-confidentialite/",
   "data_access_via_postal": true,
   "data_access_via_form": false,
-  "data_access_type": "Contacter le DPO par e-mail à donneespersonnelles@viamedis.fr ou par courrier à Viamedis - Données Personnelles, 1-11 rue Brillat-Savarin, 75634 Paris Cedex 13, en précisant le ou les droits exercés et ses coordonnées complètes. Un justificatif d'identité peut être demandé si nécessaire.",
+  "data_access_type_fr": "Contacter le DPO par e-mail à donneespersonnelles@viamedis.fr ou par courrier à Viamedis - Données Personnelles, 1-11 rue Brillat-Savarin, 75634 Paris Cedex 13, en précisant le ou les droits exercés et ses coordonnées complètes. Un justificatif d'identité peut être demandé si nécessaire.",
   "data_access_type_en": "Contact the DPO by e-mail at donneespersonnelles@viamedis.fr or by post at Viamedis - Données Personnelles, 1-11 rue Brillat-Savarin, 75634 Paris Cedex 13, stating the right(s) you wish to exercise and your full contact details. Proof of identity may be requested if necessary.",
   "data_access_via_email": true,
   "data_access_via_other": false,

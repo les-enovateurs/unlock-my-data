@@ -11,7 +11,7 @@
   "confidentiality_policy_url_en": "https://en.bandainamcoent.eu/privacy-policy",
   "data_access_via_postal": true,
   "data_access_via_form": false,
-  "data_access_type": "Mettre son nom et nom de famille, donner son adresse Email, mettre le sujet de la demande, expliquer sa requette (600 caractères maximum)",
+  "data_access_type_fr": "Mettre son nom et nom de famille, donner son adresse Email, mettre le sujet de la demande, expliquer sa requette (600 caractères maximum)",
   "data_access_type_en": "Insert your name and family name, your email adress, the subject of your request and explain your query (up to 600 characters)",
   "data_access_via_email": true,
   "data_access_via_other": false,

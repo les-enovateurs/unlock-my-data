@@ -21,7 +21,7 @@
   "data_access_via_postal": true,
   "data_access_via_form": false,
   "data_access_via_email": true,
-  "data_access_type": "Par e-mail",
+  "data_access_type_fr": "Par e-mail",
   "data_access_type_en": "By email",
   "address_export": "Suno Inc., Attn: General Counsel, 17 Dunster St, Floor 4, Cambridge, MA 02138, United States",
   "data_transfer_policy": true,

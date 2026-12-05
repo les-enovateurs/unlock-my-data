@@ -21,7 +21,7 @@
   "confidentiality_policy_url_fr": "https://www.easycash.fr/mentions-et-conditions/mentions-legales",
   "data_access_via_postal": false,
   "data_access_via_form": false,
-  "data_access_type": "Envoyer la demande au responsable du traitement désigné (EASY CASH SAS) par e-mail à serviceclient@easycash.fr, accompagnée d'une copie signée d'un titre d'identité.",
+  "data_access_type_fr": "Envoyer la demande au responsable du traitement désigné (EASY CASH SAS) par e-mail à serviceclient@easycash.fr, accompagnée d'une copie signée d'un titre d'identité.",
   "data_access_type_en": "Send the request to the designated controller (EASY CASH SAS) by e-mail to serviceclient@easycash.fr, with a signed copy of an ID document.",
   "data_access_via_email": true,
   "data_access_via_other": false,
