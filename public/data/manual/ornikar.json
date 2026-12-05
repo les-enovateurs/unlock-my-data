@@ -32,7 +32,7 @@
   "confidentiality_policy_url_fr": "https://www.ornikar.com/a-propos/charte-de-confidentialite",
   "data_access_via_postal": true,
   "data_access_via_form": false,
-  "data_access_type": "Suppression du compte directement dans l'appli (Profil > Gérer mon compte > Supprimer mon compte). Autres droits : e-mail à donneespersonnelles@ornikar.com ou courrier, en précisant le motif, l'adresse de réponse et la société concernée. Identité à justifier par tout moyen (infos supplémentaires en cas de doute)",
+  "data_access_type_fr": "Suppression du compte directement dans l'appli (Profil > Gérer mon compte > Supprimer mon compte). Autres droits : e-mail à donneespersonnelles@ornikar.com ou courrier, en précisant le motif, l'adresse de réponse et la société concernée. Identité à justifier par tout moyen (infos supplémentaires en cas de doute)",
   "data_access_type_en": "Account deletion directly in the app (Profile > Manage my account > Delete my account). Other rights: email donneespersonnelles@ornikar.com or post, stating the reason, reply address and company concerned. Identity to be proven by any means (more information if in doubt)",
   "data_access_via_email": true,
   "data_access_via_other": true,

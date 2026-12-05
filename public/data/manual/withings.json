@@ -21,7 +21,7 @@
   "response_delay_en": "1 month in accordance with the GDPR",
   "confidentiality_policy_url_fr": "https://www.withings.com/fr/fr/legal/privacy-policy",
   "data_access_via_email": true,
-  "data_access_type": "Téléchargement depuis le compte ou demande par email",
+  "data_access_type_fr": "Téléchargement depuis le compte ou demande par email",
   "data_access_type_en": "Download from the account or request by email",
   "url_export": "https://support.withings.com/hc/fr/articles/201491377-Health-Mate-Tableau-de-bord-en-ligne-Exporter-mes-donn%C3%A9es",
   "address_export": "Withings - DPO, 2 rue Maurice Hartmann, 92130 Issy-les-Moulineaux",

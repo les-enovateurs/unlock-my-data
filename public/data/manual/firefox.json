@@ -18,7 +18,7 @@
   "confidentiality_policy_url_en": "https://www.mozilla.org/en-US/privacy/firefox/",
   "data_access_via_postal": true,
   "data_access_via_form": true,
-  "data_access_type": "envoyer un email(celui de votre compte), incluant votre Nom et Prénom/Pareil pour le formulaire mais avec une confirmation par mail.",
+  "data_access_type_fr": "envoyer un email(celui de votre compte), incluant votre Nom et Prénom/Pareil pour le formulaire mais avec une confirmation par mail.",
   "data_access_type_en": "send an email (that of your account), including your Last name and First name/Same for the form but with a confirmation by email.",
   "data_access_via_email": true,
   "url_export": "https://privacyportal.onetrust.com/webform/1350748f-7139-405c-8188-22740b3b5587/4ba08202-2ede-4934-a89e-f0b0870f95f0",

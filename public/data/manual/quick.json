@@ -31,7 +31,7 @@
   "confidentiality_policy_url_fr": "https://www.quick.fr/politique-de-protection-des-donnees-personnelles",
   "data_access_via_postal": true,
   "data_access_via_form": false,
-  "data_access_type": "Envoyer un e-mail à dpo@quick.fr ou un courrier à QUICK GESTION SAS, Service Juridique – Données Personnelles, 45 avenue Victor Hugo, Bâtiment 264, 93300 Aubervilliers. Pour une sollicitation venant d'un franchisé ou partenaire, s'adresser directement à lui.",
+  "data_access_type_fr": "Envoyer un e-mail à dpo@quick.fr ou un courrier à QUICK GESTION SAS, Service Juridique – Données Personnelles, 45 avenue Victor Hugo, Bâtiment 264, 93300 Aubervilliers. Pour une sollicitation venant d'un franchisé ou partenaire, s'adresser directement à lui.",
   "data_access_type_en": "Send an e-mail to dpo@quick.fr or a letter to QUICK GESTION SAS, Service Juridique – Données Personnelles, 45 avenue Victor Hugo, Bâtiment 264, 93300 Aubervilliers. For marketing from a franchisee or partner, contact them directly.",
   "data_access_via_email": true,
   "data_access_via_other": false,

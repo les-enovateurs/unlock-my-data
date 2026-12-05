@@ -18,7 +18,7 @@
   "confidentiality_policy_url_en": "https://www.ratp.fr/en/ratp-general-privacy-policy",
   "data_access_via_postal": true,
   "data_access_via_form": true,
-  "data_access_type": "Selon la méthode choisi par la personne concernée (envoi postale ou mail), fournir une photocopie de la pièce d'identité.",
+  "data_access_type_fr": "Selon la méthode choisi par la personne concernée (envoi postale ou mail), fournir une photocopie de la pièce d'identité.",
   "data_access_type_en": "Depending on the method chosen by the person concerned (postal way or email), provide a photocopy of the identity document",
   "data_access_via_email": true,
   "url_export": "https://centrederelationclientsratp.typeform.com/demandedpo?typeform-source=www.ratp.fr",

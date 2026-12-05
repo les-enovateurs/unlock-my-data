@@ -21,7 +21,7 @@
   "confidentiality_policy_url_fr": "https://www.aroma-zone.com/content/charte-des-donnees-personnelles",
   "data_access_via_postal": false,
   "data_access_via_form": true,
-  "data_access_type": "Formulaire de contact du service client ou e-mail au DPO (dpo@aroma-zone.com). Certaines données peuvent être modifiées directement dans le compte client",
+  "data_access_type_fr": "Formulaire de contact du service client ou e-mail au DPO (dpo@aroma-zone.com). Certaines données peuvent être modifiées directement dans le compte client",
   "data_access_type_en": "Customer service contact form or email to the DPO (dpo@aroma-zone.com). Some data can be edited directly in the customer account",
   "data_access_via_email": true,
   "data_access_via_other": false,

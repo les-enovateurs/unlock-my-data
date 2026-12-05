@@ -18,7 +18,7 @@
   "confidentiality_policy_url_en": "https://bolt.eu/en/privacy/privacy-for-riders/",
   "data_access_via_postal": false,
   "data_access_via_form": true,
-  "data_access_type": "Remplir le formulaire Demande de données personnelles",
+  "data_access_type_fr": "Remplir le formulaire Demande de données personnelles",
   "data_access_type_en": "Fill out the personal data request form",
   "data_access_via_email": false,
   "url_export": "https://bolt.eu/fr-fr/privacy/data-subject/",
