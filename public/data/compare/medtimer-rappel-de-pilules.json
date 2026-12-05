@@ -1,8 +1,8 @@
 {
   "app_name": "MedTimer",
   "handle": "com.futsch1.medtimer",
-  "version": "1.26.5",
-  "report_date": "2026-11-22T01:30:00.000Z",
+  "version": "1.26.7",
+  "report_date": "2026-12-05T09:00:39.000Z",
   "permissions": [
     "android.permission.ACCESS_BACKGROUND_LOCATION",
     "android.permission.ACCESS_COARSE_LOCATION",

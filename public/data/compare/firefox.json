@@ -1,8 +1,8 @@
 {
   "app_name": "Firefox",
   "handle": "org.mozilla.firefox",
-  "version": "160.0.1",
-  "report_date": "2026-11-19T09:09:24.000Z",
+  "version": "161.0.1",
+  "report_date": "2026-12-03T09:21:43.000Z",
   "permissions": [
     "android.permission.ACCESS_COARSE_LOCATION",
     "android.permission.ACCESS_FINE_LOCATION",

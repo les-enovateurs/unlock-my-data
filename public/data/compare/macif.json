@@ -1,8 +1,8 @@
 {
   "app_name": "Macif",
   "handle": "com.macif.mobile.application.android",
-  "version": "11.30.0",
-  "report_date": "2026-11-21T11:43:27.000Z",
+  "version": "11.30.2",
+  "report_date": "2026-12-04T16:23:24.000Z",
   "permissions": [
     "android.permission.ACCESS_COARSE_LOCATION",
     "android.permission.ACCESS_FINE_LOCATION",
