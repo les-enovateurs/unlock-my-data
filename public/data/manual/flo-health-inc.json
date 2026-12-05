@@ -17,7 +17,7 @@
   "confidentiality_policy_url_en": "https://flo.health/privacy-policy",
   "data_access_via_postal": false,
   "data_access_via_form": true,
-  "data_access_type": "Envoyer un mail ou utiliser le chatbot prévu sur le site. Adresse mail possible mais uniquement en anglais",
+  "data_access_type_fr": "Envoyer un mail ou utiliser le chatbot prévu sur le site. Adresse mail possible mais uniquement en anglais",
   "data_access_type_en": "Send an email or using the interactive chatbot directly on the website. Possible for English speakers and residents to use mail instead.",
   "data_access_via_email": true,
   "response_format_fr": "pdf",

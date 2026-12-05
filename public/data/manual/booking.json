@@ -16,7 +16,7 @@
   "details_required_documents_en": "1 of the following references: - Booking.com accommodation reservation number - Booking.com car reservation number - Booking.com taxi reference number",
   "data_access_via_postal": false,
   "data_access_via_form": true,
-  "data_access_type": "Formulaire de contact",
+  "data_access_type_fr": "Formulaire de contact",
   "data_access_type_en": "Contact form",
   "data_access_via_email": false,
   "response_format_fr": "Un fichier compressé au format ZIP contenant des fichiers en JSON",

@@ -19,7 +19,7 @@
   "data_access_via_postal": true,
   "data_access_via_form": true,
   "data_access_via_email": true,
-  "data_access_type": "Formulaire en ligne",
+  "data_access_type_fr": "Formulaire en ligne",
   "data_access_type_en": "Online form",
   "response_delay_fr": "1 mois conformément au RGPD",
   "response_delay_en": "1 month in accordance with the GDPR",

@@ -16,7 +16,7 @@
   "confidentiality_policy_url_fr": "https://tribee.fr/politique-confidentialite",
   "data_access_via_postal": false,
   "data_access_via_form": false,
-  "data_access_type": "Envoyer un mail, il est indiqué que \"les demandes ne peuvent pas émaner d'une autre personne que vous\"",
+  "data_access_type_fr": "Envoyer un mail, il est indiqué que \"les demandes ne peuvent pas émaner d'une autre personne que vous\"",
   "data_access_type_en": "send an email, it is stated that \"requests cannot originatefrom  anyone other than you\" (our translation)",
   "data_access_via_email": true,
   "data_access_via_other": false,

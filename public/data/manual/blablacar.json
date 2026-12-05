@@ -18,7 +18,7 @@
   "confidentiality_policy_url_en": "https://legal.blablacar.com/en-gb/privacy-policy/",
   "data_access_via_postal": true,
   "data_access_via_form": false,
-  "data_access_type": "Faire une demande RGPD via le centre d’aide ou formulaire, joindre une pièce d’identité.",
+  "data_access_type_fr": "Faire une demande RGPD via le centre d’aide ou formulaire, joindre une pièce d’identité.",
   "data_access_type_en": "Submit a GDPR request via help center or form with ID; response.",
   "data_access_via_email": true,
   "example_data_export": [

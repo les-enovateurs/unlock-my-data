@@ -16,7 +16,7 @@
   "confidentiality_policy_url_en": "https://www.ferrero.com/us/en/privacy-policy",
   "data_access_via_postal": false,
   "data_access_via_form": true,
-  "data_access_type": "Remplir un formulaire",
+  "data_access_type_fr": "Remplir un formulaire",
   "data_access_type_en": "Fill a form",
   "data_access_via_email": true,
   "data_access_via_other": false,

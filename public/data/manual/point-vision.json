@@ -17,7 +17,7 @@
   "confidentiality_policy_url_fr": "https://www.pointvision.com/politique-de-confidentialite/",
   "data_access_via_postal": false,
   "data_access_via_form": false,
-  "data_access_type": "Envoyez un mail avec CNI",
+  "data_access_type_fr": "Envoyez un mail avec CNI",
   "data_access_type_en": "Send an email with ID Card",
   "data_access_via_email": true,
   "data_access_via_other": false,

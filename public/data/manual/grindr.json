@@ -15,7 +15,7 @@
   "confidentiality_policy_url_en": "https://trust.grindr.com/en-US/privacy/grindr-privacy-and-cookie-policy/behavioral-advertising",
   "data_access_via_postal": true,
   "data_access_via_form": true,
-  "data_access_type": "Formulaire de contact d'un DPO externalisé",
+  "data_access_type_fr": "Formulaire de contact d'un DPO externalisé",
   "data_access_type_en": "Contact an outsourced DPO using a reclamation form online",
   "data_access_via_email": true,
   "url_export": "https://edpo.com/gdpr-data-request/",

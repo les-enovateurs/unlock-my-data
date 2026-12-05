@@ -32,7 +32,7 @@
   "confidentiality_policy_url_en": "https://particuliers.engie.fr/protection-des-donnees-personnelles.html",
   "data_access_via_postal": true,
   "data_access_via_form": true,
-  "data_access_type": "Utiliser le formulaire https://particuliers.engie.fr/formulaire-stop.html, ou écrire à ENGIE - Service Clients, TSA 87494, 76934 ROUEN CEDEX 09. Clients avec une offre Passerelle : e-mail à rgpd@contact-gazpasserelle.engie.fr.",
+  "data_access_type_fr": "Utiliser le formulaire https://particuliers.engie.fr/formulaire-stop.html, ou écrire à ENGIE - Service Clients, TSA 87494, 76934 ROUEN CEDEX 09. Clients avec une offre Passerelle : e-mail à rgpd@contact-gazpasserelle.engie.fr.",
   "data_access_type_en": "Use the form https://particuliers.engie.fr/formulaire-stop.html, or write to ENGIE - Service Clients, TSA 87494, 76934 ROUEN CEDEX 09. Customers with a Passerelle offer: e-mail rgpd@contact-gazpasserelle.engie.fr.",
   "data_access_via_email": true,
   "data_access_via_other": false,
