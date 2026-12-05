@@ -18,7 +18,7 @@
   "confidentiality_policy_url_en": "https://www.jointhesorority.com/mentions-legales-polique-confid-cgu-appli?lang=en",
   "data_access_via_postal": false,
   "data_access_via_form": false,
-  "data_access_type": "Directement dans l’Application :  Menu › Profil",
+  "data_access_type_fr": "Directement dans l’Application :  Menu › Profil",
   "data_access_type_en": "Directly in the app:  Menu › Profile",
   "data_access_via_email": true,
   "data_access_via_other": true,

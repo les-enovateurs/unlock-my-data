@@ -32,7 +32,7 @@
   "confidentiality_policy_url_en": "https://www.mgel.fr/charte-de-la-protection-des-donnees/",
   "data_access_via_postal": true,
   "data_access_via_form": false,
-  "data_access_type": "Envoyer une demande écrite par courrier à MGEL – Protection des Données, 35 cours Léopold, 54000 Nancy, ou par e-mail à protectiondesdonnees@mgel.fr, accompagnée d'une copie signée de la carte d'identité au nom du demandeur.",
+  "data_access_type_fr": "Envoyer une demande écrite par courrier à MGEL – Protection des Données, 35 cours Léopold, 54000 Nancy, ou par e-mail à protectiondesdonnees@mgel.fr, accompagnée d'une copie signée de la carte d'identité au nom du demandeur.",
   "data_access_type_en": "Send a written request by post to MGEL – Protection des Données, 35 cours Léopold, 54000 Nancy, or by e-mail to protectiondesdonnees@mgel.fr, with a signed copy of the requester's ID card.",
   "data_access_via_email": true,
   "data_access_via_other": false,

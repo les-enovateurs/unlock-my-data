@@ -23,7 +23,7 @@
   "confidentiality_policy_url_en": "https://cursor.com/privacy",
   "data_access_via_postal": false,
   "data_access_via_form": false,
-  "data_access_type": "Envoyer un e-mail à hi@cursor.com (vous ou un mandataire). Cursor peut demander des informations pour vérifier l'identité ; en cas de refus, recours possible à la même adresse",
+  "data_access_type_fr": "Envoyer un e-mail à hi@cursor.com (vous ou un mandataire). Cursor peut demander des informations pour vérifier l'identité ; en cas de refus, recours possible à la même adresse",
   "data_access_type_en": "Send an email to hi@cursor.com (you or an authorised agent). Cursor may ask for information to verify identity; if refused, appeal at the same address",
   "data_access_via_email": true,
   "data_access_via_other": false,

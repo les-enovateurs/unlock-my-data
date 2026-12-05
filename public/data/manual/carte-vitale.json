@@ -11,7 +11,7 @@
   "confidentiality_policy_url_en": "https://www.ameli.fr/assure/protection-donnees-personnelles",
   "data_access_via_postal": false,
   "data_access_via_form": true,
-  "data_access_type": "Utiliser le formulaire du site ameli",
+  "data_access_type_fr": "Utiliser le formulaire du site ameli",
   "data_access_via_email": false,
   "data_access_via_other": false,
   "url_export": "https://assure.ameli.fr/PortailAS/appmanager/PortailAS/assure?_nfpb=true&_pageLabel=as_vos_questions_page",

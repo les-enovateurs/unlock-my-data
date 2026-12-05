@@ -31,7 +31,7 @@
   "confidentiality_policy_url_fr": "https://www.orange.fr/donnees-personnelles",
   "data_access_via_postal": true,
   "data_access_via_form": true,
-  "data_access_type": "Formulaire en ligne dans l'espace client orange.fr (Compte > Vie privée et confidentialité), courrier au Service Client ou e-mail au DPO. La demande doit permettre de justifier de son identité ; une pièce d'identité peut être demandée en cas de doute raisonnable",
+  "data_access_type_fr": "Formulaire en ligne dans l'espace client orange.fr (Compte > Vie privée et confidentialité), courrier au Service Client ou e-mail au DPO. La demande doit permettre de justifier de son identité ; une pièce d'identité peut être demandée en cas de doute raisonnable",
   "data_access_type_en": "Online form in the orange.fr customer account (Account > Privacy and confidentiality), letter to Customer Service or email to the DPO. The request must allow identity to be verified; an ID document may be requested in case of reasonable doubt",
   "data_access_via_email": true,
   "data_access_via_other": false,

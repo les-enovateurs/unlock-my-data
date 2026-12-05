@@ -29,7 +29,7 @@
   "confidentiality_policy_url_en": "https://www.sncf-connect.com/en-en/legal-information/privacy/transfer-of-data",
   "data_access_via_postal": true,
   "data_access_via_form": true,
-  "data_access_type": "Contacter par mail ou par courrier. Ou bien remplir le formulaire à l'adresse ci-dessous",
+  "data_access_type_fr": "Contacter par mail ou par courrier. Ou bien remplir le formulaire à l'adresse ci-dessous",
   "data_access_via_email": true,
   "data_access_via_other": false,
   "url_export": "https://api.dastra.eu/v1/client/data-subject-request/page?id=828&key=rw7vbcpx5SzooozuRVSr2n9GmyjOCE1QAufmDgmSsaf",

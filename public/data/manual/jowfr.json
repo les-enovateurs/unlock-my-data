@@ -15,7 +15,7 @@
   "confidentiality_policy_url_fr": "https://jow.fr/pages/misc/politique-de-confidentialite",
   "data_access_via_postal": true,
   "data_access_via_form": false,
-  "data_access_type": "Demande à réaliser via courrier ou email mais aussi via le chat de l'outil",
+  "data_access_type_fr": "Demande à réaliser via courrier ou email mais aussi via le chat de l'outil",
   "data_access_type_en": "Requests can be submitted by mail or email, as well as through the tool's chat feature",
   "data_access_via_email": true,
   "data_access_via_other": true,
