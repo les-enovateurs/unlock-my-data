@@ -49,6 +49,7 @@ import {
 import dynamic from "next/dynamic";
 import dict from "@/i18n/ServiceForm.json";
 import { ucfirst } from "@/lib/text";
+import { renameLegacyFields } from "@/lib/legacyFields";
 
 const MarkdownEditor = dynamic(() => import("@/components/MarkdownEditor"), {
     ssr: false,
@@ -370,7 +371,7 @@ export default function ServiceForm({
                 const response = await fetch(`/data/manual/${serviceSlug}.json`);
                 if (!response.ok) throw new Error(t.serviceNotFound);
 
-                const data = await response.json();
+                const data = renameLegacyFields(await response.json());
                 const originalData = { ...data };
 
                 setReviewThread(Array.isArray(data.review) ? data.review : []);
