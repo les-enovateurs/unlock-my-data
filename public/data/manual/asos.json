@@ -27,7 +27,6 @@
   ],
   "easy_access_data": 4,
   "need_id_card": false,
-  "details_required_documents_fr": "Non précisé dans la politique de confidentialité.",
   "confidentiality_policy_url_fr": "https://www.asos.com/fr/confidentialite/",
   "confidentiality_policy_url_en": "https://www.asos.com/privacy-policy/",
   "data_access_via_postal": true,
@@ -50,17 +49,13 @@
   "response_delay_en": "1 month according to GDPR",
   "sanctioned_by_cnil": false,
   "data_transfer_policy": true,
-  "privacy_policy_quote_fr": "ASOS est une entreprise mondiale opérant à l'intérieur et à l'extérieur du Royaume-Uni. Nous utilisons des fournisseurs et des centres de distribution situés à travers le monde. Certains de ces sites n'offrent pas le même niveau de protection de vos données personnelles que le Royaume-Uni ou l'UE [...]",
-  "comments": "Responsable du traitement pour tous les services ASOS : ASOS.com Limited (Royaume-Uni). Autorité de contrôle citée : ICO (Royaume-Uni). La politique ne précise pas de pièce d'identité requise. Transferts possibles hors Royaume-Uni/UE via des fournisseurs et centres de distribution dans le monde, pays non nommés.",
-  "comments_en": "Controller for all ASOS services: ASOS.com Limited (United Kingdom). Supervisory authority cited: ICO (UK). The policy does not state an ID requirement. Possible transfers outside the UK/EU through suppliers and fulfilment centres worldwide, countries not named.",
+  "privacy_policy_quote_fr": "ASOS est une entreprise mondiale opérant à l'intérieur et à l'extérieur du Royaume-Uni. Nous utilisons des fournisseurs et des centres de distribution situés à travers le monde.  Certains de ces sites n'offrent pas le même niveau de protection de vos données personnelles que le Royaume-Uni ou l'UE, mais si nous transmettons vos informations à l'un de ces sites, nous prendrons des mesures pour que vos données et vos droits soient protégés selon des méthodes approuvées selon les lois sur la protection des données.",
+  "comments": "Transferts possibles hors Royaume-Uni/UE via des fournisseurs et centres de distribution dans le monde, pays non nommés.",
+  "comments_en": "Possible transfers outside the UK/EU through suppliers and fulfilment centres worldwide, countries not named.",
   "better_alternative": false,
   "created_at": "2026-11-24",
   "created_by": "wassym",
-  "status": "draft",
-  "playstore": {
-    "id": "com.asos.app",
-    "name": "ASOS"
-  },
+  "status": "published",
   "data_breaches": [
     {
       "date": "2026-10-09",
@@ -78,5 +73,17 @@
       "verified_by_manual": true,
       "manual_contributor": "wassym"
     }
-  ]
+  ],
+  "address_export": "ASOS Data Protection Officer Greater London House Hampstead Road London NW17FB Royaume-Uni",
+  "privacy_policy_quote_en": "ASOS is a global business with operations inside and outside of the United Kingdom and EEA and we use suppliers and fulfilment centres located across the world. Some of these locations will not offer the same level of protection for your personal data as the UK or the EEA, but if we transfer your information to one of these locations we will take steps to ensure that your data and rights are protected through methods approved within the relevant Data Protection laws.",
+  "transfer_destination_countries": [
+    "gb"
+  ],
+  "outside_eu_storage": true,
+  "updated_by": "Charlotte L",
+  "updated_at": "2026-12-06",
+  "playstore": {
+    "id": "com.asos.app",
+    "name": "ASOS"
+  }
 }
