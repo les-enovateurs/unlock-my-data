@@ -1,8 +1,8 @@
 {
   "app_name": "Messenger",
   "handle": "com.facebook.orca",
-  "version": "588.1.0.66.98",
-  "report_date": "2026-11-20T09:02:46.000Z",
+  "version": "589.0.0.118.98",
+  "report_date": "2026-12-04T16:25:27.000Z",
   "permissions": [
     "android.permission.ACCESS_COARSE_LOCATION",
     "android.permission.ACCESS_FINE_LOCATION",

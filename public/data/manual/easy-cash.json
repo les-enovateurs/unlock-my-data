@@ -2,7 +2,7 @@
   "name": "Easy Cash",
   "logo": "/img/logos/easy-cash.webp",
   "country_code": "fr",
-  "belongs_to_group": false,
+  "belongs_to_group": true,
   "contacts": [
     {
       "type": "email",
@@ -17,9 +17,9 @@
   ],
   "easy_access_data": 2,
   "need_id_card": false,
-  "details_required_documents_fr": "Copie signée d'un titre d'identité.",
+  "details_required_documents_fr": "Copie signée d'un titre d'identité",
   "confidentiality_policy_url_fr": "https://www.easycash.fr/mentions-et-conditions/mentions-legales",
-  "data_access_via_postal": false,
+  "data_access_via_postal": true,
   "data_access_via_form": false,
   "data_access_type": "Envoyer la demande au responsable du traitement désigné (EASY CASH SAS) par e-mail à serviceclient@easycash.fr, accompagnée d'une copie signée d'un titre d'identité.",
   "data_access_type_en": "Send the request to the designated controller (EASY CASH SAS) by e-mail to serviceclient@easycash.fr, with a signed copy of an ID document.",
@@ -39,12 +39,10 @@
   "response_delay_en": "1 month according to GDPR",
   "sanctioned_by_cnil": false,
   "data_transfer_policy": false,
-  "comments": "EASY CASH SAS (SIRET 434 075 602 00053), 8-10 avenue Ariane, Parc Cadera 2.0, Bât F8, 33700 Mérignac. Les informations sur les données personnelles figurent dans les mentions légales (pas de politique de confidentialité séparée trouvée). Elles ne mentionnent ni DPO, ni délai, ni transferts hors UE : champs transferts laissés vides. Seule la fuite d'avril 2025 a pu être vérifiée dans la presse ; d'autres incidents éventuels n'ont pas été ajoutés faute de source.",
-  "comments_en": "EASY CASH SAS (SIRET 434 075 602 00053), 8-10 avenue Ariane, Parc Cadera 2.0, Bldg F8, 33700 Mérignac. Personal data information is in the legal notice (no separate privacy policy found). It does not mention a DPO, response time or transfers outside the EU: transfer fields left empty. Only the April 2025 breach could be verified in the press; other possible incidents were not added for lack of a source.",
   "better_alternative": false,
   "created_at": "2026-11-24",
   "created_by": "wassym",
-  "status": "draft",
+  "status": "published",
   "data_breaches": [
     {
       "date": "2025-04-22",
@@ -97,5 +95,12 @@
       "source_name": "Bonjour la Fuite",
       "processor": "EasyCash"
     }
-  ]
+  ],
+  "group_name": "EASY CASH GROUPE",
+  "address_export": "EASY CASH S.A.S, Monsieur Valentin Klein Di Giacomo, Directeur Supports Informatique.",
+  "details_required_documents_en": "Signed copy of an identification document",
+  "privacy_policy_quote_fr": "Les données informatiques sont stockées dans des serveurs appartenant à EASY CASH S.A.S et hébergées sur le territoire Français.",
+  "privacy_policy_quote_en": "Computer data is stored on servers owned by EASY CASH S.A.S. and hosted in France.",
+  "updated_by": "Charlotte L",
+  "updated_at": "2026-12-06"
 }

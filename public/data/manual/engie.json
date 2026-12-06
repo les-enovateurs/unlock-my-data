@@ -27,13 +27,9 @@
   ],
   "easy_access_data": 3,
   "need_id_card": false,
-  "details_required_documents_fr": "Non précisé dans la politique de confidentialité.",
   "confidentiality_policy_url_fr": "https://particuliers.engie.fr/protection-des-donnees-personnelles.html",
-  "confidentiality_policy_url_en": "https://particuliers.engie.fr/protection-des-donnees-personnelles.html",
   "data_access_via_postal": true,
   "data_access_via_form": true,
-  "data_access_type": "Utiliser le formulaire https://particuliers.engie.fr/formulaire-stop.html, ou écrire à ENGIE - Service Clients, TSA 87494, 76934 ROUEN CEDEX 09. Clients avec une offre Passerelle : e-mail à rgpd@contact-gazpasserelle.engie.fr.",
-  "data_access_type_en": "Use the form https://particuliers.engie.fr/formulaire-stop.html, or write to ENGIE - Service Clients, TSA 87494, 76934 ROUEN CEDEX 09. Customers with a Passerelle offer: e-mail rgpd@contact-gazpasserelle.engie.fr.",
   "data_access_via_email": true,
   "data_access_via_other": false,
   "leaks": [
@@ -49,16 +45,16 @@
   "url_export": "https://particuliers.engie.fr/formulaire-stop.html",
   "address_export": "ENGIE - Service Clients, TSA 87494, 76934 ROUEN CEDEX 09",
   "response_delay_fr": "1 mois conformément au RGPD",
-  "sanctioned_by_cnil": false,
+  "sanctioned_by_cnil": true,
   "data_transfer_policy": true,
   "privacy_policy_quote_fr": "Vos données sont stockées au sein de l'Union européenne, soit par ENGIE soit par ses prestataires. Certaines données font l'objet d'un traitement par certains prestataires situés en dehors de l'Union européenne, dans un pays ne bénéficiant pas d'une décision d'adéquation rendue par la Commission européenne.",
-  "outside_eu_storage": true,
-  "comments": "Fiche basée sur la politique ENGIE particuliers (mise à jour le 30 septembre 2026), responsable : ENGIE SA. Aucune adresse e-mail générale de DPO n'est donnée pour les clients particuliers : formulaire en ligne ou courrier. La pièce d'identité requise n'est pas précisée. Date de la fuite : date de l'article BleepingComputer (27 octobre 2026).",
-  "comments_en": "Based on the ENGIE residential customer privacy policy (updated 30 September 2026); controller: ENGIE SA. No general DPO e-mail is given for residential customers: online form or post. ID requirements are not specified. Leak date: date of the BleepingComputer article (27 October 2026).",
+  "outside_eu_storage": false,
+  "comments": "Fiche basée sur la politique ENGIE particuliers&#x20;",
+  "comments_en": "Based on the ENGIE residential customer privacy policy&#x20;",
   "better_alternative": false,
   "created_at": "2026-11-19",
   "created_by": "wassym",
-  "status": "draft",
+  "status": "published",
   "data_breaches": [
     {
       "date": "2026-10-23",
@@ -81,5 +77,14 @@
       "verified_by_manual": true,
       "manual_contributor": "wassym"
     }
-  ]
+  ],
+  "response_delay_en": "1 month in accordance with the GDPR",
+  "privacy_policy_quote_en": "Your data is stored within the European Union, either by ENGIE or by its service providers. Some data is processed by certain service providers located outside the European Union, in a country for which the European Commission has not issued an adequacy decision.",
+  "sanction_details": "Pas de sanction de la CNIL mais mise en demeure en 2020 concernant le receil du consentement pour la collecte Linky ([lien ici)](https://www.vie-publique.fr/en-bref/273429-compteurs-linky-edf-et-engie-mis-en-demeure-par-la-cnil \"lien\")",
+  "updated_by": "Charlotte L",
+  "updated_at": "2026-12-06",
+  "playstore": {
+    "id": "com.engie.particuliers",
+    "name": "ENGIE fournisseur d'énergie"
+  }
 }

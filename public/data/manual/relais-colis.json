@@ -28,12 +28,9 @@
   ],
   "easy_access_data": 4,
   "need_id_card": false,
-  "details_required_documents_fr": "Non précisé dans la politique de confidentialité.",
   "confidentiality_policy_url_fr": "https://relaiscolis.com/page/donnees-personnelles",
   "data_access_via_postal": true,
   "data_access_via_form": false,
-  "data_access_type": "Contacter le Délégué à la protection des données par e-mail à protectiondesdonnees@relaiscolis.com ou par courrier à GLS France OOH, Délégué à la protection des données, CS 93730, 31037 Toulouse Cedex 1.",
-  "data_access_type_en": "Contact the Data Protection Officer by e-mail at protectiondesdonnees@relaiscolis.com or by post at GLS France OOH, Délégué à la protection des données, CS 93730, 31037 Toulouse Cedex 1.",
   "data_access_via_email": true,
   "data_access_via_other": false,
   "leaks": [
@@ -58,13 +55,13 @@
   "response_delay_en": "1 month according to GDPR",
   "sanctioned_by_cnil": false,
   "data_transfer_policy": true,
-  "privacy_policy_quote_fr": "Par principe, GLS France OOH ne transmet pas vos données à des pays tiers (pays qui ne sont ni membres de l'Union européenne ni de l'Espace économique européen). [...] GLS France OOH peut faire appel à des sous-traitants, au sens du RGPD, dont certains peuvent être amenées à transférer des Données personnelles en dehors de l'Union Européenne.",
-  "comments": "La marque Relais Colis est exploitée par General Logistics Systems France OOH (SASU, RCS Toulouse 104 385 901, 14 rue Michel Labrousse, 31037 Toulouse Cedex 1), groupe GLS. La politique ne précise ni pièce d'identité requise ni délai de réponse (délai légal RGPD d'un mois). La liste des sous-traitants et des pays de transfert est dans un PDF lié depuis la politique (Liste-des-STT-RGPD-FR-GLS-OOH.pdf), non reprise ici. Pas de version anglaise de la politique : l'extrait anglais est une traduction.",
-  "comments_en": "The Relais Colis brand is operated by General Logistics Systems France OOH (single-shareholder SAS, Toulouse trade register 104 385 901, 14 rue Michel Labrousse, 31037 Toulouse Cedex 1), GLS group. The policy does not state an ID requirement or response time (GDPR legal deadline of one month). The list of subcontractors and transfer countries is in a PDF linked from the policy (Liste-des-STT-RGPD-FR-GLS-OOH.pdf), not reproduced here. No English version of the policy: the English extract is a translation.",
+  "privacy_policy_quote_fr": "Par principe, GLS France OOH ne transmet pas vos données à des pays tiers (pays qui ne sont ni membres de l'Union européenne ni de l'Espace économique européen). \\[...] GLS France OOH peut faire appel à des sous-traitants, au sens du RGPD, dont certains peuvent être amenées à transférer des Données personnelles en dehors de l'Union Européenne.",
+  "comments": "La liste des sous-traitants et des pays de transfert est accessible ici : [https://www.gls-france.com/GLS-OOH/OOH-SST-RGPD/Liste-des-STT-RGPD-FR-GLS-OOH.pdf](https://www.gls-france.com/GLS-OOH/OOH-SST-RGPD/Liste-des-STT-RGPD-FR-GLS-OOH.pdf)",
+  "comments_en": "The list of subcontractors and countries to which data is transferred is available here: [https://www.gls-france.com/GLS-OOH/OOH-SST-RGPD/Liste-des-STT-RGPD-FR-GLS-OOH.pdf](https://www.gls-france.com/GLS-OOH/OOH-SST-RGPD/Liste-des-STT-RGPD-FR-GLS-OOH.pdf)",
   "better_alternative": false,
   "created_at": "2026-11-24",
   "created_by": "wassym",
-  "status": "draft",
+  "status": "published",
   "data_breaches": [
     {
       "date": "2026-01-12",
@@ -119,5 +116,17 @@
       "verified_by_manual": true,
       "manual_contributor": "wassym"
     }
-  ]
+  ],
+  "address_export": "GLS France OOH Délégué à la protection des données CS 93730 31037 Toulouse Cedex 1",
+  "privacy_policy_quote_en": "As a general rule, GLS France OOH does not transfer your data to third countries (countries that are neither members of the European Union nor the European Economic Area). \\[...] GLS France OOH may use processors, as defined by the GDPR, some of whom may need to transfer Personal Data outside the European Union.",
+  "transfer_destination_countries": [
+    "de",
+    "be",
+    "fr",
+    "no",
+    "us"
+  ],
+  "outside_eu_storage": true,
+  "updated_by": "Charlotte L",
+  "updated_at": "2026-12-06"
 }
