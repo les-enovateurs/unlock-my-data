@@ -12,7 +12,7 @@
         "export",
         "delete"
       ],
-      "comment_fr": "Exercice des droits (avec copie de la CNIe)",
+      "comment_fr": "Exercice des droits (avec copie de la CNI)",
       "comment_en": "Exercise of rights (with copy of the electronic ID card)"
     },
     {
@@ -27,7 +27,7 @@
     },
     {
       "type": "postal",
-      "value": "Ministère de l'Intérieur, Délégué ministériel à la protection des données, Place Beauvau, 75800 Paris Cedex 08",
+      "value": "Agence nationale des titres sécurisés BP 70474 18 rue Irénée Carré 08101 Charleville-Mézières Cedex",
       "purposes": [
         "export",
         "delete"
