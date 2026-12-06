@@ -1,8 +1,8 @@
 {
   "app_name": "Kiabi",
   "handle": "com.pictime.kiabi.activity",
-  "version": "8.7.29",
-  "report_date": "2026-11-25T08:31:56.000Z",
+  "version": "8.8.0",
+  "report_date": "2026-12-03T09:24:29.000Z",
   "permissions": [
     "android.permission.ACCESS_ADSERVICES_AD_ID",
     "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",

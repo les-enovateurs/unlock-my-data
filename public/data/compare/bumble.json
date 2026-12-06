@@ -1,8 +1,8 @@
 {
   "app_name": "Bumble",
   "handle": "com.bumble.app",
-  "version": "5.493.1",
-  "report_date": "2026-11-20T08:54:34.000Z",
+  "version": "5.495.0",
+  "report_date": "2026-12-04T16:15:56.000Z",
   "permissions": [
     "android.permission.ACCESS_ADSERVICES_AD_ID",
     "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
@@ -22,8 +22,10 @@
     "android.permission.FOREGROUND_SERVICE_CAMERA",
     "android.permission.FOREGROUND_SERVICE_DATA_SYNC",
     "android.permission.FOREGROUND_SERVICE_MICROPHONE",
+    "android.permission.FOREGROUND_SERVICE_PHONE_CALL",
     "android.permission.GET_ACCOUNTS",
     "android.permission.INTERNET",
+    "android.permission.MANAGE_OWN_CALLS",
     "android.permission.MODIFY_AUDIO_SETTINGS",
     "android.permission.NFC",
     "android.permission.POST_NOTIFICATIONS",
