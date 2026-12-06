@@ -2,7 +2,7 @@
   "name": "Viamedis",
   "logo": "/img/logos/viamedis.webp",
   "country_code": "fr",
-  "belongs_to_group": false,
+  "belongs_to_group": true,
   "contacts": [
     {
       "type": "email",
@@ -27,13 +27,9 @@
   ],
   "easy_access_data": 3,
   "need_id_card": false,
-  "details_required_documents_fr": "Justificatif d'identité pouvant être demandé si nécessaire ; préciser ses coordonnées complètes.",
   "confidentiality_policy_url_fr": "https://www.viamedis.fr/politique-de-confidentialite/",
-  "confidentiality_policy_url_en": "https://www.viamedis.fr/politique-de-confidentialite/",
   "data_access_via_postal": true,
   "data_access_via_form": false,
-  "data_access_type": "Contacter le DPO par e-mail à donneespersonnelles@viamedis.fr ou par courrier à Viamedis - Données Personnelles, 1-11 rue Brillat-Savarin, 75634 Paris Cedex 13, en précisant le ou les droits exercés et ses coordonnées complètes. Un justificatif d'identité peut être demandé si nécessaire.",
-  "data_access_type_en": "Contact the DPO by e-mail at donneespersonnelles@viamedis.fr or by post at Viamedis - Données Personnelles, 1-11 rue Brillat-Savarin, 75634 Paris Cedex 13, stating the right(s) you wish to exercise and your full contact details. Proof of identity may be requested if necessary.",
   "data_access_via_email": true,
   "data_access_via_other": false,
   "leaks": [
@@ -49,12 +45,21 @@
   "response_delay_fr": "1 mois conformément au RGPD",
   "sanctioned_by_cnil": false,
   "data_transfer_policy": true,
-  "privacy_policy_quote_fr": "De manière générale, nous privilégions la réalisation du traitement de vos données personnelles en France en priorité ou dans un pays de l'Union Européenne. [...] Aucun transfert de données de santé à caractère personnel vers un pays tiers à l'Espace Economique Européen n'est effectué.",
+  "privacy_policy_quote_fr": "De manière générale, nous privilégions la réalisation du traitement de vos données personnelles en France en priorité ou dans un pays de l’Union Européenne. Toutefois, dans le cas où un transfert des données personnelles, en dehors de l’Union Européenne, était nécessaire, vos données personnelles feraient l’objet d’une information complémentaire à votre attention  \\[...].\n\nAucun transfert de données de santé à caractère personnel vers un pays tiers à l’Espace Economique Européen n’est effectué.",
   "outside_eu_storage": false,
-  "comments": "Viamedis SA (RCS Paris 432 788 974), opérateur de tiers payant pour de nombreuses complémentaires santé et mutuelles, 1-11 rue Brillat-Savarin, 75634 Paris Cedex 13. Hébergeur de données de santé (HDS). Date de la fuite indiquée : publication de la CNIL du 7 février 2024 (attaque survenue fin janvier 2024). La politique ne précise pas de délai de réponse (délai légal RGPD d'un mois). Aucune sanction CNIL publique trouvée à ce jour.",
-  "comments_en": "Viamedis SA (Paris trade register 432 788 974), third-party payment operator for many supplementary health insurers and mutuals, 1-11 rue Brillat-Savarin, 75634 Paris Cedex 13. Certified health data host (HDS). Leak date given: CNIL publication of 7 February 2024 (attack in late January 2024). The policy does not state a response time (GDPR legal deadline of one month). No public CNIL sanction found to date.",
+  "comments": "À la suite de la cyberattaque subie fin janvier 2024 par **Viamedis** et **Almerys**, deux grands opérateurs de tiers payant, la CNIL a ouvert une enquête en février 2024 pour évaluer la sécurité des données et le respect du RGPD. [(lien ici)](https://www.cnil.fr/fr/violation-de-donnees-de-deux-operateurs-de-tiers-payant-la-cnil-ouvre-une-enquete-et-rappelle-aux \"lien\")\n\nPas de sanction publique.&#x20;",
+  "comments_en": "Following the cyberattack suffered in late January 2024 by Viamedis and Almerys, two major third-party payment processors, the CNIL launched an investigation in February 2024 to assess data security and compliance with the GDPR.&#x20;\n\nNo public sanctions were imposed.",
   "better_alternative": false,
   "created_at": "2026-11-19",
   "created_by": "wassym",
-  "status": "draft"
+  "status": "draft",
+  "group_name": "Malakoff Humanis",
+  "address_export": "Viamedis -Données Personnelles | 1-11 rue Brillat-Savarin | 75634 Paris Cedex 13",
+  "response_delay_en": "1 month in accordance with the GDPR",
+  "privacy_policy_quote_en": "Generally speaking, we prioritize processing your personal data in France or in a European Union country. However, in the event that a transfer of personal data outside the European Union is necessary, you will be provided with additional information regarding your personal data  \\[...].\n\nNo personal health data is transferred to a country outside the European Economic Area.",
+  "transfer_destination_countries": [
+    "us"
+  ],
+  "updated_by": "Charlotte L",
+  "updated_at": "2026-12-06"
 }
