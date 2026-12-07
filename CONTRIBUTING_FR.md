@@ -37,7 +37,7 @@ Voici la liste des champs et leur explication :
 | `response_delay_en`              | Délai de réponse habituel (ex. : `Instant`).                                                                                        |
 | `response_delay_fr`              | Délai de réponse habituel (ex. : `Instantané`).                                                                                     |
 | `sanctioned_by_cnil`             | Booléen : l’entreprise a-t-elle été sanctionnée par la CNIL ?                                                                       |
-| `sanction_details`               | Détails et références aux sanctions de la CNIL.                                                                                     |
+| `sanction_details_fr`            | Détails et références aux sanctions de la CNIL.                                                                                     |
 | `data_transfer_policy`           | Booléen : l’entreprise a-t-elle une politique de transfert de données ?                                                             |
 | `privacy_policy_quote_fr`        | Citation pertinente de la politique de confidentialité.                                                                             |
 | `transfer_destination_countries` | Liste des pays vers lesquels les données peuvent être transférées.                                                                  |
@@ -134,7 +134,7 @@ Voici la liste des champs et leur explication :
      "response_delay_en": "",
      "response_delay_fr": "",
      "sanctioned_by_cnil": false,
-     "sanction_details": "",
+     "sanction_details_fr": "",
      "data_transfer_policy": false,
      "privacy_policy_quote_fr": "",
      "transfer_destination_countries": "",

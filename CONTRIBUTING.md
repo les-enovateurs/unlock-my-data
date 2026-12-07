@@ -37,7 +37,7 @@ Below are the fields with explanations:
 | `response_delay_en`              | Usual response delay (e.g., `Instant`).                                                                         |
 | `response_delay_fr`              | Usual response delay (e.g., `Instantané`).                                                                      |
 | `sanctioned_by_cnil`             | Boolean: has the CNIL sanctioned the company?                                                                   |
-| `sanction_details`               | Details and references to CNIL sanctions.                                                                       |
+| `sanction_details_fr`            | Details and references to CNIL sanctions.                                                                       |
 | `data_transfer_policy`           | Boolean: does the company have a data transfer policy?                                                          |
 | `privacy_policy_quote_fr`        | Relevant quote from the privacy policy.                                                                         |
 | `transfer_destination_countries` | List of countries data may be transferred to.                                                                   |
@@ -120,7 +120,7 @@ Below are the fields with explanations:
      "response_delay_en": "",
      "response_delay_fr": "",
      "sanctioned_by_cnil": false,
-     "sanction_details": "",
+     "sanction_details_fr": "",
      "data_transfer_policy": false,
      "privacy_policy_quote_fr": "",
      "transfer_destination_countries": "",
