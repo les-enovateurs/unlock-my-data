@@ -41,7 +41,7 @@
   "confidentiality_policy_url_fr": "https://public.codesrousseau.fr/notre-politique-de-confidentialite/",
   "data_access_via_postal": true,
   "data_access_via_form": false,
-  "data_access_type": "E-mail au DPO externe (info@datarea.de) ou à contact@codes-rousseau.fr, ou courrier à datarea GmbH. Pour les données Easysystème traitées pour le compte d'une auto-école, s'adresser aussi à son auto-école",
+  "data_access_type_fr": "E-mail au DPO externe (info@datarea.de) ou à contact@codes-rousseau.fr, ou courrier à datarea GmbH. Pour les données Easysystème traitées pour le compte d'une auto-école, s'adresser aussi à son auto-école",
   "data_access_type_en": "Email the external DPO (info@datarea.de) or contact@codes-rousseau.fr, or write to datarea GmbH. For Easysystème data processed on behalf of a driving school, also contact your driving school",
   "data_access_via_email": true,
   "data_access_via_other": false,

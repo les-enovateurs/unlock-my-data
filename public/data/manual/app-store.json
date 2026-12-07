@@ -11,7 +11,7 @@
   "confidentiality_policy_url_en": "https://www.apple.com/legal/privacy/data/en/app-store/",
   "data_access_via_postal": false,
   "data_access_via_form": true,
-  "data_access_type": "Deux adresses pour exercer ses droits : https://privacy.apple.com/ et https://www.apple.com/fr/legal/privacy/contact/ (pour le droit d'accès et autres questions)",
+  "data_access_type_fr": "Deux adresses pour exercer ses droits : https://privacy.apple.com/ et https://www.apple.com/fr/legal/privacy/contact/ (pour le droit d'accès et autres questions)",
   "data_access_type_en": "Two websites where you can exercise your rights: https://privacy.apple.com/ and https://www.apple.com/fr/legal/privacy/contact/for the right of access and other questions)",
   "data_access_via_email": false,
   "response_format_fr": "JSON, CSV, PDF, VCF, ICS, HTML, EML selon nature de la donnée",

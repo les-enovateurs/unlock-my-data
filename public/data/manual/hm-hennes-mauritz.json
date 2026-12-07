@@ -17,7 +17,7 @@
   "confidentiality_policy_url_fr": "https://www2.hm.com/fr_be/customer-service/legal-and-privacy/privacy-link.html",
   "data_access_via_postal": false,
   "data_access_via_form": true,
-  "data_access_type": "Être connecté a son compte",
+  "data_access_type_fr": "Être connecté a son compte",
   "data_access_via_email": true,
   "url_export": "https://privacy.hmgroup.com/accessPersonalData",
   "response_delay_fr": "1 mois conformément au RGPD",
