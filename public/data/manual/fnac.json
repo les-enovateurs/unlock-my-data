@@ -43,7 +43,7 @@
   "better_alternative": true,
   "better_alternative_explication_fr": "E-commerce français",
   "data_access_via_other": false,
-  "sanction_details": "22 octobre 2026 : la CNIL a sanctionné FNAC DARTY PARTICIPATIONS ET SERVICES et FNAC DIRECT d'une amende totale de 7 millions d'euros (6 M€ + 1 M€) pour non-respect des règles sur les traceurs dans l'application mobile : un traceur collectait l'historique de navigation sans consentement, pour des recommandations de produits et l'entraînement de l'algorithme. Contrôle de mars 2024 suite à une plainte de NOYB. Source : [https://www.cnil.fr/fr/sanction-cookies-app-fnac](https://www.cnil.fr/fr/sanction-cookies-app-fnac)",
+  "sanction_details_fr": "22 octobre 2026 : la CNIL a sanctionné FNAC DARTY PARTICIPATIONS ET SERVICES et FNAC DIRECT d'une amende totale de 7 millions d'euros (6 M€ + 1 M€) pour non-respect des règles sur les traceurs dans l'application mobile : un traceur collectait l'historique de navigation sans consentement, pour des recommandations de produits et l'entraînement de l'algorithme. Contrôle de mars 2024 suite à une plainte de NOYB. Source : [https://www.cnil.fr/fr/sanction-cookies-app-fnac](https://www.cnil.fr/fr/sanction-cookies-app-fnac)",
   "playstore": {
     "id": "fr.fnac.com",
     "name": "Fnac - Achat en ligne"
