@@ -11,8 +11,8 @@
         "export",
         "delete"
       ],
-      "comment_fr": "",
-      "comment_en": "",
+      "comment_fr": "Siège social (mentions légales). La politique de données renvoie vers le formulaire de contact, thème « Une demande concernant vos données personnelles ».",
+      "comment_en": "Registered office (legal notice). The privacy policy directs requests to the contact form, topic \"A request concerning your personal data\"."
     }
   ],
   "easy_access_data": 3,
@@ -71,7 +71,7 @@
       "manual_contributor": "wassym"
     }
   ],
-  "group_name": "Fonds d'investissement Silver Lake",
+  "group_name": "Silver Lake",
   "updated_by": "Charlotte L",
   "updated_at": "2026-12-06",
   "playstore": {
