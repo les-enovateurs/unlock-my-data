@@ -133,7 +133,7 @@ export default function CatalogContent({ lang, services }: Props) {
                 {filtered.length} {filtered.length === 1 ? t("foundOne") : t("found")}
             </p>
 
-            <ul className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 list-none p-0 m-0">
+            <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 list-none p-0 m-0">
                 {shown.map((s) => (
                     <li key={s.slug} className="h-full">
                         <Link
