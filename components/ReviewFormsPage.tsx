@@ -141,7 +141,8 @@ const CONDITIONAL_FIELDS: Record<string, (values: Record<string, any>, lang: str
   details_required_documents_en: (values) => values.details_required_documents_fr !== "Autre",
 
   // Privacy
-  sanction_details: (values) => values.sanctioned_by_cnil === true,
+  sanction_details_fr: (values) => values.sanctioned_by_cnil === true,
+  sanction_details_en: (values) => values.sanctioned_by_cnil === true,
 };
 
 

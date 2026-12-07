@@ -1929,6 +1929,27 @@ export default function ServiceForm({
                                             </div>
                                         )}
 
+                                        {formData?.sanctioned_by_cnil && (
+                                            <div className="mb-6">
+                                                <label>
+                                                    <span className="umd-label">
+                                                        {t.sanctionDetailsEn}
+                                                    </span>
+                                                </label>
+                                                <MarkdownEditor
+                                                    value={formData?.sanction_details_en || ""}
+                                                    onChange={(val: string) =>
+                                                        setFormData((prev) =>
+                                                            prev ? { ...prev, sanction_details_en: val } : prev,
+                                                        )
+                                                    }
+                                                    placeholder={t.describeSanctions}
+                                                    maxLength={MARKDOWN_MAX_LENGTH}
+                                                    showCounter
+                                                />
+                                            </div>
+                                        )}
+
                                         <div className="umd-form-grid">
                                             <div>
                                                 <label>
