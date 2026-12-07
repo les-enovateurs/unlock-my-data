@@ -25,7 +25,7 @@ Below are the fields with explanations:
 | `details_required_documents_fr`  | Details about required documents for data access.                                                               |
 | `data_access_via_postal`         | Boolean: is data access possible via postal mail?                                                               |
 | `data_access_via_form`           | Boolean: is data access possible via an online form?                                                            |
-| `data_access_type`               | Details on data access type (if not covered above).                                                             |
+| `data_access_type_fr`            | Details on data access type (if not covered above).                                                             |
 | `data_access_via_email`          | Boolean: is data access possible via email?                                                                     |
 | `response_format_en`             | Format of the response (file, zip, PDF, etc.).                                                                  |
 | `response_format_fr`             | Format of the response (fichier, zip, PDF, etc.).                                                               |
@@ -109,7 +109,7 @@ Below are the fields with explanations:
      "details_required_documents_fr": "",
      "data_access_via_postal": false,
      "data_access_via_form": false,
-     "data_access_type": "",
+     "data_access_type_fr": "",
      "data_access_via_email": false,
      "response_format_en": "",
      "response_format_fr": "",

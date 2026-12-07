@@ -18,7 +18,7 @@
   "confidentiality_policy_url_en": "https://www.myfitnesspal.com/privacy-policy",
   "data_access_via_postal": true,
   "data_access_via_form": false,
-  "data_access_type": "Cliquer sur un lien/ Sélectionner le pays de résidence/ et les droits que l'on souhaite exercer.",
+  "data_access_type_fr": "Cliquer sur un lien/ Sélectionner le pays de résidence/ et les droits que l'on souhaite exercer.",
   "data_access_type_en": "Click on a link/ Select the country/ and the rights that we want to exercise.",
   "data_access_via_email": true,
   "url_export": "https://preferences.myfitnesspal.com/",

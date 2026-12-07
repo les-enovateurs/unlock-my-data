@@ -17,7 +17,7 @@
   "details_required_documents_en": "No document required",
   "data_access_via_postal": true,
   "data_access_via_form": true,
-  "data_access_type": "Etre connecté à son compte",
+  "data_access_type_fr": "Etre connecté à son compte",
   "data_access_type_en": "To be connected to their account",
   "data_access_via_email": true,
   "response_format_fr": "zip",

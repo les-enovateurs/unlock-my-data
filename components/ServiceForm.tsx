@@ -49,6 +49,7 @@ import {
 import dynamic from "next/dynamic";
 import dict from "@/i18n/ServiceForm.json";
 import { ucfirst } from "@/lib/text";
+import { renameLegacyFields } from "@/lib/legacyFields";
 
 const MarkdownEditor = dynamic(() => import("@/components/MarkdownEditor"), {
     ssr: false,
@@ -102,7 +103,7 @@ const initialFormData: FormData = {
     details_required_documents_en: "",
     data_access_via_postal: false,
     data_access_via_form: false,
-    data_access_type: "",
+    data_access_type_fr: "",
     data_access_type_en: "",
     data_access_via_email: false,
     data_access_via_other: false,
@@ -370,7 +371,7 @@ export default function ServiceForm({
                 const response = await fetch(`/data/manual/${serviceSlug}.json`);
                 if (!response.ok) throw new Error(t.serviceNotFound);
 
-                const data = await response.json();
+                const data = renameLegacyFields(await response.json());
                 const originalData = { ...data };
 
                 setReviewThread(Array.isArray(data.review) ? data.review : []);
@@ -386,7 +387,7 @@ export default function ServiceForm({
                     need_id_card: data.need_id_card || false,
                     data_access_via_postal: data.data_access_via_postal || false,
                     data_access_via_form: data.data_access_via_form || false,
-                    data_access_type: data.data_access_type || "",
+                    data_access_type_fr: data.data_access_type_fr || "",
                     data_access_type_en: data.data_access_type_en || "",
                     data_access_via_email: data.data_access_via_email || false,
                     data_access_via_other: data.data_access_via_other || false,
@@ -853,7 +854,7 @@ export default function ServiceForm({
                 confidentiality_policy_url_en: formData.confidentiality_policy_url_en,
                 data_access_via_postal: formData.data_access_via_postal,
                 data_access_via_form: formData.data_access_via_form,
-                data_access_type: formData.data_access_type,
+                data_access_type_fr: formData.data_access_type_fr,
                 data_access_type_en: formData.data_access_type_en,
                 data_access_via_email: formData.data_access_via_email,
                 data_access_via_other: formData.data_access_via_other,
@@ -1701,8 +1702,8 @@ export default function ServiceForm({
                                                 </label>
                                                 <input
                                                     type="text"
-                                                    name="data_access_type"
-                                                    value={formData?.data_access_type || ""}
+                                                    name="data_access_type_fr"
+                                                    value={formData?.data_access_type_fr || ""}
                                                     onChange={handleInputChange}
                                                     className="umd-input"
                                                     placeholder={t.placeholderHowToRequest}

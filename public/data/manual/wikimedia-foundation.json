@@ -17,7 +17,7 @@
   "confidentiality_policy_url_en": "https://foundation.wikimedia.org/wiki/Policy:Privacy_policy#introduction",
   "data_access_via_postal": true,
   "data_access_via_form": false,
-  "data_access_type": "Envoyer un mail",
+  "data_access_type_fr": "Envoyer un mail",
   "data_access_type_en": "Send an email",
   "data_access_via_email": true,
   "address_export": "Bird & Bird GDPR Representative Ireland 29 Earlsfort Terrace Dublin 2 D02 AY28 Ireland",
