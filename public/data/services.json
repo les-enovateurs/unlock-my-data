@@ -307,6 +307,84 @@
   },
   {
     "mode": 1,
+    "slug": "aroma-zone",
+    "name": "Aroma-Zone",
+    "logo": "/img/logos/aroma-zone.webp",
+    "easy_access_data": 4,
+    "contacts": [
+      {
+        "type": "email",
+        "value": "dpo@aroma-zone.com",
+        "purposes": [
+          "export",
+          "delete"
+        ],
+        "comment_fr": "Délégué à la protection des données (PINT Avocats)",
+        "comment_en": "Data Protection Officer (PINT Avocats)"
+      }
+    ],
+    "recipient_address": null,
+    "how_to_export": "",
+    "url_delete": null,
+    "need_id_card": null,
+    "data_access_via_postal": null,
+    "data_access_via_form": true,
+    "data_access_via_email": true,
+    "url_export": "https://www.aroma-zone.com/info/contactez-notre-service-client-ou-nos-experts",
+    "last_update_breach": null,
+    "country_code": "fr",
+    "exodus": true,
+    "better_alternative": false,
+    "better_alternative_explication_fr": "",
+    "better_alternative_explication_en": "",
+    "alternatives": []
+  },
+  {
+    "mode": 1,
+    "slug": "asos",
+    "name": "ASOS",
+    "logo": "/img/logos/asos.webp",
+    "easy_access_data": 4,
+    "contacts": [
+      {
+        "type": "email",
+        "value": "dataprotection@asos.com",
+        "purposes": [
+          "export",
+          "delete"
+        ],
+        "comment_fr": "Équipe protection des données d'ASOS (exercice des droits, réclamations).",
+        "comment_en": "ASOS data protection team (rights requests, complaints)."
+      },
+      {
+        "type": "postal",
+        "value": "ASOS Data Protection Officer, Greater London House, Hampstead Road, London NW1 7FB, Royaume-Uni",
+        "purposes": [
+          "export",
+          "delete"
+        ],
+        "comment_fr": "Adresse postale du DPO indiquée dans la politique.",
+        "comment_en": "DPO postal address given in the policy."
+      }
+    ],
+    "recipient_address": null,
+    "how_to_export": "",
+    "url_delete": null,
+    "need_id_card": null,
+    "data_access_via_postal": true,
+    "data_access_via_form": null,
+    "data_access_via_email": true,
+    "url_export": "",
+    "last_update_breach": null,
+    "country_code": "gb",
+    "exodus": true,
+    "better_alternative": false,
+    "better_alternative_explication_fr": "",
+    "better_alternative_explication_en": "",
+    "alternatives": []
+  },
+  {
+    "mode": 1,
     "slug": "auchan",
     "name": "Auchan",
     "logo": "/img/logos/auchan.webp",
@@ -363,6 +441,40 @@
     "url_export": "https://badoo.com/privacy#feedback",
     "last_update_breach": null,
     "country_code": "us",
+    "exodus": true,
+    "better_alternative": false,
+    "better_alternative_explication_fr": "",
+    "better_alternative_explication_en": "",
+    "alternatives": []
+  },
+  {
+    "mode": 1,
+    "slug": "bankin",
+    "name": "Bankin'",
+    "logo": "/img/logos/bankin.webp",
+    "easy_access_data": 4,
+    "contacts": [
+      {
+        "type": "email",
+        "value": "dpo@bankin.com",
+        "purposes": [
+          "export",
+          "delete"
+        ],
+        "comment_fr": "Délégué à la protection des données. Indiquer l'adresse e-mail utilisée lors de l'inscription au service.",
+        "comment_en": "Data Protection Officer. State the e-mail address used when signing up for the service."
+      }
+    ],
+    "recipient_address": null,
+    "how_to_export": "",
+    "url_delete": null,
+    "need_id_card": null,
+    "data_access_via_postal": null,
+    "data_access_via_form": null,
+    "data_access_via_email": true,
+    "url_export": "",
+    "last_update_breach": null,
+    "country_code": "fr",
     "exodus": true,
     "better_alternative": false,
     "better_alternative_explication_fr": "",
@@ -428,6 +540,66 @@
     "last_update_breach": null,
     "country_code": "fr",
     "exodus": true,
+    "better_alternative": false,
+    "better_alternative_explication_fr": "",
+    "better_alternative_explication_en": "",
+    "alternatives": []
+  },
+  {
+    "mode": 1,
+    "slug": "berger-levrault",
+    "name": "Berger-Levrault",
+    "logo": "/img/logos/berger-levrault.webp",
+    "easy_access_data": 3,
+    "contacts": [
+      {
+        "type": "postal",
+        "value": "Berger‑Levrault, Direction juridique, 64 rue Jean Rostand, 31670 Labège",
+        "purposes": [
+          "export",
+          "delete"
+        ],
+        "comment_fr": "Droit d’accès, de rectification, d’effacement, de limitation, de portabilité et d’opposition pour motifs légitimes à ses données."
+      },
+      {
+        "type": "postal",
+        "value": "Berger-Levrault Canada Ltd., To the attention of the Data Protection Officer, 2130 Dagenais Boulevard West, Suite 200, City of Laval, Quebec H7L5X9, Canada",
+        "purposes": [
+          "export",
+          "delete"
+        ],
+        "comment_en": "The Quebec law relating to the processing and protection of personal data, a right of access and rectification, and opposition to the information that concerns him or her."
+      },
+      {
+        "type": "email",
+        "value": "dpo@xn--bergerlevrault-b72h.com",
+        "purposes": [
+          "export",
+          "delete"
+        ],
+        "comment_fr": "Droit d’accès, de rectification, d’effacement, de limitation, de portabilité et d’opposition pour motifs légitimes à ses données."
+      },
+      {
+        "type": "email",
+        "value": "piprotection@berger-levrault.com",
+        "purposes": [
+          "export",
+          "delete"
+        ],
+        "comment_en": "The Quebec law relating to the processing and protection of personal data, a right of access and rectification, and opposition to the information that concerns him or her."
+      }
+    ],
+    "recipient_address": null,
+    "how_to_export": "",
+    "url_delete": null,
+    "need_id_card": null,
+    "data_access_via_postal": true,
+    "data_access_via_form": null,
+    "data_access_via_email": true,
+    "url_export": "",
+    "last_update_breach": null,
+    "country_code": "fr",
+    "exodus": false,
     "better_alternative": false,
     "better_alternative_explication_fr": "",
     "better_alternative_explication_en": "",
@@ -963,6 +1135,50 @@
   },
   {
     "mode": 1,
+    "slug": "carte-jeune-region-occitanie",
+    "name": "Carte Jeune Région Occitanie",
+    "logo": "/img/logos/carte-jeune-region-occitanie.webp",
+    "easy_access_data": 3,
+    "contacts": [
+      {
+        "type": "email",
+        "value": "dpd@laregion.fr",
+        "purposes": [
+          "export",
+          "delete"
+        ],
+        "comment_fr": "Délégué à la protection des données de la Région Occitanie.",
+        "comment_en": "Data Protection Officer of the Occitanie Region."
+      },
+      {
+        "type": "postal",
+        "value": "Région Occitanie, 22 boulevard du Maréchal Juin, 31406 Toulouse cedex 9",
+        "purposes": [
+          "export",
+          "delete"
+        ],
+        "comment_fr": "Adresse postale indiquée pour exercer ses droits.",
+        "comment_en": "Postal address given for exercising your rights."
+      }
+    ],
+    "recipient_address": null,
+    "how_to_export": "",
+    "url_delete": null,
+    "need_id_card": null,
+    "data_access_via_postal": true,
+    "data_access_via_form": null,
+    "data_access_via_email": true,
+    "url_export": "",
+    "last_update_breach": null,
+    "country_code": "fr",
+    "exodus": false,
+    "better_alternative": false,
+    "better_alternative_explication_fr": "",
+    "better_alternative_explication_en": "",
+    "alternatives": []
+  },
+  {
+    "mode": 1,
     "slug": "carte-vitale",
     "name": "Carte Vitale",
     "logo": "/img/logos/carte-vitale.webp",
@@ -1275,6 +1491,60 @@
   },
   {
     "mode": 1,
+    "slug": "codes-rousseau",
+    "name": "Codes Rousseau",
+    "logo": "/img/logos/codes-rousseau.webp",
+    "easy_access_data": 4,
+    "contacts": [
+      {
+        "type": "email",
+        "value": "info@datarea.de",
+        "purposes": [
+          "export",
+          "delete"
+        ],
+        "comment_fr": "Délégué à la protection des données (datarea, externe)",
+        "comment_en": "Data Protection Officer (datarea, external)"
+      },
+      {
+        "type": "email",
+        "value": "contact@codes-rousseau.fr",
+        "purposes": [
+          "export",
+          "delete"
+        ],
+        "comment_fr": "Adresse de contact Codes Rousseau indiquée pour le DPO",
+        "comment_en": "Codes Rousseau contact address given for the DPO"
+      },
+      {
+        "type": "postal",
+        "value": "datarea GmbH, Meißner Street 103, D-01445 Radebeul, Allemagne",
+        "purposes": [
+          "export",
+          "delete"
+        ],
+        "comment_fr": "DPO par courrier (datarea GmbH)",
+        "comment_en": "DPO by post (datarea GmbH)"
+      }
+    ],
+    "recipient_address": null,
+    "how_to_export": "",
+    "url_delete": null,
+    "need_id_card": null,
+    "data_access_via_postal": true,
+    "data_access_via_form": null,
+    "data_access_via_email": true,
+    "url_export": "",
+    "last_update_breach": null,
+    "country_code": "fr",
+    "exodus": false,
+    "better_alternative": false,
+    "better_alternative_explication_fr": "",
+    "better_alternative_explication_en": "",
+    "alternatives": []
+  },
+  {
+    "mode": 1,
     "slug": "comment-on-s-aime",
     "name": "Comment on s'aime",
     "logo": "/img/logos/comment-on-s-aime.webp",
@@ -1388,6 +1658,40 @@
     "last_update_breach": null,
     "country_code": "us",
     "exodus": true,
+    "better_alternative": false,
+    "better_alternative_explication_fr": "",
+    "better_alternative_explication_en": "",
+    "alternatives": []
+  },
+  {
+    "mode": 1,
+    "slug": "cursor",
+    "name": "Cursor",
+    "logo": "/img/logos/cursor.webp",
+    "easy_access_data": 4,
+    "contacts": [
+      {
+        "type": "email",
+        "value": "hi@cursor.com",
+        "purposes": [
+          "export",
+          "delete"
+        ],
+        "comment_fr": "Adresse indiquée pour exercer ses droits",
+        "comment_en": "Address given to exercise rights"
+      }
+    ],
+    "recipient_address": null,
+    "how_to_export": "",
+    "url_delete": null,
+    "need_id_card": null,
+    "data_access_via_postal": null,
+    "data_access_via_form": null,
+    "data_access_via_email": true,
+    "url_export": "",
+    "last_update_breach": null,
+    "country_code": "us",
+    "exodus": false,
     "better_alternative": false,
     "better_alternative_explication_fr": "",
     "better_alternative_explication_en": "",
@@ -1729,6 +2033,40 @@
   },
   {
     "mode": 1,
+    "slug": "easy-cash",
+    "name": "Easy Cash",
+    "logo": "/img/logos/easy-cash.webp",
+    "easy_access_data": 2,
+    "contacts": [
+      {
+        "type": "email",
+        "value": "serviceclient@easycash.fr",
+        "purposes": [
+          "export",
+          "delete"
+        ],
+        "comment_fr": "Adresse indiquée dans les mentions légales, avec une copie signée d'un titre d'identité.",
+        "comment_en": "Address given in the legal notice, with a signed copy of an ID document."
+      }
+    ],
+    "recipient_address": null,
+    "how_to_export": "",
+    "url_delete": null,
+    "need_id_card": null,
+    "data_access_via_postal": true,
+    "data_access_via_form": null,
+    "data_access_via_email": true,
+    "url_export": "",
+    "last_update_breach": null,
+    "country_code": "fr",
+    "exodus": false,
+    "better_alternative": false,
+    "better_alternative_explication_fr": "",
+    "better_alternative_explication_en": "",
+    "alternatives": []
+  },
+  {
+    "mode": 1,
     "slug": "elite-singles",
     "name": "Elite Singles",
     "logo": "/img/logos/elite-singles.webp",
@@ -1754,6 +2092,50 @@
     "last_update_breach": null,
     "country_code": "de",
     "exodus": true,
+    "better_alternative": false,
+    "better_alternative_explication_fr": "",
+    "better_alternative_explication_en": "",
+    "alternatives": []
+  },
+  {
+    "mode": 1,
+    "slug": "engie",
+    "name": "ENGIE",
+    "logo": "/img/logos/engie.webp",
+    "easy_access_data": 3,
+    "contacts": [
+      {
+        "type": "postal",
+        "value": "ENGIE - Service Clients, TSA 87494, 76934 ROUEN CEDEX 09",
+        "purposes": [
+          "export",
+          "delete"
+        ],
+        "comment_fr": "Adresse postale indiquée dans la politique pour exercer ses droits.",
+        "comment_en": "Postal address given in the policy for exercising your rights."
+      },
+      {
+        "type": "email",
+        "value": "rgpd@contact-gazpasserelle.engie.fr",
+        "purposes": [
+          "export",
+          "delete"
+        ],
+        "comment_fr": "Uniquement pour les clients bénéficiant d'une offre Passerelle. Les autres clients passent par le formulaire en ligne ou le courrier.",
+        "comment_en": "Only for customers with a Passerelle offer. Other customers use the online form or post."
+      }
+    ],
+    "recipient_address": null,
+    "how_to_export": "",
+    "url_delete": null,
+    "need_id_card": null,
+    "data_access_via_postal": true,
+    "data_access_via_form": true,
+    "data_access_via_email": true,
+    "url_export": "https://particuliers.engie.fr/formulaire-stop.html",
+    "last_update_breach": null,
+    "country_code": "fr",
+    "exodus": false,
     "better_alternative": false,
     "better_alternative_explication_fr": "",
     "better_alternative_explication_en": "",
@@ -2009,6 +2391,60 @@
     "url_export": "https://www.epicgames.com/id/login",
     "last_update_breach": null,
     "country_code": "us",
+    "exodus": true,
+    "better_alternative": false,
+    "better_alternative_explication_fr": "",
+    "better_alternative_explication_en": "",
+    "alternatives": []
+  },
+  {
+    "mode": 1,
+    "slug": "france-identite",
+    "name": "France Identité",
+    "logo": "/img/logos/france-identite.webp",
+    "easy_access_data": 2,
+    "contacts": [
+      {
+        "type": "email",
+        "value": "support@france-identite.gouv.fr",
+        "purposes": [
+          "export",
+          "delete"
+        ],
+        "comment_fr": "Exercice des droits (avec copie de la CNI)",
+        "comment_en": "Exercise of rights (with copy of the electronic ID card)"
+      },
+      {
+        "type": "email",
+        "value": "donnees-personnelles-ants@interieur.gouv.fr",
+        "purposes": [
+          "export",
+          "delete"
+        ],
+        "comment_fr": "Contact données personnelles de l'ANTS",
+        "comment_en": "ANTS personal data contact"
+      },
+      {
+        "type": "postal",
+        "value": "Agence nationale des titres sécurisés BP 70474 18 rue Irénée Carré 08101 Charleville-Mézières Cedex",
+        "purposes": [
+          "export",
+          "delete"
+        ],
+        "comment_fr": "Délégué à la protection des données du ministère",
+        "comment_en": "Ministry Data Protection Officer"
+      }
+    ],
+    "recipient_address": null,
+    "how_to_export": "",
+    "url_delete": null,
+    "need_id_card": true,
+    "data_access_via_postal": true,
+    "data_access_via_form": null,
+    "data_access_via_email": true,
+    "url_export": "",
+    "last_update_breach": null,
+    "country_code": "fr",
     "exodus": true,
     "better_alternative": false,
     "better_alternative_explication_fr": "",
@@ -3097,6 +3533,50 @@
   },
   {
     "mode": 1,
+    "slug": "ldlc",
+    "name": "LDLC",
+    "logo": "/img/logos/ldlc.webp",
+    "easy_access_data": 4,
+    "contacts": [
+      {
+        "type": "email",
+        "value": "dpo@groupe-ldlc.com",
+        "purposes": [
+          "export",
+          "delete"
+        ],
+        "comment_fr": "DPO du Groupe LDLC.",
+        "comment_en": "Groupe LDLC DPO."
+      },
+      {
+        "type": "postal",
+        "value": "GROUPE LDLC – DPO, 2 rue des Érables, 69760 Limonest",
+        "purposes": [
+          "export",
+          "delete"
+        ],
+        "comment_fr": "Adresse postale du DPO indiquée dans la politique.",
+        "comment_en": "DPO postal address given in the policy."
+      }
+    ],
+    "recipient_address": null,
+    "how_to_export": "",
+    "url_delete": null,
+    "need_id_card": null,
+    "data_access_via_postal": true,
+    "data_access_via_form": true,
+    "data_access_via_email": true,
+    "url_export": "https://www.ldlc.com/aide/220-donnees-personnelles-acces-et-rectification/",
+    "last_update_breach": null,
+    "country_code": "fr",
+    "exodus": false,
+    "better_alternative": false,
+    "better_alternative_explication_fr": "",
+    "better_alternative_explication_en": "",
+    "alternatives": []
+  },
+  {
+    "mode": 1,
     "slug": "leboncoin",
     "name": "Leboncoin",
     "logo": "/img/logos/leboncoin.webp",
@@ -3400,6 +3880,40 @@
     "last_update_breach": null,
     "country_code": "fr",
     "exodus": true,
+    "better_alternative": false,
+    "better_alternative_explication_fr": "",
+    "better_alternative_explication_en": "",
+    "alternatives": []
+  },
+  {
+    "mode": 1,
+    "slug": "maileva",
+    "name": "Maileva",
+    "logo": "/img/logos/maileva.webp",
+    "easy_access_data": 3,
+    "contacts": [
+      {
+        "type": "email",
+        "value": "privacy@docaposte.fr",
+        "purposes": [
+          "export",
+          "delete"
+        ],
+        "comment_fr": "Adresse indiquée dans la politique de confidentialité de Maileva pour toute demande d'exercice des droits.",
+        "comment_en": "Address given in the Maileva privacy policy for all requests to exercise your rights."
+      }
+    ],
+    "recipient_address": null,
+    "how_to_export": "",
+    "url_delete": null,
+    "need_id_card": null,
+    "data_access_via_postal": true,
+    "data_access_via_form": null,
+    "data_access_via_email": true,
+    "url_export": "",
+    "last_update_breach": null,
+    "country_code": "fr",
+    "exodus": false,
     "better_alternative": false,
     "better_alternative_explication_fr": "",
     "better_alternative_explication_en": "",
@@ -3764,6 +4278,50 @@
   },
   {
     "mode": 1,
+    "slug": "mgel",
+    "name": "MGEL",
+    "logo": "/img/logos/mgel.webp",
+    "easy_access_data": 2,
+    "contacts": [
+      {
+        "type": "email",
+        "value": "protectiondesdonnees@mgel.fr",
+        "purposes": [
+          "export",
+          "delete"
+        ],
+        "comment_fr": "Adresse indiquée dans la charte pour exercer ses droits (joindre une copie signée de la carte d'identité).",
+        "comment_en": "Address given in the charter for exercising your rights (attach a signed copy of your ID card)."
+      },
+      {
+        "type": "postal",
+        "value": "MGEL – Protection des Données, 35 cours Léopold, 54000 Nancy",
+        "purposes": [
+          "export",
+          "delete"
+        ],
+        "comment_fr": "Adresse postale indiquée dans la charte.",
+        "comment_en": "Postal address given in the charter."
+      }
+    ],
+    "recipient_address": null,
+    "how_to_export": "",
+    "url_delete": null,
+    "need_id_card": true,
+    "data_access_via_postal": true,
+    "data_access_via_form": null,
+    "data_access_via_email": true,
+    "url_export": "",
+    "last_update_breach": null,
+    "country_code": "fr",
+    "exodus": false,
+    "better_alternative": false,
+    "better_alternative_explication_fr": "",
+    "better_alternative_explication_en": "",
+    "alternatives": []
+  },
+  {
+    "mode": 1,
     "slug": "onedrive",
     "name": "Microsoft OneDrive",
     "logo": "/img/logos/onedrive.webp",
@@ -3812,6 +4370,40 @@
       "mattermost",
       "rocketchat"
     ]
+  },
+  {
+    "mode": 1,
+    "slug": "midjourney",
+    "name": "Midjourney",
+    "logo": "/img/logos/midjourney.webp",
+    "easy_access_data": 5,
+    "contacts": [
+      {
+        "type": "email",
+        "value": "privacy@midjourney.com",
+        "purposes": [
+          "export",
+          "delete"
+        ],
+        "comment_fr": "Contact pour les questions de confidentialité",
+        "comment_en": "Privacy contact"
+      }
+    ],
+    "recipient_address": null,
+    "how_to_export": "",
+    "url_delete": null,
+    "need_id_card": null,
+    "data_access_via_postal": null,
+    "data_access_via_form": true,
+    "data_access_via_email": true,
+    "url_export": "https://www.midjourney.com/account",
+    "last_update_breach": null,
+    "country_code": "us",
+    "exodus": false,
+    "better_alternative": false,
+    "better_alternative_explication_fr": "",
+    "better_alternative_explication_en": "",
+    "alternatives": []
   },
   {
     "mode": 1,
@@ -4020,6 +4612,29 @@
   },
   {
     "mode": 1,
+    "slug": "n26",
+    "name": "N26",
+    "logo": "/img/logos/n26.webp",
+    "easy_access_data": 4,
+    "contacts": [],
+    "recipient_address": null,
+    "how_to_export": "",
+    "url_delete": null,
+    "need_id_card": null,
+    "data_access_via_postal": null,
+    "data_access_via_form": true,
+    "data_access_via_email": true,
+    "url_export": "https://n26-privacy.my.onetrust.com/webform/e6969c9f-ac87-40b3-8ef6-66f0cd90a48b/58b5de95-f188-4236-8c30-4b6bbe70716e",
+    "last_update_breach": null,
+    "country_code": "de",
+    "exodus": true,
+    "better_alternative": false,
+    "better_alternative_explication_fr": "",
+    "better_alternative_explication_en": "",
+    "alternatives": []
+  },
+  {
+    "mode": 1,
     "slug": "netflix",
     "name": "Netflix",
     "logo": "/img/logos/netflix.webp",
@@ -4193,6 +4808,84 @@
     "need_id_card": null,
     "data_access_via_postal": true,
     "data_access_via_form": true,
+    "data_access_via_email": true,
+    "url_export": "",
+    "last_update_breach": null,
+    "country_code": "fr",
+    "exodus": true,
+    "better_alternative": false,
+    "better_alternative_explication_fr": "",
+    "better_alternative_explication_en": "",
+    "alternatives": []
+  },
+  {
+    "mode": 1,
+    "slug": "orkyn",
+    "name": "Orkyn",
+    "logo": "/img/logos/orkyn.webp",
+    "easy_access_data": 2,
+    "contacts": [
+      {
+        "type": "postal",
+        "value": "Délégué à la Protection des Données, AIR LIQUIDE, 75 quai d'Orsay, 75007 Paris",
+        "purposes": [
+          "export",
+          "delete"
+        ],
+        "comment_fr": "Adresse de contact indiquée dans la politique (rubrique Contact). Les demandes d'exercice des droits passent par le formulaire RGPD d'Air Liquide.",
+        "comment_en": "Contact address given in the policy (Contact section). Rights requests go through the Air Liquide GDPR form."
+      }
+    ],
+    "recipient_address": null,
+    "how_to_export": "",
+    "url_delete": null,
+    "need_id_card": null,
+    "data_access_via_postal": true,
+    "data_access_via_form": true,
+    "data_access_via_email": null,
+    "url_export": "https://www.airliquide.com/fr/groupe/contactez-nous-rgpd",
+    "last_update_breach": null,
+    "country_code": "fr",
+    "exodus": false,
+    "better_alternative": false,
+    "better_alternative_explication_fr": "",
+    "better_alternative_explication_en": "",
+    "alternatives": []
+  },
+  {
+    "mode": 1,
+    "slug": "ornikar",
+    "name": "Ornikar",
+    "logo": "/img/logos/ornikar.webp",
+    "easy_access_data": 3,
+    "contacts": [
+      {
+        "type": "email",
+        "value": "donneespersonnelles@ornikar.com",
+        "purposes": [
+          "export",
+          "delete"
+        ],
+        "comment_fr": "Exercice des droits (accès, opposition...)",
+        "comment_en": "Exercise of rights (access, objection...)"
+      },
+      {
+        "type": "postal",
+        "value": "ORNIKAR, Protection des Données personnelles, 170 boulevard de la Villette, 75019 Paris",
+        "purposes": [
+          "export",
+          "delete"
+        ],
+        "comment_fr": "Exercice des droits par courrier",
+        "comment_en": "Exercise of rights by post"
+      }
+    ],
+    "recipient_address": null,
+    "how_to_export": "",
+    "url_delete": null,
+    "need_id_card": null,
+    "data_access_via_postal": true,
+    "data_access_via_form": null,
     "data_access_via_email": true,
     "url_export": "",
     "last_update_breach": null,
@@ -4590,6 +5283,50 @@
   },
   {
     "mode": 1,
+    "slug": "quick",
+    "name": "Quick",
+    "logo": "/img/logos/quick.webp",
+    "easy_access_data": 4,
+    "contacts": [
+      {
+        "type": "email",
+        "value": "dpo@quick.fr",
+        "purposes": [
+          "export",
+          "delete"
+        ],
+        "comment_fr": "Contact indiqué dans la politique pour toute question sur la protection des données.",
+        "comment_en": "Contact given in the policy for any data protection question."
+      },
+      {
+        "type": "postal",
+        "value": "QUICK GESTION SAS, Service Juridique – Données Personnelles, 45 avenue Victor Hugo, Bâtiment 264, 93300 Aubervilliers",
+        "purposes": [
+          "export",
+          "delete"
+        ],
+        "comment_fr": "Adresse postale indiquée dans la politique.",
+        "comment_en": "Postal address given in the policy."
+      }
+    ],
+    "recipient_address": null,
+    "how_to_export": "",
+    "url_delete": null,
+    "need_id_card": null,
+    "data_access_via_postal": true,
+    "data_access_via_form": null,
+    "data_access_via_email": true,
+    "url_export": "",
+    "last_update_breach": null,
+    "country_code": "us",
+    "exodus": false,
+    "better_alternative": false,
+    "better_alternative_explication_fr": "",
+    "better_alternative_explication_en": "",
+    "alternatives": []
+  },
+  {
+    "mode": 1,
     "slug": "quivive-app",
     "name": "QuiVive App",
     "logo": "/img/logos/quivive-app.webp",
@@ -4732,6 +5469,50 @@
     "data_access_via_form": true,
     "data_access_via_email": true,
     "url_export": "https://www.e.leclerc/contactez-nous/donnees-personnelles",
+    "last_update_breach": null,
+    "country_code": "fr",
+    "exodus": false,
+    "better_alternative": false,
+    "better_alternative_explication_fr": "",
+    "better_alternative_explication_en": "",
+    "alternatives": []
+  },
+  {
+    "mode": 1,
+    "slug": "relais-colis",
+    "name": "Relais Colis",
+    "logo": "/img/logos/relais-colis.webp",
+    "easy_access_data": 4,
+    "contacts": [
+      {
+        "type": "email",
+        "value": "protectiondesdonnees@relaiscolis.com",
+        "purposes": [
+          "export",
+          "delete"
+        ],
+        "comment_fr": "Délégué à la protection des données (rubrique Contact de la politique).",
+        "comment_en": "Data Protection Officer (Contact section of the policy)."
+      },
+      {
+        "type": "postal",
+        "value": "GLS France OOH, Délégué à la protection des données, CS 93730, 31037 Toulouse Cedex 1",
+        "purposes": [
+          "export",
+          "delete"
+        ],
+        "comment_fr": "Adresse postale du DPO indiquée dans la politique.",
+        "comment_en": "DPO postal address given in the policy."
+      }
+    ],
+    "recipient_address": null,
+    "how_to_export": "",
+    "url_delete": null,
+    "need_id_card": null,
+    "data_access_via_postal": true,
+    "data_access_via_form": null,
+    "data_access_via_email": true,
+    "url_export": "",
     "last_update_breach": null,
     "country_code": "fr",
     "exodus": false,
@@ -5139,6 +5920,90 @@
     "alternatives": [
       "mastodon"
     ]
+  },
+  {
+    "mode": 1,
+    "slug": "sncf-connect",
+    "name": "SNCF Connect",
+    "logo": "/img/logos/sncf-connect.webp",
+    "easy_access_data": 4,
+    "contacts": [
+      {
+        "type": "email",
+        "value": "dpo@connect.sncf",
+        "purposes": [
+          "export",
+          "delete"
+        ]
+      },
+      {
+        "type": "postal",
+        "value": "Service Clients SNCF Connect – 1-3 rue Camille Moke - CS 20012 - 93212 La Plaine Saint-Denis Cedex",
+        "purposes": [
+          "export",
+          "delete"
+        ]
+      }
+    ],
+    "recipient_address": null,
+    "how_to_export": "",
+    "url_delete": null,
+    "need_id_card": null,
+    "data_access_via_postal": true,
+    "data_access_via_form": true,
+    "data_access_via_email": true,
+    "url_export": "https://api.dastra.eu/v1/client/data-subject-request/page?id=828&key=rw7vbcpx5SzooozuRVSr2n9GmyjOCE1QAufmDgmSsaf",
+    "last_update_breach": null,
+    "country_code": "fr",
+    "exodus": true,
+    "better_alternative": false,
+    "better_alternative_explication_fr": "",
+    "better_alternative_explication_en": "",
+    "alternatives": []
+  },
+  {
+    "mode": 1,
+    "slug": "sofinco",
+    "name": "Sofinco",
+    "logo": "/img/logos/sofinco.webp",
+    "easy_access_data": 4,
+    "contacts": [
+      {
+        "type": "email",
+        "value": "dpdcacf@ca-cf.fr",
+        "purposes": [
+          "export",
+          "delete"
+        ],
+        "comment_fr": "Délégué à la protection des données (DPO) de CA Consumer Finance",
+        "comment_en": "Data Protection Officer (DPO) of CA Consumer Finance"
+      },
+      {
+        "type": "postal",
+        "value": "CACF – Délégué à la protection des données personnelles, BP 50075, 77213 Avon Cedex",
+        "purposes": [
+          "export",
+          "delete"
+        ],
+        "comment_fr": "DPO par courrier",
+        "comment_en": "DPO by post"
+      }
+    ],
+    "recipient_address": null,
+    "how_to_export": "",
+    "url_delete": null,
+    "need_id_card": null,
+    "data_access_via_postal": true,
+    "data_access_via_form": null,
+    "data_access_via_email": true,
+    "url_export": "",
+    "last_update_breach": null,
+    "country_code": "fr",
+    "exodus": true,
+    "better_alternative": false,
+    "better_alternative_explication_fr": "",
+    "better_alternative_explication_en": "",
+    "alternatives": []
   },
   {
     "mode": 1,
@@ -5620,6 +6485,29 @@
   },
   {
     "mode": 1,
+    "slug": "too-good-to-go",
+    "name": "Too Good To Go",
+    "logo": "/img/logos/too-good-to-go.webp",
+    "easy_access_data": 5,
+    "contacts": [],
+    "recipient_address": null,
+    "how_to_export": "",
+    "url_delete": null,
+    "need_id_card": null,
+    "data_access_via_postal": true,
+    "data_access_via_form": true,
+    "data_access_via_email": true,
+    "url_export": "https://space.toogoodtogo.com/privacy",
+    "last_update_breach": null,
+    "country_code": "dk",
+    "exodus": true,
+    "better_alternative": false,
+    "better_alternative_explication_fr": "",
+    "better_alternative_explication_en": "",
+    "alternatives": []
+  },
+  {
+    "mode": 1,
     "slug": "trainme",
     "name": "TrainMe",
     "logo": "/img/logos/trainme.webp",
@@ -5815,14 +6703,25 @@
     "name": "Umay",
     "logo": "/img/logos/umay.webp",
     "easy_access_data": 1,
-    "contacts": [],
+    "contacts": [
+      {
+        "type": "email",
+        "value": "contact@umay.app",
+        "purposes": [
+          "export",
+          "delete"
+        ],
+        "comment_fr": "Fournir une pièce justificative d'identité",
+        "comment_en": "Provide an identity document"
+      }
+    ],
     "recipient_address": null,
     "how_to_export": "",
     "url_delete": null,
-    "need_id_card": null,
+    "need_id_card": true,
     "data_access_via_postal": null,
     "data_access_via_form": null,
-    "data_access_via_email": null,
+    "data_access_via_email": true,
     "url_export": "",
     "last_update_breach": null,
     "country_code": "fr",
@@ -5853,6 +6752,94 @@
     "url_delete": null,
     "need_id_card": null,
     "data_access_via_postal": null,
+    "data_access_via_form": null,
+    "data_access_via_email": true,
+    "url_export": "",
+    "last_update_breach": null,
+    "country_code": "fr",
+    "exodus": false,
+    "better_alternative": false,
+    "better_alternative_explication_fr": "",
+    "better_alternative_explication_en": "",
+    "alternatives": []
+  },
+  {
+    "mode": 1,
+    "slug": "urssaf",
+    "name": "Urssaf",
+    "logo": "/img/logos/urssaf.webp",
+    "easy_access_data": 3,
+    "contacts": [
+      {
+        "type": "email",
+        "value": "informatiqueetlibertes.acoss@acoss.fr",
+        "purposes": [
+          "export",
+          "delete"
+        ],
+        "comment_fr": "Délégué à la protection des données (DPO) de l'Acoss et du réseau des Urssaf",
+        "comment_en": "Data Protection Officer (DPO) of Acoss and the Urssaf network"
+      },
+      {
+        "type": "postal",
+        "value": "Acoss - Informatique et Libertés, 36 rue de Valmy, 93108 Montreuil Cedex",
+        "purposes": [
+          "export",
+          "delete"
+        ],
+        "comment_fr": "DPO par courrier postal",
+        "comment_en": "DPO by post"
+      }
+    ],
+    "recipient_address": null,
+    "how_to_export": "",
+    "url_delete": null,
+    "need_id_card": null,
+    "data_access_via_postal": true,
+    "data_access_via_form": null,
+    "data_access_via_email": true,
+    "url_export": "",
+    "last_update_breach": null,
+    "country_code": "fr",
+    "exodus": true,
+    "better_alternative": false,
+    "better_alternative_explication_fr": "",
+    "better_alternative_explication_en": "",
+    "alternatives": []
+  },
+  {
+    "mode": 1,
+    "slug": "viamedis",
+    "name": "Viamedis",
+    "logo": "/img/logos/viamedis.webp",
+    "easy_access_data": 3,
+    "contacts": [
+      {
+        "type": "email",
+        "value": "donneespersonnelles@viamedis.fr",
+        "purposes": [
+          "export",
+          "delete"
+        ],
+        "comment_fr": "Délégué à la protection des données de Viamedis.",
+        "comment_en": "Viamedis Data Protection Officer."
+      },
+      {
+        "type": "postal",
+        "value": "Viamedis - Données Personnelles, 1-11 rue Brillat-Savarin, 75634 Paris Cedex 13",
+        "purposes": [
+          "export",
+          "delete"
+        ],
+        "comment_fr": "Adresse postale du DPO indiquée dans la politique.",
+        "comment_en": "DPO postal address given in the policy."
+      }
+    ],
+    "recipient_address": null,
+    "how_to_export": "",
+    "url_delete": null,
+    "need_id_card": null,
+    "data_access_via_postal": true,
     "data_access_via_form": null,
     "data_access_via_email": true,
     "url_export": "",
@@ -6153,6 +7140,40 @@
   },
   {
     "mode": 1,
+    "slug": "wise",
+    "name": "Wise",
+    "logo": "/img/logos/wise.webp",
+    "easy_access_data": 4,
+    "contacts": [
+      {
+        "type": "email",
+        "value": "privacy@wise.com",
+        "purposes": [
+          "export",
+          "delete"
+        ],
+        "comment_fr": "Exercice des droits et questions sur les données personnelles",
+        "comment_en": "Exercise of rights and personal data questions"
+      }
+    ],
+    "recipient_address": null,
+    "how_to_export": "",
+    "url_delete": null,
+    "need_id_card": null,
+    "data_access_via_postal": null,
+    "data_access_via_form": null,
+    "data_access_via_email": true,
+    "url_export": "",
+    "last_update_breach": null,
+    "country_code": "gb",
+    "exodus": true,
+    "better_alternative": false,
+    "better_alternative_explication_fr": "",
+    "better_alternative_explication_en": "",
+    "alternatives": []
+  },
+  {
+    "mode": 1,
     "slug": "withings",
     "name": "Withings",
     "logo": "/img/logos/withings.webp",
@@ -6177,6 +7198,29 @@
     "url_export": "https://support.withings.com/hc/fr/articles/201491377-Health-Mate-Tableau-de-bord-en-ligne-Exporter-mes-donn%C3%A9es",
     "last_update_breach": null,
     "country_code": "fr",
+    "exodus": true,
+    "better_alternative": false,
+    "better_alternative_explication_fr": "",
+    "better_alternative_explication_en": "",
+    "alternatives": []
+  },
+  {
+    "mode": 1,
+    "slug": "wizz-air",
+    "name": "Wizz Air",
+    "logo": "/img/logos/wizz-air.webp",
+    "easy_access_data": 4,
+    "contacts": [],
+    "recipient_address": null,
+    "how_to_export": "",
+    "url_delete": null,
+    "need_id_card": null,
+    "data_access_via_postal": null,
+    "data_access_via_form": true,
+    "data_access_via_email": null,
+    "url_export": "https://www.wizzair.com/en-gb/information-and-services/about-us/data-subject-rights",
+    "last_update_breach": null,
+    "country_code": "hu",
     "exodus": true,
     "better_alternative": false,
     "better_alternative_explication_fr": "",
