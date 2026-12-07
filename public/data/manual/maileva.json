@@ -20,8 +20,7 @@
   "need_id_card": false,
   "details_required_documents_fr": "Non précisé dans la politique de confidentialité.",
   "confidentiality_policy_url_fr": "https://www.maileva.com/politique-de-confidentialite/",
-  "confidentiality_policy_url_en": "https://www.maileva.com/politique-de-confidentialite/",
-  "data_access_via_postal": false,
+  "data_access_via_postal": true,
   "data_access_via_form": false,
   "data_access_type_fr": "Envoyer un e-mail à privacy@docaposte.fr en précisant le droit exercé (accès, rectification, effacement, portabilité, opposition). Si vous avez seulement reçu un courrier envoyé via Maileva, adressez aussi votre demande à l'expéditeur du courrier, qui est responsable du traitement de vos données.",
   "data_access_type_en": "Send an e-mail to privacy@docaposte.fr stating the right you are exercising (access, rectification, erasure, portability, objection). If you only received a letter sent through Maileva, also contact the sender of the letter, who is the controller of your data.",
@@ -42,12 +41,10 @@
   "data_transfer_policy": true,
   "privacy_policy_quote_fr": "En principe, vos Données personnelles ne font pas l'objet d'un Transfert en dehors de l'Espace Economique Européen. Toutefois, dans certains cas, vos Données personnelles peuvent faire l'objet d'un Transfert en dehors de l'Espace Economique Européen, par l'intermédiaire de certains Sous-traitants de MAILEVA.",
   "outside_eu_storage": true,
-  "comments": "Maileva SAS, filiale de Docaposte (groupe La Poste), RCS Créteil 424 335 693, 45/47 boulevard Paul Vaillant Couturier, 94200 Ivry-sur-Seine. Plateforme d'envoi de courriers et recommandés pour entreprises. La politique de confidentialité publiée couvre les utilisateurs du site maileva.com ; pour les destinataires de courriers, Maileva agit pour le compte des entreprises expéditrices. La politique ne précise ni délai de réponse ni pièce d'identité requise. Fuite : selon la presse, IBAN et montants de facturation d'entreprises clientes figureraient aussi dans le lot ; La Poste affirme qu'aucune coordonnée bancaire n'est concernée.",
-  "comments_en": "Maileva SAS, a subsidiary of Docaposte (La Poste group), Créteil trade register 424 335 693, 45/47 boulevard Paul Vaillant Couturier, 94200 Ivry-sur-Seine. Mail and registered letter platform for businesses. The published privacy policy covers maileva.com users; for letter recipients, Maileva acts on behalf of the sending companies. The policy does not state a response time or ID requirement. Breach: according to the press, IBANs and billing amounts of business customers may also be included; La Poste states that no bank details are affected.",
   "better_alternative": false,
   "created_at": "2026-11-19",
   "created_by": "wassym",
-  "status": "draft",
+  "status": "published",
   "data_breaches": [
     {
       "date": "2026-10-06",
@@ -72,5 +69,16 @@
       "verified_by_manual": true,
       "manual_contributor": "wassym"
     }
-  ]
+  ],
+  "details_required_documents_en": "Not specified",
+  "address_export": "DOCAPOSTE  Pôle PRIVACY-RGPD  45/47 boulevard Paul Vaillant Couturier  94200 Ivry-sur-Seine",
+  "response_delay_en": "1 month in accordance with the GDPR",
+  "privacy_policy_quote_en": "In principle, your Personal Data is not transferred outside the European Economic Area. However, in certain cases, your Personal Data may be transferred outside the European Economic Area through certain MAILEVA processors.",
+  "transfer_destination_countries": [
+    "us",
+    "fr",
+    "de"
+  ],
+  "updated_by": "Charlotte L",
+  "updated_at": "2026-12-06"
 }

@@ -2,7 +2,7 @@
   "name": "Aroma-Zone",
   "logo": "/img/logos/aroma-zone.webp",
   "country_code": "fr",
-  "belongs_to_group": false,
+  "belongs_to_group": true,
   "contacts": [
     {
       "type": "email",
@@ -39,12 +39,10 @@
   "data_transfer_policy": true,
   "privacy_policy_quote_fr": "« Vos données sont susceptibles d’être traitées hors de l’Union Européenne, notamment par nos solutions d’emailing Klaviyo et Cheetah Messaging, les réseaux sociaux ou Google. Dans ce cas, Aroma-Zone prend les dispositions nécessaires avec ses sous-traitants et/ou partenaires pour garantir un niveau de protection de vos données adéquat et ce en toute conformité avec la règlementation applicable. »",
   "outside_eu_storage": true,
-  "comments": "Charte des données personnelles mise à jour le 19/05/2026. DPO externe : PINT Avocats (dpo@aroma-zone.com). Transferts hors UE via Klaviyo, Cheetah Messaging, réseaux sociaux et Google, sans liste de pays. Pas de délai de réponse indiqué. Fuite Shipup vérifiée avec l'e-mail de notification reçu par le contributeur (capture disponible) ; l'article cité concerne le même incident Shipup (autres enseignes touchées). Pas de sanction CNIL connue.",
-  "comments_en": "Personal data charter updated on 19/05/2026. External DPO: PINT Avocats (dpo@aroma-zone.com). Transfers outside the EU via Klaviyo, Cheetah Messaging, social networks and Google, no list of countries. No response time stated. Shipup leak verified with the notification email received by the contributor (screenshot available); the cited article covers the same Shipup incident (other retailers affected). No known CNIL sanction.",
   "better_alternative": false,
   "created_at": "2026-11-11",
   "created_by": "wassym",
-  "status": "changes_requested",
+  "status": "published",
   "review": [
     {
       "field": "url_export",
@@ -61,8 +59,14 @@
       "resolved": false
     }
   ],
-  "updated_by": "dominique_usa",
-  "updated_at": "2026-11-27",
+  "updated_by": "Charlotte L",
+  "updated_at": "2026-12-06",
+  "group_name": "Eurazeo",
+  "privacy_policy_quote_en": "“Your data may be processed outside the European Union, in particular by our email marketing solutions Klaviyo and Cheetah Messaging, social media platforms, or Google. In such cases, Aroma-Zone takes the necessary steps with its processors and/or partners to ensure an adequate level of protection for your data, in full compliance with applicable regulations.”",
+  "transfer_destination_countries": [
+    "us",
+    "fr"
+  ],
   "playstore": {
     "id": "com.aromazone.app",
     "name": "Aroma-Zone : Beauté & Soins"

@@ -45,12 +45,10 @@
     "ma"
   ],
   "outside_eu_storage": true,
-  "comments": "Sofinco est la marque commerciale de CA Consumer Finance (groupe Crédit Agricole). Transferts hors UE possibles vers des sous-traitants, avec les États-Unis et le Maroc cités en exemples, encadrés par les clauses contractuelles types de la Commission européenne. Politique de protection des données mise à jour le 04/11/2026. Pas de délai de réponse indiqué dans la politique. Pas de sanction CNIL ni de fuite connue à ce jour.",
-  "comments_en": "Sofinco is the brand of CA Consumer Finance (Crédit Agricole group). Possible transfers outside the EU to subcontractors, with the United States and Morocco given as examples, governed by the European Commission standard contractual clauses. Data protection policy updated on 04/11/2026. No response time stated in the policy. No known CNIL sanction or leak to date.",
   "better_alternative": false,
   "created_at": "2026-11-11",
   "created_by": "wassym",
-  "status": "changes_requested",
+  "status": "published",
   "review": [
     {
       "field": "need_id_card",
@@ -67,14 +65,10 @@
       "resolved": false
     }
   ],
-  "updated_by": "wassym",
-  "updated_at": "2026-11-24",
+  "updated_by": "Charlotte L",
+  "updated_at": "2026-12-06",
   "details_required_documents_en": "Identity check: the request must state at least first name, last name and reply address (supporting document not specified).",
   "privacy_policy_quote_en": "\"We carry out all processing of your personal data within the European Union (EU). However, for certain specific services, we may have to use service providers and subcontractors established outside the EU. \\[...] To secure transfers of information or personal data outside the European Union (for example to the United States or Morocco) \\[...]\"",
-  "playstore": {
-    "id": "fr.sofinco.android",
-    "name": "Sofinco"
-  },
   "data_breaches": [
     {
       "date": "2026-06-03",
@@ -91,5 +85,9 @@
       "source_name": "Bonjour la Fuite",
       "processor": "Sofinco"
     }
-  ]
+  ],
+  "playstore": {
+    "id": "fr.sofinco.android",
+    "name": "Sofinco"
+  }
 }

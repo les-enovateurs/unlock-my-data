@@ -1,8 +1,8 @@
 {
   "app_name": "WeChat",
   "handle": "com.tencent.mm",
-  "version": "8.0.79",
-  "report_date": "2026-10-19T17:37:16.000Z",
+  "version": "8.0.80",
+  "report_date": "2026-12-05T09:12:21.000Z",
   "permissions": [
     "android.bluetooth.permissions.SHORTCUT_ACTION",
     "android.permission.ACCESS_COARSE_LOCATION",

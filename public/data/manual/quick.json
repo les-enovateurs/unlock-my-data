@@ -1,8 +1,8 @@
 {
   "name": "Quick",
   "logo": "/img/logos/quick.webp",
-  "country_code": "fr",
-  "belongs_to_group": false,
+  "country_code": "us",
+  "belongs_to_group": true,
   "contacts": [
     {
       "type": "email",
@@ -27,12 +27,9 @@
   ],
   "easy_access_data": 4,
   "need_id_card": false,
-  "details_required_documents_fr": "Non précisé dans la politique de confidentialité.",
   "confidentiality_policy_url_fr": "https://www.quick.fr/politique-de-protection-des-donnees-personnelles",
   "data_access_via_postal": true,
   "data_access_via_form": false,
-  "data_access_type_fr": "Envoyer un e-mail à dpo@quick.fr ou un courrier à QUICK GESTION SAS, Service Juridique – Données Personnelles, 45 avenue Victor Hugo, Bâtiment 264, 93300 Aubervilliers. Pour une sollicitation venant d'un franchisé ou partenaire, s'adresser directement à lui.",
-  "data_access_type_en": "Send an e-mail to dpo@quick.fr or a letter to QUICK GESTION SAS, Service Juridique – Données Personnelles, 45 avenue Victor Hugo, Bâtiment 264, 93300 Aubervilliers. For marketing from a franchisee or partner, contact them directly.",
   "data_access_via_email": true,
   "data_access_via_other": false,
   "leaks": [
@@ -49,13 +46,13 @@
   "response_delay_en": "1 month according to GDPR",
   "sanctioned_by_cnil": false,
   "data_transfer_policy": true,
-  "privacy_policy_quote_fr": "Nous ne transférons pas vos données en dehors de l'Union européenne, sauf dans les situations où cela est nécessaire pour répondre à votre demande ou vous fournir les services demandés. Dans ce cadre uniquement, des données personnelles vous concernant peuvent être amenées à être transférées en-dehors de l'Union européenne [...]",
-  "comments": "Responsable : QUICK GESTION SAS (Aubervilliers). Politique datée de janvier 2022. Elle ne précise ni pièce d'identité requise ni délai de réponse (délai légal RGPD d'un mois), ni les pays de transfert. Date de la fuite : date de l'article Clubic (10 octobre 2026), nombre d'adhérents concernés non communiqué.",
-  "comments_en": "Controller: QUICK GESTION SAS (Aubervilliers). Policy dated January 2022. It does not state an ID requirement, response time (GDPR legal deadline of one month) or transfer countries. Leak date: date of the Clubic article (10 October 2026); number of members affected not disclosed.",
+  "privacy_policy_quote_fr": "Nous ne transférons pas vos données en dehors de l'Union européenne, sauf dans les situations où cela est nécessaire pour répondre à votre demande ou vous fournir les services demandés. Dans ce cadre uniquement, des données personnelles vous concernant peuvent être amenées à être transférées en-dehors de l'Union européenne \\[...]",
+  "comments": "Absence de mention des pays de transfert ou du lieu d'hébergement des données.&#x20;",
+  "comments_en": "No mention of the countries to which data is transferred or the location where the data is stored.",
   "better_alternative": false,
   "created_at": "2026-11-24",
   "created_by": "wassym",
-  "status": "draft",
+  "status": "published",
   "data_breaches": [
     {
       "date": "2026-10-09",
@@ -78,5 +75,17 @@
       "verified_by_manual": true,
       "manual_contributor": "wassym"
     }
-  ]
+  ],
+  "group_name": "Fond d'investissement H.I.G Capital ( rachat de l'enseigne en 2021 au Groupe Bertrand)",
+  "address_export": "QUICK GESTION  Service Juridique – Données Personnelles   45, avenue Victor Hugo, Bâtiment 264  93300 Aubervilliers",
+  "privacy_policy_quote_en": "We do not transfer your data outside the European Union, except in situations where it is necessary to respond to your request or provide you with the requested services. Only in such cases may your personal data be transferred outside the European Union \\[...]",
+  "transfer_destination_countries": [
+    "us"
+  ],
+  "updated_by": "Charlotte L",
+  "updated_at": "2026-12-06",
+  "playstore": {
+    "id": "be.lvlp.Quick",
+    "name": "Quick France"
+  }
 }

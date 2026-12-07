@@ -1,8 +1,8 @@
 {
   "app_name": "Reddit",
   "handle": "com.reddit.frontpage",
-  "version": "2026.46.0",
-  "report_date": "2026-11-19T09:28:24.000Z",
+  "version": "2026.48.2",
+  "report_date": "2026-12-05T09:04:09.000Z",
   "permissions": [
     "android.permission.ACCESS_ADSERVICES_AD_ID",
     "android.permission.ACCESS_NETWORK_STATE",

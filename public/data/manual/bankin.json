@@ -2,7 +2,7 @@
   "name": "Bankin'",
   "logo": "/img/logos/bankin.webp",
   "country_code": "fr",
-  "belongs_to_group": false,
+  "belongs_to_group": true,
   "contacts": [
     {
       "type": "email",
@@ -17,9 +17,7 @@
   ],
   "easy_access_data": 4,
   "need_id_card": false,
-  "details_required_documents_fr": "Adresse e-mail utilisée lors de l'inscription. Bankin' se réserve le droit de demander une autre pièce justificative en cas de doute sur l'authenticité des justificatifs.",
-  "confidentiality_policy_url_fr": "https://web.bankin.com/legal/Politique+de+confidentialite%CC%81+du+Service+Bankin%E2%80%99+-+Mars+2026.pdf",
-  "confidentiality_policy_url_en": "https://web.bankin.com/legal/Politique+de+confidentialite%CC%81+du+Service+Bankin%E2%80%99+-+Mars+2026.pdf",
+  "confidentiality_policy_url_fr": "https://bankin.com/fr/politiqueconfidentialite.html",
   "data_access_via_postal": false,
   "data_access_via_form": false,
   "data_access_type_fr": "Envoyer un e-mail au DPO à dpo@bankin.com en indiquant l'adresse e-mail renseignée lors de la souscription au service Bankin'. Pour les données traitées par l'agrégateur Powens : dpo@powens.com.",
@@ -30,13 +28,21 @@
   "sanctioned_by_cnil": false,
   "data_transfer_policy": true,
   "privacy_policy_quote_fr": "Vos Données Personnelles sont stockées au sein de l'Espace Économique Européen (ci-après « EEE ») dans le cadre des finalités envisagées. Le cas échéant, vous serez informés d'un transfert de vos Données Personnelles vers un destinataire situé dans un pays en dehors de l'EEE et des modalités de transfert en l'absence de mesures de protection appropriées.",
-  "outside_eu_storage": false,
-  "comments": "Bankin' SAS (RCS Paris 907 753 735), 4 rue de la Pierre Levée, 75011 Paris. Agrégation de comptes via Powens. Sous-traitants cités dans la politique (sans pays) : Appsflyer, Mixpanel, Zendesk, Yampa, AWS, SumoLogic, Firebase, Algoan, Selectra. Le délai de réponse n'est pas indiqué dans la politique (délai légal RGPD d'un mois). Politique applicable depuis le 13 mars 2026. Aucune fuite de données publique trouvée.",
-  "comments_en": "Bankin' SAS (Paris trade register 907 753 735), 4 rue de la Pierre Levée, 75011 Paris. Account aggregation via Powens. Subprocessors named in the policy (no countries given): Appsflyer, Mixpanel, Zendesk, Yampa, AWS, SumoLogic, Firebase, Algoan, Selectra. Response time is not stated in the policy (GDPR legal deadline of one month). Policy in force since 13 March 2026. No public data breach found.",
+  "outside_eu_storage": true,
+  "comments": "Sous-traitants cités dans la politique (sans pays) : Appsflyer, Mixpanel, Zendesk, Yampa, AWS, SumoLogic, Firebase, Algoan, Selectra.&#x20;",
+  "comments_en": "Subprocessors named in the policy (no countries given): Appsflyer, Mixpanel, Zendesk, Yampa, AWS, SumoLogic, Firebase, Algoan, Selectra.&#x20;",
   "better_alternative": false,
   "created_at": "2026-11-19",
   "created_by": "wassym",
-  "status": "draft",
+  "status": "published",
+  "group_name": "Groupe Casino (actionnaire)",
+  "response_delay_en": "1  month in accordance with the GDPR",
+  "privacy_policy_quote_en": "Your Personal Data is stored within the European Economic Area (hereinafter “EEA”) for the intended purposes. If applicable, you will be informed of any transfer of your Personal Data to a recipient located in a country outside the EEA and of the terms of such transfer in the absence of appropriate safeguards.",
+  "transfer_destination_countries": [
+    "us"
+  ],
+  "updated_by": "Charlotte L",
+  "updated_at": "2026-12-06",
   "playstore": {
     "id": "com.bankeen",
     "name": "Bankin' : Gestion de budget"

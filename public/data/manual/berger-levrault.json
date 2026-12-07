@@ -2,7 +2,7 @@
   "name": "Berger-Levrault",
   "logo": "/img/logos/berger-levrault.webp",
   "country_code": "fr",
-  "belongs_to_group": false,
+  "belongs_to_group": true,
   "contacts": [
     {
       "type": "postal",
@@ -43,13 +43,11 @@
   ],
   "easy_access_data": 3,
   "need_id_card": false,
-  "details_required_documents_fr": "Aucun",
+  "details_required_documents_fr": "justificatif d'identité",
   "confidentiality_policy_url_fr": "https://www.berger-levrault.com/fr/mentions-legales-donnees-personnelles/",
   "confidentiality_policy_url_en": "https://www.berger-levrault.com/ca/en/privacy-policy/",
   "data_access_via_postal": true,
   "data_access_via_form": false,
-  "data_access_type_fr": "Envoyer un e-mail avec ID",
-  "data_access_type_en": "Send an email with ID",
   "data_access_via_email": true,
   "data_access_via_other": false,
   "sanctioned_by_cnil": false,
@@ -59,7 +57,7 @@
   "better_alternative": false,
   "created_at": "2026-11-22",
   "created_by": "Gildas Kiendrebéogo",
-  "status": "changes_requested",
+  "status": "published",
   "review": [
     {
       "field": "contacts",
@@ -76,6 +74,16 @@
       "resolved": false
     }
   ],
-  "updated_by": "wassym",
-  "updated_at": "2026-11-24"
+  "updated_by": "Charlotte L",
+  "updated_at": "2026-12-06",
+  "group_name": "BL Holding",
+  "details_required_documents_en": "proof of identity",
+  "address_export": "Berger‑Levrault, Direction juridique, 64 rue Jean Rostand, 31670 Labège",
+  "transfer_destination_countries": [
+    "us"
+  ],
+  "playstore": {
+    "id": "com.bergerlevrault.BLGED",
+    "name": "BL GED - Berger Levrault"
+  }
 }

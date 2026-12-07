@@ -1,8 +1,8 @@
 {
   "app_name": "McDo+",
   "handle": "com.md.mcdonalds.gomcdo",
-  "version": "5.53.0",
-  "report_date": "2026-11-18T08:36:20.000Z",
+  "version": "5.56.0",
+  "report_date": "2026-12-03T09:26:49.000Z",
   "permissions": [
     "android.location.GPS_ENABLED_CHANGE",
     "android.permission.ACCESS_ADSERVICES_AD_ID",
@@ -21,7 +21,6 @@
     "android.permission.INTERNET",
     "android.permission.MODIFY_AUDIO_SETTINGS",
     "android.permission.POST_NOTIFICATIONS",
-    "android.permission.READ_BASIC_PHONE_STATE",
     "android.permission.RECEIVE_BOOT_COMPLETED",
     "android.permission.RECORD_AUDIO",
     "android.permission.REORDER_TASKS",
