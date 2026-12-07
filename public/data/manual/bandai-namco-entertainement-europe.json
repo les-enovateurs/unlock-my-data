@@ -7,13 +7,22 @@
   "easy_access_data": 4,
   "need_id_card": false,
   "details_required_documents_fr": "Aucun",
-  "confidentiality_policy_url_fr": "https://fr.bandainamcoent.eu/privacy-policy?_gl=1%2A1pxz5bz%2A_gcl_au%2AMzEyOTUyMDUwLjE3OTYyODgwNTE.",
+  "confidentiality_policy_url_fr": "https://fr.bandainamcoent.eu/privacy-policy",
   "confidentiality_policy_url_en": "https://en.bandainamcoent.eu/privacy-policy",
-  "contact_mail_export": "dpo@bandainamcoent.eu.",
   "data_access_via_postal": true,
   "data_access_via_form": false,
   "data_access_via_email": true,
   "data_access_via_other": false,
+  "contacts": [
+    {
+      "type": "email",
+      "value": "dpo@bandainamcoent.eu",
+      "purposes": [
+        "export",
+        "delete"
+      ]
+    }
+  ],
   "leaks": [
     {
       "date": "2026-11-16",
