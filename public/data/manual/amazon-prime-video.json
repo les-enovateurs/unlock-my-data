@@ -16,7 +16,7 @@
   "details_required_documents_en": "Must be logged in to your account",
   "data_access_via_postal": false,
   "data_access_via_form": true,
-  "data_access_type": "Lien url + confirmation par code SMS",
+  "data_access_type_fr": "Lien url + confirmation par code SMS",
   "data_access_type_en": "Link URL + confirmation by SMS code",
   "data_access_via_email": false,
   "response_format_fr": "Fichier compressé au format Zip",

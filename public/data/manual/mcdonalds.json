@@ -24,7 +24,7 @@
   "data_access_via_postal": true,
   "data_access_via_form": true,
   "data_access_via_email": true,
-  "data_access_type": "Formulaire en ligne (Centre de gestion des droits) ou depuis l'application (Mon Compte M+ / Données personnelles)",
+  "data_access_type_fr": "Formulaire en ligne (Centre de gestion des droits) ou depuis l'application (Mon Compte M+ / Données personnelles)",
   "data_access_type_en": "Online form (rights management centre) or in the app (My M+ Account / Personal data)",
   "url_export": "https://privacyportal-mcdonalds.my.onetrust.com/webform/98901b0b-bb24-4c98-a47b-817910394b5f/5cd84102-ae80-41ce-8b3d-1fba28a2702d",
   "address_export": "McDonald's France Services, Données Personnelles, 1 rue Gustave Eiffel, 78280 Guyancourt",

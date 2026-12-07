@@ -22,7 +22,7 @@
   "confidentiality_policy_url_en": "https://legal.epicgames.com/epicgames/privacy-policy?lang=en-US",
   "data_access_via_postal": false,
   "data_access_via_form": false,
-  "data_access_type": "Se connecter à son compte Epic Games sur le site web. Aller dans l'onglet \"Paramètres\". Descendre jusqu'à la section \"Téléchargement des données du compte\" et cliquer sur \"Demander le téléchargement\"",
+  "data_access_type_fr": "Se connecter à son compte Epic Games sur le site web. Aller dans l'onglet \"Paramètres\". Descendre jusqu'à la section \"Téléchargement des données du compte\" et cliquer sur \"Demander le téléchargement\"",
   "data_access_type_en": "Log in your Epic Games account on their website. Chose the \"Settings\" tab. Scroll down until the \"Download account data\" section and click on \"Request download\"",
   "data_access_via_email": true,
   "data_access_via_other": true,

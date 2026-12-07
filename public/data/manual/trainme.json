@@ -21,7 +21,7 @@
   "confidentiality_policy_url_en": "https://trainme.co/en/terms-and-conditions",
   "data_access_via_postal": true,
   "data_access_via_form": false,
-  "data_access_type": "Envoyer un mail à hello@trainme.co ou un courrier à l’adresse postale : TRAINME, 5 avenue du Général de Gaulle, 94160 Saint-Mandé, France, en précisant les données concernées et en joignant une copie de la pièce d’identité.",
+  "data_access_type_fr": "Envoyer un mail à hello@trainme.co ou un courrier à l’adresse postale : TRAINME, 5 avenue du Général de Gaulle, 94160 Saint-Mandé, France, en précisant les données concernées et en joignant une copie de la pièce d’identité.",
   "data_access_type_en": "Send an email to hello@trainme.co or a letter to the following postal address: TRAINME, 5 avenue du Général de Gaulle, 94160 Saint-Mandé, France, specifying the data concerned and enclosing a copy of your ID.",
   "data_access_via_email": true,
   "data_access_via_other": false,

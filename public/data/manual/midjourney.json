@@ -22,7 +22,7 @@
   "confidentiality_policy_url_en": "https://docs.midjourney.com/hc/en-us/articles/32083472637453-Privacy-Policy",
   "data_access_via_postal": false,
   "data_access_via_form": true,
-  "data_access_type": "Export des données et gestion de la confidentialité dans les paramètres du compte (Account Settings) ; suppression du compte et des données via midjourney.com/account (instructions en bas de page) ; questions à privacy@midjourney.com",
+  "data_access_type_fr": "Export des données et gestion de la confidentialité dans les paramètres du compte (Account Settings) ; suppression du compte et des données via midjourney.com/account (instructions en bas de page) ; questions à privacy@midjourney.com",
   "data_access_type_en": "Data export and privacy preferences in Account Settings; account and data deletion via midjourney.com/account (instructions at the bottom of the page); questions to privacy@midjourney.com",
   "data_access_via_email": true,
   "data_access_via_other": true,

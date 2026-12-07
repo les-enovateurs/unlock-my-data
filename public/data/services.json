@@ -449,6 +449,38 @@
   },
   {
     "mode": 1,
+    "slug": "bandai-namco-entertainement-europe",
+    "name": "Bandai namco Entertainement Europe",
+    "logo": "/img/logos/bandai-namco-entertainement-europe.webp",
+    "easy_access_data": 4,
+    "contacts": [
+      {
+        "type": "email",
+        "value": "dpo@bandainamcoent.eu",
+        "purposes": [
+          "export",
+          "delete"
+        ]
+      }
+    ],
+    "recipient_address": null,
+    "how_to_export": "",
+    "url_delete": null,
+    "need_id_card": null,
+    "data_access_via_postal": true,
+    "data_access_via_form": null,
+    "data_access_via_email": true,
+    "url_export": "",
+    "last_update_breach": null,
+    "country_code": "jp",
+    "exodus": false,
+    "better_alternative": false,
+    "better_alternative_explication_fr": "",
+    "better_alternative_explication_en": "",
+    "alternatives": []
+  },
+  {
+    "mode": 1,
     "slug": "bankin",
     "name": "Bankin'",
     "logo": "/img/logos/bankin.webp",

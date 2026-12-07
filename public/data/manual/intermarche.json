@@ -10,7 +10,7 @@
   "confidentiality_policy_url_fr": "https://www.intermarche.com/informations-legales/donnees-personnelles",
   "data_access_via_postal": true,
   "data_access_via_form": true,
-  "data_access_type": "Envoyer un courrier ou remplir le formulaire",
+  "data_access_type_fr": "Envoyer un courrier ou remplir le formulaire",
   "data_access_via_email": false,
   "data_access_via_other": false,
   "leaks": [

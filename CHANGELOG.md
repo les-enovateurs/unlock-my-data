@@ -1,5 +1,27 @@
 # Changelog
 
+## [1.4.0](https://github.com/les-enovateurs/unlock-my-data/compare/v1.3.0...v1.4.0) (2026-12-07)
+
+
+### Features
+
+* **breaches:** merge a contributor report into the HIBP breach it names ([d2dd956](https://github.com/les-enovateurs/unlock-my-data/commit/d2dd956de9955fea3899e1dfb310928d49ccc1e3))
+* **fiche:** thanks button, weekly Mattermost digest, folded contributors and APK history ([154eac9](https://github.com/les-enovateurs/unlock-my-data/commit/154eac9c329c0a1f82d6e51768c6127b5a36c83d))
+* new data apks ([97819a4](https://github.com/les-enovateurs/unlock-my-data/commit/97819a4578560a212abd49b0659df24a5072a67d))
+* **policy-history:** doctolib policy change 2026-12-02 ([04b5ffc](https://github.com/les-enovateurs/unlock-my-data/commit/04b5ffc4127f4742cb966bd168358f03f4fe6f30))
+* **policy-quotes:** medtimer-rappel-de-pilules candidates ([dc908f9](https://github.com/les-enovateurs/unlock-my-data/commit/dc908f94089b2dfce3d951aa774777a27a9fe9d3))
+* **policy-quotes:** whatsapp policy change 2026-12-02 ([1d26bf8](https://github.com/les-enovateurs/unlock-my-data/commit/1d26bf8bc5a9d5b66842cf1c31cac9290ff1cb94))
+
+
+### Bug Fixes
+
+* **fiche:** thanks button accessible name matches its visible text ([9952fc3](https://github.com/les-enovateurs/unlock-my-data/commit/9952fc30f70a5f4d3c1fd583501b390778eacd3f))
+* **fiche:** thanks button asks "Fiche utile ?" before saying thanks ([d576325](https://github.com/les-enovateurs/unlock-my-data/commit/d5763251f327393d7b7c0919a3b0110dcc86f7d9))
+* **forms:** rename legacy data_access_type on load and write ([5fadebb](https://github.com/les-enovateurs/unlock-my-data/commit/5fadebb436987522a0031a1a2a6942ae6616abba))
+* **policy-quotes:** pokemon-go French proof text and quotes ([6602aa2](https://github.com/les-enovateurs/unlock-my-data/commit/6602aa2795a2b0fe58c785d9817f97370b29139d))
+* **policy-quotes:** pokemon-go French quotes ([c66f39a](https://github.com/les-enovateurs/unlock-my-data/commit/c66f39af29e2110948d84ba8f0eb0bc8fa0eac86))
+* update policy and compare ([3d81111](https://github.com/les-enovateurs/unlock-my-data/commit/3d811114453f026e1afbde00d5d180eb0608504e))
+
 ## [1.3.0](https://github.com/les-enovateurs/unlock-my-data/compare/v1.2.0...v1.3.0) (2026-11-30)
 
 
