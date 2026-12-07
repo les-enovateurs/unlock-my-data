@@ -22,7 +22,7 @@
   "confidentiality_policy_url_fr": "https://www.maileva.com/politique-de-confidentialite/",
   "data_access_via_postal": true,
   "data_access_via_form": false,
-  "data_access_type": "Envoyer un e-mail à privacy@docaposte.fr en précisant le droit exercé (accès, rectification, effacement, portabilité, opposition). Si vous avez seulement reçu un courrier envoyé via Maileva, adressez aussi votre demande à l'expéditeur du courrier, qui est responsable du traitement de vos données.",
+  "data_access_type_fr": "Envoyer un e-mail à privacy@docaposte.fr en précisant le droit exercé (accès, rectification, effacement, portabilité, opposition). Si vous avez seulement reçu un courrier envoyé via Maileva, adressez aussi votre demande à l'expéditeur du courrier, qui est responsable du traitement de vos données.",
   "data_access_type_en": "Send an e-mail to privacy@docaposte.fr stating the right you are exercising (access, rectification, erasure, portability, objection). If you only received a letter sent through Maileva, also contact the sender of the letter, who is the controller of your data.",
   "data_access_via_email": true,
   "data_access_via_other": false,

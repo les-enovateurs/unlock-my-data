@@ -21,7 +21,7 @@
   "confidentiality_policy_url_en": "https://www.auchan.fr/politique-de-confidentialite/ep-politique-de-confidentialite",
   "data_access_via_postal": true,
   "data_access_via_form": false,
-  "data_access_type": "Envoyer un mail, envoyer un courrier",
+  "data_access_type_fr": "Envoyer un mail, envoyer un courrier",
   "data_access_via_email": true,
   "data_access_via_other": false,
   "leaks": [

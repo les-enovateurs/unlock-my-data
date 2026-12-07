@@ -32,7 +32,7 @@
   "confidentiality_policy_url_fr": "https://www.franceconnect.gouv.fr/cgu/politique-protection-donnees-personnelles/",
   "data_access_via_postal": true,
   "data_access_via_form": false,
-  "data_access_type": "Écrire par e-mail à support.securite@franceconnect.gouv.fr ou par courrier à FranceConnect - DINUM, en justifiant de son identité si nécessaire. Les données conservées par les sites partenaires (fournisseurs de service) se demandent directement auprès d'eux",
+  "data_access_type_fr": "Écrire par e-mail à support.securite@franceconnect.gouv.fr ou par courrier à FranceConnect - DINUM, en justifiant de son identité si nécessaire. Les données conservées par les sites partenaires (fournisseurs de service) se demandent directement auprès d'eux",
   "data_access_type_en": "Write by email to support.securite@franceconnect.gouv.fr or by post to FranceConnect - DINUM, with proof of identity if necessary. Data kept by partner websites (service providers) must be requested from them directly",
   "data_access_via_email": true,
   "data_access_via_other": false,

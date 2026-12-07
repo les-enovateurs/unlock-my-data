@@ -20,7 +20,7 @@
   "confidentiality_policy_url_en": "https://www.leboncoin.fr/dc/cookies",
   "data_access_via_postal": true,
   "data_access_via_form": true,
-  "data_access_type": "Se connecter à son compte, puis se diriger vers les paramètres. Vous trouverez en bas de la page l'option récupérer mes données, celles-ci vous seront transmises à l'email du compte.",
+  "data_access_type_fr": "Se connecter à son compte, puis se diriger vers les paramètres. Vous trouverez en bas de la page l'option récupérer mes données, celles-ci vous seront transmises à l'email du compte.",
   "data_access_type_en": "Log in to their account, then head to the settings. You will find at the bottom of the page the option to retrieve my data, which will be sent to your account email.",
   "data_access_via_email": true,
   "response_format_fr": "zip",

@@ -16,7 +16,7 @@
   "confidentiality_policy_url_fr": "https://www.francetravail.fr/informations/informations-legales-et-conditio/protection-des-donnees-personnel.html",
   "data_access_via_postal": true,
   "data_access_via_form": true,
-  "data_access_type": "Envoyer un email à contact-dpd@francetravail.fr avec une copie de sa pièce d'identité, en précisant « droit d'accès aux données personnelles » dans l'objet",
+  "data_access_type_fr": "Envoyer un email à contact-dpd@francetravail.fr avec une copie de sa pièce d'identité, en précisant « droit d'accès aux données personnelles » dans l'objet",
   "data_access_type_en": "Send an email to contact-dpd@francetravail.fr with a copy of your ID, stating \"right of access to personal data\" in the subject line",
   "data_access_via_email": true,
   "url_export": "https://www.francetravail.fr/informations/informations-legales-et-conditio/protection-des-donnees-personnel.html",

@@ -16,7 +16,7 @@
   "confidentiality_policy_url_fr": "https://www.cegedim.fr/Pages/Politique-de-donnees-personnelles.aspx",
   "data_access_via_postal": true,
   "data_access_via_form": false,
-  "data_access_type": "Email ou courrier avec copie de la pièce d'identité",
+  "data_access_type_fr": "Email ou courrier avec copie de la pièce d'identité",
   "data_access_type_en": "Send mail or email with a copy of your ID license",
   "data_access_via_email": true,
   "response_format_fr": "pdf",

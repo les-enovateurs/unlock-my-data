@@ -22,7 +22,7 @@
   "confidentiality_policy_url_fr": "https://www.macif.fr/assurance/particuliers/donnees-personnelles",
   "data_access_via_postal": true,
   "data_access_via_form": true,
-  "data_access_type": "Remplir le formulaire en ligne \"Demande d'exercice de droits\" (justificatif d'identité demandé uniquement en cas de doute) ou écrire au DPO par courrier",
+  "data_access_type_fr": "Remplir le formulaire en ligne \"Demande d'exercice de droits\" (justificatif d'identité demandé uniquement en cas de doute) ou écrire au DPO par courrier",
   "data_access_type_en": "Fill in the online \"rights request\" form (ID only requested in case of doubt) or write to the DPO by post",
   "data_access_via_email": false,
   "data_access_via_other": false,
