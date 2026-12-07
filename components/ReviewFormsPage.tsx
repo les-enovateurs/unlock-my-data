@@ -59,7 +59,8 @@ interface FullServiceData extends ReviewService {
   response_delay_fr?: string;
   response_delay_en?: string;
   sanctioned_by_cnil?: boolean;
-  sanction_details?: string;
+  sanction_details_fr?: string;
+  sanction_details_en?: string;
   data_transfer_policy?: boolean;
   privacy_policy_quote_fr?: string;
   privacy_policy_quote_en?: string;
@@ -109,7 +110,7 @@ const FIELD_CATEGORIES = {
     iconBgClass: "bg-accent/10",
     fields: ["confidentiality_policy_url_fr", "confidentiality_policy_url_en", "privacy_policy_quote_fr", "privacy_policy_quote_en",
       "data_transfer_policy", "transfer_destination_countries",
-      "outside_eu_storage", "sanctioned_by_cnil", "sanction_details"]
+      "outside_eu_storage", "sanctioned_by_cnil", "sanction_details_fr", "sanction_details_en"]
   },
   alternative: {
     icon: Star,

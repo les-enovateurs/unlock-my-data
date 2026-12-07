@@ -69,7 +69,7 @@ export type EntrepriseData = {
     response_delay_fr?: string;
     response_delay_en?: string;
     sanctioned_by_cnil?: boolean;
-    sanction_details?: string;
+    sanction_details_fr?: string;
     sanction_details_en?: string;
     data_transfer_policy?: boolean;
     privacy_policy_quote_fr?: string;
