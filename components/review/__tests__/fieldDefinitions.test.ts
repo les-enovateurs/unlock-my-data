@@ -2,8 +2,8 @@ import { REVIEW_BOOLEAN_FIELDS, REVIEW_MARKDOWN_FIELDS, getReviewFieldDefinition
 
 describe("review field definitions", () => {
   test("maps markdown fields correctly", () => {
-    expect(REVIEW_MARKDOWN_FIELDS.has("sanction_details")).toBe(true);
-    expect(getReviewFieldDefinition("sanction_details").type).toBe("markdown");
+    expect(REVIEW_MARKDOWN_FIELDS.has("sanction_details_fr")).toBe(true);
+    expect(getReviewFieldDefinition("sanction_details_fr").type).toBe("markdown");
   });
 
   test("maps boolean fields correctly", () => {

@@ -114,7 +114,8 @@ const initialFormData: FormData = {
     response_delay_fr: "",
     response_delay_en: "",
     sanctioned_by_cnil: false,
-    sanction_details: "",
+    sanction_details_fr: "",
+    sanction_details_en: "",
     data_transfer_policy: false,
     privacy_policy_quote_fr: "",
     privacy_policy_quote_en: "",
@@ -398,7 +399,8 @@ export default function ServiceForm({
                     response_delay_fr: data.response_delay_fr || "",
                     response_delay_en: data.response_delay_en || "",
                     sanctioned_by_cnil: data.sanctioned_by_cnil || false,
-                    sanction_details: data.sanction_details || "",
+                    sanction_details_fr: data.sanction_details_fr || "",
+                    sanction_details_en: data.sanction_details_en || "",
                     data_transfer_policy: data.data_transfer_policy || false,
                     privacy_policy_quote_fr: data.privacy_policy_quote_fr || "",
                     privacy_policy_quote_en: data.privacy_policy_quote_en || "",
@@ -677,7 +679,8 @@ export default function ServiceForm({
         }
 
         const markdownFields: Array<keyof FormData> = [
-            "sanction_details",
+            "sanction_details_fr",
+            "sanction_details_en",
             "privacy_policy_quote_fr",
             "privacy_policy_quote_en",
             "comments",
@@ -872,7 +875,8 @@ export default function ServiceForm({
                 response_delay_fr: responseDelay,
                 response_delay_en: englishFor("response_delay", responseDelayOptions, responseDelay),
                 sanctioned_by_cnil: formData.sanctioned_by_cnil,
-                sanction_details: formData.sanction_details,
+                sanction_details_fr: formData.sanction_details_fr,
+                sanction_details_en: formData.sanction_details_en,
                 data_transfer_policy: formData.data_transfer_policy,
                 privacy_policy_quote_fr: formData.privacy_policy_quote_fr,
                 privacy_policy_quote_en: formData.privacy_policy_quote_en,
@@ -1912,10 +1916,31 @@ export default function ServiceForm({
                                                     </span>
                                                 </label>
                                                 <MarkdownEditor
-                                                    value={formData?.sanction_details || ""}
+                                                    value={formData?.sanction_details_fr || ""}
                                                     onChange={(val: string) =>
                                                         setFormData((prev) =>
-                                                            prev ? { ...prev, sanction_details: val } : prev,
+                                                            prev ? { ...prev, sanction_details_fr: val } : prev,
+                                                        )
+                                                    }
+                                                    placeholder={t.describeSanctions}
+                                                    maxLength={MARKDOWN_MAX_LENGTH}
+                                                    showCounter
+                                                />
+                                            </div>
+                                        )}
+
+                                        {formData?.sanctioned_by_cnil && (
+                                            <div className="mb-6">
+                                                <label>
+                                                    <span className="umd-label">
+                                                        {t.sanctionDetailsEn}
+                                                    </span>
+                                                </label>
+                                                <MarkdownEditor
+                                                    value={formData?.sanction_details_en || ""}
+                                                    onChange={(val: string) =>
+                                                        setFormData((prev) =>
+                                                            prev ? { ...prev, sanction_details_en: val } : prev,
                                                         )
                                                     }
                                                     placeholder={t.describeSanctions}

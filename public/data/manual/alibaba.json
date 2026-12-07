@@ -20,7 +20,7 @@
   "data_access_via_email": true,
   "url_export": "https://login.alibaba.com/newlogin/icbuLogin.htm?return_url=http%3A%2F%2Fmyprivacy.alibaba.com%2Fhome#/",
   "sanctioned_by_cnil": false,
-  "sanction_details": "/",
+  "sanction_details_fr": "/",
   "data_transfer_policy": true,
   "transfer_destination_countries": [
     "unspecified"

@@ -24,7 +24,7 @@
   "url_export": "https://www.klarna.com/fr/",
   "response_delay_fr": "1 mois conformément au RGPD",
   "sanctioned_by_cnil": true,
-  "sanction_details": "Sanctionné en 2024 par la Cour Administrative d'appel de Suède pour manque de transparence sur le traitement des données personnelles : amende de 670 000 euros.",
+  "sanction_details_fr": "Sanctionné en 2024 par la Cour Administrative d'appel de Suède pour manque de transparence sur le traitement des données personnelles : amende de 670 000 euros.",
   "data_transfer_policy": true,
   "privacy_policy_quote_fr": "Afin de fournir nos services et de mener nos activités, nous devons transférer vos données à caractère personnel en dehors de l’Union européenne (UE) ou de l’Espace économique européen (EEE). Cela se produit lorsque nous partageons vos informations au sein du groupe Klarna ou avec un fournisseur, un sous-traitant ou un magasin exerçant ses activités en dehors de l’UE/EEE.",
   "transfer_destination_countries": [
