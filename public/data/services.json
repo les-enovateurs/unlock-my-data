@@ -2182,18 +2182,20 @@
     "contacts": [
       {
         "type": "email",
-        "value": "privacy@epicgames.com",
+        "value": "privacy@support.epicgames.com",
         "purposes": [
-          "delete",
-          "export"
-        ]
+          "export",
+          "delete"
+        ],
+        "comment_fr": "la Politique de confidentialité indique que le mail peut etre utilisé pour \"exercer vos droits en tant que personne concernée\". Ces droits comprennent notamment \"accéder à vos données à caractère personnel; rectifier vos données à caractère personnel; supprimer vos données à caractère personnel (...) la portabilité des données, y compris la réception d'une copie de vos données à caractère personnel\". L'export peut néanmoins se faire directement depuis son compte Epic Games (voir ci-dessous).",
+        "comment_en": "The Privacy Policy states that the email can be used to \"exercise your data subject rights\". These rights include \"access your personal data; correct your personal data; deletion of your personal data (...) data portability, including receiving a copy of your personal data\". Export can however also be done directly from your Epic Games account (see below)"
       },
       {
         "type": "email",
         "value": "dpo@support.epicgames.com",
         "purposes": [
-          "delete",
-          "export"
+          "export",
+          "delete"
         ]
       }
     ],
