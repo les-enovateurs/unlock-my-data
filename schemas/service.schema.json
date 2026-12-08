@@ -196,6 +196,10 @@
             "$ref": "#/$defs/string"
         },
         "response_format": false,
+        "review": {
+            "description": "Review history",
+            "$ref": "#/$defs/reviews"
+        },
         "sanction_details_en": {
             "description": "Sanction details (EN)",
             "$ref": "#/$defs/string"
@@ -344,6 +348,11 @@
             "pattern": "^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$",
             "format": "email"
         },
+        "field": {
+            "description": "Field name",
+            "type": "string",
+            "pattern": "^\\w+$"
+        },
         "message": {
             "description": "Review message",
             "type": "object",
@@ -468,6 +477,64 @@
             "type": "array",
             "items": {
                 "$ref": "#/$defs/record"
+            },
+            "minItems": 1
+        },
+        "review": {
+            "description": "Review record",
+            "type": "object",
+            "properties": {
+                "field": {
+                    "description": "Field name",
+                    "$ref": "#/$defs/field"
+                },
+                "message": {
+                    "description": "Field comment",
+                    "$ref": "#/$defs/string"
+                },
+                "replies": {
+                    "description": "Messages exchanged",
+                    "$ref": "#/$defs/messages"
+                },
+                "resolved": {
+                    "description": "Is this resolved?",
+                    "type": "boolean"
+                },
+                "resolved_at": {
+                    "description": "Resolution timestamp",
+                    "$ref": "#/$defs/timestamp"
+                },
+                "resolved_by": {
+                    "description": "Resolution author",
+                    "$ref": "#/$defs/string"
+                },
+                "resolved_note": {
+                    "description": "Resolution comment",
+                    "$ref": "#/$defs/string"
+                },
+                "reviewer_name": {
+                    "description": "Reviewer name",
+                    "$ref": "#/$defs/string"
+                },
+                "timestamp": {
+                    "description": "Review timestamp",
+                    "$ref": "#/$defs/timestamp"
+                }
+            },
+            "additionalProperties": false,
+            "required": [
+                "field",
+                "message",
+                "resolved",
+                "reviewer_name",
+                "timestamp"
+            ]
+        },
+        "reviews": {
+            "description": "Review records",
+            "type": "array",
+            "items": {
+                "$ref": "#/$defs/review"
             },
             "minItems": 1
         },
