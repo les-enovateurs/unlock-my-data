@@ -1,8 +1,8 @@
-import type { Service } from "@/constants/protectData";
+import { NO_CHOICE_SERVICES, type Service } from "@/constants/protectData";
 import { contactsFor } from "@/lib/contacts";
 import { EU_COUNTRIES, HIGH_RISK_COUNTRIES, MEDIUM_RISK_COUNTRIES } from "@/constants/euCountries";
 
-export type RiskLevel = "high" | "medium" | "low" | "unknown";
+export type RiskLevel = "high" | "medium" | "low" | "unknown" | "noChoice";
 
 interface BreachInfo {
   pwnCount: number;
@@ -132,7 +132,7 @@ export function calculateBatchRisks(
       breaches: breachData[service.slug],
       manualData: manualData[service.slug],
     });
-    levels[service.slug] = getRiskLevel(riskScore);
+    levels[service.slug] = NO_CHOICE_SERVICES.has(service.slug) ? "noChoice" : getRiskLevel(riskScore);
     scores[service.slug] = riskScore;
   }
 

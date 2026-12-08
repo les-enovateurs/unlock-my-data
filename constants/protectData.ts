@@ -35,6 +35,15 @@ export const SERVICE_CATEGORIES: Record<string, string[]> = {
   food: ["marmiton", "jowfr", "deliveroo", "mcdonalds"]
 };
 
+// Public services nobody can opt out of: rating them "high risk" would push
+// people towards an exit that does not exist.
+export const NO_CHOICE_SERVICES = new Set([
+  ...SERVICE_CATEGORIES.public,
+  "caisse-nationale-dassurance-maladie",
+  "mon-espace-sante",
+  "carte-vitale",
+]);
+
 export interface Service {
   slug: string;
   name: string;

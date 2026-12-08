@@ -3,12 +3,14 @@
 import React, { createContext, useContext, useState, useEffect, useMemo, useCallback, useRef } from "react";
 import {
   PROTECT_DATA_SELECTION_KEY,
+  NO_CHOICE_SERVICES,
   type Service,
   type ServiceDetails,
   type AnalysisResult,
   type SaveData
 } from "@/constants/protectData";
 import { useRiskData } from "@/hooks/useRiskData";
+import type { RiskLevel } from "@/lib/riskCalculation";
 import { useServiceProgress } from "@/hooks/useServiceProgress";
 import { EU_COUNTRIES } from "@/constants/euCountries";
 import Translator from "@/components/tools/t";
@@ -54,7 +56,7 @@ interface ProtectDataContextType {
   actionsToProcess: ActionToProcess[];
   riskStats: any;
   serviceProgress: any;
-  quickRiskCache: Record<string, "high" | "medium" | "low" | "unknown">;
+  quickRiskCache: Record<string, RiskLevel>;
 }
 
 const ProtectDataContext = createContext<ProtectDataContextType | undefined>(undefined);
@@ -342,7 +344,7 @@ export function ProtectDataProvider({ children, lang = "fr", preselectedSlug }: 
         serviceDetail.riskScore! += Math.min(breaches.length * 10, 40);
       }
 
-      serviceDetail.riskScore = Math.min(100, serviceDetail.riskScore!);
+      serviceDetail.riskScore = NO_CHOICE_SERVICES.has(slug) ? 0 : Math.min(100, serviceDetail.riskScore!);
       details[slug] = serviceDetail;
     });
 
@@ -579,7 +581,7 @@ function calculateAnalysis(
       });
     }
 
-    if (detail.sanctionedByCnil || trackerCount > 10) {
+    if ((detail.sanctionedByCnil || trackerCount > 10) && !NO_CHOICE_SERVICES.has(service.slug)) {
       serviceActions.push({ text: t.t("actionDeleteAccount"), type: "delete_account", priority: "urgent" });
       highestPriority = "urgent";
     }

@@ -122,6 +122,8 @@ export default function ProtectAdvanced({ lang }: { lang: string }) {
     const lvl = quickRiskCache[slug];
     if (lvl === "high")
       return { label: t.t("highRisk"), cls: "text-umd-red-700 bg-umd-red-50 border-umd-red-200" };
+    if (lvl === "noChoice")
+      return { label: t.t("noChoiceService"), cls: "text-umd-slate-700 bg-umd-slate-50 border-umd-slate-200" };
     if (lvl === "medium")
       return { label: t.t("mediumRisk"), cls: "text-[#9a6a00] bg-umd-amber-50 border-[#f3d27a]" };
     return { label: t.t("lowRisk"), cls: "text-umd-green-700 bg-umd-green-50 border-umd-green-200" };

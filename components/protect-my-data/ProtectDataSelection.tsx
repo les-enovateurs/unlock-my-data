@@ -1,5 +1,6 @@
 "use client";
 
+import type { RiskLevel } from "@/lib/riskCalculation";
 import { useEffect } from "react";
 import Image from "next/image";
 import { Search, ArrowRight, ShieldCheck, ListChecks, Check, CornerDownLeft } from "lucide-react";
@@ -25,7 +26,7 @@ interface ProtectDataSelectionProps {
   };
   filteredServices: Service[];
   toggleService: (slug: string) => void;
-  quickRiskCache: Record<string, "high" | "medium" | "low" | "unknown">;
+  quickRiskCache: Record<string, RiskLevel>;
   goToAnalysis: () => void;
 }
 
