@@ -9,16 +9,19 @@ import {
     ShieldAlert, Compass, ArrowRight, Scale, Trash2, BookOpenText, Mail, Copy
 } from "lucide-react";
 import ReactMarkdown from "react-markdown";
+import Select, { StylesConfig } from "react-select";
 import { useLanguage } from "@/context/LanguageContext";
 import Translator from "@/components/tools/t";
 import dict from "@/i18n/Comparatif.json";
 import { SERVICE_CATEGORIES } from '../constants/protectData';
 import { getEmailTemplate } from '../constants/emailTemplates';
 import { ComparatifComponentProps, Service } from "./comparatif/types";
-import { toVerdictInput, trackersGood, verdictOf, Criterion, BreachKind, VerdictInput } from "./comparatif/verdict";
+import { toVerdictInput, trackersGood, verdictOf, BreachKind, VerdictInput } from "./comparatif/verdict";
 import enforcementIndex from "../public/data/enforcement/index-by-slug.json";
 import ProtectActionDrawer from "./protect-my-data/ProtectActionDrawer";
 import { localizedCountry } from "@/lib/geo/serviceGeo";
+import { ficheHref } from "@/components/company/ficheTabs";
+import { altLabel } from "@/components/company/manual-components/altLabels";
 import type { Service as PdService } from "@/constants/protectData";
 
 // Slug -> canonical category
@@ -26,6 +29,15 @@ const SLUG_TO_CATEGORY: Record<string, string> = {};
 for (const [category, slugs] of Object.entries(SERVICE_CATEGORIES)) {
     slugs.forEach(slug => { SLUG_TO_CATEGORY[slug] = category; });
 }
+
+type PickerOption = { value: string; label: string };
+type PickerGroup = { label: string; options: PickerOption[] };
+
+const PICKER_STYLES: StylesConfig<PickerOption, false, PickerGroup> = {
+    control: base => ({ ...base, minHeight: 44, borderColor: "var(--slate-300)", borderRadius: "var(--umd-radius-md)", boxShadow: "none" }),
+    menu: base => ({ ...base, zIndex: 20 }),
+    groupHeading: base => ({ ...base, color: "var(--fg2)" }),
+};
 
 // Display labels per category (picker optgroups + criteria row)
 const CATEGORY_LABELS: Record<string, { fr: string; en: string }> = {
@@ -81,7 +93,7 @@ interface ManualData {
 }
 // Compare record shape (exodus permissions/trackers)
 interface CompareData {
-    trackers?: unknown[];
+    trackers?: number[];
 }
 
 // Derived model per service, used by every criterion row.
@@ -118,17 +130,21 @@ function CmpHead({ m, win, label, locale }: { m: ServiceModel; win: boolean; lab
             <p style={{ fontSize: 13, margin: "2px 0 0", color: "var(--fg2)" }}>
                 {CATEGORY_LABELS[m.category]?.[locale === "fr" ? "fr" : "en"] ?? m.category} · {localizedCountry(locale, svc.country_code, "—")}
             </p>
+            <Link href={ficheHref(locale, m.slug)} prefetch={false} className="umd-btn umd-btn-ghost umd-btn-sm" style={{ marginTop: 10 }}>
+                {locale === "fr" ? "Voir la fiche" : "See the fiche"}<ArrowRight className="h-4 w-4" aria-hidden="true" />
+            </Link>
         </div>
     );
 }
 
 // g: true=favorable, false=unfavorable, null=neutral
-function CmpRow({ label, a, b, detailed, note }: {
+function CmpRow({ label, a, b, detailed, note, detail }: {
     label: string;
     a: { v: string; g?: boolean | null };
     b: { v: string; g?: boolean | null };
     detailed?: boolean;
     note?: string | null;
+    detail?: { a: React.ReactNode; b: React.ReactNode };
 }) {
     const winA = a.g === true && b.g !== true;
     const winB = b.g === true && a.g !== true;
@@ -150,9 +166,32 @@ function CmpRow({ label, a, b, detailed, note }: {
             <div style={{ flex: 1, display: "flex", justifyContent: "center" }}>
                 <div style={{ background: detailed && winB ? "var(--green-50)" : "transparent", borderRadius: "var(--umd-radius-pill)", display: "inline-flex" }}>{cell(b.v, b.g, winB)}</div>
             </div>
+            {detail && (
+                <div className="w-full flex gap-4 sm:gap-0" style={{ marginTop: 8 }}>
+                    <div style={{ flex: 1, minWidth: 0 }}>{detail.a}</div>
+                    <div className="hidden sm:block sm:w-[184px] shrink-0" />
+                    <div style={{ flex: 1, minWidth: 0 }}>{detail.b}</div>
+                </div>
+            )}
             {note && <p className="w-full" style={{ margin: "8px 0 0", textAlign: "center", fontSize: 12.5, lineHeight: 1.45, color: "var(--fg2)" }}>{note}</p>}
         </div>
     );
+}
+
+function DetailList({ items }: { items: { label: string; href?: string }[] }) {
+    return (
+        <ul style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: 6, listStyle: "none", margin: 0, padding: 0 }}>
+            {items.map(it => (
+                <li key={it.label} className="umd-chip" style={{ fontSize: 12.5 }}>
+                    {it.href ? <Link href={it.href} prefetch={false}>{it.label}</Link> : it.label}
+                </li>
+            ))}
+        </ul>
+    );
+}
+
+function DetailText({ children }: { children: React.ReactNode }) {
+    return <p style={{ margin: 0, textAlign: "center", fontSize: 12.5, lineHeight: 1.45, color: "var(--fg2)" }}>{children}</p>;
 }
 
 function CmpSection({ icon, title, children }: { icon: React.ReactNode; title: string; children: React.ReactNode }) {
@@ -285,6 +324,7 @@ export default function ComparatifComponent({ locale }: ComparatifComponentProps
     const [openGuide, setOpenGuide] = useState<null | "migration" | "delete" | "mail">(null);
     const [manualCache, setManualCache] = useState<Record<string, ManualData>>({});
     const [compareCache, setCompareCache] = useState<Record<string, CompareData>>({});
+    const [trackerNames, setTrackerNames] = useState<Record<number, string>>({});
 
     const { setLang } = useLanguage();
     useEffect(() => { setLang(locale as 'fr' | 'en'); }, [locale, setLang]);
@@ -320,6 +360,14 @@ export default function ComparatifComponent({ locale }: ComparatifComponentProps
         return () => { alive = false; };
     }, [aId, bId]);
 
+    useEffect(() => {
+        import("../public/data/compare/trackers.json").then(mod => {
+            const map: Record<number, string> = {};
+            (mod.default as { id: number; name: string }[]).forEach(t => { map[t.id] = t.name; });
+            setTrackerNames(map);
+        }).catch(() => {});
+    }, []);
+
     const buildModel = useCallback((slug: string): ServiceModel | null => {
         const svc = byId[slug];
         if (!svc) return null;
@@ -343,16 +391,18 @@ export default function ComparatifComponent({ locale }: ComparatifComponentProps
     const a = buildModel(aId);
     const b = buildModel(bId);
 
-    // Picker options grouped by category
-    const grouped = useMemo(() => {
-        const map: Record<string, Service[]> = {};
+    const pickerGroups = useMemo(() => {
+        const lang = isFr ? "fr" : "en";
+        const map: Record<string, PickerOption[]> = {};
         services.forEach(s => {
             const cat = SLUG_TO_CATEGORY[s.slug] || 'other';
-            (map[cat] = map[cat] || []).push(s);
+            (map[cat] = map[cat] || []).push({ value: s.slug, label: s.name });
         });
-        Object.values(map).forEach(arr => arr.sort((x, y) => x.name.localeCompare(y.name)));
-        return map;
-    }, [services]);
+        const catName = (cat: string) => CATEGORY_LABELS[cat]?.[lang] ?? cat;
+        return Object.keys(map)
+            .sort((x, y) => Number(x === "other") - Number(y === "other") || catName(x).localeCompare(catName(y)))
+            .map(cat => ({ label: catName(cat), options: map[cat].sort((x, y) => x.label.localeCompare(y.label)) }));
+    }, [services, isFr]);
 
     const loadDomain = useCallback((d: { a: string; b: string }) => {
         setAId(d.a);
@@ -383,12 +433,6 @@ export default function ComparatifComponent({ locale }: ComparatifComponentProps
     const breachLabel = (kinds: BreachKind[]) => kinds.length
         ? kinds.map(k => BREACH_LABELS[k][isFr ? "fr" : "en"]).join(" · ")
         : (isFr ? "Aucune connue" : "None known");
-    const CRITERION_LABELS: Record<Criterion, { fr: string; en: string }> = {
-        eu: { fr: "hébergement dans l'UE", en: "EU hosting" },
-        independent: { fr: "indépendance d'un géant tech", en: "independence from a tech giant" },
-        trackers: { fr: "peu de traceurs", en: "few trackers" },
-        incidents: { fr: "aucune sanction ni fuite connue", en: "no known fine or breach" },
-    };
 
     const guessedEu = [a, b].filter(m => m.euFromCountry);
     const fromFicheNo = [a, b].filter(m => !m.euFromCountry && !m.euStorage);
@@ -397,18 +441,42 @@ export default function ComparatifComponent({ locale }: ComparatifComponentProps
         guessedEu.length ? (isFr ? `${names(guessedEu)} : la fiche ne dit pas où sont stockées les données, la réponse est déduite du pays du siège.` : `${names(guessedEu)}: the fiche does not say where data is stored, the answer is inferred from the head-office country.`) : "",
     ].filter(Boolean).join(" ") || null;
     const unmeasured = [a, b].filter(m => m.trackers == null);
-    const trackersNote = (isFr
-        ? "Mesurés dans l'application Android. Vert : 0 à 2 · neutre : 3 à 6 · rouge : 7 ou plus. Un ou deux traceurs d'écart ne départagent pas."
-        : "Measured in the Android app. Green: 0 to 2 · neutral: 3 to 6 · red: 7 or more. A gap of one or two trackers does not decide.")
-        + (unmeasured.length ? (isFr ? ` Aucune application Android analysée pour ${names(unmeasured)}.` : ` No Android app analysed for ${names(unmeasured)}.`) : "");
-
-    const verdictDetail = verdict.winner
-        ? (isFr ? "Fait mieux sur : " : "Does better on: ") + verdict.won.map(c => CRITERION_LABELS[c][isFr ? "fr" : "en"]).join(", ") + "."
-        : verdict.reason === "noTrackers"
+    const verdictDetail = verdict.winner ? null : verdict.reason === "noTrackers"
             ? (isFr ? `Pas de verdict : les traceurs de ${names(unmeasured)} n'ont pas été mesurés. Sans cette mesure, la comparaison serait incomplète.` : `No verdict: trackers were not measured for ${names(unmeasured)}. Without that measure the comparison would be incomplete.`)
             : verdict.reason === "giant"
                 ? (isFr ? `${(verdict.giant === "a" ? a : b).svc.name} fait mieux sur plus de critères, mais appartient à un géant du numérique : nous ne le recommandons jamais face à un service indépendant.` : `${(verdict.giant === "a" ? a : b).svc.name} does better on more criteria, but belongs to a tech giant: we never recommend it over an independent service.`)
                 : (isFr ? "Chaque service fait mieux sur autant de critères. Le détail ci-dessous aide à choisir." : "Each service does better on as many criteria. The detail below helps you choose.");
+
+    const trackersDetail = (m: ServiceModel) => {
+        const ids = compareCache[m.slug]?.trackers;
+        if (!ids) return <DetailText>{isFr ? "Aucune application Android analysée." : "No Android app analysed."}</DetailText>;
+        return ids.length ? <DetailList items={ids.map(id => ({ label: trackerNames[id] ?? `#${id}` }))} /> : null;
+    };
+
+    const toItem = (slug: string) => byId[slug]
+        ? { label: byId[slug].name, href: ficheHref(locale, slug) }
+        : { label: altLabel(slug) };
+
+    const alternativesOf = (m: ServiceModel): { v: string; g?: boolean; detail: React.ReactNode } => {
+        const listed = m.svc.alternatives?.length
+            ? m.svc.alternatives.map(toItem)
+            : m.migration ? [{ label: m.migration.name }] : [];
+        if (listed.length) return {
+            v: `${listed.length} ${isFr ? "proposée" : "suggested"}${isFr && listed.length > 1 ? "s" : ""}`,
+            detail: <DetailList items={listed} />,
+        };
+        if (m.svc.better_alternative) return {
+            v: isFr ? "C'est une alternative" : "It is an alternative", g: true,
+            detail: <DetailText>{isFr ? m.svc.better_alternative_explication_fr : m.svc.better_alternative_explication_en || m.svc.better_alternative_explication_fr}</DetailText>,
+        };
+        if (m.euStorage && !m.bigTech) return {
+            v: isFr ? "Déjà recommandable" : "Already fine", g: true,
+            detail: <DetailText>{isFr ? "Hébergé dans l'UE et indépendant des géants du numérique." : "Hosted in the EU and independent from tech giants."}</DetailText>,
+        };
+        return { v: isFr ? "Aucune proposée pour l'instant" : "None suggested yet", detail: null };
+    };
+    const altA = alternativesOf(a);
+    const altB = alternativesOf(b);
 
     const rows = {
         type: <CmpRow label={isFr ? "Type de service" : "Service type"} a={{ v: catLabel(a) }} b={{ v: catLabel(b) }} detailed={detailed} />,
@@ -416,10 +484,10 @@ export default function ComparatifComponent({ locale }: ComparatifComponentProps
         eu: <CmpRow label={isFr ? "Hébergement UE / EEE" : "EU / EEA hosting"} a={{ v: yesNo(a.euStorage), g: a.euStorage }} b={{ v: yesNo(b.euStorage), g: b.euStorage }} detailed={detailed} note={euNote} />,
         gafam: <CmpRow label={isFr ? "Indépendant d'un géant tech" : "Independent from a tech giant"} a={{ v: giantLabel(a), g: !a.bigTech }} b={{ v: giantLabel(b), g: !b.bigTech }} detailed={detailed}
             note={a.bigTech || b.bigTech ? (isFr ? "Appartient à un géant du numérique américain ou chinois (Alphabet, Meta, Amazon, Microsoft, Apple, ByteDance, Alibaba, Tencent…)." : "Owned by a US or Chinese tech giant (Alphabet, Meta, Amazon, Microsoft, Apple, ByteDance, Alibaba, Tencent…).") : null} />,
-        trackers: <CmpRow label={isFr ? "Traceurs détectés" : "Trackers detected"} a={{ v: tlA.t, g: tlA.g }} b={{ v: tlB.t, g: tlB.g }} detailed={detailed} note={trackersNote} />,
+        trackers: <CmpRow label={isFr ? "Traceurs détectés" : "Trackers detected"} a={{ v: tlA.t, g: tlA.g }} b={{ v: tlB.t, g: tlB.g }} detailed={detailed} detail={{ a: trackersDetail(a), b: trackersDetail(b) }} />,
         breach: <CmpRow label={isFr ? "Sanction / fuite connue" : "Known sanction / breach"} a={{ v: breachLabel(a.breachKinds), g: !a.breach }} b={{ v: breachLabel(b.breachKinds), g: !b.breach }} detailed={detailed}
             note={a.breach || b.breach ? (isFr ? "Sanctions de la CNIL ou d'une autre autorité européenne visant le service lui-même (pas sa maison mère), et fuites de données signalées." : "Fines from the CNIL or another European authority against the service itself (not its parent), and reported data breaches.") : null} />,
-        alt: <CmpRow label={isFr ? "Alternative souveraine" : "Sovereign alternative"} a={{ v: a.migration?.name ?? (a.euStorage && !a.bigTech ? (isFr ? "Déjà recommandable" : "Already fine") : (isFr ? "À étudier" : "To review")) }} b={{ v: b.migration?.name ?? (b.euStorage && !b.bigTech ? (isFr ? "Déjà recommandable" : "Already fine") : (isFr ? "À étudier" : "To review")) }} detailed={detailed} />,
+        alt: <CmpRow label={isFr ? "Alternatives" : "Alternatives"} a={{ v: altA.v, g: altA.g }} b={{ v: altB.v, g: altB.g }} detailed={detailed} detail={altA.detail || altB.detail ? { a: altA.detail, b: altB.detail } : undefined} />,
     };
 
     const migration = loser?.migration;
@@ -479,15 +547,17 @@ export default function ComparatifComponent({ locale }: ComparatifComponentProps
                 { label: isFr ? "Service B" : "Service B", value: bId, set: setBId, exclude: aId }].map((p, i) => (
                     <div key={i} style={{ flex: 1, minWidth: 200 }}>
                         <label style={{ display: "block", fontSize: 12.5, fontWeight: 600, color: "var(--fg2)", marginBottom: 6 }}>{p.label}</label>
-                        <select className="umd-input" aria-label={p.label} value={p.value} onChange={e => p.set(e.target.value)}>
-                            {Object.keys(grouped).sort((x, y) => Number(x === "other") - Number(y === "other") || (CATEGORY_LABELS[x]?.[isFr ? "fr" : "en"] ?? x).localeCompare(CATEGORY_LABELS[y]?.[isFr ? "fr" : "en"] ?? y)).map(cat => (
-                                <optgroup key={cat} label={isFr ? (CATEGORY_LABELS[cat]?.fr ?? cat) : (CATEGORY_LABELS[cat]?.en ?? cat)}>
-                                    {grouped[cat].filter(s => s.slug !== p.exclude).map(s => (
-                                        <option key={s.slug} value={s.slug}>{s.name}</option>
-                                    ))}
-                                </optgroup>
-                            ))}
-                        </select>
+                        <Select<PickerOption, false, PickerGroup>
+                            instanceId={`compare-picker-${i}`}
+                            aria-label={p.label}
+                            options={pickerGroups}
+                            value={byId[p.value] ? { value: p.value, label: byId[p.value].name } : null}
+                            onChange={o => o && p.set(o.value)}
+                            isOptionDisabled={o => o.value === p.exclude}
+                            placeholder={isFr ? "Rechercher un service…" : "Search a service…"}
+                            noOptionsMessage={() => isFr ? "Aucun service trouvé" : "No service found"}
+                            styles={PICKER_STYLES}
+                        />
                     </div>
                 ))}
             </div>
@@ -516,9 +586,6 @@ export default function ComparatifComponent({ locale }: ComparatifComponentProps
                     <div style={{ flex: 1, minWidth: 220 }}>
                         <p style={{ margin: 0, fontWeight: 700, fontSize: 16, color: "var(--green-700)" }}>
                             {isFr ? `${winner.svc.name} respecte davantage vos données` : `${winner.svc.name} respects your data more`}
-                        </p>
-                        <p style={{ margin: "3px 0 0", fontSize: 13.5, lineHeight: 1.5, color: "var(--fg2)" }}>
-                            {verdictDetail}
                         </p>
                     </div>
                 </div>
