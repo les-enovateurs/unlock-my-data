@@ -29,7 +29,7 @@
   "details_required_documents_en": "Not mentioned",
   "confidentiality_policy_url_en": "https://doc-hosting.flycricket.io/medtimer-privacy-policy/ebc3e7a7-ae94-478a-b67a-39579abee015/privacy",
   "privacy_policy_quote_fr": "Les données de localisation ne sont ni stockées, ni enregistrées, ni transmises à des serveurs externes, ni partagées avec des tiers. Elles sont traitées temporairement dans la mémoire de votre appareil, uniquement le temps nécessaire au fonctionnement du geofencing. MedTimer ne demande ni inscription ni compte, et ne collecte aucune autre information personnelle identifiable.",
-  "data_access_type": "via mail",
+  "data_access_type_fr": "via mail",
   "privacy_policy_quote_en": "Location data is not stored, logged, transmitted to any external servers, or shared with third parties . It is processed temporarily in-memory on your device only for as long as needed to operate the geofencing functionality. MedTimer does not require user registration or accounts, and does not collect any other personal identifiable information.",
   "updated_by": "Jérémy Pastouret",
   "updated_at": "2026-11-30",

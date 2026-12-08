@@ -20,7 +20,7 @@
   "confidentiality_policy_url_fr": "https://www.magasins-u.com/donnees-personnelles",
   "data_access_via_postal": false,
   "data_access_via_form": true,
-  "data_access_type": "Envoyer un email, remplir le formulaire ou également accéder et modifier certaines données en vous connectant à votre Espace Client",
+  "data_access_type_fr": "Envoyer un email, remplir le formulaire ou également accéder et modifier certaines données en vous connectant à votre Espace Client",
   "data_access_via_email": true,
   "data_access_via_other": true,
   "leaks": [

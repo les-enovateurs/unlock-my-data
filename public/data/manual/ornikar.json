@@ -3,7 +3,7 @@
   "logo": "/img/logos/ornikar.webp",
   "country_code": "fr",
   "belongs_to_group": true,
-  "group_name": "Marianne Formation (Ornikar)",
+  "group_name": "Marianne Formation",
   "contacts": [
     {
       "type": "email",
@@ -32,7 +32,7 @@
   "confidentiality_policy_url_fr": "https://www.ornikar.com/a-propos/charte-de-confidentialite",
   "data_access_via_postal": true,
   "data_access_via_form": false,
-  "data_access_type": "Suppression du compte directement dans l'appli (Profil > Gérer mon compte > Supprimer mon compte). Autres droits : e-mail à donneespersonnelles@ornikar.com ou courrier, en précisant le motif, l'adresse de réponse et la société concernée. Identité à justifier par tout moyen (infos supplémentaires en cas de doute)",
+  "data_access_type_fr": "Suppression du compte directement dans l'appli (Profil > Gérer mon compte > Supprimer mon compte). Autres droits : e-mail à donneespersonnelles@ornikar.com ou courrier, en précisant le motif, l'adresse de réponse et la société concernée. Identité à justifier par tout moyen (infos supplémentaires en cas de doute)",
   "data_access_type_en": "Account deletion directly in the app (Profile > Manage my account > Delete my account). Other rights: email donneespersonnelles@ornikar.com or post, stating the reason, reply address and company concerned. Identity to be proven by any means (more information if in doubt)",
   "data_access_via_email": true,
   "data_access_via_other": true,
@@ -49,14 +49,12 @@
   "response_delay_fr": "1 mois conformément au RGPD",
   "sanctioned_by_cnil": false,
   "data_transfer_policy": true,
-  "privacy_policy_quote_fr": "« Certains de ces prestataires peuvent se trouver en dehors de l’Union Européenne, impliquant un transfert de données, encadré conformément aux garanties prévues par le Chapitre V du RGPD. »",
+  "privacy_policy_quote_fr": "Vos données personnelles sont principalement conservées sur des serveurs situés au sein de l'Union européenne.\n\n\n\nPar ailleurs, si et lorsque Vos données venaient à être transférées hors de l’Union européenne et de l’Espace Économique Européen, par le biais de nos sous-traitants notamment, Nous apporterions une attention toute particulière à ce que ces derniers traitent \\[...]\n\n\n\nA ce jour, Ornikar opère un transfert de données personnelles dans les pays suivants :\n\n* Etats-Unis, (transfert encadré par le Data Privacy Framework ou les clauses contractuelles types)\n* Maurice,  (transfert encadré par les clauses contractuelles types) - Services Education\n* Madagascar,  (transfert encadré par les clauses contractuelles types) - Services Education\n* Maroc, (transfert encadré par les clauses contractuelles types) - Services Assurance et Education",
   "outside_eu_storage": true,
-  "comments": "Ornikar est la marque commerciale de Marianne Formation (SAS, 170 boulevard de la Villette, Paris). Politique de confidentialité mise à jour le 7 juillet 2026. Transferts hors UE possibles via des prestataires, sans liste de pays. Réponse sous 1 mois (prolongeable de 2 mois). Fuite d'octobre 2024 vérifiée avec l'e-mail de notification reçu par le contributeur (capture disponible) et un article de presse. Pas de sanction CNIL connue.",
-  "comments_en": "Ornikar is the brand of Marianne Formation (SAS, 170 boulevard de la Villette, Paris). Privacy policy updated on 7 July 2026. Possible transfers outside the EU through providers, no list of countries. Response within 1 month (extendable by 2 months). October 2024 leak verified with the notification email received by the contributor (screenshot available) and a press article. No known CNIL sanction.",
   "better_alternative": false,
   "created_at": "2026-11-11",
   "created_by": "wassym",
-  "status": "changes_requested",
+  "status": "published",
   "review": [
     {
       "field": "details_required_documents_fr",
@@ -73,14 +71,10 @@
       "resolved": false
     }
   ],
-  "updated_by": "wassym",
-  "updated_at": "2026-11-24",
+  "updated_by": "Charlotte L",
+  "updated_at": "2026-12-06",
   "details_required_documents_en": "Proof of identity by any means; additional information may be requested if there is reasonable doubt about identity.",
-  "privacy_policy_quote_en": "\"Some of these service providers may be located outside the European Union, involving a transfer of data, governed in accordance with the guarantees provided for in Chapter V of the GDPR.\" (translation of the French policy, which has no English version)",
-  "playstore": {
-    "id": "com.ornikar.learning",
-    "name": "Code de la route 2026 & permis"
-  },
+  "privacy_policy_quote_en": "Your personal data is primarily stored on servers located within the European Union.\n\n\n\nFurthermore, if and when your data is transferred outside the European Union and the European Economic Area—notably through our processors—we will take special care to ensure that they process \\[...]\n\n\n\nTo date, Ornikar transfers personal data to the following countries:\n\nUnited States (transfer governed by the Data Privacy Framework or standard contractual clauses)\n\nMauritius (transfers governed by the Standard Contractual Clauses) – Education Services\n\nMadagascar (transfers governed by the Standard Contractual Clauses) – Education Services\n\nMorocco (transfers governed by the Standard Contractual Clauses) – Insurance and Education Services",
   "data_breaches": [
     {
       "date": "2024-10-24",
@@ -102,5 +96,16 @@
       "verified_by_manual": true,
       "manual_contributor": "wassym"
     }
-  ]
+  ],
+  "response_delay_en": "1 month in accordance with the GDPR",
+  "transfer_destination_countries": [
+    "us",
+    "mu",
+    "mg",
+    "ma"
+  ],
+  "playstore": {
+    "id": "com.ornikar.learning",
+    "name": "Code de la route 2026 & permis"
+  }
 }

@@ -1,8 +1,8 @@
 {
   "app_name": "La Poste",
   "handle": "fr.laposte.lapostemobile",
-  "version": "8.13.3",
-  "report_date": "2026-11-04T19:46:24.000Z",
+  "version": "8.13.4",
+  "report_date": "2026-12-03T09:25:49.000Z",
   "permissions": [
     "android.permission.ACCESS_COARSE_LOCATION",
     "android.permission.ACCESS_FINE_LOCATION",

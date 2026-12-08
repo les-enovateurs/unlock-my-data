@@ -16,7 +16,7 @@ export interface FormData {
     details_required_documents_en: string;
     data_access_via_postal: boolean;
     data_access_via_form: boolean;
-    data_access_type: string;
+    data_access_type_fr: string;
     data_access_type_en: string;
     data_access_via_email: boolean;
     data_access_via_other: boolean;
@@ -27,7 +27,8 @@ export interface FormData {
     response_delay_fr: string;
     response_delay_en: string;
     sanctioned_by_cnil: boolean;
-    sanction_details: string;
+    sanction_details_fr: string;
+    sanction_details_en: string;
     data_transfer_policy: boolean;
     privacy_policy_quote_fr: string;
     privacy_policy_quote_en: string;

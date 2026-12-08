@@ -59,7 +59,8 @@ interface FullServiceData extends ReviewService {
   response_delay_fr?: string;
   response_delay_en?: string;
   sanctioned_by_cnil?: boolean;
-  sanction_details?: string;
+  sanction_details_fr?: string;
+  sanction_details_en?: string;
   data_transfer_policy?: boolean;
   privacy_policy_quote_fr?: string;
   privacy_policy_quote_en?: string;
@@ -99,7 +100,7 @@ const FIELD_CATEGORIES = {
       "details_required_documents_fr", "details_required_documents_autre", "details_required_documents_en",
       "data_access_via_postal", "data_access_via_form", "data_access_via_email",
       "data_access_via_other",
-      "data_access_type", "data_access_type_en",
+      "data_access_type_fr", "data_access_type_en",
       "url_export", "address_export", "response_delay_fr", "response_delay_autre", "response_delay_en",
       "response_format_fr", "response_format_autre", "response_format_en"]
   },
@@ -109,7 +110,7 @@ const FIELD_CATEGORIES = {
     iconBgClass: "bg-accent/10",
     fields: ["confidentiality_policy_url_fr", "confidentiality_policy_url_en", "privacy_policy_quote_fr", "privacy_policy_quote_en",
       "data_transfer_policy", "transfer_destination_countries",
-      "outside_eu_storage", "sanctioned_by_cnil", "sanction_details"]
+      "outside_eu_storage", "sanctioned_by_cnil", "sanction_details_fr", "sanction_details_en"]
   },
   alternative: {
     icon: Star,
@@ -140,7 +141,8 @@ const CONDITIONAL_FIELDS: Record<string, (values: Record<string, any>, lang: str
   details_required_documents_en: (values) => values.details_required_documents_fr !== "Autre",
 
   // Privacy
-  sanction_details: (values) => values.sanctioned_by_cnil === true,
+  sanction_details_fr: (values) => values.sanctioned_by_cnil === true,
+  sanction_details_en: (values) => values.sanctioned_by_cnil === true,
 };
 
 

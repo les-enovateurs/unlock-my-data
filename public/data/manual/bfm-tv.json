@@ -10,7 +10,7 @@
   "confidentiality_policy_url_fr": "https://www.bfmtv.com/politique-donnees-personnelles/",
   "data_access_via_postal": true,
   "data_access_via_form": true,
-  "data_access_type": "Remplir le formulaire afin de demander d'exercer ses droits sur les données personnelles",
+  "data_access_type_fr": "Remplir le formulaire afin de demander d'exercer ses droits sur les données personnelles",
   "data_access_type_en": "Fill out the form to request to exercise your rights regarding personal data",
   "data_access_via_email": false,
   "url_export": "https://cmacgm-privacy.my.onetrust.com/webform/828cae18-2ac4-4e7a-8996-40b79e5d44a4/155823b7-a2d5-4eba-a836-723421320d23",

@@ -17,7 +17,7 @@
   "confidentiality_policy_url_en": "https://www.strava.com/legal/privacy#how-information-is-shared",
   "data_access_via_postal": true,
   "data_access_via_form": true,
-  "data_access_type": "Récupération des données accessibles dans les \"paramètres\" strava, puis dans la rubrique \"Mon compte\", puis \"Télécharger ou supprimer le compte",
+  "data_access_type_fr": "Récupération des données accessibles dans les \"paramètres\" strava, puis dans la rubrique \"Mon compte\", puis \"Télécharger ou supprimer le compte",
   "data_access_type_en": "Retrieval of data accessible in the \"settings\" strava, then in the \"My account\" section, then \"Download or delete the account",
   "data_access_via_email": true,
   "response_format_fr": "zip",

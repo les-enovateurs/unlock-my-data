@@ -17,7 +17,7 @@
   "details_required_documents_en": "You need to be connected to their account",
   "data_access_via_postal": false,
   "data_access_via_form": true,
-  "data_access_type": "Début via e-mail puis via chat sur une plateforme d'échange",
+  "data_access_type_fr": "Début via e-mail puis via chat sur une plateforme d'échange",
   "data_access_type_en": "Start via email then via chat on a platform of exchange",
   "data_access_via_email": true,
   "response_format_fr": "Fichier zip avec mot de passe envoyé par sms contenant un excel",

@@ -15,7 +15,7 @@
   "response_delay_fr": "Sous 1 mois conformément au RGPD",
   "response_delay_en": "Within 1 month according to the RGPD",
   "sanctioned_by_cnil": true,
-  "sanction_details": "### [SAN-2025-004](https://www.cnil.fr/fr/publicites-inserees-entre-les-courriels-et-cookies-la-cnil-sanctionne-google-dune-amende-de-325) - 325.0M€",
+  "sanction_details_fr": "### [SAN-2025-004](https://www.cnil.fr/fr/publicites-inserees-entre-les-courriels-et-cookies-la-cnil-sanctionne-google-dune-amende-de-325) - 325.0M€",
   "sanction_details_en": "Sanction CNIL GOOGLE LLC and GOOGLE IRELAND LIMITED on December 31, 2021:/n*Consent collection violation",
   "data_transfer_policy": true,
   "privacy_policy_quote_fr": "Nous disposons de serveurs aux quatre coins du monde. Il est donc possible que vos informations soient traitées par des serveurs situés en dehors de votre pays de résidence.",

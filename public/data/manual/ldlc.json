@@ -28,12 +28,11 @@
   ],
   "easy_access_data": 4,
   "need_id_card": false,
-  "details_required_documents_fr": "Non précisé dans la politique de confidentialité.",
   "confidentiality_policy_url_fr": "https://www.groupe-ldlc.com/wp-content/uploads/2026/05/20260528_GROUPE-LDLC-Politique-de-confidentialite.pdf",
   "confidentiality_policy_url_en": "https://www.groupe-ldlc.com/personal-data-protection-policy/",
   "data_access_via_postal": true,
   "data_access_via_form": true,
-  "data_access_type": "Pour LDLC.com, la politique renvoie vers un formulaire d'exercice des droits propre au site. Sinon, contacter le DPO par e-mail à dpo@groupe-ldlc.com ou par courrier à GROUPE LDLC – DPO, 2 rue des Érables, 69760 Limonest (téléphone : 04 72 52 37 77).",
+  "data_access_type_fr": "Pour LDLC.com, la politique renvoie vers un formulaire d'exercice des droits propre au site. Sinon, contacter le DPO par e-mail à dpo@groupe-ldlc.com ou par courrier à GROUPE LDLC – DPO, 2 rue des Érables, 69760 Limonest (téléphone : 04 72 52 37 77).",
   "data_access_type_en": "For LDLC.com, the policy refers to a site-specific rights request form. Otherwise, contact the DPO by e-mail at dpo@groupe-ldlc.com or by post at GROUPE LDLC – DPO, 2 rue des Érables, 69760 Limonest (phone: 04 72 52 37 77).",
   "data_access_via_email": true,
   "data_access_via_other": false,
@@ -67,14 +66,12 @@
   "response_delay_en": "1 month according to GDPR",
   "sanctioned_by_cnil": false,
   "data_transfer_policy": true,
-  "privacy_policy_quote_fr": "Vos données ne sont pas transférées dans des pays tiers et restent hébergées au sein de l'Union européenne. Toutefois, dans le cadre des paiements effectués via certaines cartes bancaires, des données peuvent être transférées en dehors de l'Espace économique européen (EEE) ou du Royaume-Uni [...]",
+  "privacy_policy_quote_fr": "Vos données ne sont pas transférées dans des pays tiers et restent hébergées au sein de l'Union européenne. Toutefois, dans le cadre des paiements effectués via certaines cartes bancaires, des données peuvent être transférées en dehors de l'Espace économique européen (EEE) ou du Royaume-Uni \\[...]",
   "outside_eu_storage": false,
-  "comments": "Responsables : GROUPE LDLC (RCS 403 554 181) et ses filiales, 2 rue des Érables, 69760 Limonest. Politique en vigueur datée du 28.05.2026 (PDF). La politique ne précise ni pièce d'identité requise ni délai de réponse (délai légal RGPD d'un mois). Données hébergées dans l'UE ; transferts possibles hors EEE ou Royaume-Uni liés à certains paiements par carte (lutte anti-blanchiment, prévention de la fraude), sans pays nommé. La section 11 donne aussi une adresse dpo@groupeldlc.com (sans tiret), probable coquille. Une attaque de 2021 (Ragnar Locker, données internes) n'est pas ajoutée comme fuite de données clients.",
-  "comments_en": "Controllers: GROUPE LDLC (RCS 403 554 181) and its subsidiaries, 2 rue des Érables, 69760 Limonest. Current policy dated 28.05.2026 (PDF). It does not state an ID requirement or response time (GDPR legal deadline of one month). Data hosted in the EU; possible transfers outside the EEA or UK for some card payments (anti-money laundering, fraud prevention), no country named. Section 11 also gives dpo@groupeldlc.com (no hyphen), probably a typo. A 2021 attack (Ragnar Locker, internal data) is not added as a customer data breach.",
   "better_alternative": false,
   "created_at": "2026-11-24",
   "created_by": "wassym",
-  "status": "draft",
+  "status": "published",
   "data_breaches": [
     {
       "date": "2024-03-01",
@@ -100,7 +97,6 @@
     {
       "date": "2024-12-10",
       "sensitive": false,
-      "data_types": [],
       "links": [
         "https://www.groupe-ldlc.com/information-relative-a-un-incident-de-cybersecurite-3/"
       ],
@@ -135,5 +131,18 @@
       "verified_by_manual": true,
       "manual_contributor": "wassym"
     }
-  ]
+  ],
+  "url_export": "https://www.ldlc.com/aide/220-donnees-personnelles-acces-et-rectification/",
+  "address_export": "GROUPE LDLC – DPO – 2 rue des Érables, 69760 Limonest",
+  "privacy_policy_quote_en": "Your data is not transferred to third countries and is hosted within the European Union.\n\nConcerning the functions pertaining to the use of social media, your publications are likely to be accessible outside the European Union. We invite you to read the Data Management Policy of the social media platforms concerned.",
+  "transfer_destination_countries": [
+    "us",
+    "gb"
+  ],
+  "updated_by": "Charlotte L",
+  "updated_at": "2026-12-06",
+  "playstore": {
+    "id": "com.groupeldlc.ldlcapp",
+    "name": "LDLC - Achat high-tech"
+  }
 }

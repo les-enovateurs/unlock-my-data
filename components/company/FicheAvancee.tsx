@@ -880,7 +880,7 @@ function ExtLinkBtn({ href, label, newWindow }: { href: string; label: string; n
     );
 }
 
-/* `sanction_details` is free-text typed by contributors over several years: some
+/* `sanction_details_fr` is free-text typed by contributors over several years: some
    entries use markdown, others `<br>`, a literal `/n`, bullets glued to their
    text, or a bare `(lien : https://…)`. Normalise all of it to markdown before
    handing it to ReactMarkdown, otherwise it renders as one unreadable blob. */
@@ -905,7 +905,7 @@ function linkifyBareUrls(text: string) {
     return out + linkifyPlain(text.slice(last));
 }
 
-/* `sanction_details` is free text typed by contributors over several years:
+/* `sanction_details_fr` is free text typed by contributors over several years:
    some entries use markdown, others `<br>`, a literal `/n`, bullets glued to
    their text, or a bare `(lien : https://…)`. Normalise all of it to markdown
    before handing it to ReactMarkdown, otherwise it renders as one long blob. */

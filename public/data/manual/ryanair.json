@@ -15,7 +15,7 @@
   "details_required_documents_en": "First name, last name, email and identity card",
   "data_access_via_postal": false,
   "data_access_via_form": true,
-  "data_access_type": "Formulaire à compléter : https://privacyportal-de.onetrust.com/webform/e12acd0a-fa4e-45df-999a-2d2066658f49/22fc437a-98d6-40a3-adef-5ed53e74d0ce",
+  "data_access_type_fr": "Formulaire à compléter : https://privacyportal-de.onetrust.com/webform/e12acd0a-fa4e-45df-999a-2d2066658f49/22fc437a-98d6-40a3-adef-5ed53e74d0ce",
   "data_access_type_en": "Form to complete : https://privacyportal-de.onetrust.com/webform/e12acd0a-fa4e-45df-999a-2d2066658f49/22fc437a-98d6-40a3-adef-5ed53e74d0ce",
   "data_access_via_email": false,
   "sanctioned_by_cnil": false,

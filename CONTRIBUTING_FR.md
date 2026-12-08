@@ -25,7 +25,7 @@ Voici la liste des champs et leur explication :
 | `details_required_documents_fr`  | Détails sur les documents nécessaires pour l’accès aux données.                                                                     |
 | `data_access_via_postal`         | Booléen : l’accès aux données est-il possible par courrier postal ?                                                                 |
 | `data_access_via_form`           | Booléen : l’accès aux données est-il possible via un formulaire en ligne ?                                                          |
-| `data_access_type`               | Détails sur le type d’accès aux données (si non couvert ci-dessus).                                                                 |
+| `data_access_type_fr`            | Détails sur le type d’accès aux données (si non couvert ci-dessus).                                                                 |
 | `data_access_via_email`          | Booléen : l’accès aux données est-il possible par email ?                                                                           |
 | `response_format_en`             | Format de la réponse (file, zip, PDF, etc.).                                                                                        |
 | `response_format_fr`             | Format de la réponse (fichier, zip, PDF, etc.).                                                                                     |
@@ -37,7 +37,7 @@ Voici la liste des champs et leur explication :
 | `response_delay_en`              | Délai de réponse habituel (ex. : `Instant`).                                                                                        |
 | `response_delay_fr`              | Délai de réponse habituel (ex. : `Instantané`).                                                                                     |
 | `sanctioned_by_cnil`             | Booléen : l’entreprise a-t-elle été sanctionnée par la CNIL ?                                                                       |
-| `sanction_details`               | Détails et références aux sanctions de la CNIL.                                                                                     |
+| `sanction_details_fr`            | Détails et références aux sanctions de la CNIL.                                                                                     |
 | `data_transfer_policy`           | Booléen : l’entreprise a-t-elle une politique de transfert de données ?                                                             |
 | `privacy_policy_quote_fr`        | Citation pertinente de la politique de confidentialité.                                                                             |
 | `transfer_destination_countries` | Liste des pays vers lesquels les données peuvent être transférées.                                                                  |
@@ -123,7 +123,7 @@ Voici la liste des champs et leur explication :
      "details_required_documents_fr": "",
      "data_access_via_postal": false,
      "data_access_via_form": false,
-     "data_access_type": "",
+     "data_access_type_fr": "",
      "data_access_via_email": false,
      "response_format_en": "",
      "response_format_fr": "",
@@ -134,7 +134,7 @@ Voici la liste des champs et leur explication :
      "response_delay_en": "",
      "response_delay_fr": "",
      "sanctioned_by_cnil": false,
-     "sanction_details": "",
+     "sanction_details_fr": "",
      "data_transfer_policy": false,
      "privacy_policy_quote_fr": "",
      "transfer_destination_countries": "",
