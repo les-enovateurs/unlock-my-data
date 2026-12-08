@@ -12,10 +12,11 @@ import ReactMarkdown from "react-markdown";
 import { useLanguage } from "@/context/LanguageContext";
 import Translator from "@/components/tools/t";
 import dict from "@/i18n/Comparatif.json";
-import { EU_COUNTRIES } from '../constants/euCountries';
 import { SERVICE_CATEGORIES } from '../constants/protectData';
 import { getEmailTemplate } from '../constants/emailTemplates';
 import { ComparatifComponentProps, Service } from "./comparatif/types";
+import { toVerdictInput, trackersGood, verdictOf, Criterion, BreachKind, VerdictInput } from "./comparatif/verdict";
+import enforcementIndex from "../public/data/enforcement/index-by-slug.json";
 import ProtectActionDrawer from "./protect-my-data/ProtectActionDrawer";
 import { localizedCountry } from "@/lib/geo/serviceGeo";
 import type { Service as PdService } from "@/constants/protectData";
@@ -43,8 +44,17 @@ const CATEGORY_LABELS: Record<string, { fr: string; en: string }> = {
     health: { fr: "Santé", en: "Health" },
     education: { fr: "Éducation", en: "Education" },
     gaming: { fr: "Jeux vidéo", en: "Gaming" },
-    food: { fr: "Cuisine", en: "Food" },
-    services: { fr: "Services", en: "Services" },
+    food: { fr: "Alimentation", en: "Food" },
+    dating: { fr: "Rencontre", en: "Dating" },
+    media: { fr: "Médias & TV", en: "Media & TV" },
+    work: { fr: "Travail & outils", en: "Work & tools" },
+    transport: { fr: "Transport & livraison", en: "Transport & delivery" },
+    sport: { fr: "Sport & bien-être", en: "Sport & fitness" },
+    finance: { fr: "Banque, paiement & assurance", en: "Banking, payments & insurance" },
+    telecom: { fr: "Opérateurs télécom", en: "Telecom operators" },
+    public: { fr: "Services publics", en: "Public services" },
+    victims: { fr: "Aide aux victimes & sécurité", en: "Victim support & safety" },
+    kids: { fr: "Jouets & enfants", en: "Toys & kids" },
     other: { fr: "Autres", en: "Other" },
 };
 
@@ -58,20 +68,6 @@ const DOMAIN_COMPARISONS: { key: string; icon: string; a: string; b: string }[] 
     { key: "ai", icon: "🤖", a: "chatgpt", b: "mistral" },
     { key: "shopping", icon: "🛒", a: "amazon", b: "leboncoin" },
 ];
-
-// Dominant tech giants (US + Chinese) — owning a service by one of these means
-// it is NOT independent. Matched as a substring against manual.group_name.
-// belongs_to_group alone is useless: almost every company has a parent group.
-const TECH_GIANT_KEYWORDS = [
-    "google", "alphabet", "meta", "facebook", "microsoft", "apple", "amazon",
-    "alibaba", "bytedance", "tencent", "pdd holdings", "baidu", "xiaomi",
-    "huawei", "x corp", "samsung",
-];
-function isTechGiant(groupName?: string | null): boolean {
-    if (!groupName) return false;
-    const g = groupName.toLowerCase();
-    return TECH_GIANT_KEYWORDS.some(k => g.includes(k));
-}
 
 // Manual record shape (only the fields we read)
 interface ManualData {
@@ -89,26 +85,19 @@ interface CompareData {
 }
 
 // Derived model per service, used by every criterion row.
-interface ServiceModel {
+interface ServiceModel extends VerdictInput {
     svc: Service;
     slug: string;
     category: string;
-    euStorage: boolean;
-    bigTech: boolean;
     groupName: string | null;
-    breach: boolean;
-    trackers: number | null;
     migration: { name: string; link_fr?: string; link_en?: string } | null;
     cleanGuide: { fr?: string | null; en?: string | null } | null;
-    score: number;
 }
 
 function trackerLevel(n: number | null, locale: string) {
-    if (n == null) return { t: locale === 'fr' ? "Donnée indisponible" : "No data", g: null as boolean | null };
+    if (n == null) return { t: locale === 'fr' ? "Non mesuré" : "Not measured", g: null as boolean | null };
     if (n === 0) return { t: locale === 'fr' ? "Aucun traceur" : "No tracker", g: true };
-    if (n <= 2) return { t: `${n} ${locale === 'fr' ? "traceur" : "tracker"}${n > 1 ? "s" : ""}`, g: true };
-    if (n <= 6) return { t: `${n} ${locale === 'fr' ? "traceurs" : "trackers"}`, g: null as boolean | null };
-    return { t: `${n} ${locale === 'fr' ? "traceurs" : "trackers"}`, g: false };
+    return { t: `${n} ${locale === 'fr' ? "traceur" : "tracker"}${n > 1 ? "s" : ""}`, g: trackersGood(n) };
 }
 
 // --- Presentational pieces (ported from design Compare.jsx) ---
@@ -134,11 +123,12 @@ function CmpHead({ m, win, label, locale }: { m: ServiceModel; win: boolean; lab
 }
 
 // g: true=favorable, false=unfavorable, null=neutral
-function CmpRow({ label, a, b, detailed }: {
+function CmpRow({ label, a, b, detailed, note }: {
     label: string;
     a: { v: string; g?: boolean | null };
     b: { v: string; g?: boolean | null };
     detailed?: boolean;
+    note?: string | null;
 }) {
     const winA = a.g === true && b.g !== true;
     const winB = b.g === true && a.g !== true;
@@ -160,6 +150,7 @@ function CmpRow({ label, a, b, detailed }: {
             <div style={{ flex: 1, display: "flex", justifyContent: "center" }}>
                 <div style={{ background: detailed && winB ? "var(--green-50)" : "transparent", borderRadius: "var(--umd-radius-pill)", display: "inline-flex" }}>{cell(b.v, b.g, winB)}</div>
             </div>
+            {note && <p className="w-full" style={{ margin: "8px 0 0", textAlign: "center", fontSize: 12.5, lineHeight: 1.45, color: "var(--fg2)" }}>{note}</p>}
         </div>
     );
 }
@@ -334,17 +325,19 @@ export default function ComparatifComponent({ locale }: ComparatifComponentProps
         if (!svc) return null;
         const manual = manualCache[slug];
         const category = SLUG_TO_CATEGORY[slug] || 'other';
-        const euStorage = manual && manual.outside_eu_storage != null
-            ? !manual.outside_eu_storage
-            : EU_COUNTRIES.has((svc.country_code || "").toLowerCase());
-        const bigTech = isTechGiant(manual?.group_name);
-        const breach = !!svc.last_update_breach || manual?.sanctioned_by_cnil === true;
-        const compareTrackers = compareCache[slug]?.trackers;
-        const trackers = Array.isArray(compareTrackers) ? compareTrackers.length : null;
+        const verdict = toVerdictInput({
+            name: svc.name,
+            countryCode: svc.country_code,
+            lastBreach: svc.last_update_breach,
+            groupName: manual?.group_name,
+            outsideEuStorage: manual?.outside_eu_storage,
+            sanctionedByCnil: manual?.sanctioned_by_cnil,
+            trackers: compareCache[slug]?.trackers,
+            euFines: (enforcementIndex as Record<string, { matched_on: string }[]>)[slug],
+        });
         const migration = manual?.migrations?.[0] || null;
         const cleanGuide = manual ? { fr: manual.clean_guide_fr, en: manual.clean_guide_en } : null;
-        const score = (bigTech ? 2 : 0) + (breach ? 3 : 0) + (trackers ? Math.min(trackers, 15) / 2 : 0) + (euStorage ? 0 : 2);
-        return { svc, slug, category, euStorage, bigTech, groupName: manual?.group_name || null, breach, trackers, migration, cleanGuide, score };
+        return { svc, slug, category, ...verdict, groupName: manual?.group_name || null, migration, cleanGuide };
     }, [byId, manualCache, compareCache]);
 
     const a = buildModel(aId);
@@ -370,28 +363,67 @@ export default function ComparatifComponent({ locale }: ComparatifComponentProps
         return <div className="mx-auto max-w-3xl px-4 py-10 text-center text-umd-slate-500">…</div>;
     }
 
-    const winner = a.score === b.score ? null : (a.score < b.score ? a : b);
-    const loser = winner ? (winner === a ? b : a) : null;
-    // Migration target: the weaker service, or service B (the curated sovereign pick) on a tie.
-    const migrateTarget = loser ?? b;
+    const verdict = verdictOf(a, b);
+    const winner = verdict.winner === "a" ? a : verdict.winner === "b" ? b : null;
+    const loser = verdict.winner === "a" ? b : verdict.winner === "b" ? a : null;
     const detailed = true;
     const sameType = a.category === b.category;
     const tlA = trackerLevel(a.trackers, locale);
     const tlB = trackerLevel(b.trackers, locale);
     const catLabel = (m: ServiceModel) => isFr ? (CATEGORY_LABELS[m.category]?.fr ?? m.category) : (CATEGORY_LABELS[m.category]?.en ?? m.category);
 
+    const yesNo = (v: boolean) => v ? (isFr ? "Oui" : "Yes") : (isFr ? "Non" : "No");
+    const names = (ms: ServiceModel[]) => ms.map(m => m.svc.name).join(isFr ? " et " : " and ");
+    const giantLabel = (m: ServiceModel) => m.bigTech ? (m.groupName || m.svc.name) : (isFr ? "Indépendant" : "Independent");
+    const BREACH_LABELS: Record<BreachKind, { fr: string; en: string }> = {
+        breach: { fr: "Fuite", en: "Breach" },
+        cnil: { fr: "Sanction CNIL", en: "CNIL fine" },
+        eu: { fr: "Amende UE", en: "EU fine" },
+    };
+    const breachLabel = (kinds: BreachKind[]) => kinds.length
+        ? kinds.map(k => BREACH_LABELS[k][isFr ? "fr" : "en"]).join(" · ")
+        : (isFr ? "Aucune connue" : "None known");
+    const CRITERION_LABELS: Record<Criterion, { fr: string; en: string }> = {
+        eu: { fr: "hébergement dans l'UE", en: "EU hosting" },
+        independent: { fr: "indépendance d'un géant tech", en: "independence from a tech giant" },
+        trackers: { fr: "peu de traceurs", en: "few trackers" },
+        incidents: { fr: "aucune sanction ni fuite connue", en: "no known fine or breach" },
+    };
+
+    const guessedEu = [a, b].filter(m => m.euFromCountry);
+    const fromFicheNo = [a, b].filter(m => !m.euFromCountry && !m.euStorage);
+    const euNote = [
+        fromFicheNo.length ? (isFr ? `${names(fromFicheNo)} : la fiche indique un stockage ou des transferts de données hors de l'UE.` : `${names(fromFicheNo)}: the fiche reports data stored in or transferred outside the EU.`) : "",
+        guessedEu.length ? (isFr ? `${names(guessedEu)} : la fiche ne dit pas où sont stockées les données, la réponse est déduite du pays du siège.` : `${names(guessedEu)}: the fiche does not say where data is stored, the answer is inferred from the head-office country.`) : "",
+    ].filter(Boolean).join(" ") || null;
+    const unmeasured = [a, b].filter(m => m.trackers == null);
+    const trackersNote = (isFr
+        ? "Mesurés dans l'application Android. Vert : 0 à 2 · neutre : 3 à 6 · rouge : 7 ou plus. Un ou deux traceurs d'écart ne départagent pas."
+        : "Measured in the Android app. Green: 0 to 2 · neutral: 3 to 6 · red: 7 or more. A gap of one or two trackers does not decide.")
+        + (unmeasured.length ? (isFr ? ` Aucune application Android analysée pour ${names(unmeasured)}.` : ` No Android app analysed for ${names(unmeasured)}.`) : "");
+
+    const verdictDetail = verdict.winner
+        ? (isFr ? "Fait mieux sur : " : "Does better on: ") + verdict.won.map(c => CRITERION_LABELS[c][isFr ? "fr" : "en"]).join(", ") + "."
+        : verdict.reason === "noTrackers"
+            ? (isFr ? `Pas de verdict : les traceurs de ${names(unmeasured)} n'ont pas été mesurés. Sans cette mesure, la comparaison serait incomplète.` : `No verdict: trackers were not measured for ${names(unmeasured)}. Without that measure the comparison would be incomplete.`)
+            : verdict.reason === "giant"
+                ? (isFr ? `${(verdict.giant === "a" ? a : b).svc.name} fait mieux sur plus de critères, mais appartient à un géant du numérique : nous ne le recommandons jamais face à un service indépendant.` : `${(verdict.giant === "a" ? a : b).svc.name} does better on more criteria, but belongs to a tech giant: we never recommend it over an independent service.`)
+                : (isFr ? "Chaque service fait mieux sur autant de critères. Le détail ci-dessous aide à choisir." : "Each service does better on as many criteria. The detail below helps you choose.");
+
     const rows = {
         type: <CmpRow label={isFr ? "Type de service" : "Service type"} a={{ v: catLabel(a) }} b={{ v: catLabel(b) }} detailed={detailed} />,
         country: <CmpRow label={isFr ? "Localisation" : "Location"} a={{ v: localizedCountry(locale, a.svc.country_code, "—") }} b={{ v: localizedCountry(locale, b.svc.country_code, "—") }} detailed={detailed} />,
-        eu: <CmpRow label={isFr ? "Hébergement UE / EEE" : "EU / EEA hosting"} a={{ v: a.euStorage ? (isFr ? "Oui" : "Yes") : (isFr ? "Non" : "No"), g: a.euStorage }} b={{ v: b.euStorage ? (isFr ? "Oui" : "Yes") : (isFr ? "Non" : "No"), g: b.euStorage }} detailed={detailed} />,
-        gafam: <CmpRow label={isFr ? "Indépendant d'un géant tech" : "Independent from a tech giant"} a={{ v: a.bigTech ? (a.groupName || (isFr ? "Non" : "No")) : (isFr ? "Indépendant" : "Independent"), g: !a.bigTech }} b={{ v: b.bigTech ? (b.groupName || (isFr ? "Non" : "No")) : (isFr ? "Indépendant" : "Independent"), g: !b.bigTech }} detailed={detailed} />,
-        trackers: <CmpRow label={isFr ? "Traceurs détectés" : "Trackers detected"} a={{ v: tlA.t, g: tlA.g }} b={{ v: tlB.t, g: tlB.g }} detailed={detailed} />,
-        breach: <CmpRow label={isFr ? "Sanction / fuite connue" : "Known sanction / breach"} a={{ v: a.breach ? (isFr ? "Oui" : "Yes") : (isFr ? "Non" : "No"), g: !a.breach }} b={{ v: b.breach ? (isFr ? "Oui" : "Yes") : (isFr ? "Non" : "No"), g: !b.breach }} detailed={detailed} />,
+        eu: <CmpRow label={isFr ? "Hébergement UE / EEE" : "EU / EEA hosting"} a={{ v: yesNo(a.euStorage), g: a.euStorage }} b={{ v: yesNo(b.euStorage), g: b.euStorage }} detailed={detailed} note={euNote} />,
+        gafam: <CmpRow label={isFr ? "Indépendant d'un géant tech" : "Independent from a tech giant"} a={{ v: giantLabel(a), g: !a.bigTech }} b={{ v: giantLabel(b), g: !b.bigTech }} detailed={detailed}
+            note={a.bigTech || b.bigTech ? (isFr ? "Appartient à un géant du numérique américain ou chinois (Alphabet, Meta, Amazon, Microsoft, Apple, ByteDance, Alibaba, Tencent…)." : "Owned by a US or Chinese tech giant (Alphabet, Meta, Amazon, Microsoft, Apple, ByteDance, Alibaba, Tencent…).") : null} />,
+        trackers: <CmpRow label={isFr ? "Traceurs détectés" : "Trackers detected"} a={{ v: tlA.t, g: tlA.g }} b={{ v: tlB.t, g: tlB.g }} detailed={detailed} note={trackersNote} />,
+        breach: <CmpRow label={isFr ? "Sanction / fuite connue" : "Known sanction / breach"} a={{ v: breachLabel(a.breachKinds), g: !a.breach }} b={{ v: breachLabel(b.breachKinds), g: !b.breach }} detailed={detailed}
+            note={a.breach || b.breach ? (isFr ? "Sanctions de la CNIL ou d'une autre autorité européenne visant le service lui-même (pas sa maison mère), et fuites de données signalées." : "Fines from the CNIL or another European authority against the service itself (not its parent), and reported data breaches.") : null} />,
         alt: <CmpRow label={isFr ? "Alternative souveraine" : "Sovereign alternative"} a={{ v: a.migration?.name ?? (a.euStorage && !a.bigTech ? (isFr ? "Déjà recommandable" : "Already fine") : (isFr ? "À étudier" : "To review")) }} b={{ v: b.migration?.name ?? (b.euStorage && !b.bigTech ? (isFr ? "Déjà recommandable" : "Already fine") : (isFr ? "À étudier" : "To review")) }} detailed={detailed} />,
     };
 
-    const guideUrl = migrateTarget.migration ? (isFr ? migrateTarget.migration.link_fr : migrateTarget.migration.link_en) || migrateTarget.migration.link_fr || migrateTarget.migration.link_en : undefined;
-    const deleteUrl = migrateTarget.cleanGuide ? (isFr ? migrateTarget.cleanGuide.fr : migrateTarget.cleanGuide.en) || migrateTarget.cleanGuide.fr || migrateTarget.cleanGuide.en || undefined : undefined;
+    const migration = loser?.migration;
+    const guideUrl = migration ? (isFr ? migration.link_fr : migration.link_en) || migration.link_fr || migration.link_en : undefined;
 
     return (
         <div className="mx-auto max-w-[920px] px-6 pb-20 pt-10">
@@ -448,7 +480,7 @@ export default function ComparatifComponent({ locale }: ComparatifComponentProps
                     <div key={i} style={{ flex: 1, minWidth: 200 }}>
                         <label style={{ display: "block", fontSize: 12.5, fontWeight: 600, color: "var(--fg2)", marginBottom: 6 }}>{p.label}</label>
                         <select className="umd-input" aria-label={p.label} value={p.value} onChange={e => p.set(e.target.value)}>
-                            {Object.keys(grouped).sort((x, y) => (CATEGORY_LABELS[x]?.fr ?? x).localeCompare(CATEGORY_LABELS[y]?.fr ?? y)).map(cat => (
+                            {Object.keys(grouped).sort((x, y) => Number(x === "other") - Number(y === "other") || (CATEGORY_LABELS[x]?.[isFr ? "fr" : "en"] ?? x).localeCompare(CATEGORY_LABELS[y]?.[isFr ? "fr" : "en"] ?? y)).map(cat => (
                                 <optgroup key={cat} label={isFr ? (CATEGORY_LABELS[cat]?.fr ?? cat) : (CATEGORY_LABELS[cat]?.en ?? cat)}>
                                     {grouped[cat].filter(s => s.slug !== p.exclude).map(s => (
                                         <option key={s.slug} value={s.slug}>{s.name}</option>
@@ -486,18 +518,21 @@ export default function ComparatifComponent({ locale }: ComparatifComponentProps
                             {isFr ? `${winner.svc.name} respecte davantage vos données` : `${winner.svc.name} respects your data more`}
                         </p>
                         <p style={{ margin: "3px 0 0", fontSize: 13.5, lineHeight: 1.5, color: "var(--fg2)" }}>
-                            {isFr
-                                ? `Sur les critères vérifiables (traceurs, localisation, indépendance, incidents), ${winner.svc.name} l'emporte face à ${loser.svc.name}.`
-                                : `On verifiable criteria (trackers, location, independence, incidents), ${winner.svc.name} wins over ${loser.svc.name}.`}
+                            {verdictDetail}
                         </p>
                     </div>
                 </div>
             )}
             {!winner && (
-                <p className="umd-chip umd-chip-neutral" style={{ marginBottom: 18 }}>
-                    <Scale aria-hidden="true" />
-                    {isFr ? "Match nul sur les critères vérifiables." : "Tie on verifiable criteria."}
-                </p>
+                <div style={{ marginBottom: 18, background: "var(--slate-50)", border: "1px solid var(--slate-200)", borderRadius: "var(--umd-radius-lg)", padding: "14px 18px", display: "flex", alignItems: "flex-start", gap: 12 }}>
+                    <Scale style={{ width: 20, height: 20, flexShrink: 0, marginTop: 2, color: "var(--fg2)" }} aria-hidden="true" />
+                    <div>
+                        <p style={{ margin: 0, fontWeight: 700, fontSize: 15 }}>
+                            {verdict.winner === null && verdict.reason === "tie" ? (isFr ? "Match nul" : "Tie") : (isFr ? "Pas de gagnant désigné" : "No winner declared")}
+                        </p>
+                        <p style={{ margin: "3px 0 0", fontSize: 13.5, lineHeight: 1.5, color: "var(--fg2)" }}>{verdictDetail}</p>
+                    </div>
+                </div>
             )}
 
             {/* Criteria, grouped by theme */}
@@ -517,14 +552,15 @@ export default function ComparatifComponent({ locale }: ComparatifComponentProps
                 {rows.alt}
             </CmpSection>
 
-            {/* Migration — always shown, targets the weaker service (or sovereign pick on a tie) */}
+            {/* On a tie there is no service to leave: telling people to quit one would be arbitrary. */}
+            {loser && (
             <div style={{ marginTop: 4, background: "var(--indigo-50)", border: "1px solid var(--indigo-200)", borderRadius: "var(--umd-radius-lg)", padding: "18px 22px", display: "flex", alignItems: "center", gap: 16, flexWrap: "wrap" }}>
                 <ArrowRight style={{ width: 20, height: 20, color: "var(--indigo-700)", flexShrink: 0 }} aria-hidden="true" />
                 <div style={{ flex: 1, minWidth: 220 }}>
                     <p style={{ margin: 0, fontWeight: 700, fontSize: 15 }}>
-                        {migrateTarget.migration
-                            ? (isFr ? `Quitter ${migrateTarget.svc.name} pour ${migrateTarget.migration.name}` : `Leave ${migrateTarget.svc.name} for ${migrateTarget.migration.name}`)
-                            : (isFr ? `Quitter ${migrateTarget.svc.name}` : `Leave ${migrateTarget.svc.name}`)}
+                        {migration
+                            ? (isFr ? `Quitter ${loser.svc.name} pour ${migration.name}` : `Leave ${loser.svc.name} for ${migration.name}`)
+                            : (isFr ? `Quitter ${loser.svc.name}` : `Leave ${loser.svc.name}`)}
                     </p>
                     <p style={{ margin: "3px 0 0", fontSize: 13.5, lineHeight: 1.5, color: "var(--fg2)" }}>
                         {isFr ? "Reprenez le contrôle : exportez puis supprimez vos données." : "Take back control: export then delete your data."}
@@ -537,25 +573,26 @@ export default function ComparatifComponent({ locale }: ComparatifComponentProps
                         </button>
                     )}
                     <button className="umd-btn umd-btn-primary umd-btn-sm" onClick={() => setDeleteDrawer(true)}>
-                        <Trash2 className="h-4 w-4" aria-hidden="true" />{isFr ? `Quitter ${migrateTarget.svc.name}` : `Leave ${migrateTarget.svc.name}`}
+                        <Trash2 className="h-4 w-4" aria-hidden="true" />{isFr ? `Quitter ${loser.svc.name}` : `Leave ${loser.svc.name}`}
                     </button>
                 </div>
             </div>
+            )}
 
-            {openGuide === "migration" && guideUrl && migrateTarget.migration && (
+            {openGuide === "migration" && guideUrl && migration && (
                 <GuideModal
                     url={guideUrl}
-                    title={isFr ? `Migrer vers ${migrateTarget.migration.name}` : `Migrate to ${migrateTarget.migration.name}`}
+                    title={isFr ? `Migrer vers ${migration.name}` : `Migrate to ${migration.name}`}
                     closeLabel={isFr ? "Fermer" : "Close"}
                     emptyLabel={isFr ? "Guide indisponible." : "Guide unavailable."}
                     onClose={() => setOpenGuide(null)}
                 />
             )}
-            {deleteDrawer && (
+            {deleteDrawer && loser && (
                 <ProtectActionDrawer
                     lang={locale}
                     mode="delete"
-                    service={migrateTarget.svc as unknown as PdService}
+                    service={loser.svc as unknown as PdService}
                     alt={null}
                     onClose={() => setDeleteDrawer(false)}
                     onMode={() => { }}
@@ -565,8 +602,8 @@ export default function ComparatifComponent({ locale }: ComparatifComponentProps
             <p style={{ fontSize: 12.5, marginTop: 16, lineHeight: 1.55, display: "flex", alignItems: "flex-start", gap: 8, color: "var(--fg3)" }}>
                 <Info style={{ width: 14, height: 14, flexShrink: 0, marginTop: 2 }} aria-hidden="true" />
                 {isFr
-                    ? "Comparaison fondée sur des critères factuels et vérifiables. Une case verte indique l'option la plus protectrice pour ce critère."
-                    : "Comparison based on factual, verifiable criteria. A green cell marks the more protective option for that criterion."}
+                    ? "Comparaison fondée sur des critères factuels et vérifiables. Une case verte indique l'option la plus protectrice pour ce critère ; le service qui a le plus de cases vertes l'emporte. Deux exceptions : pas de verdict quand les traceurs d'un service n'ont pas été mesurés, et jamais un géant du numérique désigné face à un service indépendant."
+                    : "Comparison based on factual, verifiable criteria. A green cell marks the more protective option for that criterion; the service with more green cells wins. Two exceptions: no verdict when a service's trackers were not measured, and a tech giant is never declared the winner over an independent service."}
             </p>
 
             {/* Deletion CTA */}
