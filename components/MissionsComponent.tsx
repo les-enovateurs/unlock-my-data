@@ -43,7 +43,8 @@ import {
     ArrowRight,
     FilePlus2,
     ShieldAlert,
-    Gavel
+    Gavel,
+    FileText
 } from 'lucide-react';
 
 interface Alert {
@@ -206,7 +207,8 @@ const iconMap: { [key: string]: React.ElementType } = {
     Music,
     ChefHat,
     CreditCard,
-    Building2
+    Building2,
+    FileText
 };
 
 const PRIO_ORDER = ['all', 'high', 'medium', 'low'] as const;

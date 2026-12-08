@@ -2190,5 +2190,22 @@
         "url": "https://www.kardham-digital.com"
       }
     ]
+  },
+  {
+    "id": "online-tools",
+    "category": "Outils PDF en ligne",
+    "category_en": "Online PDF tools",
+    "icon": "FileText",
+    "color": "info",
+    "description": "Pour fusionner ou convertir un PDF, on y envoie souvent des documents sensibles : pièce d'identité, fiche de paie, contrat.",
+    "description_en": "To merge or convert a PDF, people often upload sensitive documents: ID cards, payslips, contracts.",
+    "priority": "medium",
+    "apps": [
+      {
+        "name": "iLovePDF",
+        "slug": "ilovepdf",
+        "url": "https://www.ilovepdf.com"
+      }
+    ]
   }
 ]
