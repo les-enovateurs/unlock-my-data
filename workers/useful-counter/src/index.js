@@ -1,3 +1,5 @@
+import { alternativeVote, alternativesDigest } from "./alternatives.js";
+
 const SLUG = /^[a-z0-9-]{1,80}$/;
 
 async function vote(request, env) {
@@ -54,7 +56,13 @@ async function digest(env) {
     });
 }
 
+async function alternativesWeekly(env) {
+    const services = (await fetchJson(`${env.SITE_URL}/data/services.json`)) ?? [];
+    await alternativesDigest(env, Object.fromEntries(services.map((s) => [s.slug, s.name])));
+}
+
 export default {
-    fetch: vote,
-    scheduled: (_event, env, ctx) => ctx.waitUntil(digest(env)),
+    fetch: (request, env) =>
+        new URL(request.url).pathname.startsWith("/api/alternatives/") ? alternativeVote(request, env) : vote(request, env),
+    scheduled: (_event, env, ctx) => ctx.waitUntil(Promise.all([digest(env), alternativesWeekly(env)])),
 };

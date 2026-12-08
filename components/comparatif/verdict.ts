@@ -65,34 +65,3 @@ export function toVerdictInput(s: VerdictSources): VerdictInput {
         breachKinds,
     };
 }
-
-export const CRITERIA = ["eu", "independent", "trackers", "incidents"] as const;
-export type Criterion = typeof CRITERIA[number];
-
-// The rows the table shows, in the same true/false/null terms as their colour.
-export function criteria(m: VerdictInput): (boolean | null)[] {
-    return [m.euStorage, !m.bigTech, trackersGood(m.trackers), !m.breach];
-}
-
-export type Verdict =
-    | { winner: "a" | "b"; won: Criterion[] }
-    | { winner: null; reason: "tie" | "giant" | "noTrackers"; giant?: "a" | "b" };
-
-// The winner is the service that takes more rows, i.e. exactly what the green
-// cells show. A hidden weighted score let a ±1 tracker gap outweigh everything
-// the reader could see.
-export function verdictOf(a: VerdictInput, b: VerdictInput): Verdict {
-    // Without a tracker measure on one side, the verdict would rest on the
-    // other rows alone: Clearview AI came out "more respectful" than Amazon.
-    if (a.trackers == null || b.trackers == null) return { winner: null, reason: "noTrackers" };
-    const ca = criteria(a), cb = criteria(b);
-    const wonByA = CRITERIA.filter((_, i) => ca[i] === true && cb[i] !== true);
-    const wonByB = CRITERIA.filter((_, i) => cb[i] === true && ca[i] !== true);
-    if (wonByA.length === wonByB.length) return { winner: null, reason: "tie" };
-    const winner = wonByA.length > wonByB.length ? "a" : "b";
-    // Hard rule: a site that tells people to leave the giants never crowns one
-    // over an independent service. The rows still show where the giant scores.
-    const [w, l] = winner === "a" ? [a, b] : [b, a];
-    if (w.bigTech && !l.bigTech) return { winner: null, reason: "giant", giant: winner };
-    return { winner, won: winner === "a" ? wonByA : wonByB };
-}

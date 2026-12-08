@@ -1,6 +1,6 @@
 import fs from "fs";
 import path from "path";
-import { toVerdictInput, verdictOf, VerdictInput } from "../verdict";
+import { toVerdictInput, trackersGood, VerdictInput } from "../verdict";
 
 const DATA = path.join(__dirname, "../../../public/data");
 const read = (p: string) => JSON.parse(fs.readFileSync(path.join(DATA, p), "utf8"));
@@ -24,47 +24,12 @@ for (const s of services) {
     });
 }
 
-const verdict = (a: string, b: string) => {
-    const w = verdictOf(models[a], models[b]).winner;
-    return w === "a" ? a : w === "b" ? b : null;
-};
-
 test("Amazon counts as a tech giant even without a parent group", () => {
     expect(models.amazon.bigTech).toBe(true);
 });
 
-test("Fnac vs Amazon never sends people from Fnac to Amazon", () => {
-    expect(verdict("fnac", "amazon")).not.toBe("amazon");
-    expect(verdict("amazon", "fnac")).not.toBe("amazon");
-});
-
-test("a one-tracker gap does not decide a verdict", () => {
-    const base = { euStorage: false, euFromCountry: false, bigTech: false, breach: false, breachKinds: [] };
-    expect(verdictOf({ ...base, trackers: 4 }, { ...base, trackers: 5 }).winner).toBeNull();
-});
-
-test("across every pair of the catalogue, no giant beats an independent service", () => {
-    const wrong: string[] = [];
-    const slugs = Object.keys(models);
-    for (let i = 0; i < slugs.length; i++) {
-        for (let j = i + 1; j < slugs.length; j++) {
-            const w = verdict(slugs[i], slugs[j]);
-            const l = w === slugs[i] ? slugs[j] : slugs[i];
-            if (w && models[w].bigTech && !models[l].bigTech) wrong.push(`${w} > ${l}`);
-        }
-    }
-    expect(wrong).toEqual([]);
-});
-
-test("the verdict does not depend on which side a service is picked", () => {
-    const slugs = Object.keys(models);
-    const flipped: string[] = [];
-    for (const a of slugs) for (const b of slugs) {
-        if (a < b && verdict(a, b) !== verdict(b, a)) flipped.push(`${a}/${b}`);
-    }
-    expect(flipped).toEqual([]);
-});
-
-test("no verdict when one side has no tracker measure", () => {
-    expect(verdict("clearview-ai", "amazon")).toBeNull();
+test("a one- or two-tracker gap stays in the same colour bucket", () => {
+    expect(trackersGood(4)).toBe(trackersGood(5));
+    expect(trackersGood(2)).toBe(true);
+    expect(trackersGood(7)).toBe(false);
 });
