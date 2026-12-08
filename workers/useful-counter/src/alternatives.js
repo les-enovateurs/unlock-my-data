@@ -1,3 +1,5 @@
+import { postToMattermost } from "./mattermost.js";
+
 const SLUG = /^[a-z0-9-]{1,80}$/;
 // Services without a fiche are proposed by name. No dots, slashes or brackets: the
 // name ends up in the Mattermost digest, where those would become links or Markdown.
@@ -39,14 +41,10 @@ export function alternativesDigestText(rows, names) {
 }
 
 export async function alternativesDigest(env, names) {
-    const [{ results: rows }] = await env.DB.batch([
-        env.DB.prepare("SELECT slug, alt, up, down, proposed FROM alternative_votes WHERE week > 0"),
-        env.DB.prepare("UPDATE alternative_votes SET week = 0 WHERE week > 0"),
-    ]);
+    const { results: rows } = await env.DB.prepare("SELECT slug, alt, up, down, proposed, week FROM alternative_votes WHERE week > 0").all();
     if (!rows.length) return;
-    await fetch(env.MATTERMOST_WEBHOOK_URL, {
-        method: "POST",
-        headers: { "content-type": "application/json" },
-        body: JSON.stringify({ text: alternativesDigestText(rows, names) }),
-    });
+    await postToMattermost(env, alternativesDigestText(rows, names));
+    await env.DB.batch(
+        rows.map((r) => env.DB.prepare("UPDATE alternative_votes SET week = week - ?3 WHERE slug = ?1 AND alt = ?2").bind(r.slug, r.alt, r.week)),
+    );
 }
