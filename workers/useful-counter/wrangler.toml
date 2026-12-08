@@ -1,7 +1,10 @@
 name = "umd-useful-counter"
 main = "src/index.js"
 compatibility_date = "2026-11-01"
-routes = [{ pattern = "unlock-my-data.com/api/useful/*", zone_name = "unlock-my-data.com" }]
+routes = [
+    { pattern = "unlock-my-data.com/api/useful/*", zone_name = "unlock-my-data.com" },
+    { pattern = "unlock-my-data.com/api/alternatives/*", zone_name = "unlock-my-data.com" },
+]
 
 # Weekly thanks digest to Mattermost, Monday 08:00 UTC.
 [triggers]
