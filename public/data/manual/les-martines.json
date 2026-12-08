@@ -37,7 +37,7 @@
       "resolved": false
     },
     {
-      "field": "data_access_type",
+      "field": "data_access_type_fr",
       "message": "Envoyer un email",
       "reviewer_name": "dominique_usa",
       "timestamp": "2026-10-21T23:10:58.918Z",

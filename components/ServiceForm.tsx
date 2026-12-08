@@ -49,6 +49,7 @@ import {
 import dynamic from "next/dynamic";
 import dict from "@/i18n/ServiceForm.json";
 import { ucfirst } from "@/lib/text";
+import { renameLegacyFields } from "@/lib/legacyFields";
 
 const MarkdownEditor = dynamic(() => import("@/components/MarkdownEditor"), {
     ssr: false,
@@ -102,7 +103,7 @@ const initialFormData: FormData = {
     details_required_documents_en: "",
     data_access_via_postal: false,
     data_access_via_form: false,
-    data_access_type: "",
+    data_access_type_fr: "",
     data_access_type_en: "",
     data_access_via_email: false,
     data_access_via_other: false,
@@ -113,7 +114,8 @@ const initialFormData: FormData = {
     response_delay_fr: "",
     response_delay_en: "",
     sanctioned_by_cnil: false,
-    sanction_details: "",
+    sanction_details_fr: "",
+    sanction_details_en: "",
     data_transfer_policy: false,
     privacy_policy_quote_fr: "",
     privacy_policy_quote_en: "",
@@ -370,7 +372,7 @@ export default function ServiceForm({
                 const response = await fetch(`/data/manual/${serviceSlug}.json`);
                 if (!response.ok) throw new Error(t.serviceNotFound);
 
-                const data = await response.json();
+                const data = renameLegacyFields(await response.json());
                 const originalData = { ...data };
 
                 setReviewThread(Array.isArray(data.review) ? data.review : []);
@@ -386,7 +388,7 @@ export default function ServiceForm({
                     need_id_card: data.need_id_card || false,
                     data_access_via_postal: data.data_access_via_postal || false,
                     data_access_via_form: data.data_access_via_form || false,
-                    data_access_type: data.data_access_type || "",
+                    data_access_type_fr: data.data_access_type_fr || "",
                     data_access_type_en: data.data_access_type_en || "",
                     data_access_via_email: data.data_access_via_email || false,
                     data_access_via_other: data.data_access_via_other || false,
@@ -397,7 +399,8 @@ export default function ServiceForm({
                     response_delay_fr: data.response_delay_fr || "",
                     response_delay_en: data.response_delay_en || "",
                     sanctioned_by_cnil: data.sanctioned_by_cnil || false,
-                    sanction_details: data.sanction_details || "",
+                    sanction_details_fr: data.sanction_details_fr || "",
+                    sanction_details_en: data.sanction_details_en || "",
                     data_transfer_policy: data.data_transfer_policy || false,
                     privacy_policy_quote_fr: data.privacy_policy_quote_fr || "",
                     privacy_policy_quote_en: data.privacy_policy_quote_en || "",
@@ -676,7 +679,8 @@ export default function ServiceForm({
         }
 
         const markdownFields: Array<keyof FormData> = [
-            "sanction_details",
+            "sanction_details_fr",
+            "sanction_details_en",
             "privacy_policy_quote_fr",
             "privacy_policy_quote_en",
             "comments",
@@ -853,7 +857,7 @@ export default function ServiceForm({
                 confidentiality_policy_url_en: formData.confidentiality_policy_url_en,
                 data_access_via_postal: formData.data_access_via_postal,
                 data_access_via_form: formData.data_access_via_form,
-                data_access_type: formData.data_access_type,
+                data_access_type_fr: formData.data_access_type_fr,
                 data_access_type_en: formData.data_access_type_en,
                 data_access_via_email: formData.data_access_via_email,
                 data_access_via_other: formData.data_access_via_other,
@@ -871,7 +875,8 @@ export default function ServiceForm({
                 response_delay_fr: responseDelay,
                 response_delay_en: englishFor("response_delay", responseDelayOptions, responseDelay),
                 sanctioned_by_cnil: formData.sanctioned_by_cnil,
-                sanction_details: formData.sanction_details,
+                sanction_details_fr: formData.sanction_details_fr,
+                sanction_details_en: formData.sanction_details_en,
                 data_transfer_policy: formData.data_transfer_policy,
                 privacy_policy_quote_fr: formData.privacy_policy_quote_fr,
                 privacy_policy_quote_en: formData.privacy_policy_quote_en,
@@ -1701,8 +1706,8 @@ export default function ServiceForm({
                                                 </label>
                                                 <input
                                                     type="text"
-                                                    name="data_access_type"
-                                                    value={formData?.data_access_type || ""}
+                                                    name="data_access_type_fr"
+                                                    value={formData?.data_access_type_fr || ""}
                                                     onChange={handleInputChange}
                                                     className="umd-input"
                                                     placeholder={t.placeholderHowToRequest}
@@ -1911,10 +1916,31 @@ export default function ServiceForm({
                                                     </span>
                                                 </label>
                                                 <MarkdownEditor
-                                                    value={formData?.sanction_details || ""}
+                                                    value={formData?.sanction_details_fr || ""}
                                                     onChange={(val: string) =>
                                                         setFormData((prev) =>
-                                                            prev ? { ...prev, sanction_details: val } : prev,
+                                                            prev ? { ...prev, sanction_details_fr: val } : prev,
+                                                        )
+                                                    }
+                                                    placeholder={t.describeSanctions}
+                                                    maxLength={MARKDOWN_MAX_LENGTH}
+                                                    showCounter
+                                                />
+                                            </div>
+                                        )}
+
+                                        {formData?.sanctioned_by_cnil && (
+                                            <div className="mb-6">
+                                                <label>
+                                                    <span className="umd-label">
+                                                        {t.sanctionDetailsEn}
+                                                    </span>
+                                                </label>
+                                                <MarkdownEditor
+                                                    value={formData?.sanction_details_en || ""}
+                                                    onChange={(val: string) =>
+                                                        setFormData((prev) =>
+                                                            prev ? { ...prev, sanction_details_en: val } : prev,
                                                         )
                                                     }
                                                     placeholder={t.describeSanctions}

@@ -21,7 +21,7 @@
   "address_export": "FAMILEO (Données personnelles) 4 Avenue Louis Martin, 35400 Saint-Malo",
   "response_delay_fr": "1 mois conformément au RGPD",
   "sanctioned_by_cnil": false,
-  "sanction_details": "Aucune sanction CNIL rendue publique. L'entreprise Entourage Solutions a eu un contrôle de routine de la CNIL en 2019, ne conduisant à aucune sanction.",
+  "sanction_details_fr": "Aucune sanction CNIL rendue publique. L'entreprise Entourage Solutions a eu un contrôle de routine de la CNIL en 2019, ne conduisant à aucune sanction.",
   "data_transfer_policy": true,
   "privacy_policy_quote_fr": "Si vous êtes situés hors de l'Union européenne, veuillez noter que vos données à caractère personnel seront transférées vers l'Union européenne et hébergées sur des serveurs basés au sein de l'Union européenne. Si vous êtes situés au sein de l'Union européenne, veuillez noter que ENTOURAGE SOLUTIONS héberge l'ensemble des données sur des serveurs basés dans l'Union européenne, et travaille étroitement avec ses prestataires de services et s'assure que tous les prestataires de services se conforment au RGPD.",
   "transfer_destination_countries": [
@@ -58,7 +58,7 @@
       "resolved": false
     },
     {
-      "field": "data_access_type",
+      "field": "data_access_type_fr",
       "message": "Contacter l'entreprise à l’adresse email suivante : dpo@famileo.com.",
       "reviewer_name": "dominique_usa",
       "timestamp": "2026-07-24T18:08:30.399Z",
@@ -138,7 +138,7 @@
       "resolved": false
     },
     {
-      "field": "data_access_type",
+      "field": "data_access_type_fr",
       "message": "\"Vous pouvez exercer vos droits (voir le paragraphe « e. » ci-dessus) en nous contactant à l’adresse email suivante : dpo@famileo.com.\"",
       "reviewer_name": "dominique_usa",
       "timestamp": "2026-07-24T18:24:31.985Z",

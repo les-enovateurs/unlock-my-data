@@ -1,8 +1,8 @@
 {
   "app_name": "Deliveroo",
   "handle": "com.deliveroo.orderapp",
-  "version": "3.300.2",
-  "report_date": "2026-12-01T08:04:50.000Z",
+  "version": "3.301.0",
+  "report_date": "2026-12-04T16:18:14.000Z",
   "permissions": [
     "android.permission.ACCESS_ADSERVICES_AD_ID",
     "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",

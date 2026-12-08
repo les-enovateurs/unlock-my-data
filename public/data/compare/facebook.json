@@ -1,8 +1,8 @@
 {
   "app_name": "@7F1400BD",
   "handle": "com.facebook.katana",
-  "version": "588.0.0.42.55",
-  "report_date": "2026-11-19T09:08:32.000Z",
+  "version": "589.0.0.103.55",
+  "report_date": "2026-12-05T08:57:05.000Z",
   "permissions": [
     "android.permission.ACCESS_ADSERVICES_AD_ID",
     "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",

@@ -18,7 +18,7 @@
   "confidentiality_policy_url_en": "https://www.france.tv/confidentialite/politique-de-confidentialite/",
   "data_access_via_postal": true,
   "data_access_via_form": true,
-  "data_access_type": "Se rendre dans son compte, puis choisir \"Récupérer mes données personnelles\".",
+  "data_access_type_fr": "Se rendre dans son compte, puis choisir \"Récupérer mes données personnelles\".",
   "data_access_type_en": "Go to your account, then choose \"Retrieve my personal data\".",
   "data_access_via_email": true,
   "response_format_fr": "html",

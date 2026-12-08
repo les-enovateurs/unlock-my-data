@@ -18,7 +18,7 @@
   "confidentiality_policy_url_en": "https://www.kiabi.com/services/donnees-client.html",
   "data_access_via_postal": true,
   "data_access_via_form": false,
-  "data_access_type": "email à contact@kiabi.com et en cas de difficultés à dataprotectionofficer@kiabi.com",
+  "data_access_type_fr": "email à contact@kiabi.com et en cas de difficultés à dataprotectionofficer@kiabi.com",
   "data_access_type_en": "email to contact@kiabi.com and in case of trouble to dataprotectionofficer@kiabi.com",
   "data_access_via_email": true,
   "data_access_via_other": false,

@@ -1,8 +1,8 @@
 {
   "app_name": "Drive",
   "handle": "com.google.android.apps.docs",
-  "version": "2.26.457.0.all.alldpi",
-  "report_date": "2026-11-13T08:19:28.000Z",
+  "version": "2.26.492.0.all.alldpi",
+  "report_date": "2026-12-04T16:20:13.000Z",
   "permissions": [
     "android.permission.ACCESS_NETWORK_STATE",
     "android.permission.ACCESS_WIFI_STATE",

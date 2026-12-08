@@ -1,5 +1,6 @@
 import {FormData} from "../types/form"
 import { omitEmpty } from "@/lib/omitEmpty";
+import { renameLegacyFields } from "@/lib/legacyFields";
 
 interface ContributionEntry {
     author: string;
@@ -219,7 +220,7 @@ export const createGitHubPR = async (
 
         let requestBody: any = {
             message: message,
-            content: btoa(unescape(encodeURIComponent(JSON.stringify(omitEmpty(fiche), null, 2)))),
+            content: btoa(unescape(encodeURIComponent(JSON.stringify(omitEmpty(renameLegacyFields(fiche as Record<string, unknown>)), null, 2)))),
             branch: branch
         };
 

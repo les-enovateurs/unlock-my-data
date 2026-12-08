@@ -1,8 +1,8 @@
 {
   "app_name": "Badoo",
   "handle": "com.badoo.mobile",
-  "version": "5.494.0",
-  "report_date": "2026-11-30T08:01:21.000Z",
+  "version": "5.495.0",
+  "report_date": "2026-12-05T08:52:49.000Z",
   "permissions": [
     "android.permission.ACCESS_ADSERVICES_AD_ID",
     "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",

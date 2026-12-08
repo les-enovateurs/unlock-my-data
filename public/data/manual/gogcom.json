@@ -18,7 +18,7 @@
   "confidentiality_policy_url_en": "https://support.gog.com/hc/en-us/articles/212632109-Privacy-Policy?product=gog",
   "data_access_via_postal": true,
   "data_access_via_form": true,
-  "data_access_type": "Envoyer un email à privacy@gog.com en précisant votre adresse de compte et le type de demande (accès, suppression, export)",
+  "data_access_type_fr": "Envoyer un email à privacy@gog.com en précisant votre adresse de compte et le type de demande (accès, suppression, export)",
   "data_access_type_en": "Send an email to privacy@gog.com specifying your account email and the type of request (access, deletion, export)",
   "data_access_via_email": true,
   "response_format_fr": "zip",

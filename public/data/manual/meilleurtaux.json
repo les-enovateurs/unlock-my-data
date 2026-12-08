@@ -1,8 +1,8 @@
 {
   "name": "Meilleurtaux",
   "logo": "/img/logos/meilleurtaux.webp",
-  "country_code": "fr",
-  "belongs_to_group": false,
+  "country_code": "us",
+  "belongs_to_group": true,
   "contacts": [
     {
       "type": "postal",
@@ -22,7 +22,7 @@
   "confidentiality_policy_url_en": "https://www.meilleurtaux.com/a-propos-de-meilleurtaux/politique-donnee.html",
   "data_access_via_postal": false,
   "data_access_via_form": true,
-  "data_access_type": "Remplir le formulaire de contact https://www.meilleurtaux.com/a-propos-de-meilleurtaux/contactez-nous.html en choisissant le thème « Une demande concernant vos données personnelles ». Pour modifier ses données, il est aussi possible de contacter son conseiller dédié. La suppression du compte client se fait via ce même formulaire, puis confirmation par e-mail.",
+  "data_access_type_fr": "Remplir le formulaire de contact https://www.meilleurtaux.com/a-propos-de-meilleurtaux/contactez-nous.html en choisissant le thème « Une demande concernant vos données personnelles ». Pour modifier ses données, il est aussi possible de contacter son conseiller dédié. La suppression du compte client se fait via ce même formulaire, puis confirmation par e-mail.",
   "data_access_type_en": "Fill in the contact form https://www.meilleurtaux.com/a-propos-de-meilleurtaux/contactez-nous.html and choose the topic \"A request concerning your personal data\". To modify your data you can also contact your dedicated advisor. Account deletion is requested through the same form, then confirmed by e-mail.",
   "data_access_via_email": false,
   "data_access_via_other": false,
@@ -47,10 +47,6 @@
   "created_at": "2026-11-19",
   "created_by": "wassym",
   "status": "draft",
-  "playstore": {
-    "id": "com.meilleurtaux.android",
-    "name": "Meilleurtaux – Expert finances"
-  },
   "data_breaches": [
     {
       "date": "2024-09-30",
@@ -74,5 +70,12 @@
       "verified_by_manual": true,
       "manual_contributor": "wassym"
     }
-  ]
+  ],
+  "group_name": "Silver Lake",
+  "updated_by": "Charlotte L",
+  "updated_at": "2026-12-06",
+  "playstore": {
+    "id": "com.meilleurtaux.android",
+    "name": "Meilleurtaux – Expert finances"
+  }
 }

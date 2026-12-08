@@ -28,11 +28,10 @@
   ],
   "easy_access_data": 3,
   "need_id_card": false,
-  "details_required_documents_fr": "Justificatif d'identité (type de pièce non précisé).",
   "confidentiality_policy_url_fr": "https://www.laregion.fr/RGPD",
   "data_access_via_postal": true,
   "data_access_via_form": false,
-  "data_access_type": "Envoyer un e-mail au DPD à dpd@laregion.fr ou un courrier à Région Occitanie, 22 boulevard du Maréchal Juin, 31406 Toulouse cedex 9, en justifiant de son identité. Pour un mineur, la demande peut être faite par le représentant légal.",
+  "data_access_type_fr": "Envoyer un e-mail au DPD à dpd@laregion.fr ou un courrier à Région Occitanie, 22 boulevard du Maréchal Juin, 31406 Toulouse cedex 9, en justifiant de son identité. Pour un mineur, la demande peut être faite par le représentant légal.",
   "data_access_type_en": "Send an e-mail to the DPO at dpd@laregion.fr or a letter to Région Occitanie, 22 boulevard du Maréchal Juin, 31406 Toulouse cedex 9, with proof of identity. For a minor, the request can be made by the legal guardian.",
   "data_access_via_email": true,
   "data_access_via_other": false,
@@ -51,12 +50,12 @@
   "data_transfer_policy": false,
   "privacy_policy_quote_fr": "Vos données ne sont pas : vendues ou utilisées pour une finalité autre que celle évoquée précédemment ; transférées vers un pays tiers à l'Union Européenne ou une organisation internationale.",
   "outside_eu_storage": false,
-  "comments": "Dispositif de la Région Occitanie / Pyrénées-Méditerranée pour les lycéens et jeunes en formation (offres culturelles, commerciales et services liés à l'établissement). Le site cartejeune.laregion.fr renvoie vers la page RGPD générale de la Région (laregion.fr/RGPD) : les informations sur les droits, le DPD et les transferts viennent de cette page, pas d'une politique spécifique à la Carte Jeune. Ligne d'information indiquée dans l'e-mail de notification de la fuite : 05 32 30 00 40.",
-  "comments_en": "Scheme run by the Occitanie / Pyrénées-Méditerranée Region for high-school students and young people in training (cultural and commercial offers, school-related services). The cartejeune.laregion.fr site links to the Region's general GDPR page (laregion.fr/RGPD): information on rights, DPO and transfers comes from that page, not from a Carte Jeune-specific policy. Information line given in the breach notification e-mail: 05 32 30 00 40.",
+  "comments": "Le site cartejeune.laregion.fr renvoie vers la page RGPD générale de la Région (laregion.fr/RGPD)",
+  "comments_en": "The cartejeune.laregion.fr site links to the Region's general GDPR page (laregion.fr/RGPD)",
   "better_alternative": false,
   "created_at": "2026-11-19",
   "created_by": "wassym",
-  "status": "changes_requested",
+  "status": "published",
   "review": [
     {
       "field": "confidentiality_policy_url_en",
@@ -87,8 +86,8 @@
       "resolved": false
     }
   ],
-  "updated_by": "wassym",
-  "updated_at": "2026-11-24",
+  "updated_by": "Charlotte L",
+  "updated_at": "2026-12-06",
   "data_breaches": [
     {
       "date": "2026-03-10",
@@ -109,5 +108,8 @@
       "verified_by_manual": true,
       "manual_contributor": "wassym"
     }
-  ]
+  ],
+  "address_export": "Région Occitanie - 22 boulevard du Maréchal Juin - 31406 Toulouse cedex 9",
+  "response_delay_en": "1 month in accordance with the GDPR",
+  "privacy_policy_quote_en": "Your data is not: sold or used for any purpose other than the one mentioned above; transferred to a country outside the European Union or to an international organization."
 }
