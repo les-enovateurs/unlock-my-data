@@ -5,25 +5,21 @@ import worker, { digestText } from "./index.js";
 /** In-memory stand-in for D1, with SQLite's semantics for the statements the Worker uses. */
 function fakeDb() {
     const rows = new Map();
-    const exec = (s) => {
-        if (s.sql.startsWith("SELECT")) {
-            return { results: [...rows].filter(([, r]) => r.week > 0).map(([slug, r]) => ({ slug, week: r.week })) };
-        }
-        for (const r of rows.values()) r.week = 0;
-        return { results: [] };
-    };
     return {
         rows,
         prepare: (sql) => ({
-            sql,
-            bind: (slug) => ({
+            // Only the useful table is faked; the alternatives digest finds nothing to post.
+            all: async () => ({ results: !sql.includes("FROM useful") ? [] : [...rows].filter(([, r]) => r.week > 0).map(([slug, r]) => ({ slug, week: r.week })) }),
+            bind: (slug, n) => ({
                 run: async () => {
                     const r = rows.get(slug) ?? { count: 0, week: 0 };
                     rows.set(slug, { count: r.count + 1, week: r.week + 1 });
                 },
+                // UPDATE useful SET week = week - ?2 WHERE slug = ?1
+                subtract: () => (rows.get(slug).week -= n),
             }),
         }),
-        batch: async (statements) => statements.map(exec),
+        batch: async (statements) => statements.map((s) => s.subtract()),
     };
 }
 
@@ -82,4 +78,17 @@ test("weekly digest posts the week's real counts, resets them, keeps totals, the
 
     await run();
     assert.equal(posts.length, 1);
+});
+
+test("a refused post keeps the week's counts for the next run", async (t) => {
+    const DB = fakeDb();
+    await vote(DB, "uber");
+    t.mock.method(globalThis, "fetch", async (url) =>
+        String(url) === "https://hook" ? new Response("no such hook", { status: 404 }) : Response.json([]),
+    );
+    const env = { DB, SITE_URL: "https://site", MATTERMOST_WEBHOOK_URL: "https://hook" };
+    let job;
+    worker.scheduled({}, env, { waitUntil: (p) => (job = p) });
+    await assert.rejects(job, /Mattermost webhook 404/);
+    assert.deepEqual(DB.rows.get("uber"), { count: 1, week: 1 });
 });

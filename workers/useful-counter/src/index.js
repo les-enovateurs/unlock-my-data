@@ -1,4 +1,5 @@
 import { alternativeVote, alternativesDigest } from "./alternatives.js";
+import { postToMattermost } from "./mattermost.js";
 
 const SLUG = /^[a-z0-9-]{1,80}$/;
 
@@ -32,12 +33,7 @@ export function digestText(rows, names, volunteers) {
 }
 
 async function digest(env) {
-    // RETURNING gives post-update values (week = 0), so read then reset. A D1 batch is one
-    // transaction: a vote can't slip in between and be lost.
-    const [{ results: rows }] = await env.DB.batch([
-        env.DB.prepare("SELECT slug, week FROM useful WHERE week > 0"),
-        env.DB.prepare("UPDATE useful SET week = 0 WHERE week > 0"),
-    ]);
+    const { results: rows } = await env.DB.prepare("SELECT slug, week FROM useful WHERE week > 0").all();
     if (!rows.length) return;
     const services = (await fetchJson(`${env.SITE_URL}/data/services.json`)) ?? [];
     const names = Object.fromEntries(services.map((s) => [s.slug, s.name]));
@@ -48,12 +44,9 @@ async function digest(env) {
         const history = (await fetchJson(`${env.SITE_URL}/data/contributions-history/${slug}.json`)) ?? [];
         volunteers[slug] = [...new Set(history.map((e) => aliases[e.author?.trim()] ?? e.author?.trim()).filter(Boolean))];
     }
-    // a failed post loses that week's digest; the all-time count is untouched.
-    await fetch(env.MATTERMOST_WEBHOOK_URL, {
-        method: "POST",
-        headers: { "content-type": "application/json" },
-        body: JSON.stringify({ text: digestText(rows, names, volunteers) }),
-    });
+    await postToMattermost(env, digestText(rows, names, volunteers));
+    // Subtract what was posted rather than zeroing: a vote cast during the post stays for next week.
+    await env.DB.batch(rows.map((r) => env.DB.prepare("UPDATE useful SET week = week - ?2 WHERE slug = ?1").bind(r.slug, r.week)));
 }
 
 async function alternativesWeekly(env) {
