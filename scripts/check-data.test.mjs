@@ -14,7 +14,7 @@ test('findPairs flags wrong language, untranslated text and key drift', () => {
   const findings = [];
   findPairs(
     {
-      comments: 'Les données sont stockées aux États-Unis par le groupe',
+      comments_fr: 'Les données sont stockées aux États-Unis par le groupe',
       comments_en: 'Les données sont stockées aux États-Unis par le groupe',
       response_delay_fr: 'Un mois pour les demandes',
       response_delay_en: 'Un mois pour les demandes de la plupart des clients',

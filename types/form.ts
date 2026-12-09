@@ -34,7 +34,7 @@ export interface FormData {
     privacy_policy_quote_en: string;
     transfer_destination_countries: string[];
     outside_eu_storage: boolean | null;
-    comments: string;
+    comments_fr: string;
     comments_en: string;
     app_name: string;
     app_link: string;
