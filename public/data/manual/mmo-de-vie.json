@@ -35,7 +35,7 @@
     "other"
   ],
   "outside_eu_storage": false,
-  "comments": "Le prestataire en charge de l’hébergement des données stockées dans l’espace « Mes documents » (Scaleway) est certifié « Hébergeur de données de santé », et satisfait ainsi les exigences de sécurité en matière d’hébergement de données de santé.&#x20;",
+  "comments_fr": "Le prestataire en charge de l’hébergement des données stockées dans l’espace « Mes documents » (Scaleway) est certifié « Hébergeur de données de santé », et satisfait ainsi les exigences de sécurité en matière d’hébergement de données de santé.&#x20;",
   "comments_en": "The service provider (Scaleway)responsible for hosting the data stored in the ‘My Documents’ section is certified as a ‘Health Data Host’ and therefore meets the security requirements for the hosting of health data.&#x20;",
   "better_alternative": false,
   "created_at": "2026-10-07",

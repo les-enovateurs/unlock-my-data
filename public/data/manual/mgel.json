@@ -36,7 +36,7 @@
   "response_delay_fr": "1 mois conformément au RGPD",
   "sanctioned_by_cnil": false,
   "data_transfer_policy": false,
-  "comments": "La charte ne précise pas si des données sont transférées hors UE ni le lieu de stockage.",
+  "comments_fr": "La charte ne précise pas si des données sont transférées hors UE ni le lieu de stockage.",
   "comments_en": "The policy does not specify whether data is transferred outside the EU or where it is stored.",
   "better_alternative": false,
   "created_at": "2026-11-19",

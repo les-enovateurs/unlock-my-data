@@ -29,7 +29,7 @@
   "data_transfer_policy": true,
   "privacy_policy_quote_fr": "Vos Données Personnelles sont stockées au sein de l'Espace Économique Européen (ci-après « EEE ») dans le cadre des finalités envisagées. Le cas échéant, vous serez informés d'un transfert de vos Données Personnelles vers un destinataire situé dans un pays en dehors de l'EEE et des modalités de transfert en l'absence de mesures de protection appropriées.",
   "outside_eu_storage": true,
-  "comments": "Sous-traitants cités dans la politique (sans pays) : Appsflyer, Mixpanel, Zendesk, Yampa, AWS, SumoLogic, Firebase, Algoan, Selectra.&#x20;",
+  "comments_fr": "Sous-traitants cités dans la politique (sans pays) : Appsflyer, Mixpanel, Zendesk, Yampa, AWS, SumoLogic, Firebase, Algoan, Selectra.&#x20;",
   "comments_en": "Subprocessors named in the policy (no countries given): Appsflyer, Mixpanel, Zendesk, Yampa, AWS, SumoLogic, Firebase, Algoan, Selectra.&#x20;",
   "better_alternative": false,
   "created_at": "2026-11-19",

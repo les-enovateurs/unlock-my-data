@@ -48,7 +48,7 @@
   "data_access_via_other": true,
   "sanctioned_by_cnil": false,
   "data_transfer_policy": false,
-  "comments": "Les données de la carte d'identité sont stockées dans une zone protégée du téléphone ; le serveur garde le numéro du titre et les traces d'utilisation 3 ans (contentieux, réquisitions judiciaires). Suppression du moyen d'identification en 2 mois maximum. Pas de droit à l'effacement.&#x20;\n\nL'ANTS (co-responsable) a annoncé en avril 2026 une cyberattaque visant son portail ants.gouv.fr.&#x20;",
+  "comments_fr": "Les données de la carte d'identité sont stockées dans une zone protégée du téléphone ; le serveur garde le numéro du titre et les traces d'utilisation 3 ans (contentieux, réquisitions judiciaires). Suppression du moyen d'identification en 2 mois maximum. Pas de droit à l'effacement.&#x20;\n\nL'ANTS (co-responsable) a annoncé en avril 2026 une cyberattaque visant son portail ants.gouv.fr.&#x20;",
   "comments_en": "The ID card data is stored in a secure area of the phone; the server retains the card number and usage records for 3 years (for litigation or court orders). The means of identification is deleted within a maximum of 2 months. There is no right to erasure.\n\nIn April 2026, the ANTS (joint controller) announced a cyberattack targeting its ants.gouv.fr portal.",
   "better_alternative": false,
   "created_at": "2026-11-11",

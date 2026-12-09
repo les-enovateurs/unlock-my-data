@@ -50,7 +50,7 @@
   "data_transfer_policy": false,
   "privacy_policy_quote_fr": "Vos données ne sont pas : vendues ou utilisées pour une finalité autre que celle évoquée précédemment ; transférées vers un pays tiers à l'Union Européenne ou une organisation internationale.",
   "outside_eu_storage": false,
-  "comments": "Le site cartejeune.laregion.fr renvoie vers la page RGPD générale de la Région (laregion.fr/RGPD)",
+  "comments_fr": "Le site cartejeune.laregion.fr renvoie vers la page RGPD générale de la Région (laregion.fr/RGPD)",
   "comments_en": "The cartejeune.laregion.fr site links to the Region's general GDPR page (laregion.fr/RGPD)",
   "better_alternative": false,
   "created_at": "2026-11-19",

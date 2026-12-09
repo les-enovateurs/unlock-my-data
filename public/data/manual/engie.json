@@ -49,7 +49,7 @@
   "data_transfer_policy": true,
   "privacy_policy_quote_fr": "Vos données sont stockées au sein de l'Union européenne, soit par ENGIE soit par ses prestataires. Certaines données font l'objet d'un traitement par certains prestataires situés en dehors de l'Union européenne, dans un pays ne bénéficiant pas d'une décision d'adéquation rendue par la Commission européenne.",
   "outside_eu_storage": false,
-  "comments": "Fiche basée sur la politique ENGIE particuliers&#x20;",
+  "comments_fr": "Fiche basée sur la politique ENGIE particuliers&#x20;",
   "comments_en": "Based on the ENGIE residential customer privacy policy&#x20;",
   "better_alternative": false,
   "created_at": "2026-11-19",
