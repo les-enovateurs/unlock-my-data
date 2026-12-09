@@ -8,7 +8,13 @@
   "details_required_documents_fr": "adresse email",
   "confidentiality_policy_url_fr": "https://www.toogoodtogo.com/fr/legal/privacy",
   "confidentiality_policy_url_en": "https://www.toogoodtogo.com/en-gb/legal/privacy",
- "contact_mail_export": "privacy@toogoodtogo.com",
+  "contacts": [
+    {
+      "type": "email",
+      "value": "privacy@toogoodtogo.com",
+      "purposes": ["export"]
+    }
+  ],
   "data_access_via_postal": true,
   "data_access_via_form": true,
   "data_access_via_email": true,
