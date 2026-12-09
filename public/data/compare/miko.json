@@ -1,8 +1,8 @@
 {
   "app_name": "Miko",
   "handle": "com.miko3.app",
-  "version": "4.4.3",
-  "report_date": "2026-12-02T09:12:18.000Z",
+  "version": "4.4.4",
+  "report_date": "2026-12-09T08:38:51.000Z",
   "permissions": [
     "Manifest.permission.CAPTURE_AUDIO_OUTPUT",
     "android.permission.ACCESS_ADSERVICES_AD_ID",

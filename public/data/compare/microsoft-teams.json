@@ -1,8 +1,8 @@
 {
   "app_name": "Teams",
   "handle": "com.microsoft.teams",
-  "version": "1416/1.0.0.2026203802",
-  "report_date": "2026-11-19T09:21:43.000Z",
+  "version": "1416/1.0.0.2026223202",
+  "report_date": "2026-12-09T08:37:11.000Z",
   "permissions": [
     "Manifest.permission.CAPTURE_AUDIO_OUTPUT",
     "android.permission.ACCESS_COARSE_LOCATION",
@@ -46,6 +46,7 @@
     "android.permission.READ_PHONE_STATE",
     "android.permission.RECEIVE_BOOT_COMPLETED",
     "android.permission.RECORD_AUDIO",
+    "android.permission.REORDER_TASKS",
     "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS",
     "android.permission.SCHEDULE_EXACT_ALARM",
     "android.permission.SYSTEM_ALERT_WINDOW",

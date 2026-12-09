@@ -1,8 +1,8 @@
 {
   "app_name": "Spotify",
   "handle": "com.spotify.music",
-  "version": "9.2.4.2659",
-  "report_date": "2026-12-01T09:10:22.000Z",
+  "version": "9.2.8.2987",
+  "report_date": "2026-12-09T08:43:52.000Z",
   "permissions": [
     "android.permission.ACCESS_ADSERVICES_AD_ID",
     "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
@@ -55,7 +55,6 @@
     "com.samsung.WATCH_APP_TYPE.Companion",
     "com.samsung.android.samsungaccount.permission.ACCOUNT_MANAGER",
     "com.sec.android.app.samsungapps.accesspermission.ASAA_PROVIDER.READ",
-    "com.sony.snei.np.android.account.provider.permission.DUID_READ_PROVIDER",
     "com.spotify.music.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
     "com.spotify.music.permission.C2D_MESSAGE",
     "com.spotify.music.permission.INTERNAL_BROADCAST",

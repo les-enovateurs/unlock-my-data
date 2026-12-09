@@ -1,8 +1,8 @@
 {
   "app_name": "YouTube",
   "handle": "com.google.android.youtube",
-  "version": "21.47.483",
-  "report_date": "2026-11-26T08:38:52.000Z",
+  "version": "21.49.124",
+  "report_date": "2026-12-06T15:19:43.000Z",
   "permissions": [
     "android.permission.ACCESS_ADSERVICES_AD_ID",
     "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",

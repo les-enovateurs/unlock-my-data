@@ -1,8 +1,8 @@
 {
   "app_name": "Threads",
   "handle": "com.instagram.barcelona",
-  "version": "457.0.0.57.74",
-  "report_date": "2026-11-24T08:22:48.000Z",
+  "version": "458.0.0.54.164",
+  "report_date": "2026-12-08T08:22:13.000Z",
   "permissions": [
     "android.permission.ACCESS_COARSE_LOCATION",
     "android.permission.ACCESS_FINE_LOCATION",

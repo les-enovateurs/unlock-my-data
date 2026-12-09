@@ -1,8 +1,8 @@
 {
   "app_name": "Fortnite",
   "handle": "com.epicgames.fortnite",
-  "version": "43.11.0-60687381-Android",
-  "report_date": "2026-11-25T08:27:24.000Z",
+  "version": "44.00.0-61084164-Android",
+  "report_date": "2026-12-06T15:07:52.000Z",
   "permissions": [
     "android.permission.ACCESS_NETWORK_STATE",
     "android.permission.ACCESS_WIFI_STATE",

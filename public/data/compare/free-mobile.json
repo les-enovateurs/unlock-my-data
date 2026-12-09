@@ -1,8 +1,8 @@
 {
   "app_name": "Free mobile",
   "handle": "fr.free.moncomptefree",
-  "version": "3.9.3",
-  "report_date": "2026-12-02T09:05:22.000Z",
+  "version": "3.10.0",
+  "report_date": "2026-12-04T16:19:20.000Z",
   "permissions": [
     "android.permission.ACCESS_ADSERVICES_AD_ID",
     "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
