@@ -27,7 +27,7 @@
     "us"
   ],
   "outside_eu_storage": false,
-  "comments": "-Absence de politique données, les éléments concernant la protection des données se retrouvent dispersées dans les mentions légales et dans la politique cookie.\n\n\\- Utilisation de Google Recaptcha",
+  "comments_fr": "-Absence de politique données, les éléments concernant la protection des données se retrouvent dispersées dans les mentions légales et dans la politique cookie.\n\n\\- Utilisation de Google Recaptcha",
   "comments_en": "\\- Lack of a data policy; information relating to data protection is scattered throughout the legal notices and the cookie policy.\n\n\\- Use of Google reCAPTCHA",
   "better_alternative": false,
   "created_at": "2026-10-07",

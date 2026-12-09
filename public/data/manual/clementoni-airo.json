@@ -27,7 +27,7 @@
     "other"
   ],
   "outside_eu_storage": true,
-  "comments": "Robot IA AIRO, vendu en France (JouéClub). Deux politiques coexistent : celle de l'application (clemworld.clementoni.com) et celle du site marchand (fr.clementoni.com) ; seule la première décrit le jouet.\n\nL'application déclare le micro dans son manifeste Android, qu'aucune des deux ne mentionne. Une seconde application existe, AIRO PRO (it.clementoni.robot.airopro), avec sa propre politique.",
+  "comments_fr": "Robot IA AIRO, vendu en France (JouéClub). Deux politiques coexistent : celle de l'application (clemworld.clementoni.com) et celle du site marchand (fr.clementoni.com) ; seule la première décrit le jouet.\n\nL'application déclare le micro dans son manifeste Android, qu'aucune des deux ne mentionne. Une seconde application existe, AIRO PRO (it.clementoni.robot.airopro), avec sa propre politique.",
   "created_at": "2026-09-18",
   "created_by": "Jérémy Pastouret",
   "updated_at": "2026-09-18",
@@ -75,7 +75,7 @@
       "resolved": false
     },
     {
-      "field": "comments",
+      "field": "comments_fr",
       "message": "Conservation déclarée côté site marchand : compte MyClem 10 ans à compter du dernier accès, profilage et offres personnalisées 2 ans, assistance clientèle 10 ans après la fermeture du dossier.",
       "reviewer_name": "Jérémy Pastouret",
       "timestamp": "2026-09-18T00:00:00.000Z",

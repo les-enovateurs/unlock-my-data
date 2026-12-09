@@ -69,7 +69,7 @@ interface FullServiceData extends ReviewService {
   confidentiality_policy_url_en?: string;
   details_required_documents_en?: string;
   app?: { name?: string; link?: string };
-  comments?: string;
+  comments_fr?: string;
   comments_en?: string;
 }
 
@@ -122,7 +122,7 @@ const FIELD_CATEGORIES = {
     icon: Globe,
     iconClass: "text-info",
     iconBgClass: "bg-info/10",
-    fields: ["app", "comments", "comments_en"]
+    fields: ["app", "comments_fr", "comments_en"]
   }
 };
 

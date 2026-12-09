@@ -42,7 +42,7 @@
   "sanctioned_by_cnil": false,
   "data_transfer_policy": true,
   "privacy_policy_quote_fr": "Les tiers identifiés à l'article 5 \\[...] sont en général situés au sein de l'Espace Economique Européen (EEE). Toutefois, certains tiers peuvent être localisés dans des pays en dehors de l'EEE \\[...] Dans une telle situation, nous veillons à mettre en place des garanties appropriées \\[...] notamment \\[...] par des clauses contractuelles types approuvées par la Commission Européenne",
-  "comments": "Données de santé traitées : **hébergeur de données de santé** disposant d’un agrément du Ministre en charge de la Santé et/ou d’un certificat de conformité exigé par la réglementation (article L 1111-8 du code de la santé publique) et qui est notamment en charge du stockage, de l’infogérance, de l'enregistrement et de la conservation des Données de Santé des Patients.",
+  "comments_fr": "Données de santé traitées : **hébergeur de données de santé** disposant d’un agrément du Ministre en charge de la Santé et/ou d’un certificat de conformité exigé par la réglementation (article L 1111-8 du code de la santé publique) et qui est notamment en charge du stockage, de l’infogérance, de l'enregistrement et de la conservation des Données de Santé des Patients.",
   "comments_en": "Processed health data: a health data hosting provider that has been approved by the Minister of Health and/or holds a certificate of compliance required by law (Article L 1111-8 of the Public Health Code) and that is specifically responsible for the storage, managed services, recording, and retention of patients’ health data.&#x20;",
   "better_alternative": false,
   "created_at": "2026-11-24",

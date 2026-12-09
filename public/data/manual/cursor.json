@@ -35,7 +35,7 @@
     "gb"
   ],
   "outside_eu_storage": true,
-  "comments": "Les informations d'entraînement des modèles sont décrites dans une page séparée (Vue d'ensemble de la confidentialité).&#x20;",
+  "comments_fr": "Les informations d'entraînement des modèles sont décrites dans une page séparée (Vue d'ensemble de la confidentialité).&#x20;",
   "comments_en": "Data processed on servers in several jurisdictions including the United States. Model training information is described on a separate page (Privacy overview).&#x20;",
   "better_alternative": false,
   "created_at": "2026-11-19",
