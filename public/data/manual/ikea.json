@@ -24,7 +24,7 @@
     {
       "url": "/export/ikea/export.pdf",
       "type": "customer_data",
-      "description": "Données d'achat",
+      "description_fr": "Données d'achat",
       "description_en": "Purchase data",
       "date": "2024-01-01"
     }

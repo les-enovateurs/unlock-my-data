@@ -26,7 +26,7 @@
     {
       "url": "/export/disney/export.pdf",
       "type": "customer_data",
-      "description": "Données de visionnage et de compte",
+      "description_fr": "Données de visionnage et de compte",
       "description_en": "Viewing and account data",
       "date": "2024-01-01"
     }

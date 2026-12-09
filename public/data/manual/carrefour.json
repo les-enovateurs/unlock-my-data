@@ -24,7 +24,7 @@
     {
       "url": "/export/carrefour/export.xlsx",
       "type": "customer_data",
-      "description": "Données d'achat et de remises",
+      "description_fr": "Données d'achat et de remises",
       "description_en": "Customer purchase and discounts data",
       "date": "2025-06-19"
     }
@@ -33,14 +33,14 @@
     {
       "url": "/export/carrefour/formulaire-demande-droit.xlsx",
       "type": "XLSX",
-      "description": "Formulaire de demande de droit",
+      "description_fr": "Formulaire de demande de droit",
       "description_en": "Right request form",
       "date": "2025-06-19"
     },
     {
       "url": "/export/carrefour/formulaire-en-ligne.webp",
       "type": "Web",
-      "description": "Formulaire en ligne",
+      "description_fr": "Formulaire en ligne",
       "description_en": "Online form",
       "date": "2025-06-19"
     }
@@ -49,7 +49,7 @@
     {
       "url": "/export/carrefour/mail-exchange.pdf",
       "type": "email",
-      "description": "Échange de mails avec Carrefour pour la demande de droit",
+      "description_fr": "Échange de mails avec Carrefour pour la demande de droit",
       "description_en": "Mail exchange with Carrefour for right request",
       "date": "2025-01-06"
     }

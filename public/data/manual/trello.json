@@ -34,7 +34,7 @@
     {
       "url": "/export/trello/trello-export-anonymise.json",
       "type": "JSON",
-      "description": "Export Trello de 2018, anonymisé : compte, sessions et tableaux",
+      "description_fr": "Export Trello de 2018, anonymisé : compte, sessions et tableaux",
       "description_en": "2018 Trello export, anonymised: account, sessions and boards",
       "date": "2018-10-11"
     }

@@ -39,7 +39,7 @@
     {
       "url": "/export/kickstarter/kickstarter-export-anonymise.zip",
       "type": "ZIP",
-      "description": "Export Kickstarter de 2018, anonymisé : profil, projets soutenus, messages, adresses",
+      "description_fr": "Export Kickstarter de 2018, anonymisé : profil, projets soutenus, messages, adresses",
       "description_en": "2018 Kickstarter export, anonymised: profile, backed projects, messages, addresses",
       "date": "2018-10-10"
     }

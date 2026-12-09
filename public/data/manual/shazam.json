@@ -19,7 +19,7 @@
     {
       "url": "/export/shazam/shazam-export-anonymise.zip",
       "type": "ZIP",
-      "description": "Export Shazam de 2018, anonymisé : historique, intérêts et données démographiques déduits",
+      "description_fr": "Export Shazam de 2018, anonymisé : historique, intérêts et données démographiques déduits",
       "description_en": "2018 Shazam export, anonymised: history, inferred interests and demographics",
       "date": "2018-11-01"
     }

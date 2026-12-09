@@ -22,7 +22,7 @@
     {
       "url": "/export/block-blast/Block_Blast_.pdf",
       "type": "customer_data",
-      "description": "Exemple d'export de données Block Blast!",
+      "description_fr": "Exemple d'export de données Block Blast!",
       "description_en": "Example of a Block Blast! Data Export",
       "date": "2026-08-13"
     }

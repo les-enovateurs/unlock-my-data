@@ -18,7 +18,7 @@
     {
       "url": "/export/microsoft-teams/8_jeremy.dupont_export.zip",
       "type": "customer_data",
-      "description": "Données d'accès aux visios et aux conversations",
+      "description_fr": "Données d'accès aux visios et aux conversations",
       "description_en": "Access to video and chat data",
       "date": "2024-01-01"
     }

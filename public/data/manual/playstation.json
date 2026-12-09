@@ -45,7 +45,7 @@
       "date": "2025-12-23",
       "title": "Faille de sécurité / support Sony",
       "title_en": "Security flaw / Sony support",
-      "description": "Il suffit de contacter le support de Sony par téléphone et de fournir :\n\n- le pseudo du compte PSN (Playstation Network) que l'on souhaite récupérer\n\n- un numéro de transaction dans une ancienne facture, peu importe l’année qui leur permet seulement de s'assurer que c'est bien vous.",
+      "description_fr": "Il suffit de contacter le support de Sony par téléphone et de fournir :\n\n- le pseudo du compte PSN (Playstation Network) que l'on souhaite récupérer\n\n- un numéro de transaction dans une ancienne facture, peu importe l’année qui leur permet seulement de s'assurer que c'est bien vous.",
       "description_en": "You just need to contact Sony support by phone and provide:\n\n- the PSN (PlayStation Network) account username you want to recover\n\n- a transaction number from an old invoice, regardless of the year, which they use only to make sure it’s really you.",
       "mitigation": "Ne pas partager de facture issu du PSN (Playstation Network) par messagerie et encore moins sur les réseaux sociaux.\n\nSans numéro de facture, le support ne donnera pas en théorie votre compte.",
       "mitigation_en": "Do not share a PSN (PlayStation Network) invoice via messaging apps, and even less so on social media.\n\nWithout an invoice number, support will theoretically not give you access to your account.",

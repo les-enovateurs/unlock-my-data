@@ -16,7 +16,7 @@
     {
       "url": "/export/tf1/TF1_pdf.pdf",
       "type": "customer_data",
-      "description": "Archive contenant les données associées à un compte TF1+, incluant les informations de profil, l’historique de visionnage, les préférences marketing, les consentements cookies et les appareils utilisés",
+      "description_fr": "Archive contenant les données associées à un compte TF1+, incluant les informations de profil, l’historique de visionnage, les préférences marketing, les consentements cookies et les appareils utilisés",
       "description_en": "Archive containing data linked to a TF1+ account, including profile information, viewing history, marketing preferences, cookie consents, and connected devices",
       "date": "2026-05-22"
     }

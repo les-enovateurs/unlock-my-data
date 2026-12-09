@@ -37,7 +37,7 @@
       "date": "2018-04-25",
       "url": "/export/mariages-net/mariagesnet-export-anonymise.json",
       "type": "JSON",
-      "description": "Export Mariages.net de 2018, anonymisé",
+      "description_fr": "Export Mariages.net de 2018, anonymisé",
       "description_en": "2018 Mariages.net export, anonymised"
     }
   ],
