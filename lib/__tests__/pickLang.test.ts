@@ -2,7 +2,7 @@ import { pickLang } from "../pickLang";
 
 describe("pickLang", () => {
   const renamed = { why_fr: "Pourquoi", why_en: "Why" };
-  const legacy = { comments: "Remarque", comments_en: "" };
+  const legacy = { url_export: "Remarque", url_export_en: "" };
 
   test("returns the requested language", () => {
     expect(pickLang(renamed, "why", "fr")).toBe("Pourquoi");
@@ -10,11 +10,11 @@ describe("pickLang", () => {
   });
 
   test("reads French from the bare name until the field is renamed", () => {
-    expect(pickLang(legacy, "comments", "fr")).toBe("Remarque");
+    expect(pickLang(legacy, "url_export", "fr")).toBe("Remarque");
   });
 
   test("falls back to French when English is empty", () => {
-    expect(pickLang(legacy, "comments", "en")).toBe("Remarque");
+    expect(pickLang(legacy, "url_export", "en")).toBe("Remarque");
   });
 
   test("falls back to English when French is empty", () => {
