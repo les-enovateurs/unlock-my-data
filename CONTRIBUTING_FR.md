@@ -42,7 +42,7 @@ Voici la liste des champs et leur explication :
 | `privacy_policy_quote_fr`        | Citation pertinente de la politique de confidentialité.                                                                             |
 | `transfer_destination_countries` | Liste des pays vers lesquels les données peuvent être transférées.                                                                  |
 | `outside_eu_storage`             | Les données personnelles sont-elles stockées hors UE ?                                                                              |
-| `comments`                       | Commentaires supplémentaires.                                                                                                       |
+| `comments_fr`                    | Commentaires supplémentaires.                                                                                                       |
 | `privacy_bonus_score`            | Int - Score (0-10) d'impact positif lié aux pratiques d'architecture privacy par le service                                         |
 | `privacy_bonus_description`      | String - Explication textuelle de l'impact positif lié aux pratiques privacy                                                        |
 | `privacy_bonus_description_en`   | String - Traduction anglaise de l'explication (optionnel)                                                                           |
@@ -139,7 +139,7 @@ Voici la liste des champs et leur explication :
      "privacy_policy_quote_fr": "",
      "transfer_destination_countries": "",
      "outside_eu_storage": "",
-     "comments": "",
+     "comments_fr": "",
      "privacy_bonus_score": 0,
      "privacy_bonus_description": "",
      "privacy_bonus_description_en": "",

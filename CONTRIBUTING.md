@@ -42,7 +42,7 @@ Below are the fields with explanations:
 | `privacy_policy_quote_fr`        | Relevant quote from the privacy policy.                                                                         |
 | `transfer_destination_countries` | List of countries data may be transferred to.                                                                   |
 | `outside_eu_storage`             | Is personal data stored outside the EU?                                                                         |
-| `comments`                       | Additional comments.                                                                                            |
+| `comments_fr`                    | Additional comments.                                                                                            |
 | `privacy_bonus_score`            | Int - Score (0-10) for positive privacy architecture practices                                                  |
 | `privacy_bonus_description`      | String - Textual explanation of the positive privacy practices                                                  |
 | `privacy_bonus_description_en`   | String - English translation of the explanation                                                                 |
@@ -125,7 +125,7 @@ Below are the fields with explanations:
      "privacy_policy_quote_fr": "",
      "transfer_destination_countries": "",
      "outside_eu_storage": "",
-     "comments": "",
+     "comments_fr": "",
      "privacy_bonus_score": 0,
      "privacy_bonus_description": "",
      "privacy_bonus_description_en": "",
