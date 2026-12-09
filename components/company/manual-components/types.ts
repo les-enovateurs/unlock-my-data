@@ -11,7 +11,7 @@ export interface Vulnerability {
     date: string;
     title: string;
     title_en?: string;
-    description: string;
+    description_fr: string;
     description_en?: string;
     mitigation: string;
     mitigation_en?: string;
@@ -45,21 +45,21 @@ export type EntrepriseData = {
     example_data_export?: Array<{
         url: string;
         type: string;
-        description: string;
+        description_fr: string;
         description_en?: string;
         date: string;
     }>;
     example_form_export?: Array<{
         url: string;
         type: string;
-        description: string;
+        description_fr: string;
         description_en?: string;
         date: string;
     }>;
     message_exchange?: Array<{
         url: string;
         type: string;
-        description: string;
+        description_fr: string;
         description_en?: string;
         date: string;
     }>;
