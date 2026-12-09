@@ -28,7 +28,7 @@ test('findPairs flags wrong language, untranslated text and key drift', () => {
   );
   assert.deepEqual(findings.sort(), [
     'EN text looks French @ fiche.response_delay_fr',
-    'FR and EN text identical (untranslated) @ fiche.comments',
+    'FR and EN text identical (untranslated) @ fiche.comments_fr',
     'key missing in EN @ fiche.i18n.b',
     'key missing in FR @ fiche.i18n.c',
   ]);
