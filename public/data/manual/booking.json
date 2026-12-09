@@ -25,21 +25,21 @@
     {
       "url": "/export/booking/2024-01-18-accuse-reception.webp",
       "type": "email",
-      "description": "Accusé de réception de la demande d'effacement envoyée par formulaire",
+      "description_fr": "Accusé de réception de la demande d'effacement envoyée par formulaire",
       "description_en": "Acknowledgement of the erasure request sent through the web form",
       "date": "2024-01-18"
     },
     {
       "url": "/export/booking/2024-01-18-reponse-transport.webp",
       "type": "email",
-      "description": "Réponse de Booking.com Transport (Rentalcars) : aucune donnée détenue",
+      "description_fr": "Réponse de Booking.com Transport (Rentalcars) : aucune donnée détenue",
       "description_en": "Reply from Booking.com Transport (Rentalcars): no data held",
       "date": "2024-01-18"
     },
     {
       "url": "/export/booking/2024-01-19-confirmation-effacement.webp",
       "type": "email",
-      "description": "Confirmation de l'effacement, avec les données conservées pour obligations légales",
+      "description_fr": "Confirmation de l'effacement, avec les données conservées pour obligations légales",
       "description_en": "Erasure confirmation, listing the data kept for legal obligations",
       "date": "2024-01-19"
     }

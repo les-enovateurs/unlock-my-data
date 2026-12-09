@@ -29,7 +29,7 @@
     {
       "url": "/export/chatgpt/instruction.zip",
       "type": "ZIP",
-      "description": "Instructions pour exporter les données de ChatGPT",
+      "description_fr": "Instructions pour exporter les données de ChatGPT",
       "description_en": "Instructions for exporting ChatGPT data",
       "date": "2025-06-19"
     }

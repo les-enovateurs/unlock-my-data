@@ -26,7 +26,7 @@
     {
       "url": "/export/duolingo/duolingo.zip",
       "type": "customer_data",
-      "description": "Données exportées",
+      "description_fr": "Données exportées",
       "description_en": "exported data",
       "date": "2026-02-27"
     }

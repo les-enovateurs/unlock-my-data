@@ -48,7 +48,7 @@ export interface ServiceData extends ServiceMetadata {
   example_data_export?: Array<{
     url: string;
     type: string;
-    description: string;
+    description_fr: string;
     description_en?: string;
     date: string;
   }>;

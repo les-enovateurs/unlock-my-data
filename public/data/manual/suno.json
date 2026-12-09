@@ -35,7 +35,7 @@
     {
       "url": "/export/suno/songkick-export-anonymise.zip",
       "type": "ZIP",
-      "description": "Export Songkick de 2018, anonymisé, obtenu quand Songkick appartenait à Warner Music, avant son rachat par Suno en 2025 : artistes suivis, concerts, villes",
+      "description_fr": "Export Songkick de 2018, anonymisé, obtenu quand Songkick appartenait à Warner Music, avant son rachat par Suno en 2025 : artistes suivis, concerts, villes",
       "description_en": "2018 Songkick export, anonymised, obtained when Songkick belonged to Warner Music, before Suno bought it in 2025: tracked artists, concerts, cities",
       "date": "2018-11-01"
     }

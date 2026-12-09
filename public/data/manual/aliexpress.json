@@ -24,7 +24,7 @@
     {
       "url": "/export/aliexpress/322277x.zip",
       "type": "customer_data",
-      "description": "données de commandes",
+      "description_fr": "données de commandes",
       "description_en": "ordering data",
       "date": "2026-03-09"
     }

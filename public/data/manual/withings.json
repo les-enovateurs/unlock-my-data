@@ -37,7 +37,7 @@
     {
       "url": "/export/withings/withings-export-anonymise.zip",
       "type": "ZIP",
-      "description": "Export Withings de 2018 : poids, rythme cardiaque, sommeil, pas",
+      "description_fr": "Export Withings de 2018 : poids, rythme cardiaque, sommeil, pas",
       "description_en": "2018 Withings export: weight, heart rate, sleep, steps",
       "date": "2018-10-11"
     }

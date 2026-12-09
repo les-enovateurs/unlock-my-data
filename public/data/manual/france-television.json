@@ -26,7 +26,7 @@
     {
       "url": "/export/france-television/data.html",
       "type": "customer_data",
-      "description": "Données exportées France Télévision",
+      "description_fr": "Données exportées France Télévision",
       "description_en": "Data exported France Television",
       "date": "2026-02-22"
     }

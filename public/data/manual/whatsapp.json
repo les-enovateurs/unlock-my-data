@@ -17,7 +17,7 @@
     {
       "url": "/export/whatsapp/whatsapp-export-anonymise.zip",
       "type": "ZIP",
-      "description": "Export WhatsApp de 2018, anonymisé : rapport HTML et fichier JSON de portabilité",
+      "description_fr": "Export WhatsApp de 2018, anonymisé : rapport HTML et fichier JSON de portabilité",
       "description_en": "2018 WhatsApp export, anonymised: HTML report and JSON portability file",
       "date": "2018-10-13"
     }

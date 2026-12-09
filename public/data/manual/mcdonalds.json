@@ -39,7 +39,7 @@
     {
       "url": "/export/mcdonalds/mcdonalds-export-anonymise.xlsx",
       "type": "XLSX",
-      "description": "Export McDonald's de 2018, anonymisé, envoyé par McDonald's États-Unis : fiche client",
+      "description_fr": "Export McDonald's de 2018, anonymisé, envoyé par McDonald's États-Unis : fiche client",
       "description_en": "2018 McDonald's export, anonymised, sent by McDonald's USA: customer record",
       "date": "2018-07-15"
     }

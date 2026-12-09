@@ -25,7 +25,7 @@
     {
       "url": "/export/jetbrains/JetBrainsPersonalData.xlsx",
       "type": "customer_data",
-      "description": "Exemple d'export de données",
+      "description_fr": "Exemple d'export de données",
       "description_en": "Example of data export",
       "date": "2026-02-24"
     }

@@ -25,7 +25,7 @@
     {
       "url": "/export/boursorama/Boursorama_Personal_Data_Anonym.pdf",
       "type": "customer_data",
-      "description": "Visualisation Données Personnelles",
+      "description_fr": "Visualisation Données Personnelles",
       "description_en": "Viewing Data",
       "date": "2026-04-27"
     }

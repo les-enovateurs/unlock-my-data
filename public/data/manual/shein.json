@@ -31,7 +31,7 @@
     {
       "url": "/export/shein/profile_2024010298dsdqsdbfacbe8d496a75a9375934041659794882.json",
       "type": "customer_data",
-      "description": "Données d'achat",
+      "description_fr": "Données d'achat",
       "description_en": "Purchase data",
       "date": "2024-01-01"
     }
@@ -40,7 +40,7 @@
     {
       "url": "/export/shein/mail-shein-instruction.webp",
       "type": "email",
-      "description": "Mail d'explication pour récupérer l'export de données",
+      "description_fr": "Mail d'explication pour récupérer l'export de données",
       "description_en": "Email instruction to retrieve data export",
       "date": "2024-01-01"
     }

@@ -65,7 +65,7 @@ export interface Leak {
 export interface ExampleDataExport {
     url: string;
     type: string;
-    description: string;
+    description_fr: string;
     description_en?: string;
     date: string;
     file?: File | null; // For local handling
@@ -76,7 +76,7 @@ export interface Vulnerability {
     severity?: "low" | "medium" | "high" | "critical";
     title: string;
     title_en?: string;
-    description: string;
+    description_fr: string;
     description_en?: string;
     mitigation: string;
     mitigation_en?: string;

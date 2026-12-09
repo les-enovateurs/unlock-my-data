@@ -447,13 +447,12 @@
                     "description": "Date",
                     "$ref": "#/$defs/date"
                 },
-                "description": {
-                    "$comment": "FIXME: will become description_fr (#456)",
-                    "description": "Description (FR)",
-                    "$ref": "#/$defs/string"
-                },
                 "description_en": {
                     "description": "Description (EN)",
+                    "$ref": "#/$defs/string"
+                },
+                "description_fr": {
+                    "description": "Description (FR)",
                     "$ref": "#/$defs/string"
                 },
                 "type": {

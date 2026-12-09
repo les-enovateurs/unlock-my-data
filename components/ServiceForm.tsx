@@ -525,7 +525,7 @@ export default function ServiceForm({
                     {
                         url: "",
                         type: "customer_data",
-                        description: "",
+                        description_fr: "",
                         description_en: "",
                         date: new Date().toISOString().split("T")[0],
                         file: null,
@@ -798,7 +798,7 @@ export default function ServiceForm({
                         return {
                             url: `/export/${slug}/${safeFileName}`,
                             type: example.type || "customer_data",
-                            description: example.description,
+                            description_fr: example.description_fr,
                             description_en: example.description_en,
                             date: example.date || new Date().toISOString().split("T")[0],
                         };
@@ -808,7 +808,7 @@ export default function ServiceForm({
                     return {
                         url: example.url,
                         type: example.type || "customer_data",
-                        description: example.description,
+                        description_fr: example.description_fr,
                         description_en: example.description_en,
                         date: example.date,
                     };
@@ -2166,11 +2166,11 @@ export default function ServiceForm({
                                                         </label>
                                                         <input
                                                             type="text"
-                                                            value={example.description}
+                                                            value={example.description_fr}
                                                             onChange={(e) =>
                                                                 updateExample(
                                                                     index,
-                                                                    "description",
+                                                                    "description_fr",
                                                                     e.target.value,
                                                                 )
                                                             }
