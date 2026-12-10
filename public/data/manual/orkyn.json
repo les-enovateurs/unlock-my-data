@@ -29,7 +29,7 @@
   "leaks": [
     {
       "date": "2026-09-19",
-      "type": "Accès non autorisé à un fichier de données, détecté le 19 septembre 2026 ; espace patient « Orkyn' & moi » suspendu, patients prévenus par e-mail. Données possibles : identité (nom, prénom, sexe, date de naissance, numéro de Sécurité sociale, adresse, e-mail, téléphone, code patient), suivi (visites, médecins prescripteurs, prescriptions, matériel), santé (thérapie suivie, observance), facturation Assurance maladie.",
+      "type_fr": "Accès non autorisé à un fichier de données, détecté le 19 septembre 2026 ; espace patient « Orkyn' & moi » suspendu, patients prévenus par e-mail. Données possibles : identité (nom, prénom, sexe, date de naissance, numéro de Sécurité sociale, adresse, e-mail, téléphone, code patient), suivi (visites, médecins prescripteurs, prescriptions, matériel), santé (thérapie suivie, observance), facturation Assurance maladie.",
       "type_en": "Unauthorised access to a data file, detected on 19 September 2026; 'Orkyn' & moi' patient portal suspended, patients notified by e-mail. Possible data: identity (name, sex, date of birth, social security number, address, e-mail, phone, patient code), follow-up (visits, prescribing doctors, prescriptions, equipment), health (therapy, compliance), health insurance billing.",
       "proof_url": "https://selectra.info/telecom/actualites/marche/fuite-donnees-orkyn-patients-faux-appel",
       "media_link": "https://selectra.info/telecom/actualites/marche/fuite-donnees-orkyn-patients-faux-appel",

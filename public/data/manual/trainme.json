@@ -35,7 +35,7 @@
   "leaks": [
     {
       "date": "2026-10-08",
-      "type": "Un prestataire d'analyse statistiques de Trainme a été piraté. Données personnelles des clients exposées : nom, prénom, date de naissance, coordonnées (e-mail, téléphone, adresse), historique des séances réservées et, pour certains, des informations de santé liées à leur pratique sportive.",
+      "type_fr": "Un prestataire d'analyse statistiques de Trainme a été piraté. Données personnelles des clients exposées : nom, prénom, date de naissance, coordonnées (e-mail, téléphone, adresse), historique des séances réservées et, pour certains, des informations de santé liées à leur pratique sportive.",
       "type_en": "Third-party analytics provider was hacked. Customers’ personal information was exposed: name, date of birth, contact details (email, phone, address), booking history and, for some, health information related to their sports practice.",
       "proof_url": "https://fuitesinfos.fr/article/2026-10-08-trainme",
       "media_link": "https://www.cyberattaque.org/trainme-la-filiale-de-decathlon-touchee-par-une-fuite-de-donnees-des-informations-de-sante-exposees/",

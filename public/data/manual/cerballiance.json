@@ -87,7 +87,7 @@
   "leaks": [
     {
       "date": "0006-03-25",
-      "type": "nom, prénom, date de naissance, adresse postale, numéro de sécurité sociale, régime de mutuelle, caisse de mutuelle, date de fin de droit",
+      "type_fr": "nom, prénom, date de naissance, adresse postale, numéro de sécurité sociale, régime de mutuelle, caisse de mutuelle, date de fin de droit",
       "type_en": "lastname, firstname, date of birth, postal address, social security number, health insurance scheme, health insurance fund, end of entitlement date",
       "proof_url": "/proofs/proof-cerballiance-1775909864139.png",
       "contributor": "Charlotte Leriche",

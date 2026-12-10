@@ -23,7 +23,7 @@
   "leaks": [
     {
       "date": "2025-01-29",
-      "type": "fuite d'une partie des données personnelles de 210 000 clients",
+      "type_fr": "fuite d'une partie des données personnelles de 210 000 clients",
       "type_en": "personal data exposure of 210,000 customers",
       "proof_url": "https://www.usine-digitale.fr/article/cybersecurite-chronopost-victime-d-une-fuite-de-donnees-des-signatures-de-clients-exposees.N2227405",
       "contributor": "Charlotte L"

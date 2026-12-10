@@ -49,7 +49,7 @@
   "leaks": [
     {
       "date": "2026-08-12",
-      "type": "Consultation et extraction de données fiscales de quelque 700 000 contribuables français depuis le portail impots.gouv.fr",
+      "type_fr": "Consultation et extraction de données fiscales de quelque 700 000 contribuables français depuis le portail impots.gouv.fr",
       "type_en": "Consultation and extraction of tax data of some 700,000 French taxpayers from the impots.gouv.fr portal",
       "proof_url": "https://www.impots.gouv.fr/actualite/vol-de-donnees-suite-des-acces-illegitimes-au-systeme-dinformation-de-la-dgfip",
       "media_link": "https://www.commentcamarche.net/securite/piratage/38953-piratage-de-la-dgfip/",

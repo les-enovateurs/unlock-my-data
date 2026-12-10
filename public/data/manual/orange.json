@@ -38,7 +38,7 @@
   "leaks": [
     {
       "date": "2025-07-25",
-      "type": "Cyberattaque de juillet 2025 : environ 4 Go de données exfiltrées puis diffusées sur le dark web par le groupe Warlock. Orange a confirmé l'incident, notifié la CNIL et indiqué que les données étaient « obsolètes ou de faible sensibilité »",
+      "type_fr": "Cyberattaque de juillet 2025 : environ 4 Go de données exfiltrées puis diffusées sur le dark web par le groupe Warlock. Orange a confirmé l'incident, notifié la CNIL et indiqué que les données étaient « obsolètes ou de faible sensibilité »",
       "type_en": "July 2025 cyberattack: about 4 GB of data exfiltrated then published on the dark web by the Warlock group. Orange confirmed the incident, notified the CNIL and said the data was 'obsolete or of low sensitivity'",
       "proof_url": "https://www.universfreebox.com/article/585320/orange-a-nouveau-touche-par-une-fuite-de-donnees-qui-se-retrouvent-sur-le-dark-web",
       "contributor": "wassym"

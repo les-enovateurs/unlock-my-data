@@ -35,7 +35,7 @@
   "leaks": [
     {
       "date": "2026-10-10",
-      "type": "Accès non autorisé détecté sur le programme de fidélité, suspendu temporairement ; adhérents prévenus par e-mail. Données : nom, prénom, téléphone, e-mail, numéro de carte de fidélité et solde de points. Pas de données bancaires selon Quick.",
+      "type_fr": "Accès non autorisé détecté sur le programme de fidélité, suspendu temporairement ; adhérents prévenus par e-mail. Données : nom, prénom, téléphone, e-mail, numéro de carte de fidélité et solde de points. Pas de données bancaires selon Quick.",
       "type_en": "Unauthorised access detected on the loyalty programme, temporarily suspended; members notified by e-mail. Data: name, phone number, e-mail, loyalty card number and points balance. No bank data according to Quick.",
       "proof_url": "https://www.clubic.com/actualite-633553-cyberattaque-les-donnees-du-programme-de-fidelite-quick-ont-fuite.html",
       "media_link": "https://www.clubic.com/actualite-633553-cyberattaque-les-donnees-du-programme-de-fidelite-quick-ont-fuite.html",

@@ -41,7 +41,7 @@
   "leaks": [
     {
       "date": "2024-03-16",
-      "type": "Adresses e-mail, Téléphones, Nom et prénom",
+      "type_fr": "Adresses e-mail, Téléphones, Nom et prénom",
       "type_en": "Email addresses, Phone numbers, Nom et prénom",
       "proof_url": "/proofs/proof-leboncoin-1795544260764.png",
       "contributor": "wassym",

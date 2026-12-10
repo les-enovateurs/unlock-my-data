@@ -35,7 +35,7 @@
   "leaks": [
     {
       "date": "2024-02-07",
-      "type": "Attaque informatique fin janvier 2024 contre Viamedis et Almerys, opérateurs de tiers payant : plus de 33 millions de personnes concernées au total. Données : état civil, date de naissance, numéro de sécurité sociale, nom de l'assureur santé et garanties du contrat. Selon la CNIL, données bancaires, médicales, remboursements, adresses, téléphones et e-mails non concernés.",
+      "type_fr": "Attaque informatique fin janvier 2024 contre Viamedis et Almerys, opérateurs de tiers payant : plus de 33 millions de personnes concernées au total. Données : état civil, date de naissance, numéro de sécurité sociale, nom de l'assureur santé et garanties du contrat. Selon la CNIL, données bancaires, médicales, remboursements, adresses, téléphones et e-mails non concernés.",
       "type_en": "Cyberattack in late January 2024 against Viamedis and Almerys, third-party payment operators: more than 33 million people affected in total. Data: civil status, date of birth, social security number, name of health insurer and contract coverage. According to the CNIL, bank details, medical data, reimbursements, postal addresses, phone numbers and e-mails were not affected.",
       "proof_url": "https://cnil.fr/fr/violation-de-donnees-de-deux-operateurs-de-tiers-payant-la-cnil-ouvre-une-enquete-et-rappelle-aux",
       "media_link": "https://cnil.fr/fr/violation-de-donnees-de-deux-operateurs-de-tiers-payant-la-cnil-ouvre-une-enquete-et-rappelle-aux",

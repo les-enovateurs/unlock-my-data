@@ -27,21 +27,21 @@
   "leaks": [
     {
       "date": "2024-11-19",
-      "type": "Exposition de données personnelles",
+      "type_fr": "Exposition de données personnelles",
       "proof_url": "https://bonjourlafuite.eu.org/img/auchan.webp",
       "media_link": "https://www.lefigaro.fr/secteur/high-tech/auchan-victime-d-une-cyberattaque-les-donnees-de-centaines-de-milliers-de-clients-derobees-20241119",
       "contributor": "Gildas Kiendrebéogo"
     },
     {
       "date": "2025-08-21",
-      "type": "Exposition de données personnelles",
+      "type_fr": "Exposition de données personnelles",
       "proof_url": "https://bonjourlafuite.eu.org/img/auchan.jpg",
       "media_link": "https://www.ecommercemag.fr/Thematique/retail-1220/veille-tribune-2169/Breves/auchan-victime-cyberattaque-donnees-milliers-clients-piratees-484538.htm",
       "contributor": "Gildas Kiendrebéogo"
     },
     {
       "date": "2026-06-16",
-      "type": "Exposition de données personnelles",
+      "type_fr": "Exposition de données personnelles",
       "proof_url": "https://bonjourlafuite.eu.org/img/auchan-optique.png",
       "media_link": "https://www.futura-sciences.com/tech/actualites/cybersecurite-optic-2000-auchan-optique-atol-lunetiers-francais-cibles-cyberattaque-precedent-134800/",
       "contributor": "Gildas Kiendrebéogo"

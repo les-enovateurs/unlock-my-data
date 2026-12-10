@@ -26,7 +26,7 @@
   "leaks": [
     {
       "date": "2026-11-16",
-      "type": "Nom, adresses, numéro de téléphone",
+      "type_fr": "Nom, adresses, numéro de téléphone",
       "type_en": "Name, home adress, phone number",
       "proof_url": "https://fr.tradingview.com/news/moodys:acc23e00d50ed:0-bandai-namco-data-breach-may-affect-410-000-customers-in-japan/?mobileapp_new=true",
       "contributor": "Master E.C"

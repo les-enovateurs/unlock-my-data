@@ -26,7 +26,7 @@
   "leaks": [
     {
       "date": "2025-01-07",
-      "type": "le nom, le prénom, la date de naissance, les coordonnées postales et l’IBAN",
+      "type_fr": "le nom, le prénom, la date de naissance, les coordonnées postales et l’IBAN",
       "type_en": "surname, first name, date of birth, postal address and IBAN",
       "proof_url": "https://frenchbreaches.com/alertes/kiabi-seconde-main-824243f8507c",
       "media_link": "https://www.usine-digitale.fr/article/kiabi-touche-par-une-cyberattaque-les-coordonnees-bancaires-de-20-000-clients-derobees.N2225770",

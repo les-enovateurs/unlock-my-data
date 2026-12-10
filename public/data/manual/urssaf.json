@@ -39,14 +39,14 @@
   "leaks": [
     {
       "date": "2025-11-14",
-      "type": "Cyberattaque du service Pajemploi : jusqu'à 1,2 million de salariés de particuliers employeurs concernés (nom, prénom, date et lieu de naissance, adresse postale, numéro de sécurité sociale, nom de la banque, numéro Pajemploi et numéro d'agrément). Pas d'IBAN, d'e-mail, de téléphone ni de mot de passe",
+      "type_fr": "Cyberattaque du service Pajemploi : jusqu'à 1,2 million de salariés de particuliers employeurs concernés (nom, prénom, date et lieu de naissance, adresse postale, numéro de sécurité sociale, nom de la banque, numéro Pajemploi et numéro d'agrément). Pas d'IBAN, d'e-mail, de téléphone ni de mot de passe",
       "type_en": "Cyberattack on the Pajemploi service: up to 1.2 million employees of private employers affected (name, date and place of birth, postal address, social security number, bank name, Pajemploi number and approval number). No IBAN, email, phone or password",
       "proof_url": "https://www.it-connect.fr/piratage-pajemploi-urssaf-jusqua-1-2-million-utilisateurs-affectes/",
       "contributor": "wassym"
     },
     {
       "date": "2026-01-19",
-      "type": "Accès frauduleux à l'API de la déclaration préalable à l'embauche (DPAE) via un compte partenaire dont les identifiants avaient été volés : données de 12 millions de salariés embauchés depuis moins de 3 ans (nom, prénom, date de naissance, Siret de l'employeur, date d'embauche). Notification à la CNIL et plainte déposée",
+      "type_fr": "Accès frauduleux à l'API de la déclaration préalable à l'embauche (DPAE) via un compte partenaire dont les identifiants avaient été volés : données de 12 millions de salariés embauchés depuis moins de 3 ans (nom, prénom, date de naissance, Siret de l'employeur, date d'embauche). Notification à la CNIL et plainte déposée",
       "type_en": "Fraudulent access to the pre-hiring declaration (DPAE) API through a partner account whose credentials had been stolen: data of 12 million employees hired in the last 3 years (name, date of birth, employer Siret, hiring date). CNIL notified and complaint filed",
       "proof_url": "https://www.lemondeinformatique.fr/actualites/lire-piratage-de-l-urssaf-les-donnees-de-12-millions-de-personnes-exposees-99089.html",
       "contributor": "wassym"

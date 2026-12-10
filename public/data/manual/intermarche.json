@@ -16,7 +16,7 @@
   "leaks": [
     {
       "date": "2026-08-03",
-      "type": "Exposition données personnelles",
+      "type_fr": "Exposition données personnelles",
       "proof_url": "https://bonjourlafuite.eu.org/img/intermarche.png",
       "media_link": "https://www.01net.com/actualites/donnees-287-000-clients-intermarche-piratees.html",
       "contributor": "Gildas Kiendrebéogo"
