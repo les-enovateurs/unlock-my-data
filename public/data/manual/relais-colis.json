@@ -56,7 +56,7 @@
   "sanctioned_by_cnil": false,
   "data_transfer_policy": true,
   "privacy_policy_quote_fr": "Par principe, GLS France OOH ne transmet pas vos données à des pays tiers (pays qui ne sont ni membres de l'Union européenne ni de l'Espace économique européen). \\[...] GLS France OOH peut faire appel à des sous-traitants, au sens du RGPD, dont certains peuvent être amenées à transférer des Données personnelles en dehors de l'Union Européenne.",
-  "comments": "La liste des sous-traitants et des pays de transfert est accessible ici : [https://www.gls-france.com/GLS-OOH/OOH-SST-RGPD/Liste-des-STT-RGPD-FR-GLS-OOH.pdf](https://www.gls-france.com/GLS-OOH/OOH-SST-RGPD/Liste-des-STT-RGPD-FR-GLS-OOH.pdf)",
+  "comments_fr": "La liste des sous-traitants et des pays de transfert est accessible ici : [https://www.gls-france.com/GLS-OOH/OOH-SST-RGPD/Liste-des-STT-RGPD-FR-GLS-OOH.pdf](https://www.gls-france.com/GLS-OOH/OOH-SST-RGPD/Liste-des-STT-RGPD-FR-GLS-OOH.pdf)",
   "comments_en": "The list of subcontractors and countries to which data is transferred is available here: [https://www.gls-france.com/GLS-OOH/OOH-SST-RGPD/Liste-des-STT-RGPD-FR-GLS-OOH.pdf](https://www.gls-france.com/GLS-OOH/OOH-SST-RGPD/Liste-des-STT-RGPD-FR-GLS-OOH.pdf)",
   "better_alternative": false,
   "created_at": "2026-11-24",

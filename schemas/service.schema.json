@@ -42,15 +42,15 @@
             "description": "CNIL aliases (update-enforcement-tracker)",
             "$ref": "#/$defs/strings"
         },
-        "comments": {
-            "$comment": "FIXME: will become comments_fr (#456)",
-            "description": "Additional comments (FR)",
-            "$ref": "#/$defs/string"
-        },
         "comments_en": {
             "description": "Additional comments (EN)",
             "$ref": "#/$defs/string"
         },
+        "comments_fr": {
+            "description": "Additional comments (FR)",
+            "$ref": "#/$defs/string"
+        },
+        "comments": false,
         "confidentiality_policy_url_en": {
             "description": "Privacy policy URL (EN)",
             "$ref": "#/$defs/url"

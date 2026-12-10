@@ -121,7 +121,7 @@ const initialFormData: FormData = {
     privacy_policy_quote_en: "",
     transfer_destination_countries: [],
     outside_eu_storage: null,
-    comments: "",
+    comments_fr: "",
     comments_en: "",
     app_name: "",
     app_link: "",
@@ -407,7 +407,7 @@ export default function ServiceForm({
                     transfer_destination_countries:
                         data.transfer_destination_countries || [],
                     outside_eu_storage: data.outside_eu_storage ?? null,
-                    comments: data.comments || "",
+                    comments_fr: data.comments_fr || "",
                     comments_en: data.comments_en || "",
                     app_name: appFormValue(data).name || "",
                     app_link: appFormValue(data).link || "",
@@ -683,7 +683,7 @@ export default function ServiceForm({
             "sanction_details_en",
             "privacy_policy_quote_fr",
             "privacy_policy_quote_en",
-            "comments",
+            "comments_fr",
             "comments_en",
             "better_alternative_explication_fr",
             "better_alternative_explication_en",
@@ -883,7 +883,7 @@ export default function ServiceForm({
                 transfer_destination_countries:
                     formData.transfer_destination_countries.map(toTransferCode),
                 outside_eu_storage: formData.outside_eu_storage,
-                comments: formData.comments,
+                comments_fr: formData.comments_fr,
                 comments_en: formData.comments_en,
                 better_alternative: formData.better_alternative || false,
                 better_alternative_explication_fr: formData.better_alternative_explication_fr,
@@ -2393,10 +2393,10 @@ export default function ServiceForm({
                                             <div>
                                                 <PlainTextArea
                                                     label={t.comments}
-                                                    value={formData?.comments || ""}
+                                                    value={formData?.comments_fr || ""}
                                                     onChange={(val) =>
                                                         setFormData((prev) =>
-                                                            prev ? { ...prev, comments: val } : prev,
+                                                            prev ? { ...prev, comments_fr: val } : prev,
                                                         )
                                                     }
                                                     placeholder={t.anyUsefulInfo}

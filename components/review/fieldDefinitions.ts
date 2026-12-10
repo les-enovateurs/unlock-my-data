@@ -13,7 +13,7 @@ export const REVIEW_MARKDOWN_FIELDS = new Set([
   "sanction_details_en",
   "privacy_policy_quote_fr",
   "privacy_policy_quote_en",
-  "comments",
+  "comments_fr",
   "comments_en",
   "better_alternative_explication_fr",
   "better_alternative_explication_en"
