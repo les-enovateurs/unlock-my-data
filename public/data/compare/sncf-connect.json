@@ -1,8 +1,8 @@
 {
   "app_name": "SNCF Connect",
   "handle": "com.vsct.vsc.mobile.horaireetresa.android",
-  "version": "20261120.0.0",
-  "report_date": "2026-11-27T08:19:52.000Z",
+  "version": "20261203.0.0",
+  "report_date": "2026-12-09T08:43:18.000Z",
   "permissions": [
     "android.permission.ACCESS_ADSERVICES_AD_ID",
     "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",

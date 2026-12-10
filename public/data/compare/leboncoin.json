@@ -1,8 +1,8 @@
 {
   "app_name": "leboncoin",
   "handle": "fr.leboncoin",
-  "version": "100.136.0",
-  "report_date": "2026-12-04T16:22:59.000Z",
+  "version": "100.137.1",
+  "report_date": "2026-12-10T08:18:12.000Z",
   "permissions": [
     "android.permission.ACCESS_ADSERVICES_AD_ID",
     "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",

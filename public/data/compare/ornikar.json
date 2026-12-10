@@ -1,8 +1,8 @@
 {
   "app_name": "Ornikar",
   "handle": "com.ornikar.learning",
-  "version": "4.653.4",
-  "report_date": "2026-11-28T08:11:56.000Z",
+  "version": "4.670.5",
+  "report_date": "2026-12-08T08:19:21.000Z",
   "permissions": [
     "android.permission.ACCESS_COARSE_LOCATION",
     "android.permission.ACCESS_FINE_LOCATION",

@@ -1,8 +1,8 @@
 {
   "app_name": "Strava",
   "handle": "com.strava",
-  "version": "492.11",
-  "report_date": "2026-12-04T16:32:34.000Z",
+  "version": "493.11",
+  "report_date": "2026-12-09T08:44:20.000Z",
   "permissions": [
     "android.permission.ACCESS_ADSERVICES_AD_ID",
     "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
@@ -42,7 +42,6 @@
     "android.permission.health.READ_SKIN_TEMPERATURE",
     "android.permission.health.READ_SLEEP",
     "android.permission.health.READ_STEPS",
-    "android.permission.health.READ_VO2_MAX",
     "android.permission.health.READ_WEIGHT",
     "android.permission.health.WRITE_DISTANCE",
     "android.permission.health.WRITE_EXERCISE",

@@ -1,8 +1,8 @@
 {
   "app_name": "PayPal",
   "handle": "com.paypal.android.p2pmobile",
-  "version": "10.21.2",
-  "report_date": "2026-12-04T16:29:58.000Z",
+  "version": "10.21.3",
+  "report_date": "2026-12-10T08:27:10.000Z",
   "permissions": [
     "android.permission.ACCESS_COARSE_LOCATION",
     "android.permission.ACCESS_FINE_LOCATION",

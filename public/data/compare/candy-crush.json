@@ -1,8 +1,8 @@
 {
   "app_name": "Candy Crush Saga",
   "handle": "com.king.candycrushsaga",
-  "version": "1.342.1.1",
-  "report_date": "2026-12-01T08:02:44.000Z",
+  "version": "1.342.2.4",
+  "report_date": "2026-12-08T08:10:08.000Z",
   "permissions": [
     "android.permission.ACCESS_ADSERVICES_AD_ID",
     "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",

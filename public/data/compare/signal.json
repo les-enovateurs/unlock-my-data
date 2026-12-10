@@ -1,8 +1,8 @@
 {
   "app_name": "Signal",
   "handle": "org.thoughtcrime.securesms",
-  "version": "8.37.3",
-  "report_date": "2026-11-28T08:12:50.000Z",
+  "version": "8.38.2",
+  "report_date": "2026-12-09T08:42:45.000Z",
   "permissions": [
     "android.permission.ACCESS_COARSE_LOCATION",
     "android.permission.ACCESS_FINE_LOCATION",

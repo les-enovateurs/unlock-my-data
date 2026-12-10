@@ -1,8 +1,8 @@
 {
   "app_name": "Wise",
   "handle": "com.transferwise.android",
-  "version": "9.52.1",
-  "report_date": "2026-11-25T08:43:35.000Z",
+  "version": "9.54.0",
+  "report_date": "2026-12-08T08:26:09.000Z",
   "permissions": [
     "android.permission.ACCESS_ADSERVICES_AD_ID",
     "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",

@@ -1,8 +1,8 @@
 {
   "app_name": "Applaydu",
   "handle": "com.ferrero.applayduGP",
-  "version": "7.1.4",
-  "report_date": "2026-11-27T08:09:54.000Z",
+  "version": "7.2.0",
+  "report_date": "2026-12-10T08:16:58.000Z",
   "permissions": [
     "android.permission.ACCESS_NETWORK_STATE",
     "android.permission.BLUETOOTH",
@@ -21,7 +21,6 @@
     "com.singular.preinstall.READ_PERMISSION_SINGULAR"
   ],
   "trackers": [
-    248,
     251
   ],
   "slug_playstore": "com.ferrero.applayduGP"

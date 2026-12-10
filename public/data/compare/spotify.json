@@ -1,8 +1,8 @@
 {
   "app_name": "Spotify",
   "handle": "com.spotify.music",
-  "version": "9.2.6.2785",
-  "report_date": "2026-12-04T16:31:57.000Z",
+  "version": "9.2.8.2987",
+  "report_date": "2026-12-09T08:43:52.000Z",
   "permissions": [
     "android.permission.ACCESS_ADSERVICES_AD_ID",
     "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",

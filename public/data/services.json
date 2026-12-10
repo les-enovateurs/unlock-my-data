@@ -6523,7 +6523,15 @@
     "name": "Too Good To Go",
     "logo": "/img/logos/too-good-to-go.webp",
     "easy_access_data": 5,
-    "contacts": [],
+    "contacts": [
+      {
+        "type": "email",
+        "value": "privacy@toogoodtogo.com",
+        "purposes": [
+          "export"
+        ]
+      }
+    ],
     "recipient_address": null,
     "how_to_export": "",
     "url_delete": null,

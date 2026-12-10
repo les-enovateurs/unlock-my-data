@@ -1,8 +1,8 @@
 {
   "app_name": "Duolingo",
   "handle": "com.duolingo",
-  "version": "6.107.4",
-  "report_date": "2026-12-01T08:05:42.000Z",
+  "version": "6.108.3",
+  "report_date": "2026-12-09T08:31:37.000Z",
   "permissions": [
     "android.permission.ACCESS_ADSERVICES_AD_ID",
     "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",

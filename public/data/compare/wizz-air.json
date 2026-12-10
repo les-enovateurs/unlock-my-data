@@ -1,8 +1,8 @@
 {
   "app_name": "Wizz Air",
   "handle": "com.wizzair.WizzAirApp",
-  "version": "8.4.4",
-  "report_date": "2026-11-23T09:35:12.000Z",
+  "version": "8.4.5",
+  "report_date": "2026-12-06T15:18:45.000Z",
   "permissions": [
     "android.hardware.location.gps",
     "android.hardware.sensor.accelerometer",
