@@ -53,7 +53,7 @@ export interface FormData {
 
 export interface Leak {
     date: string;
-    type: string;
+    type_fr: string;
     type_en?: string;
     proof_url: string;
     contributor?: string;
