@@ -1,8 +1,8 @@
 {
   "app_name": "Mariages.net",
   "handle": "net.mariages.launcher",
-  "version": "8.30.2",
-  "report_date": "2026-11-18T08:36:01.000Z",
+  "version": "8.30.3",
+  "report_date": "2026-12-10T08:19:48.000Z",
   "permissions": [
     "android.permission.ACCESS_ADSERVICES_AD_ID",
     "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",

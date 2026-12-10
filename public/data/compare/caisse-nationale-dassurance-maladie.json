@@ -1,8 +1,8 @@
 {
   "app_name": "Compte ameli",
   "handle": "fr.cnamts.it.activity",
-  "version": "25.0.3",
-  "report_date": "2026-11-19T09:02:54.000Z",
+  "version": "25.1.1",
+  "report_date": "2026-12-10T08:04:42.000Z",
   "permissions": [
     "android.permission.ACCESS_COARSE_LOCATION",
     "android.permission.ACCESS_FINE_LOCATION",

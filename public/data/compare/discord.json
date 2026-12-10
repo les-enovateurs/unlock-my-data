@@ -1,8 +1,8 @@
 {
   "app_name": "Discord",
   "handle": "com.discord",
-  "version": "356.11 - Stable",
-  "report_date": "2026-12-02T09:04:03.000Z",
+  "version": "357.13 - Stable",
+  "report_date": "2026-12-09T08:31:02.000Z",
   "permissions": [
     "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
     "android.permission.ACCESS_NETWORK_STATE",

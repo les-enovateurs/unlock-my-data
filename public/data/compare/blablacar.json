@@ -1,8 +1,8 @@
 {
   "app_name": "BlaBlaCar",
   "handle": "com.comuto",
-  "version": "6.41.0",
-  "report_date": "2026-12-03T09:17:16.000Z",
+  "version": "6.42.0",
+  "report_date": "2026-12-09T08:28:12.000Z",
   "permissions": [
     "android.permission.ACCESS_ADSERVICES_AD_ID",
     "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
@@ -44,7 +44,6 @@
     65,
     66,
     67,
-    70,
     72,
     105,
     106,

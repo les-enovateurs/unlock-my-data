@@ -1,8 +1,8 @@
 {
   "app_name": "OneDrive",
   "handle": "com.microsoft.skydrive",
-  "version": "7.72.1",
-  "report_date": "2026-12-03T09:29:47.000Z",
+  "version": "7.72.26",
+  "report_date": "2026-12-10T08:25:30.000Z",
   "permissions": [
     "android.permission.ACCESS_MEDIA_LOCATION",
     "android.permission.ACCESS_NETWORK_STATE",
