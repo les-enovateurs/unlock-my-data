@@ -140,6 +140,10 @@
             "description": "Name of the parent group",
             "$ref": "#/$defs/string"
         },
+        "leaks": {
+            "description": "Known data leaks",
+            "$ref": "#/$defs/leaks"
+        },
         "logo": {
             "description": "Company logo",
             "type": "string",
@@ -356,6 +360,62 @@
             "description": "Field name",
             "type": "string",
             "pattern": "^\\w+$"
+        },
+        "leak": {
+            "description": "Data leak record",
+            "type": "object",
+            "properties": {
+                "contributor": {
+                    "description": "Reporter name",
+                    "$ref": "#/$defs/string"
+                },
+                "date": {
+                    "description": "Date of leak",
+                    "$ref": "#/$defs/date"
+                },
+                "media_link": {
+                    "description": "Media link",
+                    "$ref": "#/$defs/url"
+                },
+                "proof_url": {
+                    "description": "Proof URL",
+                    "anyOf": [
+                        {
+                            "$ref": "#/$defs/url"
+                        },
+                        {
+                            "type": "string",
+                            "pattern": "^/proofs/\\S+$"
+                        }
+                    ]
+                },
+                "replaces_breach_date": {
+                    "description": "Data breach date",
+                    "$ref": "#/$defs/date"
+                },
+                "type_en": {
+                    "description": "Affected data (EN)",
+                    "$ref": "#/$defs/string"
+                },
+                "type_fr": {
+                    "description": "Affected data (FR)",
+                    "$ref": "#/$defs/string"
+                }
+            },
+            "additionalProperties": false,
+            "required": [
+                "date",
+                "proof_url",
+                "type_fr"
+            ]
+        },
+        "leaks": {
+            "description": "Data leak records",
+            "type": "array",
+            "items": {
+                "$ref": "#/$defs/leak"
+            },
+            "minItems": 1
         },
         "message": {
             "description": "Review message",
