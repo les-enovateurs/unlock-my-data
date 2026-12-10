@@ -174,7 +174,7 @@ export default function LeakForm({ lang }: LeakFormProps) {
             return;
         }
 
-        if (!proofFile || !formData.date || !formData.type) {
+        if (!proofFile || !formData.date || !formData.type_fr) {
             setError(t.t('error')); // Basic validation
             return;
         }
