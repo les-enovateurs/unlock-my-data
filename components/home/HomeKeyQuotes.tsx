@@ -4,7 +4,7 @@ import { ArrowRight } from "lucide-react";
 import services from "@/public/data/services.json";
 import publishedQuotes from "@/public/data/policy-analysis/_quotes.json";
 import { quoteIn, type KeyQuoteEntry } from "@/components/company/KeyQuotes";
-import { ficheHref } from "@/components/company/ficheTabs";
+import { policyTabHref } from "@/components/company/manual";
 import { KEY_QUOTE_TOPICS } from "@/scripts/policyQuotes.mjs";
 
 const T = {
@@ -32,19 +32,20 @@ function startsMidSentence(text: string) {
 }
 
 /** The newest quoted services first, so the block changes as volunteers publish. */
-export default function HomeKeyQuotes({ lang }: { lang: string }) {
+export default async function HomeKeyQuotes({ lang }: { lang: string }) {
     const l = lang === "fr" ? "fr" : "en";
     const entries = Object.entries(publishedQuotes as Record<string, KeyQuoteEntry>)
         .sort(([, a], [, b]) => b.created_at.localeCompare(a.created_at))
         .slice(0, MAX_QUOTES);
     if (!entries.length) return null;
+    const hrefs = await Promise.all(entries.map(([slug]) => policyTabHref(l, slug, "#quote/0")));
     return (
         <section aria-labelledby="key-quotes-heading" className="py-14 md:py-16 bg-white border-t border-umd-slate-200">
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <h2 id="key-quotes-heading" className="umd-heading-2 mb-2">{T[l].title}</h2>
                 <p className="text-umd-slate-600 mb-8">{T[l].sub}</p>
                 <ul className="list-none p-0 m-0">
-                    {entries.map(([slug, entry]) => {
+                    {entries.map(([slug, entry], i) => {
                         const q = entry.quotes[0];
                         const shown = quoteIn(q, l);
                         const topic = KEY_QUOTE_TOPICS[q.topic];
@@ -68,7 +69,7 @@ export default function HomeKeyQuotes({ lang }: { lang: string }) {
                                     <figcaption className="mt-4">
                                         <p className="m-0 mb-3 text-umd-slate-800 leading-relaxed"><b>{T[l].plain}</b> {q.plain[l]}</p>
                                         <p className="m-0 flex flex-wrap items-center gap-x-4 gap-y-1 text-sm">
-                                            <Link href={`${ficheHref(l, slug, "donnees")}#quote/0`} prefetch={false}
+                                            <Link href={hrefs[i]} prefetch={false}
                                                 className="inline-flex items-center gap-1.5 font-bold" style={{ color: "var(--indigo-700)" }}>
                                                 {T[l].show(entry.name)} <ArrowRight size={15} aria-hidden="true" />
                                             </Link>
