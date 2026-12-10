@@ -238,6 +238,10 @@
             "description": "Find data volume guide (FR)",
             "type": "string",
             "pattern": "^/data/cleanup/\\S+/volume\\.fr\\.md$"
+        },
+        "vulnerabilities": {
+            "description": "Known vulnerabilities",
+            "$ref": "#/$defs/vulnerabilities"
         }
     },
     "additionalProperties": true,
@@ -580,6 +584,76 @@
             "type": "array",
             "items": {
                 "$ref": "#/$defs/url"
+            },
+            "minItems": 1
+        },
+        "vulnerability": {
+            "description": "Vulnerability record",
+            "type": "object",
+            "properties": {
+                "date": {
+                    "description": "Report date",
+                    "$ref": "#/$defs/date"
+                },
+                "description_en": {
+                    "description": "How the vulnerability works (EN)",
+                    "$ref": "#/$defs/string"
+                },
+                "description_fr": {
+                    "description": "How the vulnerability works (FR)",
+                    "$ref": "#/$defs/string"
+                },
+                "media_link": {
+                    "description": "Media link",
+                    "$ref": "#/$defs/url"
+                },
+                "mitigation_en": {
+                    "description": "How to protect yourself (EN)",
+                    "$ref": "#/$defs/string"
+                },
+                "mitigation_fr": {
+                    "description": "How to protect yourself (FR)",
+                    "$ref": "#/$defs/string"
+                },
+                "reporter": {
+                    "description": "Reporter name",
+                    "$ref": "#/$defs/string"
+                },
+                "risk_en": {
+                    "description": "Risk (EN)",
+                    "$ref": "#/$defs/string"
+                },
+                "risk_fr": {
+                    "description": "Risk (FR)",
+                    "$ref": "#/$defs/string"
+                },
+                "severity": {
+                    "description": "Estimated severity",
+                    "enum": ["low", "medium", "high", "critical"]
+                },
+                "title_en": {
+                    "description": "Title (EN)",
+                    "$ref": "#/$defs/string"
+                },
+                "title_fr": {
+                    "description": "Title (FR)",
+                    "$ref": "#/$defs/string"
+                }
+            },
+            "additionalProperties": false,
+            "required": [
+                "date",
+                "description_fr",
+                "mitigation_fr",
+                "risk_fr",
+                "title_fr"
+            ]
+        },
+        "vulnerabilities": {
+            "description": "Vulnerability records",
+            "type": "array",
+            "items": {
+                "$ref": "#/$defs/vulnerability"
             },
             "minItems": 1
         }

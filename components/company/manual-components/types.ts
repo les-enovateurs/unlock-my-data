@@ -1,24 +1,11 @@
 import type { ServiceContact } from "@/lib/contacts";
 import type { Playstore } from "@/lib/playstore";
+import type { Vulnerability } from "@/types/form";
 export interface Mission {
     id: string;
     category: string;
     category_en: string;
     apps: Array<{ name: string; slug: string }>;
-}
-
-export interface Vulnerability {
-    date: string;
-    title: string;
-    title_en?: string;
-    description_fr: string;
-    description_en?: string;
-    mitigation: string;
-    mitigation_en?: string;
-    risk: string;
-    risk_en?: string;
-    media_link?: string;
-    reporter?: string;
 }
 
 export type EntrepriseData = {

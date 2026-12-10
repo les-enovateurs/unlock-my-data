@@ -74,13 +74,13 @@ export interface ExampleDataExport {
 export interface Vulnerability {
     date: string;
     severity?: "low" | "medium" | "high" | "critical";
-    title: string;
+    title_fr: string;
     title_en?: string;
     description_fr: string;
     description_en?: string;
-    mitigation: string;
+    mitigation_fr: string;
     mitigation_en?: string;
-    risk: string;
+    risk_fr: string;
     risk_en?: string;
     media_link?: string;
     reporter?: string;
