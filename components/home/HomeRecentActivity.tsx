@@ -6,6 +6,7 @@ import publishedHistory from "@/public/data/policy-analysis/_history.json";
 import { PUBLISHED_RELEASES } from "@/data/pressReleases";
 import { getEntrepriseData } from "@/components/company/manual-components/data";
 import { ficheHref } from "@/components/company/ficheTabs";
+import { policyTabHref } from "@/components/company/manual";
 import type { KeyQuoteEntry } from "@/components/company/KeyQuotes";
 import type { PolicyChange } from "@/components/company/PolicyHistory";
 
@@ -56,12 +57,14 @@ async function recentEntries(lang: Lang): Promise<Entry[]> {
         date: (await getEntrepriseData(slug))?.created_at as string | undefined,
         ...serviceLink(lang, slug),
     })));
-    const quotes = Object.entries(publishedQuotes as Record<string, KeyQuoteEntry>).map(([slug, q]) => ({
+    const quotes = await Promise.all(Object.entries(publishedQuotes as Record<string, KeyQuoteEntry>).map(async ([slug, q]) => ({
         date: q.created_at,
-        ...serviceLink(lang, slug, "donnees"),
-    }));
-    const policy = Object.entries(publishedHistory as Record<string, PolicyChange[]>).flatMap(([slug, changes]) =>
-        changes.map((c) => ({ date: c.detected_at.slice(0, 10), kind: "policy" as const, links: [serviceLink(lang, slug, "donnees")] })));
+        ...serviceLink(lang, slug, await policyTabHref(lang, slug)),
+    })));
+    const policy = (await Promise.all(Object.entries(publishedHistory as Record<string, PolicyChange[]>).map(async ([slug, changes]) => {
+        const link = serviceLink(lang, slug, await policyTabHref(lang, slug));
+        return changes.map((c) => ({ date: c.detected_at.slice(0, 10), kind: "policy" as const, links: [link] }));
+    }))).flat();
     const press = PUBLISHED_RELEASES.map((r) => ({
         date: r.iso, kind: "press" as const, links: [{ label: r[lang].title, href: `/${lang === "fr" ? "presse" : "press"}/${r.slug}/` }],
     }));
@@ -73,9 +76,9 @@ async function recentEntries(lang: Lang): Promise<Entry[]> {
     return ageDays > STALE_AFTER_DAYS ? [] : entries;
 }
 
-function serviceLink(lang: Lang, slug: string, tab?: "donnees"): EntryLink {
+function serviceLink(lang: Lang, slug: string, href = ficheHref(lang, slug)): EntryLink {
     const s = services.find((x) => x.slug === slug);
-    return { label: s?.name.trim() ?? slug, href: ficheHref(lang, slug, tab), logo: s?.logo || undefined };
+    return { label: s?.name.trim() ?? slug, href, logo: s?.logo || undefined };
 }
 
 export default async function HomeRecentActivity({ lang }: { lang: string }) {

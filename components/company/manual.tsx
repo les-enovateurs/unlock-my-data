@@ -183,6 +183,13 @@ export async function ficheTabStaticParams(slug: string) {
     return tabs.filter((tab) => tab !== 'ess').map((tab) => ({ tab }));
 }
 
+/** Quotes are published without the analysis that opens the policy tab: such a fiche
+ *  has no `donnees` page, and its root already shows the featured quote. */
+export async function policyTabHref(lang: string, slug: string, quoteHash = '') {
+    const hasTab = (await ficheTabStaticParams(slug)).some(({ tab }) => tab === 'donnees');
+    return hasTab ? ficheHref(lang, slug, 'donnees') + quoteHash : ficheHref(lang, slug);
+}
+
 export function ficheTabMetadata(slug: string, tab: Exclude<FicheTabId, 'ess'>, lang: 'fr' | 'en'): Metadata {
     const name = (servicesData as { slug: string; name: string }[]).find((s) => s.slug === slug)?.name.trim() ?? slug;
     const title = `${name} : ${FICHE_TAB_LABELS[tab][lang]} | Unlock My Data`;
