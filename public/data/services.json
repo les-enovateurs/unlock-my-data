@@ -3713,6 +3713,14 @@
     "contacts": [
       {
         "type": "email",
+        "value": "privacy@lexibook.com",
+        "purposes": [
+          "delete",
+          "export"
+        ]
+      },
+      {
+        "type": "email",
         "value": "savcomfr@lexibook.com",
         "purposes": [
           "delete",
