@@ -2389,5 +2389,134 @@
       "estimated_at": "2026-12-11",
       "source": "https://api.ecologits.ai/v1beta/estimations"
     }
+  },
+  "miko": {
+    "name": "Miko",
+    "agent": "Claude Opus 5.5",
+    "created_by": "Jérémy Pastouret",
+    "created_at": "2026-12-11",
+    "policy_url": "https://miko.ai/pages/privacy-policy",
+    "text_sha256": "22f7ef0fa9f9a60a378e95f3c73a021441f029ee3dfa949b227846962d6c524a",
+    "live_check": {
+      "at": "2026-12-11T17:40:16+00:00",
+      "reachable": true,
+      "found": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "archive_url": "https://web.archive.org/web/20261211174020/https://miko.ai/pages/privacy-policy",
+    "quotes": [
+      {
+        "quote": "Miko will store and recognize your child’s unique face and voice data, demographic information and individual preferences, and use it to personalize your child’s experience, provide an age-appropriate experience, and otherwise pursuant to this privacy policy.",
+        "quote_en": "Miko will store and recognize your child’s unique face and voice data, demographic information and individual preferences, and use it to personalize your child’s experience, provide an age-appropriate experience, and otherwise pursuant to this privacy policy.",
+        "topic": "biometrie",
+        "plain": {
+          "fr": "Miko conserve et reconnaît le visage et la voix de l'enfant, ainsi que ses goûts, pour adapter le robot à lui.",
+          "en": "Miko stores and recognises the child's face and voice, along with their tastes, to tailor the robot to them."
+        }
+      },
+      {
+        "quote": "This information includes the Primary User’s age (used to provide an age-appropriate experience), preferences, and demographic information. This information may be asked for by the Miko Robot directly or inferred by the Primary User’s interactions with the Miko Robot.",
+        "quote_en": "This information includes the Primary User’s age (used to provide an age-appropriate experience), preferences, and demographic information. This information may be asked for by the Miko Robot directly or inferred by the Primary User’s interactions with the Miko Robot.",
+        "topic": "deductions",
+        "plain": {
+          "fr": "Le robot peut demander l'âge et les goûts de la personne qui lui parle, ou les deviner à partir de leurs échanges.",
+          "en": "The robot can ask the person talking to it for their age and tastes, or guess them from their exchanges."
+        }
+      },
+      {
+        "quote": "Please be aware that it is possible that some background audio, including the voices of other nearby persons, may be captured when a user is speaking to the Miko Robot.",
+        "quote_en": "Please be aware that it is possible that some background audio, including the voices of other nearby persons, may be captured when a user is speaking to the Miko Robot.",
+        "topic": "non_utilisateurs",
+        "plain": {
+          "fr": "Le robot peut aussi capter la voix des autres personnes présentes dans la pièce.",
+          "en": "The robot may also pick up the voices of other people nearby."
+        }
+      },
+      {
+        "quote": "Audio recordings of your voice interactions with the Miko robot may be transmitted to us to be converted into machine readable text so that the Miko Robot can respond to your commands. We may also use this data to improve our voice recognition software.",
+        "quote_en": "Audio recordings of your voice interactions with the Miko robot may be transmitted to us to be converted into machine readable text so that the Miko Robot can respond to your commands. We may also use this data to improve our voice recognition software.",
+        "topic": "ia",
+        "plain": {
+          "fr": "Les enregistrements de voix peuvent être envoyés à Miko, qui peut s'en servir pour améliorer sa reconnaissance vocale.",
+          "en": "Voice recordings may be sent to Miko, which may use them to improve its voice recognition."
+        }
+      },
+      {
+        "quote": "Your browsing activity may be tracked across different websites and different devices or apps.",
+        "quote_en": "Your browsing activity may be tracked across different websites and different devices or apps.",
+        "topic": "collecte_cachee",
+        "plain": {
+          "fr": "Votre navigation peut être suivie d'un site à l'autre et d'un appareil à l'autre.",
+          "en": "Your browsing may be tracked from one website to another and from one device to another."
+        }
+      },
+      {
+        "quote": "We may also combine and share such information and other information (such as demographic information and past purchase history) with third party advertising partners.",
+        "quote_en": "We may also combine and share such information and other information (such as demographic information and past purchase history) with third party advertising partners.",
+        "topic": "partage_commercial",
+        "plain": {
+          "fr": "Miko peut transmettre à des régies publicitaires des informations sur vous, dont vos achats passés.",
+          "en": "Miko may share information about you, including past purchases, with advertising companies."
+        }
+      },
+      {
+        "quote": "Rakuten Advertising may collect personal information when you interact with our digital property, including IP addresses, digital identifiers, information about your web browsing and app usage and how you interact with our properties and ads for a variety of purposes, such as personalization of offers or advertisements, analytics about how you engage with websites or ads and other commercial purposes.",
+        "quote_en": "Rakuten Advertising may collect personal information when you interact with our digital property, including IP addresses, digital identifiers, information about your web browsing and app usage and how you interact with our properties and ads for a variety of purposes, such as personalization of offers or advertisements, analytics about how you engage with websites or ads and other commercial purposes.",
+        "topic": "partage_commercial",
+        "plain": {
+          "fr": "La régie Rakuten Advertising peut collecter des données sur votre navigation et votre usage de l'application, notamment pour vous montrer des publicités.",
+          "en": "The ad company Rakuten Advertising may collect data on your browsing and app use, including to show you ads."
+        }
+      }
+    ],
+    "en": {
+      "policy_url": "https://miko.ai/pages/privacy-policy",
+      "text_sha256": "22f7ef0fa9f9a60a378e95f3c73a021441f029ee3dfa949b227846962d6c524a",
+      "live_check": {
+        "at": "2026-12-11T17:40:46+00:00",
+        "reachable": true,
+        "found": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "archive_url": "https://web.archive.org/web/20261211174020/https://miko.ai/pages/privacy-policy"
+    },
+    "usage": {
+      "models": {
+        "claude-opus-5-5": {
+          "output_tokens": 6800
+        }
+      },
+      "sessions": 1,
+      "impact": {
+        "energy_kwh": [
+          0.0203,
+          0.0396
+        ],
+        "gwp_kgco2eq": [
+          0.00808,
+          0.0155
+        ],
+        "water_l": [
+          0.066,
+          0.159
+        ]
+      },
+      "estimated_at": "2026-12-11",
+      "source": "https://api.ecologits.ai/v1beta/estimations"
+    }
   }
 }
