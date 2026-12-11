@@ -2260,5 +2260,134 @@
       "estimated_at": "2026-11-30",
       "source": "https://api.ecologits.ai/v1beta/estimations"
     }
+  },
+  "lexibook-elo": {
+    "name": "Lexibook ELO A.I.",
+    "agent": "Claude Opus 5.5",
+    "created_by": "Jérémy Pastouret",
+    "created_at": "2026-12-11",
+    "policy_url": "https://qin.tuyacn.com/app-agreement/auto/1420969975/latest/1/2/smart/app/package/1420969975/privacyUrl_1759482460436.html",
+    "text_sha256": "37d9ccc6cc74bd693dd2325e7fee6f4e5196fce7f78012fc45af629d4bdd7ee3",
+    "live_check": {
+      "at": "2026-12-11T17:05:28+00:00",
+      "reachable": true,
+      "found": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "archive_url": "https://web.archive.org/web/20261211170432/https://qin.tuyacn.com/app-agreement/auto/1420969975/latest/1/2/smart/app/package/1420969975/privacyUrl_1759482460436.html",
+    "quotes": [
+      {
+        "quote": "We can give you the identity of our Platform Provider, and the current list of the sub-processors it uses, on request at privacy@lexibook.com.",
+        "topic": "partage_commercial",
+        "plain": {
+          "fr": "L'entreprise qui fait tourner l'IA et la voix de la peluche n'est pas nommée : il faut écrire à Lexibook pour l'apprendre.",
+          "en": "The company running the toy's AI and voice is not named: you have to email Lexibook to find out."
+        },
+        "quote_en": "We can give you the identity of our Platform Provider, and the current list of the sub-processors it uses, on request at privacy@lexibook.com."
+      },
+      {
+        "quote": "Keeping context and long-term memory so that replies stay coherent from one session to the next. Legitimate interests, Article 6(1)(f) GDPR.",
+        "topic": "mineurs",
+        "plain": {
+          "fr": "Lexibook garde la mémoire des conversations de l'enfant au nom de son « intérêt légitime », pas avec l'accord des parents.",
+          "en": "Lexibook keeps the memory of the child's conversations on the basis of its own 'legitimate interest', not the parents' consent."
+        },
+        "quote_en": "Keeping context and long-term memory so that replies stay coherent from one session to the next. Legitimate interests, Article 6(1)(f) GDPR."
+      },
+      {
+        "quote": "Your child's voice is recorded by the product and processed so that the product can answer, and, on motorised robots, so that a movement command can be recognised.",
+        "topic": "biometrie",
+        "plain": {
+          "fr": "La peluche enregistre la voix de l'enfant pour pouvoir lui répondre.",
+          "en": "The toy records the child's voice so it can answer."
+        },
+        "quote_en": "Your child's voice is recorded by the product and processed so that the product can answer, and, on motorised robots, so that a movement command can be recognised."
+      },
+      {
+        "quote": "Text transcriptions are kept for the period we set, and in no case for more than 180 days from the day they are collected, after which they are deleted automatically.",
+        "topic": "mineurs",
+        "plain": {
+          "fr": "Le texte de ce que dit l'enfant peut être gardé jusqu'à 180 jours, environ six mois.",
+          "en": "The text of what the child says can be kept for up to 180 days, about six months."
+        },
+        "quote_en": "Text transcriptions are kept for the period we set, and in no case for more than 180 days from the day they are collected, after which they are deleted automatically."
+      },
+      {
+        "quote": "In the European Economic Area and the United Kingdom, a European group entity of our Platform Provider may act as an independent controller for certain processing, under its own privacy notice, which identifies it and to which we link in the app.",
+        "topic": "partage_commercial",
+        "plain": {
+          "fr": "Une société européenne du prestataire peut décider elle-même de l'usage de certaines données, selon ses propres règles.",
+          "en": "A European company of the provider may decide for itself how some data is used, under its own rules."
+        },
+        "quote_en": "In the European Economic Area and the United Kingdom, a European group entity of our Platform Provider may act as an independent controller for certain processing, under its own privacy notice, which identifies it and to which we link in the app."
+      },
+      {
+        "quote": "Where a group entity of our Platform Provider requires access from another country in order to provide technical support, that access is governed by the European Commission Standard Contractual Clauses, Module 3, together with additional technical measures: the data is encrypted in transit and at rest, the encryption keys are held exclusively within the European Economic Area, every access is logged, and we have the right to audit.",
+        "topic": "transferts",
+        "plain": {
+          "fr": "Le prestataire peut accéder aux données depuis un autre pays pour l'assistance technique, avec des garanties contractuelles.",
+          "en": "The provider may access the data from another country for technical support, under contractual safeguards."
+        },
+        "quote_en": "Where a group entity of our Platform Provider requires access from another country in order to provide technical support, that access is governed by the European Commission Standard Contractual Clauses, Module 3, together with additional technical measures: the data is encrypted in transit and at rest, the encryption keys are held exclusively within the European Economic Area, every access is logged, and we have the right to audit."
+      },
+      {
+        "quote": "We have not instructed it to use your child's conversations to train or improve artificial intelligence models, and it is not permitted to do so on its own initiative.",
+        "topic": "ia",
+        "plain": {
+          "fr": "Lexibook dit ne pas avoir autorisé son prestataire à entraîner une IA avec les conversations de l'enfant.",
+          "en": "Lexibook says it has not allowed its provider to train AI on the child's conversations."
+        },
+        "quote_en": "We have not instructed it to use your child's conversations to train or improve artificial intelligence models, and it is not permitted to do so on its own initiative."
+      }
+    ],
+    "en": {
+      "policy_url": "https://qin.tuyacn.com/app-agreement/auto/1420969975/latest/1/2/smart/app/package/1420969975/privacyUrl_1759482460436.html",
+      "text_sha256": "37d9ccc6cc74bd693dd2325e7fee6f4e5196fce7f78012fc45af629d4bdd7ee3",
+      "live_check": {
+        "at": "2026-12-11T17:05:45+00:00",
+        "reachable": true,
+        "found": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "archive_url": "https://web.archive.org/web/20261211170432/https://qin.tuyacn.com/app-agreement/auto/1420969975/latest/1/2/smart/app/package/1420969975/privacyUrl_1759482460436.html"
+    },
+    "usage": {
+      "models": {
+        "claude-opus-5-5": {
+          "output_tokens": 38265
+        }
+      },
+      "sessions": 1,
+      "impact": {
+        "energy_kwh": [
+          0.114,
+          0.223
+        ],
+        "gwp_kgco2eq": [
+          0.0453,
+          0.0871
+        ],
+        "water_l": [
+          0.371,
+          0.892
+        ]
+      },
+      "estimated_at": "2026-12-11",
+      "source": "https://api.ecologits.ai/v1beta/estimations"
+    }
   }
 }
