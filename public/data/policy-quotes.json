@@ -2849,5 +2849,130 @@
       "estimated_at": "2026-12-12",
       "source": "https://api.ecologits.ai/v1beta/estimations"
     }
+  },
+  "loona": {
+    "name": "Loona",
+    "agent": "Claude Opus 5.5",
+    "created_by": "Jérémy Pastouret",
+    "created_at": "2026-12-12",
+    "policy_url": "https://loonaweb.keyirobot.cn/web/protocol/index?lan=fr",
+    "text_sha256": "2ba186124c78f706ea3ff175dfc4f67e3f36e558ead9e3a3db1f5abc081f4bff",
+    "live_check": {
+      "at": "2026-12-12T10:54:35+00:00",
+      "reachable": true,
+      "found": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "archive_url": "https://web.archive.org/web/20261212105443/https://loonaweb.keyirobot.cn/web/protocol/index?lan=fr",
+    "quotes": [
+      {
+        "quote": "Lorsque vous interagissez avec le robot Loona au moyen de commandes vocales, nous recueillons les informations relatives à vos commandes vocales afin de reconnaître et d’analyser leur contenu, et d’améliorer en continu la qualité du service sur la base de ce contenu.",
+        "quote_en": "As you interact with the Loona robot via voice command, we will collect your voice command information to recognize and analyze your voice commands and keep improving service quality by collecting voice commands.",
+        "topic": "biometrie",
+        "plain": {
+          "fr": "Quand vous parlez au robot, l'éditeur recueille vos commandes vocales pour les analyser et améliorer son service.",
+          "en": "When you talk to the robot, the publisher collects your voice commands to analyse them and improve its service."
+        }
+      },
+      {
+        "quote": "Les informations relatives aux caractéristiques faciales que vous saisissez lors de l’utilisation du robot Loona sont stockées sur votre terminal robot Loona et sont utilisées par le robot Loona pour vous reconnaître et interagir avec vous pendant son fonctionnement.",
+        "quote_en": "The entered facial features for the use of the Loona robot are saved in the Loona robot terminal device, and Loona robot will use such features to identify and interact with you.",
+        "topic": "biometrie",
+        "plain": {
+          "fr": "Le robot enregistre les traits de votre visage pour vous reconnaître ; ils restent stockés dans le robot.",
+          "en": "The robot records your facial features to recognise you; they stay stored in the robot."
+        }
+      },
+      {
+        "quote": "Les informations vidéo en temps réel générées lorsque vous utilisez la fonction de vidéo en direct à distance sont transmises directement de point à point du robot Loona vers Loona APP pour lecture, ou diffusées par l’intermédiaire de serveurs vers Loona APP pour lecture. Ces informations vidéo en temps réel ne seront pas stockées au cours de ce processus.",
+        "quote_en": "The real-time video information generated from using the remote real-time video feature will be directly delivered from the Loona robot to Loona APP via P2P transmission for playing, or to Loona APP via server streaming for playing, wherein the real-time video information will not be stored.",
+        "topic": "collecte_cachee",
+        "plain": {
+          "fr": "La vidéo en direct de la caméra du robot peut passer par des serveurs pour arriver dans l'appli ; elle n'est pas stockée.",
+          "en": "The robot's live camera video can go through servers to reach the app; it is not stored."
+        }
+      },
+      {
+        "quote": "Si vous avez moins de 16 ans, vous devez obtenir le consentement écrit préalable de votre parent ou représentant légal avant d’utiliser nos produits ou services.",
+        "topic": "mineurs",
+        "plain": {
+          "fr": "Avant 16 ans, il faut l'accord écrit d'un parent pour utiliser le robot et l'appli.",
+          "en": "Under 16, written consent from a parent is needed to use the robot and the app."
+        }
+      },
+      {
+        "quote": "Les informations personnelles susmentionnées que nous recueillons et traitons au sein de la République populaire de Chine seront stockées au sein de la République populaire de Chine ; les informations personnelles susmentionnées que nous recueillons et traitons au sein de l’Union européenne seront stockées au sein de l’Union européenne.",
+        "quote_en": "The data collected and processed within the territory of the People’s Republic of China will be stored within the territory of the People’s Republic of China; the data collected and processed within the territory of the EU will be stored within the territory of the EU.",
+        "topic": "transferts",
+        "plain": {
+          "fr": "Les données recueillies en Chine sont stockées en Chine, celles recueillies dans l'Union européenne sont stockées dans l'Union européenne.",
+          "en": "Data collected in China is stored in China; data collected in the European Union is stored in the European Union."
+        }
+      },
+      {
+        "quote": "Afin de garantir une meilleure expérience utilisateur, nous intégrons des SDK de tiers dans l’application. Nous n’exerçons aucun contrôle sur ces tiers.",
+        "quote_en": "To ensure a positive user experience, we will embed third-party SDK in the APP. Keyi Tech does not have the right to control such third parties.",
+        "topic": "collecte_cachee",
+        "plain": {
+          "fr": "L'appli contient des outils d'autres entreprises, sur lesquelles l'éditeur dit n'avoir aucun contrôle.",
+          "en": "The app contains tools from other companies, over which the publisher says it has no control."
+        }
+      },
+      {
+        "quote": "Le contenu que vous partagez de manière proactive par l’intermédiaire des services communautaires de l’APP, y compris vos publications communautaires, images, vidéos, contenus de programmation, commentaires, mentions « J’aime », photo de profil, pseudonyme et autres informations, sera stocké de manière synchronisée sur des serveurs situés dans plusieurs pays/régions afin que les autres utilisateurs de la communauté puissent consulter le contenu que vous partagez.",
+        "topic": "transferts",
+        "plain": {
+          "fr": "Ce que vous publiez dans la communauté de l'appli est copié sur des serveurs dans plusieurs pays.",
+          "en": "What you post in the app's community is copied to servers in several countries."
+        }
+      }
+    ],
+    "en": {
+      "policy_url": "https://loonaweb.keyirobot.cn/web/protocol/index?lan=en",
+      "text_sha256": "e20ef988b974ed58ad94eb647c9e5ece1deda5a737aefac7923f5d688033f139",
+      "live_check": {
+        "at": "2026-12-12T10:55:01+00:00",
+        "reachable": true,
+        "found": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "archive_url": "https://web.archive.org/web/20261212105506/https://loonaweb.keyirobot.cn/web/protocol/index?lan=en"
+    },
+    "usage": {
+      "models": {
+        "claude-opus-5-5": {
+          "output_tokens": 9832
+        }
+      },
+      "sessions": 1,
+      "impact": {
+        "energy_kwh": [
+          0.0293,
+          0.0572
+        ],
+        "gwp_kgco2eq": [
+          0.0117,
+          0.0224
+        ],
+        "water_l": [
+          0.0953,
+          0.229
+        ]
+      },
+      "estimated_at": "2026-12-12",
+      "source": "https://api.ecologits.ai/v1beta/estimations"
+    }
   }
 }
