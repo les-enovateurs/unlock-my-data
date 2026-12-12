@@ -3,34 +3,33 @@
   "logo": "/img/logos/loona.webp",
   "country_code": "cn",
   "belongs_to_group": true,
-  "group_name": "KEYi Technology",
+  "group_name": "Beijing KEYi Technology Co., Ltd.",
   "contacts": [
     {
       "type": "email",
-      "value": "feedback@global.keyirobot.com",
+      "value": "dataprivacy@keyirobot.com",
       "purposes": ["delete", "export"]
     }
   ],
-  "easy_access_data": 1,
   "need_id_card": false,
   "data_access_via_postal": false,
   "data_access_via_form": false,
   "data_access_via_email": true,
   "sanctioned_by_cnil": false,
-  "data_transfer_policy": false,
+  "data_transfer_policy": true,
   "outside_eu_storage": false,
-  "comments_fr": "Robot compagnon « petbot » à caméra et micro, vendu en France. La politique de confidentialité de l'éditeur ne traite ni du micro, ni de la caméra, ni des enfants, ni des transferts hors pays — elle ne donne pas non plus sa raison sociale ni son adresse.\n\nKEYi Technology se présente sur LinkedIn comme une société américaine domiciliée dans le Delaware, tout en datant sa fondation de Pékin en 2014 ; les trois pisteurs relevés dans l'application sont chinois. Un seul canal pour exercer ses droits, une adresse e-mail de retour produit.",
-  "comments_en": "\"Petbot\" companion robot with a camera and a microphone, sold in France. The publisher's privacy policy covers neither the microphone, nor the camera, nor children, nor cross-border transfers — and gives no legal entity name and no address.\n\nKEYi Technology presents itself on LinkedIn as a US company registered in Delaware, while dating its founding to Beijing in 2014; the three trackers found in the app are Chinese. Rights are exercised through a single channel, a product-feedback email address.",
+  "comments_fr": "Robot compagnon « petbot » à caméra et micro, vendu en France, édité par Beijing KEYi Technology Co., Ltd. (Pékin). La politique de l'application, liée depuis Google Play, dit collecter les commandes vocales pour les analyser et améliorer le service ; les caractéristiques faciales restent stockées sur le robot. Elle demande le consentement écrit des parents pour les moins de 16 ans et indique que les données collectées dans l'Union européenne y sont stockées.\n\nLes droits s'exercent par e-mail à dataprivacy@keyirobot.com, avec une réponse annoncée sous 15 jours ouvrables. Les trois pisteurs relevés dans l'application sont chinois.",
+  "comments_en": "\"Petbot\" companion robot with a camera and a microphone, sold in France, published by Beijing KEYi Technology Co., Ltd. (Beijing). The app's policy, linked from Google Play, says it collects voice commands to analyse them and improve the service; facial features stay stored on the robot. It requires written parental consent for under-16s and states that data collected in the European Union is stored there.\n\nRights are exercised by email at dataprivacy@keyirobot.com, with a reply promised within 15 working days. The three trackers found in the app are Chinese.",
   "created_at": "2026-09-18",
   "created_by": "Jérémy Pastouret",
-  "updated_at": "2026-09-18",
+  "updated_at": "2026-12-12",
   "updated_by": "Jérémy Pastouret",
   "status": "published",
   "playstore": {
     "id": "com.keyitech.loona",
     "name": "Loona"
   },
-  "confidentiality_policy_url_fr": "https://keyirobot.com/policies/privacy-policy",
+  "confidentiality_policy_url_fr": "https://loonaweb.keyirobot.cn/web/protocol/index?lan=fr",
   "review": [
     {
       "field": "group_name",
@@ -66,6 +65,25 @@
       "reviewer_name": "Jérémy Pastouret",
       "timestamp": "2026-09-18T00:00:00.000Z",
       "resolved": false
+    },
+    {
+      "field": "confidentiality_policy_url_fr",
+      "message": "Correction du 2026-12-12 : la fiche reposait sur la politique de la boutique (keyirobot.com/policies/privacy-policy). La fiche Google Play de com.keyitech.loona renvoie vers la politique de l'application, https://loonaweb.keyirobot.cn/web/protocol/index?lan=en (« Last updated: Sep 1, 2023 ») ; la version française ?lan=fr est plus récente (« Dernière mise à jour : 17 novembre 2025 ») et fait foi pour la fiche. Elle traite de la voix, des enfants (moins de 16 ans, consentement écrit des parents), du lieu de stockage (« les informations personnelles susmentionnées que nous recueillons et traitons au sein de l’Union européenne seront stockées au sein de l’Union européenne »), et nomme l'éditeur : Beijing KEYi Technology Co., Ltd., Room 801, 8th Floor, Building B3, Huayuan Road, Haidian District, Beijing. Les notes « aucune citation », « feedback@ seul canal » et « 1/5 » ci-dessus sont caduques.",
+      "resolved": false,
+      "reviewer_name": "Jérémy Pastouret",
+      "timestamp": "2026-12-12T00:00:00.000Z"
+    },
+    {
+      "field": "easy_access_data",
+      "message": "Note retirée le 2026-12-12 : elle reposait sur la politique de la boutique. À refaire sur la politique de l'application (e-mail dataprivacy@keyirobot.com, réponse sous 15 jours ouvrables en français, un mois en anglais). Non testé par une demande réelle.",
+      "resolved": false,
+      "reviewer_name": "Jérémy Pastouret",
+      "timestamp": "2026-12-12T00:00:00.000Z"
     }
-  ]
+  ],
+  "confidentiality_policy_url_en": "https://loonaweb.keyirobot.cn/web/protocol/index?lan=en",
+  "response_delay_fr": "15 jours ouvrables",
+  "response_delay_en": "15 working days (French version of the policy)",
+  "privacy_policy_quote_fr": "Lorsque vous interagissez avec le robot Loona au moyen de commandes vocales, nous recueillons les informations relatives à vos commandes vocales afin de reconnaître et d’analyser leur contenu, et d’améliorer en continu la qualité du service sur la base de ce contenu.",
+  "privacy_policy_quote_en": "As you interact with the Loona robot via voice command, we will collect your voice command information to recognize and analyze your voice commands and keep improving service quality by collecting voice commands."
 }
