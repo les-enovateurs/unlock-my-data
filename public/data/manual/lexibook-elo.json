@@ -27,11 +27,11 @@
   "sanctioned_by_cnil": false,
   "data_transfer_policy": true,
   "outside_eu_storage": false,
-  "comments_fr": "Application compagnon de la gamme de peluches IA ELO (ELO Cat, exclusivité JouéClub, Grand Prix du Jouet 2026 catégorie « Jouet IA »). La politique de l'application (version 2.0, en vigueur depuis le 1er septembre 2026, en anglais seulement) est publiée sur un domaine de Tuya et liée depuis la fiche Google Play ; le site lexibook.ai ne publie que la politique de sa boutique en ligne.\n\nL'audio de l'enfant est supprimé une fois traité ; le texte des conversations est gardé comme « mémoire à long terme » jusqu'à 180 jours, au titre de l'intérêt légitime. Le prestataire qui transcrit la voix et fait tourner l'IA n'est pas nommé : son identité est donnée sur demande. L'application analysée embarque la régie publicitaire Pangle (ByteDance), alors que la politique exclut la publicité comportementale.",
-  "comments_en": "Companion app for the ELO AI plush range (ELO Cat, JouéClub exclusive, Grand Prix du Jouet 2026 in the \"AI toy\" category). The app's policy (version 2.0, in force since 1 September 2026, English only) is published on a Tuya domain and linked from the Google Play listing; lexibook.ai only publishes its online shop's policy.\n\nThe child's audio is deleted once processed; the text of conversations is kept as \"long-term memory\" for up to 180 days, on the basis of legitimate interests. The provider that transcribes the voice and runs the AI is not named: its identity is given on request. The analysed app embeds the Pangle ad network (ByteDance), while the policy rules out behavioural advertising.",
+  "comments_fr": "Application compagnon de la gamme de jouets IA ELO A.I., dont les peluches Elo Yeno (Grand Prix du Jouet 2026, catégorie « Jouet IA ») et ELO Cat. La politique de l'application (version 2.0, en vigueur depuis le 1er septembre 2026, en anglais seulement) est publiée sur un domaine de Tuya et liée depuis la fiche Google Play ; le site lexibook.ai ne publie que la politique de sa boutique en ligne.\n\nL'audio de l'enfant est supprimé une fois traité ; le texte des conversations est gardé comme « mémoire à long terme » jusqu'à 180 jours, au titre de l'intérêt légitime. Le prestataire qui transcrit la voix et fait tourner l'IA n'est pas nommé : son identité est donnée sur demande. L'application contient le kit de connexion et de partage de TikTok, mais aucune régie publicitaire : nous avions annoncé à tort la régie Pangle (ByteDance), une erreur corrigée le 12 décembre 2026.",
+  "comments_en": "Companion app for the ELO A.I. AI toy range, including the Elo Yeno plush (Grand Prix du Jouet 2026, \"AI toy\" category) and ELO Cat. The app's policy (version 2.0, in force since 1 September 2026, English only) is published on a Tuya domain and linked from the Google Play listing; lexibook.ai only publishes its online shop's policy.\n\nThe child's audio is deleted once processed; the text of conversations is kept as \"long-term memory\" for up to 180 days, on the basis of legitimate interests. The provider that transcribes the voice and runs the AI is not named: its identity is given on request. The app contains TikTok's login and sharing kit, but no ad network: we wrongly reported the Pangle ad network (ByteDance), an error corrected on 12 December 2026.",
   "created_at": "2026-09-18",
   "created_by": "Jérémy Pastouret",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-12",
   "updated_by": "Jérémy Pastouret",
   "status": "published",
   "playstore": {
@@ -158,6 +158,27 @@
       "reviewer_name": "Jérémy Pastouret",
       "timestamp": "2026-12-11T00:00:00.000Z",
       "resolved": false
+    },
+    {
+      "field": "permissions",
+      "message": "Correction du 2026-12-12 : aucun pisteur. Le « 1 pisteur (Pangle) » relevé le 2026-09-18 est un faux positif. La signature Exodus de Pangle (« com.bytedance|com.pgl|com.pangle.global ») se déclenche sur n'importe quel code ByteDance. Contrôle sur les binaires 1.0.9 (xapk APKPure sha256 e02636f522348c2d60ed005e64b1f280cdfd15904f182cd5ccf1233eba0ebc09, réemballage de la même version que 69c40e9b…) et 1.1.0 (db394b019b3144ee83510a5c8583e43dd148efba2d53d233ed1545b6b792c0c7) : aucune chaîne openadsdk, pangle, pglstat, TTAdSdk, TTAdNative, com/pgl, com/bytedance/sdk ni com/bytedance/adsdk dans le code, le manifeste ou les bibliothèques natives. Le code ByteDance présent : ByteHook et ShadowHook (bibliothèques open source d'interception de code natif, créditées dans assets/open_source_description.html, apportées par le SDK Tuya) et le TikTok Open SDK (com.tiktok.open.sdk, modules auth, share, core : se connecter avec TikTok, partager vers TikTok), absent du catalogue Exodus. Exodus affiche aussi Pangle pour la 1.0.9 : même signature, pas une confirmation indépendante.",
+      "resolved": false,
+      "reviewer_name": "Jérémy Pastouret",
+      "timestamp": "2026-12-12T00:00:00.000Z"
+    },
+    {
+      "field": "data_transfer_policy",
+      "message": "Note du 2026-12-11 à corriger : elle parlait encore du « SDK publicitaire Pangle ». Il n'y a pas de régie dans l'application (voir la correction du 2026-12-12 sur permissions).",
+      "resolved": false,
+      "reviewer_name": "Jérémy Pastouret",
+      "timestamp": "2026-12-12T00:00:00.000Z"
+    },
+    {
+      "field": "comments_fr",
+      "message": "Correction du 2026-12-12 : le Grand Prix du Jouet 2026 « Jouet IA » a été remis à Elo Yeno, pas à ELO Cat (palmarès de La Revue du Jouet, repris par https://www.sitedesmarques.com/actualite-des-marques/grand-prix-du-jouet-2026-le-palmares-qui-va-regner-sous-le-sapin--134059.htm). « Exclusivité JouéClub » retiré : ELO Cat est aussi vendu par La Grande Récré (https://www.lagranderecre.fr/jouets-d-eveil-et-peluches/peluches/-peluche-avec-intelligence-artificielle-elo-cat-.html). La fiche Google Play de com.lexibook.lexibox dit l'application « conçue spécialement pour la gamme de jouets ELO A.I. ».",
+      "resolved": false,
+      "reviewer_name": "Jérémy Pastouret",
+      "timestamp": "2026-12-12T00:00:00.000Z"
     }
   ],
   "confidentiality_policy_url_en": "https://qin.tuyacn.com/app-agreement/auto/1420969975/latest/1/2/smart/app/package/1420969975/privacyUrl_1759482460436.html",

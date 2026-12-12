@@ -1,0 +1,24 @@
+{
+  "app": "vtech-kidiconnect",
+  "package": "com.vtech.mobile.kidiconnect.frfre",
+  "version": "23.00.1827",
+  "version_code": 23001827,
+  "apk_sha256": "5e192798b9fa39ae90929cf186139d464057741914ae3fd437d63d5b52dab84c",
+  "downloaded_at": "2026-09-18T10:40:29+00:00",
+  "source": "apkpure",
+  "permissions": [
+    "android.permission.ACCESS_NETWORK_STATE",
+    "android.permission.CAMERA",
+    "android.permission.INTERNET",
+    "android.permission.KILL_BACKGROUND_PROCESSES",
+    "android.permission.POST_NOTIFICATIONS",
+    "android.permission.READ_EXTERNAL_STORAGE",
+    "android.permission.RECORD_AUDIO",
+    "android.permission.WAKE_LOCK",
+    "android.permission.WRITE_EXTERNAL_STORAGE",
+    "com.google.android.c2dm.permission.RECEIVE",
+    "com.vtech.mobile.kidiconnect.frfre.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+  ],
+  "trackers": null,
+  "trackers_note": "Code chiffré : les pisteurs n'ont pas pu être analysés. / Encrypted code: trackers could not be analysed."
+}

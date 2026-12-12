@@ -1,0 +1,28 @@
+{
+  "app": "clementoni-airo",
+  "package": "it.clementoni.robot.airo",
+  "version": "1.1.8",
+  "version_code": 1108,
+  "apk_sha256": "fd12bf26f27189b8064d274ddfe612b7831e4ba73d5d6dd6fd43b807850f4561",
+  "downloaded_at": "2026-09-18T10:36:06+00:00",
+  "source": "apkpure",
+  "permissions": [
+    "android.permission.ACCESS_FINE_LOCATION",
+    "android.permission.ACCESS_NETWORK_STATE",
+    "android.permission.BLUETOOTH",
+    "android.permission.BLUETOOTH_ADMIN",
+    "android.permission.BLUETOOTH_ADVERTISE",
+    "android.permission.BLUETOOTH_CONNECT",
+    "android.permission.BLUETOOTH_SCAN",
+    "android.permission.CAMERA",
+    "android.permission.FOREGROUND_SERVICE",
+    "android.permission.INTERNET",
+    "android.permission.MODIFY_AUDIO_SETTINGS",
+    "android.permission.READ_EXTERNAL_STORAGE",
+    "android.permission.RECEIVE_BOOT_COMPLETED",
+    "android.permission.RECORD_AUDIO",
+    "android.permission.WAKE_LOCK",
+    "android.permission.WRITE_EXTERNAL_STORAGE"
+  ],
+  "trackers": []
+}
