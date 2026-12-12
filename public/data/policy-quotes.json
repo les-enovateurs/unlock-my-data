@@ -2260,5 +2260,263 @@
       "estimated_at": "2026-11-30",
       "source": "https://api.ecologits.ai/v1beta/estimations"
     }
+  },
+  "lexibook-elo": {
+    "name": "Lexibook ELO A.I.",
+    "agent": "Claude Opus 5.5",
+    "created_by": "Jérémy Pastouret",
+    "created_at": "2026-12-11",
+    "policy_url": "https://qin.tuyacn.com/app-agreement/auto/1420969975/latest/1/2/smart/app/package/1420969975/privacyUrl_1759482460436.html",
+    "text_sha256": "37d9ccc6cc74bd693dd2325e7fee6f4e5196fce7f78012fc45af629d4bdd7ee3",
+    "live_check": {
+      "at": "2026-12-11T17:05:28+00:00",
+      "reachable": true,
+      "found": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "archive_url": "https://web.archive.org/web/20261211170432/https://qin.tuyacn.com/app-agreement/auto/1420969975/latest/1/2/smart/app/package/1420969975/privacyUrl_1759482460436.html",
+    "quotes": [
+      {
+        "quote": "We can give you the identity of our Platform Provider, and the current list of the sub-processors it uses, on request at privacy@lexibook.com.",
+        "topic": "partage_commercial",
+        "plain": {
+          "fr": "L'entreprise qui fait tourner l'IA et la voix de la peluche n'est pas nommée : il faut écrire à Lexibook pour l'apprendre.",
+          "en": "The company running the toy's AI and voice is not named: you have to email Lexibook to find out."
+        },
+        "quote_en": "We can give you the identity of our Platform Provider, and the current list of the sub-processors it uses, on request at privacy@lexibook.com."
+      },
+      {
+        "quote": "Keeping context and long-term memory so that replies stay coherent from one session to the next. Legitimate interests, Article 6(1)(f) GDPR.",
+        "topic": "mineurs",
+        "plain": {
+          "fr": "Lexibook garde la mémoire des conversations de l'enfant au nom de son « intérêt légitime », pas avec l'accord des parents.",
+          "en": "Lexibook keeps the memory of the child's conversations on the basis of its own 'legitimate interest', not the parents' consent."
+        },
+        "quote_en": "Keeping context and long-term memory so that replies stay coherent from one session to the next. Legitimate interests, Article 6(1)(f) GDPR."
+      },
+      {
+        "quote": "Your child's voice is recorded by the product and processed so that the product can answer, and, on motorised robots, so that a movement command can be recognised.",
+        "topic": "biometrie",
+        "plain": {
+          "fr": "La peluche enregistre la voix de l'enfant pour pouvoir lui répondre.",
+          "en": "The toy records the child's voice so it can answer."
+        },
+        "quote_en": "Your child's voice is recorded by the product and processed so that the product can answer, and, on motorised robots, so that a movement command can be recognised."
+      },
+      {
+        "quote": "Text transcriptions are kept for the period we set, and in no case for more than 180 days from the day they are collected, after which they are deleted automatically.",
+        "topic": "mineurs",
+        "plain": {
+          "fr": "Le texte de ce que dit l'enfant peut être gardé jusqu'à 180 jours, environ six mois.",
+          "en": "The text of what the child says can be kept for up to 180 days, about six months."
+        },
+        "quote_en": "Text transcriptions are kept for the period we set, and in no case for more than 180 days from the day they are collected, after which they are deleted automatically."
+      },
+      {
+        "quote": "In the European Economic Area and the United Kingdom, a European group entity of our Platform Provider may act as an independent controller for certain processing, under its own privacy notice, which identifies it and to which we link in the app.",
+        "topic": "partage_commercial",
+        "plain": {
+          "fr": "Une société européenne du prestataire peut décider elle-même de l'usage de certaines données, selon ses propres règles.",
+          "en": "A European company of the provider may decide for itself how some data is used, under its own rules."
+        },
+        "quote_en": "In the European Economic Area and the United Kingdom, a European group entity of our Platform Provider may act as an independent controller for certain processing, under its own privacy notice, which identifies it and to which we link in the app."
+      },
+      {
+        "quote": "Where a group entity of our Platform Provider requires access from another country in order to provide technical support, that access is governed by the European Commission Standard Contractual Clauses, Module 3, together with additional technical measures: the data is encrypted in transit and at rest, the encryption keys are held exclusively within the European Economic Area, every access is logged, and we have the right to audit.",
+        "topic": "transferts",
+        "plain": {
+          "fr": "Le prestataire peut accéder aux données depuis un autre pays pour l'assistance technique, avec des garanties contractuelles.",
+          "en": "The provider may access the data from another country for technical support, under contractual safeguards."
+        },
+        "quote_en": "Where a group entity of our Platform Provider requires access from another country in order to provide technical support, that access is governed by the European Commission Standard Contractual Clauses, Module 3, together with additional technical measures: the data is encrypted in transit and at rest, the encryption keys are held exclusively within the European Economic Area, every access is logged, and we have the right to audit."
+      },
+      {
+        "quote": "We have not instructed it to use your child's conversations to train or improve artificial intelligence models, and it is not permitted to do so on its own initiative.",
+        "topic": "ia",
+        "plain": {
+          "fr": "Lexibook dit ne pas avoir autorisé son prestataire à entraîner une IA avec les conversations de l'enfant.",
+          "en": "Lexibook says it has not allowed its provider to train AI on the child's conversations."
+        },
+        "quote_en": "We have not instructed it to use your child's conversations to train or improve artificial intelligence models, and it is not permitted to do so on its own initiative."
+      }
+    ],
+    "en": {
+      "policy_url": "https://qin.tuyacn.com/app-agreement/auto/1420969975/latest/1/2/smart/app/package/1420969975/privacyUrl_1759482460436.html",
+      "text_sha256": "37d9ccc6cc74bd693dd2325e7fee6f4e5196fce7f78012fc45af629d4bdd7ee3",
+      "live_check": {
+        "at": "2026-12-11T17:05:45+00:00",
+        "reachable": true,
+        "found": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "archive_url": "https://web.archive.org/web/20261211170432/https://qin.tuyacn.com/app-agreement/auto/1420969975/latest/1/2/smart/app/package/1420969975/privacyUrl_1759482460436.html"
+    },
+    "usage": {
+      "models": {
+        "claude-opus-5-5": {
+          "output_tokens": 38265
+        }
+      },
+      "sessions": 1,
+      "impact": {
+        "energy_kwh": [
+          0.114,
+          0.223
+        ],
+        "gwp_kgco2eq": [
+          0.0453,
+          0.0871
+        ],
+        "water_l": [
+          0.371,
+          0.892
+        ]
+      },
+      "estimated_at": "2026-12-11",
+      "source": "https://api.ecologits.ai/v1beta/estimations"
+    }
+  },
+  "miko": {
+    "name": "Miko",
+    "agent": "Claude Opus 5.5",
+    "created_by": "Jérémy Pastouret",
+    "created_at": "2026-12-11",
+    "policy_url": "https://miko.ai/pages/privacy-policy",
+    "text_sha256": "22f7ef0fa9f9a60a378e95f3c73a021441f029ee3dfa949b227846962d6c524a",
+    "live_check": {
+      "at": "2026-12-11T17:40:16+00:00",
+      "reachable": true,
+      "found": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "archive_url": "https://web.archive.org/web/20261211174020/https://miko.ai/pages/privacy-policy",
+    "quotes": [
+      {
+        "quote": "Miko will store and recognize your child’s unique face and voice data, demographic information and individual preferences, and use it to personalize your child’s experience, provide an age-appropriate experience, and otherwise pursuant to this privacy policy.",
+        "quote_en": "Miko will store and recognize your child’s unique face and voice data, demographic information and individual preferences, and use it to personalize your child’s experience, provide an age-appropriate experience, and otherwise pursuant to this privacy policy.",
+        "topic": "biometrie",
+        "plain": {
+          "fr": "Miko conserve et reconnaît le visage et la voix de l'enfant, ainsi que ses goûts, pour adapter le robot à lui.",
+          "en": "Miko stores and recognises the child's face and voice, along with their tastes, to tailor the robot to them."
+        }
+      },
+      {
+        "quote": "This information includes the Primary User’s age (used to provide an age-appropriate experience), preferences, and demographic information. This information may be asked for by the Miko Robot directly or inferred by the Primary User’s interactions with the Miko Robot.",
+        "quote_en": "This information includes the Primary User’s age (used to provide an age-appropriate experience), preferences, and demographic information. This information may be asked for by the Miko Robot directly or inferred by the Primary User’s interactions with the Miko Robot.",
+        "topic": "deductions",
+        "plain": {
+          "fr": "Le robot peut demander l'âge et les goûts de la personne qui lui parle, ou les deviner à partir de leurs échanges.",
+          "en": "The robot can ask the person talking to it for their age and tastes, or guess them from their exchanges."
+        }
+      },
+      {
+        "quote": "Please be aware that it is possible that some background audio, including the voices of other nearby persons, may be captured when a user is speaking to the Miko Robot.",
+        "quote_en": "Please be aware that it is possible that some background audio, including the voices of other nearby persons, may be captured when a user is speaking to the Miko Robot.",
+        "topic": "non_utilisateurs",
+        "plain": {
+          "fr": "Le robot peut aussi capter la voix des autres personnes présentes dans la pièce.",
+          "en": "The robot may also pick up the voices of other people nearby."
+        }
+      },
+      {
+        "quote": "Audio recordings of your voice interactions with the Miko robot may be transmitted to us to be converted into machine readable text so that the Miko Robot can respond to your commands. We may also use this data to improve our voice recognition software.",
+        "quote_en": "Audio recordings of your voice interactions with the Miko robot may be transmitted to us to be converted into machine readable text so that the Miko Robot can respond to your commands. We may also use this data to improve our voice recognition software.",
+        "topic": "ia",
+        "plain": {
+          "fr": "Les enregistrements de voix peuvent être envoyés à Miko, qui peut s'en servir pour améliorer sa reconnaissance vocale.",
+          "en": "Voice recordings may be sent to Miko, which may use them to improve its voice recognition."
+        }
+      },
+      {
+        "quote": "Your browsing activity may be tracked across different websites and different devices or apps.",
+        "quote_en": "Your browsing activity may be tracked across different websites and different devices or apps.",
+        "topic": "collecte_cachee",
+        "plain": {
+          "fr": "Votre navigation peut être suivie d'un site à l'autre et d'un appareil à l'autre.",
+          "en": "Your browsing may be tracked from one website to another and from one device to another."
+        }
+      },
+      {
+        "quote": "We may also combine and share such information and other information (such as demographic information and past purchase history) with third party advertising partners.",
+        "quote_en": "We may also combine and share such information and other information (such as demographic information and past purchase history) with third party advertising partners.",
+        "topic": "partage_commercial",
+        "plain": {
+          "fr": "Miko peut transmettre à des régies publicitaires des informations sur vous, dont vos achats passés.",
+          "en": "Miko may share information about you, including past purchases, with advertising companies."
+        }
+      },
+      {
+        "quote": "Rakuten Advertising may collect personal information when you interact with our digital property, including IP addresses, digital identifiers, information about your web browsing and app usage and how you interact with our properties and ads for a variety of purposes, such as personalization of offers or advertisements, analytics about how you engage with websites or ads and other commercial purposes.",
+        "quote_en": "Rakuten Advertising may collect personal information when you interact with our digital property, including IP addresses, digital identifiers, information about your web browsing and app usage and how you interact with our properties and ads for a variety of purposes, such as personalization of offers or advertisements, analytics about how you engage with websites or ads and other commercial purposes.",
+        "topic": "partage_commercial",
+        "plain": {
+          "fr": "La régie Rakuten Advertising peut collecter des données sur votre navigation et votre usage de l'application, notamment pour vous montrer des publicités.",
+          "en": "The ad company Rakuten Advertising may collect data on your browsing and app use, including to show you ads."
+        }
+      }
+    ],
+    "en": {
+      "policy_url": "https://miko.ai/pages/privacy-policy",
+      "text_sha256": "22f7ef0fa9f9a60a378e95f3c73a021441f029ee3dfa949b227846962d6c524a",
+      "live_check": {
+        "at": "2026-12-11T17:40:46+00:00",
+        "reachable": true,
+        "found": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "archive_url": "https://web.archive.org/web/20261211174020/https://miko.ai/pages/privacy-policy"
+    },
+    "usage": {
+      "models": {
+        "claude-opus-5-5": {
+          "output_tokens": 6800
+        }
+      },
+      "sessions": 1,
+      "impact": {
+        "energy_kwh": [
+          0.0203,
+          0.0396
+        ],
+        "gwp_kgco2eq": [
+          0.00808,
+          0.0155
+        ],
+        "water_l": [
+          0.066,
+          0.159
+        ]
+      },
+      "estimated_at": "2026-12-11",
+      "source": "https://api.ecologits.ai/v1beta/estimations"
+    }
   }
 }

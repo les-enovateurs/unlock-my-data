@@ -7,6 +7,11 @@
   "contacts": [
     {
       "type": "email",
+      "value": "privacy@lexibook.com",
+      "purposes": ["delete", "export"]
+    },
+    {
+      "type": "email",
       "value": "savcomfr@lexibook.com",
       "purposes": ["delete", "export"]
     }
@@ -20,20 +25,20 @@
   "response_delay_fr": "1 mois conformément au RGPD",
   "response_delay_en": "Within one month, as required by the GDPR",
   "sanctioned_by_cnil": false,
-  "data_transfer_policy": false,
+  "data_transfer_policy": true,
   "outside_eu_storage": false,
-  "comments_fr": "Application compagnon de la gamme de peluches IA ELO (ELO Cat, exclusivité JouéClub, Grand Prix du Jouet 2026 catégorie « Jouet IA »). La politique de confidentialité publiée déclare couvrir « www.lexibook.com », pas le site des jouets IA : elle ne dit rien de l'enregistrement vocal, de la durée de conservation, des sous-traitants IA ni des transferts.\n\nC'est la FAQ produit, sans valeur contractuelle, qui porte les engagements sur le micro et la suppression des données. L'exercice des droits passe par deux adresses différentes selon la langue de la page lue.",
-  "comments_en": "Companion app for the ELO AI plush range (ELO Cat, JouéClub exclusive, Grand Prix du Jouet 2026 in the \"AI toy\" category). The published privacy policy states that it covers \"www.lexibook.com\", not the AI toys site: it says nothing about voice recording, retention periods, AI subprocessors or transfers.\n\nThe commitments about the microphone and data deletion sit in the product FAQ, which carries no contractual weight. Exercising your rights goes through two different addresses depending on the language of the page.",
+  "comments_fr": "Application compagnon de la gamme de peluches IA ELO (ELO Cat, exclusivité JouéClub, Grand Prix du Jouet 2026 catégorie « Jouet IA »). La politique de l'application (version 2.0, en vigueur depuis le 1er septembre 2026, en anglais seulement) est publiée sur un domaine de Tuya et liée depuis la fiche Google Play ; le site lexibook.ai ne publie que la politique de sa boutique en ligne.\n\nL'audio de l'enfant est supprimé une fois traité ; le texte des conversations est gardé comme « mémoire à long terme » jusqu'à 180 jours, au titre de l'intérêt légitime. Le prestataire qui transcrit la voix et fait tourner l'IA n'est pas nommé : son identité est donnée sur demande. L'application analysée embarque la régie publicitaire Pangle (ByteDance), alors que la politique exclut la publicité comportementale.",
+  "comments_en": "Companion app for the ELO AI plush range (ELO Cat, JouéClub exclusive, Grand Prix du Jouet 2026 in the \"AI toy\" category). The app's policy (version 2.0, in force since 1 September 2026, English only) is published on a Tuya domain and linked from the Google Play listing; lexibook.ai only publishes its online shop's policy.\n\nThe child's audio is deleted once processed; the text of conversations is kept as \"long-term memory\" for up to 180 days, on the basis of legitimate interests. The provider that transcribes the voice and runs the AI is not named: its identity is given on request. The analysed app embeds the Pangle ad network (ByteDance), while the policy rules out behavioural advertising.",
   "created_at": "2026-09-18",
   "created_by": "Jérémy Pastouret",
-  "updated_at": "2026-09-18",
+  "updated_at": "2026-12-11",
   "updated_by": "Jérémy Pastouret",
   "status": "published",
   "playstore": {
     "id": "com.lexibook.lexibox",
     "name": "Lexibook ELO A.I."
   },
-  "confidentiality_policy_url_fr": "https://lexibook.ai/fr/policies/privacy-policy",
+  "confidentiality_policy_url_fr": "https://qin.tuyacn.com/app-agreement/auto/1420969975/latest/1/2/smart/app/package/1420969975/privacyUrl_1759482460436.html",
   "review": [
     {
       "field": "group_name",
@@ -54,14 +59,14 @@
       "message": "Aucune citation retenue : la politique publiée sur lexibook.ai ne dit rien de l'enregistrement vocal, de la durée de conservation, des sous-traitants IA ni des transferts. Elle déclare couvrir « www.lexibook.com » — pas le site des jouets IA. Dernière mise à jour affichée : octobre 2025.",
       "reviewer_name": "Jérémy Pastouret",
       "timestamp": "2026-09-18T00:00:00.000Z",
-      "resolved": false
+      "resolved": true
     },
     {
       "field": "data_transfer_policy",
       "message": "Laissé à false faute de section transferts dans la politique. L'APK contient pourtant Firebase (projet lexibook-elo-ai) et le SDK publicitaire Pangle (ByteDance, Chine) — à trancher après réponse de l'éditeur.",
       "reviewer_name": "Jérémy Pastouret",
       "timestamp": "2026-09-18T00:00:00.000Z",
-      "resolved": false
+      "resolved": true
     },
     {
       "field": "permissions",
@@ -110,15 +115,52 @@
       "message": "Deux URL distinctes, française et anglaise : https://lexibook.ai/fr/policies/privacy-policy et https://lexibook.ai/policies/privacy-policy. La version française porte une section « Vos droits » qui cite la loi Informatique et Libertés et le RGPD — elle n'a pas d'équivalent dans la version anglaise, qui renvoie à une autre adresse de contact.",
       "reviewer_name": "Jérémy Pastouret",
       "timestamp": "2026-09-18T00:00:00.000Z",
-      "resolved": false
+      "resolved": true
     },
     {
       "field": "privacy_policy_quote_fr",
       "message": "La FAQ produit (https://lexibook.ai/fr/pages/frequently-asked-questions, relevée le 2026-09-18) affirme ce que la politique de confidentialité ne dit nulle part : « Les données audio et de conversation sont traitées en toute sécurité et uniquement dans la mesure nécessaire pour fournir le service » ; « Les parents peuvent demander la suppression des données liées au compte à tout moment via le tableau de bord des parents ou le service client » ; « Le jouet n'écoute que lorsqu'il est activé par l'enfant ou lors d'interactions prévues. Des indicateurs visuels ou sonores permettent [de le signaler] ». Aucune durée de conservation, aucun sous-traitant, aucun pays de destination n'y figure — et ces engagements ne sont pas repris dans le document contractuel.",
       "reviewer_name": "Jérémy Pastouret",
       "timestamp": "2026-09-18T00:00:00.000Z",
+      "resolved": true
+    },
+    {
+      "field": "confidentiality_policy_url_fr",
+      "message": "Politique propre à l'application, liée depuis la fiche Google Play de com.lexibook.lexibox (relevé le 2026-12-11) : « Lexibook ELO A.I. Privacy Policy », version 2.0, en vigueur le 1er septembre 2026, remplace la version 1.0 du 3 octobre 2025. Anglais seulement. Hébergée sur qin.tuyacn.com (Tuya). Les URL lexibook.ai/policies/privacy-policy (fr et en) sont la politique de la boutique en ligne. Texte figé : public/data/policy-analysis/text/lexibook-elo.md, sha256 37d9ccc6cc74bd69….",
+      "reviewer_name": "Jérémy Pastouret",
+      "timestamp": "2026-12-11T00:00:00.000Z",
+      "resolved": false
+    },
+    {
+      "field": "privacy_policy_quote_fr",
+      "message": "Citation tirée de la section 5 de la politique de l'application (version 2.0). Même section : le prestataire (« Platform Provider ») n'est pas nommé, son identité est donnée « on request at privacy@lexibook.com ». Section 6 : la mémoire à long terme repose sur l'intérêt légitime (art. 6(1)(f)).",
+      "reviewer_name": "Jérémy Pastouret",
+      "timestamp": "2026-12-11T00:00:00.000Z",
+      "resolved": false
+    },
+    {
+      "field": "data_transfer_policy",
+      "message": "Passé à true : la section 12 de la politique de l'application traite des transferts. Stockage dans « our provider's European data centre » pour l'EEE et le Royaume-Uni, sans pays nommé, d'où transfer_destination_countries laissé vide. Accès de support possible « from another country » non nommé, sous clauses contractuelles types (module 3). Une entité européenne du prestataire peut agir en responsable indépendant (section 11).",
+      "reviewer_name": "Jérémy Pastouret",
+      "timestamp": "2026-12-11T00:00:00.000Z",
+      "resolved": false
+    },
+    {
+      "field": "contacts",
+      "message": "privacy@lexibook.com ajoutée : adresse donnée par la politique de l'application pour tout exercice de droits et pour le délégué à la protection des données (sections 1 et 10). La politique annonce aussi l'export et l'effacement depuis l'application.",
+      "reviewer_name": "Jérémy Pastouret",
+      "timestamp": "2026-12-11T00:00:00.000Z",
+      "resolved": false
+    },
+    {
+      "field": "easy_access_data",
+      "message": "Note 2/5 à revoir : elle reposait sur la politique de la boutique (deux adresses selon la langue). La politique de l'application donne une adresse unique, privacy@lexibook.com, et annonce export et effacement dans l'application. Toujours non testé par une demande réelle.",
+      "reviewer_name": "Jérémy Pastouret",
+      "timestamp": "2026-12-11T00:00:00.000Z",
       "resolved": false
     }
   ],
-  "confidentiality_policy_url_en": "https://lexibook.ai/policies/privacy-policy"
+  "confidentiality_policy_url_en": "https://qin.tuyacn.com/app-agreement/auto/1420969975/latest/1/2/smart/app/package/1420969975/privacyUrl_1759482460436.html",
+  "privacy_policy_quote_fr": "Text transcriptions are kept for the period we set, and in no case for more than 180 days from the day they are collected, after which they are deleted automatically.",
+  "privacy_policy_quote_en": "Text transcriptions are kept for the period we set, and in no case for more than 180 days from the day they are collected, after which they are deleted automatically."
 }
