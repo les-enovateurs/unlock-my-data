@@ -262,22 +262,11 @@ jobs:
           #!/bin/bash
           set -e
           
-          SERVER_USER="${{ secrets.SERVER_USER }}"
-          SERVER_HOST="${{ secrets.SERVER_HOST }}"
-          SERVER_PORT="${{ secrets.SERVER_PORT }}"
-          TARGET_PATH="${{ secrets.UNLOCK_MY_DATA_PATH }}"
-          
           echo "Deploying to production"
-          
-          # Execute deployment commands on server
-          ssh ${SERVER_USER}@${SERVER_HOST} -p ${SERVER_PORT} "export NVM_DIR=\"\$HOME/.nvm\"; [ -s \"\$NVM_DIR/nvm.sh\" ] && \. \"\$NVM_DIR/nvm.sh\"; export PATH=\$PATH:/usr/local/bin:/usr/bin; cd ${TARGET_PATH} && \
-            git reset --hard && \
-            git clean -f -- 'public/img/logos/*.webp' && \
-            git pull && \
-            npm ci && \
-            npm run download-logos && \
-            npm run services && \
-            npm run build"
+
+          # La cle est bridee par une commande forcee : le serveur fait lui-meme
+          # git reset/pull, npm ci, download-logos, services et build.
+          ssh -p ${{ secrets.SERVER_PORT }} ${{ secrets.SERVER_USER }}@${{ secrets.SERVER_HOST }} "deploy unlock"
           
           # Check if deployment was successful
           HTTP_STATUS=$(curl -s -o /dev/null -w "%{http_code}" https://unlock-my-data.com)
