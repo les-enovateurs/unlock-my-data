@@ -179,9 +179,9 @@ export default function Footer() {
                             href={isFr ? "https://www.infomaniak.com/fr" : "https://www.infomaniak.com/en"}
                             target="_blank"
                             prefetch={false}
-                            className="umd-ftr-legal font-semibold underline decoration-umd-gold-400 underline-offset-4"
+                            className="umd-ftr-legal inline-block align-middle"
                         >
-                            Infomaniak
+                            <img src="/img/partners/infomaniak.svg" alt="Infomaniak" width={91} height={12} />
                         </Link>
                     </span>
                     <span className="flex gap-4.5">
