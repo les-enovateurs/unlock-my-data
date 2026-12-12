@@ -1,5 +1,33 @@
 # Changelog
 
+## [1.5.0](https://github.com/les-enovateurs/unlock-my-data/compare/v1.4.0...v1.5.0) (2026-12-12)
+
+
+### Features
+
+* **compare:** alternatives and tracker list per service, link to fiche ([6637000](https://github.com/les-enovateurs/unlock-my-data/commit/66370005cbd7b5b0e4b669b565bf57b47d6cdb5c))
+* **compare:** no winner, destination countries, feedback on alternatives ([974d927](https://github.com/les-enovateurs/unlock-my-data/commit/974d9271799607822d73eb79f28cf3398b660430))
+* **compare:** searchable service picker ([0be28b4](https://github.com/les-enovateurs/unlock-my-data/commit/0be28b45fbc40135738bbe5d6bbdb5de5f528b85))
+* **policy-quotes:** clementoni-airo candidates ([7c17029](https://github.com/les-enovateurs/unlock-my-data/commit/7c170292914f2d4cdd0fca920e670d3b861d7dac))
+* **policy-quotes:** curio candidates ([8625b08](https://github.com/les-enovateurs/unlock-my-data/commit/8625b08fdd41f31d18b0080f909bb2c985cb8c63))
+* **policy-quotes:** lexibook-elo candidates ([dc0b2a7](https://github.com/les-enovateurs/unlock-my-data/commit/dc0b2a762474cee47317619ba82084d555aa3d21))
+* **policy-quotes:** loona candidates ([caedd69](https://github.com/les-enovateurs/unlock-my-data/commit/caedd69f9f01051385d89a938e36054ea5c09f4f))
+* **policy-quotes:** miko candidates ([9ce85f0](https://github.com/les-enovateurs/unlock-my-data/commit/9ce85f055f42cdf9613149076f58b66b7a305848))
+* **policy-quotes:** vtech-kidicom-chat candidates ([0a9c8f5](https://github.com/les-enovateurs/unlock-my-data/commit/0a9c8f5d2efc1d1531173abcbf4fed407c34c472))
+
+
+### Bug Fixes
+
+* **compare:** explained verdict, giants never win over independents, sorted categories ([4b1ee91](https://github.com/les-enovateurs/unlock-my-data/commit/4b1ee916ca0325e0da7571d991a40558616db872))
+* **epic-games-store:** fold the duplicate epic-games draft ([ba5e54b](https://github.com/les-enovateurs/unlock-my-data/commit/ba5e54bb3a426375aaef029ff4c8f7a4ad74199c))
+* **home:** link quotes to the fiche root when it has no policy tab ([a4b684a](https://github.com/les-enovateurs/unlock-my-data/commit/a4b684a9f4605f4cef944599cdf5e75b9bc5d497))
+* **press:** correction notice on AI toys release, Lexibook fiche from app policy ([0beed15](https://github.com/les-enovateurs/unlock-my-data/commit/0beed1511b2c94d532f2c691be530379fd321378))
+* **press:** re-check AI toys release and correct fiches ([0bb511a](https://github.com/les-enovateurs/unlock-my-data/commit/0bb511ada007e8d26d2908d66cc7825018825c5a))
+* **protect:** public services are never rated high risk ([a5beb4a](https://github.com/les-enovateurs/unlock-my-data/commit/a5beb4a41b237233c1b9548d554f8e3227100166))
+* **review:** conditional rules and EN editor for sanction_details_fr/_en ([e5d42fa](https://github.com/les-enovateurs/unlock-my-data/commit/e5d42fad6f5fa11897977107322f16bab872615e))
+* **useful-counter:** keep weekly counts until Mattermost accepts the digest ([6ee3825](https://github.com/les-enovateurs/unlock-my-data/commit/6ee3825aaabe4e2373cf7caf8691c12e31c45fc0))
+* **vulnerability-form:** keep local description state and page intro ([b9215ef](https://github.com/les-enovateurs/unlock-my-data/commit/b9215eff720beeca05a25a774acd386cdee4adc5))
+
 ## [1.4.0](https://github.com/les-enovateurs/unlock-my-data/compare/v1.3.0...v1.4.0) (2026-12-07)
 
 
