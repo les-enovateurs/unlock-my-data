@@ -24,7 +24,7 @@
   "leaks": [
     {
       "date": "2026-09-15",
-      "type": "Exposition de données personnelles",
+      "type_fr": "Exposition de données personnelles",
       "type_en": "Personal data explosure",
       "proof_url": "https://bonjourlafuite.eu.org/img/point-vision.png",
       "media_link": "https://www.leprogres.fr/faits-divers-justice/2026/09/17/les-centres-d-ophtalmologie-point-vision-victimes-d-une-cyberattaque-les-coordonnees-des-patients-concernees",

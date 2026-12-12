@@ -29,7 +29,7 @@
   "leaks": [
     {
       "date": "2024-10-01",
-      "type": "Attaque externe sur les systèmes informatiques signalée par e-mail à certains clients et prospects : identité, coordonnées, date et pays de naissance, nationalité, situation familiale et professionnelle, revenus.",
+      "type_fr": "Attaque externe sur les systèmes informatiques signalée par e-mail à certains clients et prospects : identité, coordonnées, date et pays de naissance, nationalité, situation familiale et professionnelle, revenus.",
       "type_en": "External attack on IT systems reported by e-mail to some customers and prospects: identity, contact details, date and country of birth, nationality, family and professional situation, income.",
       "proof_url": "https://www.solutions-numeriques.com/vol-de-donnees-chez-meilleurtaux/",
       "media_link": "https://www.solutions-numeriques.com/vol-de-donnees-chez-meilleurtaux/",

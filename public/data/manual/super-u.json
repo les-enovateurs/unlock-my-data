@@ -26,7 +26,7 @@
   "leaks": [
     {
       "date": "2026-04-21",
-      "type": "Accès non autorisé à plusieurs comptes de l’espace client magasins-u.com",
+      "type_fr": "Accès non autorisé à plusieurs comptes de l’espace client magasins-u.com",
       "proof_url": "https://www.cyberattaque.org/super-u-les-donnees-clients-accessibles-apres-une-cyberattaque/",
       "media_link": "https://frenchbreaches.com/alertes/magasins-u-mo8v8hp6z6pnmzroxkp",
       "contributor": "Gildas Kiendrebéogo"

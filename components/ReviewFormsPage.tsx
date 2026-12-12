@@ -1239,7 +1239,7 @@ export default function ReviewFormsPage({ lang, contributePath }: ReviewFormsPag
                 {/* Data leaks (read-only) */}
                 {(() => {
                   const leaks = ((fullServiceData[service.slug] as any)?.leaks || []) as Array<{
-                    date?: string; type?: string; type_en?: string; proof_url?: string; media_link?: string; contributor?: string;
+                    date?: string; type_fr?: string; type_en?: string; proof_url?: string; media_link?: string; contributor?: string;
                   }>;
                   if (!leaks.length) return null;
                   return (
@@ -1271,9 +1271,9 @@ export default function ReviewFormsPage({ lang, contributePath }: ReviewFormsPag
                                 </span>
                               )}
                             </div>
-                            {(lang === "en" && leak.type_en ? leak.type_en : leak.type) && (
+                            {(lang === "en" && leak.type_en ? leak.type_en : leak.type_fr) && (
                               <div style={{ fontSize: 14, color: "var(--fg1)" }}>
-                                {lang === "en" && leak.type_en ? leak.type_en : leak.type}
+                                {lang === "en" && leak.type_en ? leak.type_en : leak.type_fr}
                               </div>
                             )}
                             <div style={{ display: "flex", gap: 14, flexWrap: "wrap" }}>

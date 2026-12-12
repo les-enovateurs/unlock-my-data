@@ -39,7 +39,7 @@
   "leaks": [
     {
       "date": "2024-02-29",
-      "type": "Base présentée comme issue de LDLC.com mise en vente sur le dark web : environ 1,5 million de clients. Données annoncées : nom, prénom, e-mail, adresse postale, téléphones fixe et portable, ainsi que des données de clients professionnels.",
+      "type_fr": "Base présentée comme issue de LDLC.com mise en vente sur le dark web : environ 1,5 million de clients. Données annoncées : nom, prénom, e-mail, adresse postale, téléphones fixe et portable, ainsi que des données de clients professionnels.",
       "type_en": "Database presented as coming from LDLC.com put up for sale on the dark web: about 1.5 million customers. Data claimed: name, e-mail, postal address, landline and mobile numbers, plus business customer data.",
       "proof_url": "https://www.it-connect.fr/un-piratage-chez-ldlc-15-million-de-donnees-personnelles-seraient-en-vente/",
       "media_link": "https://www.it-connect.fr/un-piratage-chez-ldlc-15-million-de-donnees-personnelles-seraient-en-vente/",
@@ -47,7 +47,7 @@
     },
     {
       "date": "2024-12-11",
-      "type": "Le Groupe LDLC annonce être victime d'une fuite de données clients. Données concernées et nombre de personnes non précisés ; aucune donnée financière ou sensible selon l'entreprise.",
+      "type_fr": "Le Groupe LDLC annonce être victime d'une fuite de données clients. Données concernées et nombre de personnes non précisés ; aucune donnée financière ou sensible selon l'entreprise.",
       "type_en": "Groupe LDLC announces a customer data breach. Data concerned and number of people not specified; no financial or sensitive data according to the company.",
       "proof_url": "https://next.ink/brief-article/ldlc-deuxieme-incident-de-cybersecurite-et-fuite-de-donnees-de-lannee/",
       "media_link": "https://next.ink/brief-article/ldlc-deuxieme-incident-de-cybersecurite-et-fuite-de-donnees-de-lannee/",
@@ -55,7 +55,7 @@
     },
     {
       "date": "2026-10-02",
-      "type": "Accès non autorisé à un système d'information, clients prévenus par e-mail et CNIL notifiée. Données : nom, prénom, adresse postale, e-mail, fax, téléphones, langue, civilité, codes clients, type de client, date de dernière connexion et d'inscription. Pas de données bancaires ni d'identifiants selon LDLC.",
+      "type_fr": "Accès non autorisé à un système d'information, clients prévenus par e-mail et CNIL notifiée. Données : nom, prénom, adresse postale, e-mail, fax, téléphones, langue, civilité, codes clients, type de client, date de dernière connexion et d'inscription. Pas de données bancaires ni d'identifiants selon LDLC.",
       "type_en": "Unauthorised access to an information system; customers notified by e-mail and CNIL notified. Data: name, postal address, e-mail, fax, phone numbers, language, title, customer codes, customer type, last login and sign-up dates. No bank data or login credentials according to LDLC.",
       "proof_url": "https://next.ink/brief-article/fuite-de-donnees-et-de-quatre-pour-ldlc/",
       "media_link": "https://next.ink/brief-article/fuite-de-donnees-et-de-quatre-pour-ldlc/",
