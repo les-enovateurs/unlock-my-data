@@ -25,7 +25,7 @@ const T = {
         waysTitle: "Autres façons d'aider",
         ways: {
             member: { title: "Devenir adhérent", text: "Découvrez l'association, ses projets et comment la rejoindre, comme bénévole ou comme adhérent.", cta: "Nous rejoindre" },
-            company: { title: "Mécénat d'entreprise", text: "Votre entreprise partage nos valeurs ? Soutenez un outil d'intérêt public. Nous refusons tout soutien d'un service que nous analysons.", cta: "Nous écrire" },
+            company: { title: "Mécénat d'entreprise", text: "Votre entreprise partage nos valeurs ? Soutenez un outil d'intérêt public.", cta: "Nous écrire" },
             grants: { title: "Fondations et appels à projets", text: "Votre fondation soutient le numérique responsable, la vie privée ou l'éducation aux médias ? Parlons-en.", cta: "Nous écrire" },
             workshop: { title: "Organiser un atelier", text: "Pour votre entreprise, votre école, votre médiathèque ou votre collectivité.", cta: "Voir les ateliers" },
             contribute: { title: "Donner de votre temps", text: "Analysez un service, relisez une fiche ou mettez à jour un guide. Aucune compétence technique requise.", cta: "Contribuer" },
@@ -53,7 +53,7 @@ const T = {
         waysTitle: "Other ways to help",
         ways: {
             member: { title: "Become a member", text: "Discover the association, its projects and how to join, as a volunteer or a member.", cta: "Join us" },
-            company: { title: "Corporate sponsorship", text: "Does your company share our values? Support a public-interest tool. We refuse support from any service we analyse.", cta: "Write to us" },
+            company: { title: "Corporate sponsorship", text: "Does your company share our values? Support a public-interest tool.", cta: "Write to us" },
             grants: { title: "Foundations and grants", text: "Does your foundation support responsible tech, privacy or media literacy? Let's talk.", cta: "Write to us" },
             workshop: { title: "Book a workshop", text: "For your company, school, library or local authority.", cta: "See workshops" },
             contribute: { title: "Give your time", text: "Analyse a service, review an entry or update a guide. No technical skills needed.", cta: "Contribute" },

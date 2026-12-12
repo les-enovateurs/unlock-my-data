@@ -165,6 +165,24 @@ export default function Footer() {
                         >
                             les e-novateurs
                         </Link>
+                        {isFr ? ", avec le soutien de " : ", supported by "}
+                        <Link
+                            href={isFr ? "https://www.cloudflare.com/fr-fr/galileo/" : "https://www.cloudflare.com/galileo/"}
+                            target="_blank"
+                            prefetch={false}
+                            className="umd-ftr-legal font-semibold underline decoration-umd-gold-400 underline-offset-4"
+                        >
+                            Cloudflare Project Galileo
+                        </Link>
+                        {isFr ? " et " : " and "}
+                        <Link
+                            href={isFr ? "https://www.infomaniak.com/fr" : "https://www.infomaniak.com/en"}
+                            target="_blank"
+                            prefetch={false}
+                            className="umd-ftr-legal font-semibold underline decoration-umd-gold-400 underline-offset-4"
+                        >
+                            Infomaniak
+                        </Link>
                     </span>
                     <span className="flex gap-4.5">
                         {legalLinks.map((link) => (
