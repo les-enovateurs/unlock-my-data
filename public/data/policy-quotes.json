@@ -2720,5 +2720,134 @@
       "estimated_at": "2026-12-12",
       "source": "https://api.ecologits.ai/v1beta/estimations"
     }
+  },
+  "curio": {
+    "name": "Curio",
+    "agent": "Claude Opus 5.5",
+    "created_by": "Jérémy Pastouret",
+    "created_at": "2026-12-12",
+    "policy_url": "https://heycurio.com/privacy",
+    "text_sha256": "d38f4fe5d211644d922c60886cd348dbe02b05a5484652fda836b1940d23109a",
+    "live_check": {
+      "at": "2026-12-12T08:56:01+00:00",
+      "reachable": true,
+      "found": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "archive_url": "https://web.archive.org/web/20261212085608/https://heycurio.com/privacy",
+    "quotes": [
+      {
+        "quote": "The Device may solicit personal information from the child as part of a simulated natural conversation driven by artificial intelligence.",
+        "quote_en": "The Device may solicit personal information from the child as part of a simulated natural conversation driven by artificial intelligence.",
+        "topic": "mineurs",
+        "plain": {
+          "fr": "Le jouet peut demander à l'enfant des informations personnelles au fil d'une conversation menée par une intelligence artificielle.",
+          "en": "The toy may ask the child for personal information during a conversation run by artificial intelligence."
+        }
+      },
+      {
+        "quote": "We may retain a written representation of the Voice Interaction, including personal information provided by the child as part of those interactions for up to 90 days (unless earlier deleted by the parent), to study and process them to improve Device for other users.",
+        "quote_en": "We may retain a written representation of the Voice Interaction, including personal information provided by the child as part of those interactions for up to 90 days (unless earlier deleted by the parent), to study and process them to improve Device for other users.",
+        "topic": "ia",
+        "plain": {
+          "fr": "Ce que l'enfant dit au jouet, mis par écrit, peut être gardé jusqu'à 90 jours et étudié pour améliorer le jouet pour les autres utilisateurs.",
+          "en": "What the child says to the toy, written down, may be kept for up to 90 days and studied to improve the toy for other users."
+        }
+      },
+      {
+        "quote": "We do this by passing that information to a third-party artificial intelligence language model that produces responses to the child’s conversational prompts, which responses may be affected by or contain the personal information.",
+        "quote_en": "We do this by passing that information to a third-party artificial intelligence language model that produces responses to the child’s conversational prompts, which responses may be affected by or contain the personal information.",
+        "topic": "ia",
+        "plain": {
+          "fr": "Ce que dit l'enfant, y compris ses informations personnelles, est envoyé à un modèle d'IA d'une autre entreprise qui rédige les réponses du jouet.",
+          "en": "What the child says, personal information included, is sent to another company's AI model that writes the toy's replies."
+        }
+      },
+      {
+        "quote": "A parent must provide us with the following information about their child to activate the Device with the App or the Website: what the Device should call the child (which may be the child’s first name or a nickname), birth date, names of family members, and a parent’s email address.",
+        "quote_en": "A parent must provide us with the following information about their child to activate the Device with the App or the Website: what the Device should call the child (which may be the child’s first name or a nickname), birth date, names of family members, and a parent’s email address.",
+        "topic": "mineurs",
+        "plain": {
+          "fr": "Pour activer le jouet, le parent doit donner le prénom ou surnom de l'enfant, sa date de naissance, les prénoms de la famille et son e-mail.",
+          "en": "To activate the toy, the parent must give the child's name or nickname, birth date, family members' names and their email."
+        }
+      },
+      {
+        "quote": "The App collects real-time information about the location of your device to enrich the conversational functionality of the Device and to support Bluetooth connectivity.",
+        "quote_en": "The App collects real-time information about the location of your device to enrich the conversational functionality of the Device and to support Bluetooth connectivity.",
+        "topic": "collecte_cachee",
+        "plain": {
+          "fr": "L'application dit relever en temps réel la position du téléphone, pour nourrir les conversations du jouet et la connexion Bluetooth.",
+          "en": "The app says it collects the phone's location in real time, to feed the toy's conversations and the Bluetooth link."
+        }
+      },
+      {
+        "quote": "The Website or App also may access metadata and other information associated with other files stored on your browser or mobile device. This may include, for example, photographs, audio and video clips, personal contacts, and address book information.",
+        "quote_en": "The Website or App also may access metadata and other information associated with other files stored on your browser or mobile device. This may include, for example, photographs, audio and video clips, personal contacts, and address book information.",
+        "topic": "collecte_cachee",
+        "plain": {
+          "fr": "Le site ou l'application peut accéder aux informations liées aux fichiers du téléphone : photos, sons, vidéos, contacts et carnet d'adresses.",
+          "en": "The website or app may access information about files on the phone: photos, audio, videos, contacts and address book."
+        }
+      },
+      {
+        "quote": "We may also use your information to contact you about our own and third parties’ goods and services that may be of interest to you. If you do not want us to use your information in this way, please adjust your user preferences in your account profile.",
+        "quote_en": "We may also use your information to contact you about our own and third parties’ goods and services that may be of interest to you. If you do not want us to use your information in this way, please adjust your user preferences in your account profile.",
+        "topic": "partage_commercial",
+        "plain": {
+          "fr": "Curio peut utiliser vos informations pour vous proposer ses produits et ceux d'autres entreprises, sauf si vous le refusez dans votre profil.",
+          "en": "Curio may use your information to promote its own products and other companies' products, unless you turn it off in your profile."
+        }
+      }
+    ],
+    "en": {
+      "policy_url": "https://heycurio.com/privacy",
+      "text_sha256": "d38f4fe5d211644d922c60886cd348dbe02b05a5484652fda836b1940d23109a",
+      "live_check": {
+        "at": "2026-12-12T08:56:28+00:00",
+        "reachable": true,
+        "found": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "archive_url": "https://web.archive.org/web/20261212085608/https://heycurio.com/privacy"
+    },
+    "usage": {
+      "models": {
+        "claude-opus-5-5": {
+          "output_tokens": 4779
+        }
+      },
+      "sessions": 1,
+      "impact": {
+        "energy_kwh": [
+          0.0143,
+          0.0278
+        ],
+        "gwp_kgco2eq": [
+          0.00569,
+          0.0109
+        ],
+        "water_l": [
+          0.0464,
+          0.112
+        ]
+      },
+      "estimated_at": "2026-12-12",
+      "source": "https://api.ecologits.ai/v1beta/estimations"
+    }
   }
 }
