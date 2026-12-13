@@ -1,0 +1,86 @@
+{
+  "slug": "lexibook-elo",
+  "status": "relu",
+  "reviewers": [
+    {
+      "name": "Jérémy Pastouret",
+      "date": "2026-12-13",
+      "action": "reviewed"
+    }
+  ],
+  "items": {
+    "keyquote/0": {
+      "verdict": "validated",
+      "reason": null,
+      "note": "",
+      "by": "Jérémy Pastouret",
+      "at": "2026-12-13T12:06:44.239Z",
+      "quote_ref": "u34i0q.142"
+    },
+    "keyquote/1": {
+      "verdict": "validated",
+      "reason": null,
+      "note": "",
+      "by": "Jérémy Pastouret",
+      "at": "2026-12-13T12:06:55.147Z",
+      "quote_ref": "1cec6h5.140"
+    },
+    "keyquote/2": {
+      "verdict": "validated",
+      "reason": null,
+      "note": "",
+      "by": "Jérémy Pastouret",
+      "at": "2026-12-13T12:06:58.848Z",
+      "quote_ref": "1ccdqm8.163"
+    },
+    "keyquote/3": {
+      "verdict": "validated",
+      "reason": null,
+      "note": "",
+      "by": "Jérémy Pastouret",
+      "at": "2026-12-13T12:07:03.852Z",
+      "quote_ref": "18yysd9.166"
+    },
+    "keyquote/4": {
+      "verdict": "validated",
+      "reason": null,
+      "note": "",
+      "by": "Jérémy Pastouret",
+      "at": "2026-12-13T12:07:15.561Z",
+      "quote_ref": "1yrisn5.246"
+    },
+    "keyquote/5": {
+      "verdict": "rejected",
+      "reason": null,
+      "note": "",
+      "by": "Jérémy Pastouret",
+      "at": "2026-12-13T12:07:41.212Z",
+      "quote_ref": "191rpq1.435"
+    },
+    "keyquote/6": {
+      "verdict": "validated",
+      "reason": null,
+      "note": "",
+      "by": "Jérémy Pastouret",
+      "at": "2026-12-13T12:07:34.374Z",
+      "quote_ref": "1dtooas.167"
+    }
+  },
+  "service_note": "",
+  "updated_at": "2026-12-13T12:09:51.193Z",
+  "added_recipients": [],
+  "key_quote_plain": {},
+  "key_quote_order": {
+    "order": [
+      1,
+      0,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "by": "Jérémy Pastouret",
+    "at": "2026-12-13T12:09:50.540Z"
+  }
+}

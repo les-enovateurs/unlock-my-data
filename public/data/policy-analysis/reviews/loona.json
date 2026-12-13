@@ -1,0 +1,73 @@
+{
+  "slug": "loona",
+  "status": "relu",
+  "reviewers": [
+    {
+      "name": "Jérémy Pastouret",
+      "date": "2026-12-13",
+      "action": "reviewed"
+    }
+  ],
+  "items": {
+    "keyquote/0": {
+      "verdict": "validated",
+      "reason": null,
+      "note": "",
+      "by": "Jérémy Pastouret",
+      "at": "2026-12-13T12:05:43.395Z",
+      "quote_ref": "uzfwos.267"
+    },
+    "keyquote/1": {
+      "verdict": "validated",
+      "reason": null,
+      "note": "",
+      "by": "Jérémy Pastouret",
+      "at": "2026-12-13T12:05:49.178Z",
+      "quote_ref": "1l7is2.267"
+    },
+    "keyquote/2": {
+      "verdict": "rejected",
+      "reason": null,
+      "note": "",
+      "by": "Jérémy Pastouret",
+      "at": "2026-12-13T12:06:01.543Z",
+      "quote_ref": "1jrbyng.358"
+    },
+    "keyquote/3": {
+      "verdict": "rejected",
+      "reason": null,
+      "note": "",
+      "by": "Jérémy Pastouret",
+      "at": "2026-12-13T12:06:04.906Z",
+      "quote_ref": "17iex34.161"
+    },
+    "keyquote/4": {
+      "verdict": "validated",
+      "reason": null,
+      "note": "",
+      "by": "Jérémy Pastouret",
+      "at": "2026-12-13T12:06:13.655Z",
+      "quote_ref": "16w6tr8.338"
+    },
+    "keyquote/5": {
+      "verdict": "validated",
+      "reason": null,
+      "note": "",
+      "by": "Jérémy Pastouret",
+      "at": "2026-12-13T12:06:18.762Z",
+      "quote_ref": "1demngy.152"
+    },
+    "keyquote/6": {
+      "verdict": "validated",
+      "reason": null,
+      "note": "",
+      "by": "Jérémy Pastouret",
+      "at": "2026-12-13T12:06:27.328Z",
+      "quote_ref": "10vuqxz.467"
+    }
+  },
+  "service_note": "",
+  "updated_at": "2026-12-13T12:06:28.161Z",
+  "added_recipients": [],
+  "key_quote_plain": {}
+}
