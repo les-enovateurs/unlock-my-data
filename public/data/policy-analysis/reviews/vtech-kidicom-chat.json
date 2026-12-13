@@ -1,0 +1,65 @@
+{
+  "slug": "vtech-kidicom-chat",
+  "status": "relu",
+  "reviewers": [
+    {
+      "name": "Jérémy Pastouret",
+      "date": "2026-12-13",
+      "action": "reviewed"
+    }
+  ],
+  "items": {
+    "keyquote/0": {
+      "verdict": "rejected",
+      "reason": null,
+      "note": "",
+      "by": "Jérémy Pastouret",
+      "at": "2026-12-13T12:04:22.600Z",
+      "quote_ref": "clafhp.324"
+    },
+    "keyquote/1": {
+      "verdict": "validated",
+      "reason": null,
+      "note": "",
+      "by": "Jérémy Pastouret",
+      "at": "2026-12-13T12:04:25.128Z",
+      "quote_ref": "12fy09j.108"
+    },
+    "keyquote/2": {
+      "verdict": "validated",
+      "reason": null,
+      "note": "",
+      "by": "Jérémy Pastouret",
+      "at": "2026-12-13T12:04:28.915Z",
+      "quote_ref": "1i2z6n6.77"
+    },
+    "keyquote/3": {
+      "verdict": "rejected",
+      "reason": null,
+      "note": "",
+      "by": "Jérémy Pastouret",
+      "at": "2026-12-13T12:04:34.260Z",
+      "quote_ref": "p7gewp.95"
+    },
+    "keyquote/4": {
+      "verdict": "validated",
+      "reason": null,
+      "note": "",
+      "by": "Jérémy Pastouret",
+      "at": "2026-12-13T12:04:39.700Z",
+      "quote_ref": "ggebso.271"
+    },
+    "keyquote/5": {
+      "verdict": "rejected",
+      "reason": null,
+      "note": "",
+      "by": "Jérémy Pastouret",
+      "at": "2026-12-13T12:04:50.707Z",
+      "quote_ref": "1m3d3a2.250"
+    }
+  },
+  "service_note": "",
+  "updated_at": "2026-12-13T12:04:51.779Z",
+  "added_recipients": [],
+  "key_quote_plain": {}
+}

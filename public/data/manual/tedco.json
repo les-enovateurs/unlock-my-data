@@ -1,0 +1,103 @@
+{
+  "name": "Ted&Co",
+  "logo": "/img/logos/tedco.webp",
+  "country_code": "fr",
+  "belongs_to_group": true,
+  "group_name": "Ted&Co SAS",
+  "contacts": [
+    {
+      "type": "email",
+      "value": "hello@tedco.ai",
+      "purposes": [
+        "delete",
+        "export"
+      ]
+    }
+  ],
+  "need_id_card": false,
+  "data_access_via_postal": false,
+  "data_access_via_form": false,
+  "data_access_via_email": true,
+  "address_export": "Ted&Co SAS, 100 rue Saint-Dominique, 75007 Paris, France",
+  "sanctioned_by_cnil": false,
+  "data_transfer_policy": true,
+  "outside_eu_storage": false,
+  "comments_fr": "Application compagnon de la peluche « Ted, Smart Teddy », vendue par Ted&Co, une société parisienne créée en juillet 2025. La politique liée depuis Google Play est hébergée chez Tuya, une plateforme chinoise d'objets connectés ; elle est en anglais seulement et ne porte pas de date. Le site tedco.ai en publie une version plus longue.\n\nLa voix de l'enfant peut être envoyée à des fournisseurs d'IA qui ne sont pas nommés. Selon la politique, ni l'audio ni les conversations complètes ne restent dans le cloud, et les données techniques de la peluche y sont gardées 7 jours au plus. Des prestataires peuvent se trouver hors d'Europe, sans que les pays soient nommés. L'application est construite sur le kit de développement de Tuya et demande l'accès au micro, à la caméra et à la localisation précise.",
+  "comments_en": "Companion app for the \"Ted, Smart Teddy\" plush, sold by Ted&Co, a Paris company set up in July 2025. The policy linked from Google Play is hosted by Tuya, a Chinese connected-device platform; it is in English only and carries no date. The tedco.ai website publishes a longer version.\n\nThe child's voice may be sent to AI providers that are not named. According to the policy, neither the audio nor full conversations stay in the cloud, and the plush's technical data is kept there for 7 days at most. Some providers may be outside Europe, with no country named. The app is built on Tuya's development kit and asks for access to the microphone, the camera and precise location.",
+  "created_at": "2026-12-12",
+  "created_by": "Jérémy Pastouret",
+  "status": "draft",
+  "playstore": {
+    "id": "ai.tedco.app",
+    "name": "Ted&Co"
+  },
+  "confidentiality_policy_url_fr": "https://qin.tuyaus.com/app-agreement/auto/1199239611/latest/1/2/smart/app/package/1199239611/privacyUrl_1779188286861.html",
+  "confidentiality_policy_url_en": "https://qin.tuyaus.com/app-agreement/auto/1199239611/latest/1/2/smart/app/package/1199239611/privacyUrl_1779188286861.html",
+  "privacy_policy_quote_fr": "Operational cloud data retention is limited to seven (7) days.",
+  "privacy_policy_quote_en": "Operational cloud data retention is limited to seven (7) days.",
+  "review": [
+    {
+      "field": "group_name",
+      "message": "TED&CO, SAS, SIREN 989 461 215, créée le 2025-07-17, siège 100 rue Saint-Dominique 75007 Paris, code NAF 71.12B (ingénierie). Source : recherche-entreprises.api.gouv.fr, relevé le 2026-12-12. Même adresse dans la politique (section 1) et dans les données structurées de tedco.ai. Fondateurs non relevés.",
+      "resolved": false,
+      "reviewer_name": "Jérémy Pastouret",
+      "timestamp": "2026-12-12T00:00:00.000Z"
+    },
+    {
+      "field": "confidentiality_policy_url_fr",
+      "message": "URL liée depuis la fiche Google Play de ai.tedco.app (relevé le 2026-12-12) : https://qin.tuyaus.com/app-agreement/auto/1199239611/latest/1/2/smart/app/package/1199239611/privacyUrl_1779188286861.html. Domaine qin.tuyaus.com (Tuya, même gabarit que la politique Lexibook ELO sur qin.tuyacn.com). Anglais seulement, ni date ni numéro de version. HTML brut sha256 d8bcb080be1dd6e3fc547092b213550c9db5c5e39a43a4772745a61351ced22b. Le texte est une version condensée (formules « Ted&Co states: » suivies de puces) de https://tedco.ai/policies/privacy-policy, « Last Updated: 12/03/2026 » — 12 mars ou 3 décembre, à lever ; HTML brut sha256 c107185a074aaf1d95a878b954c51b3cce83e423d7cebec954a447adaeb52f4b. Aucune des deux ne cite Tuya. Texte non encore figé dans policy-analysis/text/ : passer /policy-quotes tedco.",
+      "resolved": false,
+      "reviewer_name": "Jérémy Pastouret",
+      "timestamp": "2026-12-12T00:00:00.000Z"
+    },
+    {
+      "field": "privacy_policy_quote_fr",
+      "message": "Phrase de la section 4 « Voice Interaction Data » de la politique Tuya, vérifiée mot pour mot dans le HTML brut. Absente telle quelle de la version tedco.ai, qui dit « Cloud retention of such operational data is limited to a maximum of seven (7) days ». Même section : « audio may be transmitted to third-party AI providers », sans nom de fournisseur. Section 5 : « user interactions are NOT used to train AI models ». Citation provisoire, à remplacer par la sélection /policy-quotes.",
+      "resolved": false,
+      "reviewer_name": "Jérémy Pastouret",
+      "timestamp": "2026-12-12T00:00:00.000Z"
+    },
+    {
+      "field": "data_transfer_policy",
+      "message": "true : section 11 « Some service providers may be located outside the EEA. », garanties par clauses contractuelles types. Aucun pays ni prestataire nommé, d'où outside_eu_storage laissé à false et transfer_destination_countries vide. Le SDK Tuya (com.thingclips, 1 415 paquets dans l'APK) suggère un cloud Tuya ; la région du compte (qin.tuyaus.com = région US de Tuya) n'est pas une preuve du lieu de stockage des données européennes. À demander à l'éditeur.",
+      "resolved": false,
+      "reviewer_name": "Jérémy Pastouret",
+      "timestamp": "2026-12-12T00:00:00.000Z"
+    },
+    {
+      "field": "permissions",
+      "message": "Analyse statique apk-lab du 2026-12-12, ai.tedco.app 1.0.0 (version code 1, APKPure, seule version listée ; Play indique une mise à jour du 21 mai 2026, 100+ téléchargements) : 38 permissions, 249,4 Mo (XAPK fusionné, armeabi-v7a seul), 96 domaines, projet Firebase tedco-44d0d. apk_sha256 37fe5a968c64e30e4e58024c18c0de915baaee1bed8a7d4fd3524f9163e28b84. Permissions sensibles : RECORD_AUDIO, CAMERA, ACCESS_FINE_LOCATION, NFC, BLUETOOTH_SCAN/CONNECT, NEARBY_WIFI_DEVICES.",
+      "resolved": false,
+      "reviewer_name": "Jérémy Pastouret",
+      "timestamp": "2026-12-12T00:00:00.000Z"
+    },
+    {
+      "field": "permissions",
+      "message": "Pisteurs : apk-lab compte 1 signature, « Pangle (ByteDance) ». C'est un faux positif : la signature Exodus de Pangle est « com.bytedance|com.pgl|com.pangle.global » et ne trouve ici que com.bytedance.android.bytehook et com.bytedance.shadowhook (8 classes chacun), deux bibliothèques open source d'interception de code natif, sans rapport avec la publicité. Aucun paquet com.bytedance.adsdk / com.pgl, aucun domaine Pangle. Les applications qui embarquent vraiment Pangle (Badoo, BeReal, BlaBlaCar…) ont des dizaines de paquets com.bytedance.adsdk.*. Autre code ByteDance présent, hors catalogue Exodus : le kit TikTok Open SDK (com.tiktok.open.sdk, 59 classes, modules auth, share et appcheck), qui sert à se connecter avec TikTok ou à partager vers TikTok. C'est du code ByteDance, mais ce n'est pas une régie publicitaire. Ne pas écrire « régie publicitaire » pour Ted&Co. Contrôle fait le 2026-12-12 sur le binaire Lexibook 1.0.9 et 1.1.0 (même SDK Tuya) : aucune chaîne openadsdk, pangle, pglstat, TTAdSdk ni com/pgl dans le code, le manifeste ou les bibliothèques natives. Même cas pour Lexibook ELO 1.0.9 et 1.1.0 (déjà publié) et AliExpress.",
+      "resolved": false,
+      "reviewer_name": "Jérémy Pastouret",
+      "timestamp": "2026-12-12T00:00:00.000Z"
+    },
+    {
+      "field": "comments_fr",
+      "message": "Écart à qualifier, pas à publier tel quel : la politique dit que Ted&Co ne collecte pas la « precise location data » (section 7) et que la peluche « does NOT contain cameras » (section 13), alors que l'application déclare ACCESS_FINE_LOCATION et CAMERA. Explications probables à vérifier : localisation exigée par Android pour scanner le Wi-Fi et le Bluetooth à l'appairage, caméra pour lire un QR code (androidx.camera présent, flux d'appairage Tuya). Une permission déclarée n'est pas une donnée collectée.",
+      "resolved": false,
+      "reviewer_name": "Jérémy Pastouret",
+      "timestamp": "2026-12-12T00:00:00.000Z"
+    },
+    {
+      "field": "easy_access_data",
+      "message": "Non noté : aucune demande d'accès envoyée. La politique donne une seule adresse, hello@tedco.ai (section 14), qui est aussi l'e-mail de support Google Play ; pas de DPO, pas de délai de réponse annoncé, droit d'accès, d'effacement et de portabilité listés, réclamation possible à la CNIL.",
+      "resolved": false,
+      "reviewer_name": "Jérémy Pastouret",
+      "timestamp": "2026-12-12T00:00:00.000Z"
+    },
+    {
+      "field": "response_delay_fr",
+      "message": "Laissé vide : aucune des deux politiques ne donne de délai de réponse (ni « month » ni « days » hors durées de conservation).",
+      "resolved": false,
+      "reviewer_name": "Jérémy Pastouret",
+      "timestamp": "2026-12-12T00:00:00.000Z"
+    }
+  ]
+}

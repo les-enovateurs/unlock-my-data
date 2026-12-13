@@ -1,0 +1,57 @@
+{
+  "slug": "clementoni-airo",
+  "status": "relu",
+  "reviewers": [
+    {
+      "name": "Jérémy Pastouret",
+      "date": "2026-12-13",
+      "action": "reviewed"
+    }
+  ],
+  "items": {
+    "keyquote/0": {
+      "verdict": "validated",
+      "reason": null,
+      "note": "",
+      "by": "Jérémy Pastouret",
+      "at": "2026-12-13T12:08:30.515Z",
+      "quote_ref": "gbcr6.130"
+    },
+    "keyquote/1": {
+      "verdict": "validated",
+      "reason": null,
+      "note": "",
+      "by": "Jérémy Pastouret",
+      "at": "2026-12-13T12:08:39.213Z",
+      "quote_ref": "1rm7h0s.168"
+    },
+    "keyquote/2": {
+      "verdict": "rejected",
+      "reason": null,
+      "note": "",
+      "by": "Jérémy Pastouret",
+      "at": "2026-12-13T12:08:44.160Z",
+      "quote_ref": "j8f8r1.166"
+    },
+    "keyquote/3": {
+      "verdict": "validated",
+      "reason": null,
+      "note": "",
+      "by": "Jérémy Pastouret",
+      "at": "2026-12-13T12:08:47.743Z",
+      "quote_ref": "x2uiq2.92"
+    },
+    "keyquote/4": {
+      "verdict": "rejected",
+      "reason": null,
+      "note": "",
+      "by": "Jérémy Pastouret",
+      "at": "2026-12-13T12:08:49.938Z",
+      "quote_ref": "y3ozi5.56"
+    }
+  },
+  "service_note": "",
+  "updated_at": "2026-12-13T12:08:51.561Z",
+  "added_recipients": [],
+  "key_quote_plain": {}
+}
