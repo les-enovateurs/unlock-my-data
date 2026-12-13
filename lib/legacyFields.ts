@@ -5,14 +5,29 @@ const RENAMED: Record<string, string> = {
   data_access_type: "data_access_type_fr",
 };
 
+const RENAMED_IN_ITEMS: Record<string, Record<string, string>> = {
+  leaks: { type: "type_fr" },
+};
+
 type Fiche = Record<string, unknown>;
 
-export function renameLegacyFields<T extends Fiche>(fiche: T): T {
-  const out: Fiche = { ...fiche };
-  for (const [from, to] of Object.entries(RENAMED)) {
+function renameKeys(record: Fiche, renamed: Record<string, string>): Fiche {
+  const out: Fiche = { ...record };
+  for (const [from, to] of Object.entries(renamed)) {
     if (!(from in out)) continue;
     out[to] = out[to] || out[from];
     delete out[from];
+  }
+  return out;
+}
+
+export function renameLegacyFields<T extends Fiche>(fiche: T): T {
+  const out = renameKeys(fiche, RENAMED);
+  for (const [list, renamed] of Object.entries(RENAMED_IN_ITEMS)) {
+    const items = out[list];
+    if (Array.isArray(items)) {
+      out[list] = items.map((item) => (item && typeof item === "object" ? renameKeys(item, renamed) : item));
+    }
   }
   if (Array.isArray(out.review)) {
     out.review = out.review.map((entry) =>
