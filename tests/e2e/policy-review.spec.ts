@@ -8,6 +8,14 @@ test.describe('Policy human-review (revue de confidentialité)', () => {
         await expect(page.getByText(/Vérification par un humain/i)).toBeVisible();
         await expect(page.getByText(/À relire/i).first()).toBeVisible();
 
+        // The queue empties whenever every pending fiche has been reviewed: fall back
+        // to the published tab. Wait for a non-zero tab counter so the index is loaded.
+        const tabs = page.locator('button.prv-chip');
+        await expect(tabs.locator('span').filter({ hasNotText: /^0$/ }).first()).toBeVisible();
+        if ((await tabs.first().locator('span').textContent())?.trim() === '0') {
+            await tabs.nth(1).click();
+        }
+
         const serviceRows = page.locator('button.umd-card');
         await expect(serviceRows.first()).toBeVisible();
 
