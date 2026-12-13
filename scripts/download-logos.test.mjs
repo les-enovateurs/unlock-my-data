@@ -13,3 +13,10 @@ test('direct image link is left untouched', () => {
   const url = 'https://upload.wikimedia.org/wikipedia/commons/a/b/Logo.svg';
   assert.equal(toDirectImageUrl(url), url);
 });
+
+test('Commons file page resolves to the file itself', () => {
+  assert.equal(
+    toDirectImageUrl('https://commons.wikimedia.org/wiki/File:Tuta_logo.svg'),
+    'https://commons.wikimedia.org/wiki/Special:FilePath/Tuta_logo.svg',
+  );
+});
