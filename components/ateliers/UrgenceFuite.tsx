@@ -213,6 +213,8 @@ const UF_LI: React.CSSProperties = {
 
 const DATA: React.CSSProperties = { fontFamily: 'var(--font-mono)', fontVariantNumeric: 'tabular-nums' };
 const MUTED: React.CSSProperties = { color: 'var(--fg2)' };
+// Collapses to one column on phones instead of overflowing the viewport.
+const TWO_COLS = 'repeat(auto-fit, minmax(min(100%, 260px), 1fr))';
 
 export default function UrgenceFuite({ lang }: { lang: string }) {
     const t = new Translator(dict as unknown as Record<string, Record<string, string>>, lang);
@@ -443,7 +445,7 @@ export default function UrgenceFuite({ lang }: { lang: string }) {
                 {/* ÉTAPE 2 */}
                 <section style={{ marginBottom: 64 }}>
                     <UFStep n="2" title={t.t('step2.title')} />
-                    <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 18, marginBottom: 22 }}>
+                    <div style={{ display: 'grid', gridTemplateColumns: TWO_COLS, gap: 18, marginBottom: 22 }}>
                         <div className="umd-card" style={{ padding: '20px 22px', background: 'var(--slate-50)', boxShadow: 'none' }}>
                             <h3 style={{ fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: 16, display: 'flex', alignItems: 'center', gap: 8, marginBottom: 8 }}>
                                 <Info style={{ width: 18, height: 18, color: 'var(--indigo-600)' }} />{t.t('step2.card1Title')}
@@ -466,10 +468,11 @@ export default function UrgenceFuite({ lang }: { lang: string }) {
                         <h4 style={{ fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: 16, color: 'var(--red-700)', display: 'flex', alignItems: 'center', gap: 9, marginBottom: 18 }}>
                             <AlertTriangle style={{ width: 18, height: 18 }} />{t.t('step2.statsTitle')}
                         </h4>
-                        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3,1fr)', gap: 18, textAlign: 'center' }}>
+                        {/* Three figures stay side by side down to 320 px: the type shrinks instead of the row wrapping. */}
+                        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3,1fr)', gap: 'clamp(8px, 3vw, 18px)', textAlign: 'center' }}>
                             {[['41 %', t.t('step2.statL1')], ['740 €', t.t('step2.statL2')], ['915 €', t.t('step2.statL3')]].map(([v, l]) => (
                                 <div key={l}>
-                                    <div style={{ ...DATA, fontSize: 34, fontWeight: 800, color: 'var(--red-600)', lineHeight: 1 }}>{v}</div>
+                                    <div style={{ ...DATA, fontSize: 'clamp(22px, 7vw, 34px)', fontWeight: 800, color: 'var(--red-600)', lineHeight: 1, whiteSpace: 'nowrap' }}>{v}</div>
                                     <div style={{ fontSize: 11, color: 'var(--fg3)', marginTop: 7, textTransform: 'uppercase', letterSpacing: '.08em', fontWeight: 700 }}>{l}</div>
                                 </div>
                             ))}
@@ -480,7 +483,7 @@ export default function UrgenceFuite({ lang }: { lang: string }) {
                 {/* COMMENT AGIT UN PIRATE */}
                 <section style={{ marginBottom: 64 }}>
                     <UFStep icon={<BookOpenText style={{ width: 22, height: 22 }} />} title={t.t('pirate.title')} />
-                    <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 18 }}>
+                    <div style={{ display: 'grid', gridTemplateColumns: TWO_COLS, gap: 18 }}>
                         <div className="umd-card" style={{ padding: '20px 22px', background: 'var(--slate-50)', boxShadow: 'none' }}>
                             <h3 style={{ fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: 15.5, marginBottom: 12 }}>{t.t('pirate.stepsTitle')}</h3>
                             <ol style={{ display: 'flex', flexDirection: 'column', gap: 9, paddingLeft: 0 }}>
@@ -528,7 +531,7 @@ export default function UrgenceFuite({ lang }: { lang: string }) {
                                 <h5 style={{ fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: 14.5, display: 'flex', alignItems: 'center', gap: 8, marginBottom: 14 }}>
                                     <MousePointerClick style={{ width: 17, height: 17, color: 'var(--indigo-600)' }} />{t.t('step3.acc1.tipTitle')}
                                 </h5>
-                                <div style={{ display: 'grid', gridTemplateColumns: '1fr 220px', gap: 24, alignItems: 'center' }}>
+                                <div style={{ display: 'grid', gridTemplateColumns: TWO_COLS, gap: 24, alignItems: 'center' }}>
                                     <div style={{ fontSize: 13.5, lineHeight: 1.6, color: 'var(--fg2)' }}>
                                         <p style={{ margin: '0 0 8px' }}>{t.t('step3.acc1.tipP1')}<strong>{t.t('step3.acc1.tipBold1')}</strong>{t.t('step3.acc1.tipP2')}<strong>{t.t('step3.acc1.tipBold2')}</strong>{t.t('step3.acc1.tipP3')}</p>
                                         <ol style={{ display: 'flex', flexDirection: 'column', gap: 4, color: 'var(--fg2)' }}>
@@ -560,7 +563,7 @@ export default function UrgenceFuite({ lang }: { lang: string }) {
                                 <h5 style={{ fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: 14.5, color: 'var(--indigo-800)', display: 'flex', alignItems: 'center', gap: 8, marginBottom: 14 }}>
                                     <Key style={{ width: 17, height: 17 }} />{t.t('step3.acc1.pmTitle')}
                                 </h5>
-                                <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 20, alignItems: 'center' }}>
+                                <div style={{ display: 'grid', gridTemplateColumns: TWO_COLS, gap: 20, alignItems: 'center' }}>
                                     <div style={{ background: '#fff', borderRadius: 'var(--umd-radius-md)', padding: '16px 14px', textAlign: 'center', border: '1px solid var(--indigo-100)' }}>
                                         <div style={{ display: 'flex', justifyContent: 'center', alignItems: 'center', gap: 10, marginBottom: 12 }}>
                                             <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 5 }}>
@@ -598,7 +601,7 @@ export default function UrgenceFuite({ lang }: { lang: string }) {
                             <UFNote tone="amber">
                                 <strong style={{ display: 'flex', alignItems: 'center', gap: 7, marginBottom: 8, fontSize: 14 }}><Globe style={{ width: 16, height: 16 }} />{t.t('step3.acc1.brTitle')}</strong>
                                 <p style={{ margin: '0 0 12px' }}>{t.t('step3.acc1.brP')}</p>
-                                <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 12 }}>
+                                <div style={{ display: 'grid', gridTemplateColumns: TWO_COLS, gap: 12 }}>
                                     <div style={{ background: '#fff', border: '1px solid var(--slate-200)', borderRadius: 'var(--umd-radius-md)', padding: '12px 14px' }}>
                                         <div style={{ fontSize: 10.5, color: 'var(--red-600)', marginBottom: 8, textTransform: 'uppercase', letterSpacing: '.08em', fontWeight: 700 }}>{t.t('step3.acc1.brRisksLabel')}</div>
                                         <ul style={{ display: 'flex', flexDirection: 'column', gap: 6, fontSize: 12.5, color: 'var(--fg2)', lineHeight: 1.5 }}>
@@ -685,7 +688,7 @@ export default function UrgenceFuite({ lang }: { lang: string }) {
                     <p style={{ fontSize: 17, lineHeight: 1.6, color: 'var(--indigo-100)', margin: '0 0 36px', maxWidth: 620 }}>
                         {t.t('kit.lead')}
                     </p>
-                    <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 16 }}>
+                    <div style={{ display: 'grid', gridTemplateColumns: TWO_COLS, gap: 16 }}>
                         <div className="umd-card" style={{ padding: '20px 22px', display: 'flex', flexDirection: 'column' }}>
                             <h3 className="umd-heading-3" style={{ fontSize: 17, marginBottom: 6 }}>{t.t('kit.c1Title')}</h3>
                             <p style={{ ...MUTED, fontSize: 13.5, lineHeight: 1.55, margin: '0 0 14px' }}>{t.t('kit.c1P1')}<strong>{t.t('kit.c1Bold')}</strong>{t.t('kit.c1P2')}</p>

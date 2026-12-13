@@ -2,7 +2,8 @@
 
 import { usePathname, useRouter } from "next/navigation";
 import Link from "next/link";
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
+import { useActiveTabInView } from "@/hooks/useActiveTabInView";
 import {
     ChevronDown,
     ChevronUp,
@@ -183,6 +184,8 @@ export default function Header() {
     ], [ht, isFr]);
 
     const currentPathname = usePathname() || '/';
+    const subnavRef = useRef<HTMLDivElement>(null);
+    useActiveTabInView(subnavRef, "a.active", currentPathname);
     const homeHref = isFr ? "/" : "/en";
     const protectHref = isFr ? "/proteger-mes-donnees" : "/protect-my-data";
 
@@ -379,7 +382,7 @@ export default function Header() {
             {onContrib && (
                 <nav className="subnav" aria-label={ht.t("contribute")}>
                     <div className="subnav-in">
-                        <div className="subnav-tabs">
+                        <div className="subnav-tabs" ref={subnavRef}>
                             {contribTabs.map((tab) => (
                                 <Link
                                     key={tab.href}

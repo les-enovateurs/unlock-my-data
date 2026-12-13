@@ -255,7 +255,7 @@ export default function SupprimerMesDonnees({ preselectedSlug, locale = 'fr' }: 
                             aria-label={t("searchPlaceholder")}
                         />
                     </div>
-                    <div className="flex flex-col gap-2.5 overflow-y-auto pr-1" style={{ maxHeight: "65vh" }}>
+                    <div className="flex flex-col gap-1.5 sm:gap-2.5 overflow-y-auto pr-1" style={{ maxHeight: "65vh" }}>
                         {filtered.map((s) => {
                             const on = selected.includes(s.slug);
                             return (
@@ -263,7 +263,7 @@ export default function SupprimerMesDonnees({ preselectedSlug, locale = 'fr' }: 
                                     key={s.slug}
                                     onClick={() => toggle(s.slug)}
                                     aria-pressed={on}
-                                    className="umd-card text-left flex items-center gap-3 p-3.5 cursor-pointer"
+                                    className="umd-card text-left flex items-center gap-3 p-2.5 sm:p-3.5 cursor-pointer"
                                     style={{
                                         borderWidth: 2,
                                         borderColor: on ? "var(--indigo-500)" : "var(--slate-200)",

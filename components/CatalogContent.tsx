@@ -133,15 +133,16 @@ export default function CatalogContent({ lang, services }: Props) {
                 {filtered.length} {filtered.length === 1 ? t("foundOne") : t("found")}
             </p>
 
-            <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 list-none p-0 m-0">
+            {/* Phone: one dense row per service instead of a card per screen-width. */}
+            <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2 sm:gap-4 list-none p-0 m-0">
                 {shown.map((s) => (
                     <li key={s.slug} className="h-full">
                         <Link
                             href={`${base}/${s.slug}`}
                             prefetch={false}
-                            className="umd-card umd-card-hover h-full p-4.5 flex flex-col gap-3.5 no-underline text-inherit focus-visible:outline-none"
+                            className="umd-card umd-card-hover h-full p-3 sm:p-4.5 flex items-center sm:items-stretch sm:flex-col gap-3 sm:gap-3.5 no-underline text-inherit focus-visible:outline-none"
                         >
-                            <span className="flex items-center gap-3">
+                            <span className="flex items-center gap-3 flex-1 min-w-0 sm:flex-none">
                                 <span className="w-[38px] h-[38px] rounded-[9px] border border-umd-slate-200 bg-white flex items-center justify-center shrink-0 overflow-hidden">
                                     {s.logo ? (
                                         <Image src={s.logo} alt="" width={38} height={38} className="object-contain p-1" unoptimized loading="lazy" />
@@ -159,7 +160,7 @@ export default function CatalogContent({ lang, services }: Props) {
                                     )}
                                 </span>
                             </span>
-                            <span className="flex flex-wrap gap-1.5 mt-auto">
+                            <span className="flex flex-wrap justify-end sm:justify-start gap-1.5 sm:mt-auto max-w-[55%] sm:max-w-none">
                                 {s.trackers !== null && (
                                     s.trackers === 0 ? (
                                         <span className="umd-chip umd-chip-safe"><ShieldCheck aria-hidden="true" />{t("noTracker")}</span>

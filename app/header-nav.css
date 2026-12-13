@@ -103,10 +103,12 @@
 .subnav-menu .mi-txt { flex: 1; min-width: 0; }
 .subnav-menu .mi-sub { display: block; font-size: 11.5px; font-weight: 500; color: var(--fg3); margin-top: 1px; }
 .subnav-sep { height: 1px; background: var(--slate-100); margin: 6px 10px; }
-/* Scrolling tabs hid the active one ("Classement") off-screen on phones: wrap them instead. */
+/* Phones: one scrolling row, not two wrapped ones — the sticky header grew to ~210 px.
+   The active tab is centred on navigation (useActiveTabInView) and the right-edge
+   fade is the fiche tabs' one (umd-fiche.css). */
 @media (max-width: 640px) {
-  .subnav-in { flex-wrap: wrap; padding: 0 12px; }
-  .subnav-tabs { flex-wrap: wrap; overflow-x: visible; }
+  .subnav-in { padding: 0 0 0 12px; }
+  .subnav-tabs { scrollbar-width: none; mask-image: linear-gradient(to right, #000 calc(100% - var(--umd-ftabs-fade)), transparent); animation: umd-ftabs-fade linear both; animation-timeline: scroll(self inline); }
   .subnav-in a, .subnav-trigger { padding: 10px; }
 }
 

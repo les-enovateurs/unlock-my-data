@@ -24,18 +24,22 @@ export default function HomePageContent({ lang }: { lang: Lang }) {
     return (
         <div>
             <section aria-labelledby="home-title" className="umd-home-hero">
-                <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 md:py-20 grid lg:grid-cols-[1.1fr_1fr] gap-10 lg:gap-16 items-center">
-                    <div>
-                        <h1 id="home-title" className="umd-h-hero mb-5">{t.t("hero.title")}</h1>
-                        <p className="umd-lead-text mb-5 max-w-xl">{t.t("hero.lead", n)}</p>
-                        <p className="text-sm text-umd-slate-600 m-0">{t.t("hero.trust")}</p>
+                <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-20 grid lg:grid-cols-[1.1fr_1fr] gap-6 lg:gap-16 items-center">
+                    {/* Below lg the column dissolves into the grid so the search box can
+                        sit right under the title, inside the first screen of a phone. */}
+                    <div className="contents lg:block">
+                        <h1 id="home-title" className="umd-h-hero m-0 lg:mb-5">{t.t("hero.title")}</h1>
+                        <div className="order-last lg:order-none">
+                            <p className="umd-lead-text mb-5 max-w-xl">{t.t("hero.lead", n)}</p>
+                            <p className="text-sm text-umd-slate-600 m-0">{t.t("hero.trust")}</p>
+                        </div>
                     </div>
                     <div className="umd-home-finder">
                         <form action={t.t("routes.catalog")} method="get" role="search">
                             <label htmlFor="home-search" className="block font-display font-bold text-lg text-umd-slate-900 mb-3">
                                 {t.t("hero.search.label")}
                             </label>
-                            <div className="flex gap-2">
+                            <div className="flex flex-col sm:flex-row gap-2">
                                 <div className="umd-field flex-1">
                                     <Search aria-hidden="true" />
                                     <input id="home-search" name="q" type="search" autoComplete="off"

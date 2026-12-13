@@ -184,7 +184,7 @@ export default function Footer() {
                             <img src="/img/partners/infomaniak.svg" alt="Infomaniak" width={91} height={12} />
                         </Link>
                     </span>
-                    <span className="flex gap-4.5">
+                    <span className="umd-ftr-legal-nav flex gap-4.5">
                         {legalLinks.map((link) => (
                             <Link key={link.href} href={link.href} className="umd-ftr-legal">
                                 {link.label}

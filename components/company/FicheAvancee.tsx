@@ -31,6 +31,7 @@ import type { ReviewSidecar } from "@/components/review/reviewTypes";
 import { buildFicheMerge } from "@/components/review/ficheReviewMerge";
 import { firstEmail, type ServiceContact } from "@/lib/contacts";
 import PolicySourcePane from "@/components/review/PolicySourcePane";
+import { useActiveTabInView } from "@/hooks/useActiveTabInView";
 import { loadPolicyText, type PolicyText } from "@/components/review/policyText";
 import { resolveSpan } from "@/components/review/policyReviewModel";
 import PolicyHistory, { type PolicyChange } from "./PolicyHistory";
@@ -292,6 +293,7 @@ const TR: Record<string, Record<string, string>> = {
         outsideEUFact: "Données stockées en partie hors de l'UE",
         insideEUFact: "Pas de stockage hors UE documenté",
         breachesFact: "fuites ou extractions massives recensées",
+        breachesFactOne: "fuite ou extraction massive recensée",
         noBreachFact: "Aucune fuite recensée par Have I Been Pwned",
         seeRights: "Voir la démarche détaillée",
         seeTech: "Voir le détail technique",
@@ -556,6 +558,7 @@ const TR: Record<string, Record<string, string>> = {
         outsideEUFact: "Data partly stored outside the EU",
         insideEUFact: "No storage outside the EU documented",
         breachesFact: "breaches or mass extractions on record",
+        breachesFactOne: "breach or mass extraction on record",
         noBreachFact: "No breach recorded by Have I Been Pwned",
         seeRights: "See the detailed procedure",
         seeTech: "See technical details",
@@ -1509,7 +1512,7 @@ function TabEssentiel({ p, t, tabHref }: { p: FicheProps; t: ReturnType<typeof u
                     <div>
                         <div className="umd-fact"><Radar aria-hidden="true" /><span>{p.trackers.length > 0 ? `${p.trackers.length} ${t("trackersFact")}` : t("noTrackersFact")}</span></div>
                         <div className="umd-fact"><Globe aria-hidden="true" /><span>{p.outsideEU ? t("outsideEUFact") : t("insideEUFact")}</span></div>
-                        <div className="umd-fact"><ShieldAlert aria-hidden="true" /><span>{p.breaches.length > 0 ? `${p.breaches.length} ${t("breachesFact")}` : t("noBreachFact")}</span></div>
+                        <div className="umd-fact"><ShieldAlert aria-hidden="true" /><span>{p.breaches.length > 0 ? `${p.breaches.length} ${t(p.breaches.length === 1 ? "breachesFactOne" : "breachesFact")}` : t("noBreachFact")}</span></div>
                     </div>
                     {tabHref("tech") && <Link className="umd-ess-link" href={tabHref("tech")!} scroll={false}>{t("seeTech")}<ArrowRight aria-hidden="true" /></Link>}
                 </div>
@@ -2174,9 +2177,10 @@ function TabDonnees({ a, lang, focus, keyQuotes, history = [], name, t }: {
             )} />}
         <PolicyHistory changes={history} lang={lang} />
     </>);
-    // Mobile: the text pane sticks under the site header (76px) and the list scrolls beneath it.
+    // Mobile: the quotes come first and the text pane docks at the bottom of the screen,
+    // the list scrolling above it. Desktop: the pane sticks under the site header (76px).
     const withPolicy = (content: React.ReactNode) => !paneText ? content : (
-        <div className="grid gap-6 lg:grid-cols-2 items-start [--pane-top:84px] [--pane-h:42vh] lg:[--pane-h:calc(100vh-110px)]">
+        <div className="grid gap-6 lg:grid-cols-2 items-start [--pane-top:auto] [--pane-bottom:8px] [--pane-h:42vh] lg:[--pane-top:84px] lg:[--pane-bottom:auto] lg:[--pane-h:calc(100vh-110px)]">
             <PolicySourcePane text={paneText.text} activeSpan={activeSpan} matchesAnalysis={paneText.matchesAnalysis} lang={lang === "fr" ? "fr" : "en"}
                 toolbar={quoteCount > 1 && (
                     <span className="ml-auto flex items-center gap-1 text-[12px] text-umd-slate-600">
@@ -2189,7 +2193,7 @@ function TabDonnees({ a, lang, focus, keyQuotes, history = [], name, t }: {
                         </button>
                     </span>
                 )} />
-            <div className="min-w-0">{content}</div>
+            <div className="min-w-0 order-first lg:order-none">{content}</div>
         </div>
     );
     return withPolicy(quotesBlock);
@@ -2270,6 +2274,9 @@ export default function FicheAvancee({ tab = "ess", ...p }: FicheProps & { tab?:
         // eslint-disable-next-line react-hooks/exhaustive-deps
     }, []);
 
+    const tabsRef = useRef<HTMLElement>(null);
+    useActiveTabInView(tabsRef, ".umd-ftab.active", tab);
+
     /* `w-full` is load-bearing: this is a flex item of the layout's column
        container, and without an explicit width the tab strip's max-content
        width sizes the whole page, which then scrolls sideways. */
@@ -2299,7 +2306,7 @@ export default function FicheAvancee({ tab = "ess", ...p }: FicheProps & { tab?:
             </div>
 
             {/* Onglets */}
-            <nav className="umd-ftabs mt-7" aria-label={p.name}>
+            <nav ref={tabsRef} className="umd-ftabs mt-7" aria-label={p.name}>
                 {tabIds.map((id) => (
                     <Link key={id} href={ficheHref(lang, p.slug, id)} scroll={false}
                         aria-current={tab === id ? "page" : undefined}
