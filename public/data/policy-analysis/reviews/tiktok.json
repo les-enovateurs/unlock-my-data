@@ -6,6 +6,11 @@
       "name": "Jérémy Pastouret",
       "date": "2026-11-11",
       "action": "reviewed"
+    },
+    {
+      "name": "Jérémy Pastouret",
+      "date": "2026-12-13",
+      "action": "reviewed"
     }
   ],
   "items": {
@@ -24,14 +29,6 @@
       "by": "Jérémy Pastouret",
       "at": "2026-11-11T15:12:55.284Z",
       "quote_ref": "h0l1yo.384"
-    },
-    "keyquote/2": {
-      "verdict": "validated",
-      "reason": null,
-      "note": "",
-      "by": "Jérémy Pastouret",
-      "at": "2026-11-11T15:13:12.247Z",
-      "quote_ref": "15tnpzf.378"
     },
     "keyquote/3": {
       "verdict": "validated",
@@ -64,10 +61,40 @@
       "by": "Jérémy Pastouret",
       "at": "2026-11-11T15:13:40.628Z",
       "quote_ref": "14fpy71.205"
+    },
+    "keyquote/2": {
+      "verdict": "validated",
+      "reason": null,
+      "note": "",
+      "by": "Jérémy Pastouret",
+      "at": "2026-12-13T12:03:47.834Z",
+      "quote_ref": "uzcrxg.283"
+    },
+    "keyquote/7": {
+      "verdict": "validated",
+      "reason": null,
+      "note": "",
+      "by": "Jérémy Pastouret",
+      "at": "2026-12-13T12:03:54.164Z",
+      "quote_ref": "ljwvzg.256"
     }
   },
   "service_note": "",
-  "updated_at": "2026-11-11T15:18:43.560Z",
+  "updated_at": "2026-12-13T12:09:23.625Z",
   "added_recipients": [],
-  "key_quote_plain": {}
+  "key_quote_plain": {},
+  "key_quote_order": {
+    "order": [
+      1,
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "by": "Jérémy Pastouret",
+    "at": "2026-12-13T12:09:22.755Z"
+  }
 }
