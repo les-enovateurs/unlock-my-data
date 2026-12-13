@@ -51,7 +51,7 @@ export default function CleanUpStepper({ current }: { current: Stage }) {
     };
 
     /* Phone: one row, the label only on the current step (the others keep it as their
-       accessible name); wrapped, the four pills broke into an uneven 1 + 3. */
+       screen-reader text); wrapped, the four pills broke into an uneven 1 + 3. */
     return (
         <div className="flex items-center justify-center gap-1.5 sm:gap-2 sm:flex-wrap mb-7">
             {STAGES.map(({ id, icon: Icon }, i) => {
@@ -82,16 +82,16 @@ export default function CleanUpStepper({ current }: { current: Stage }) {
                             type="button"
                             onClick={() => can && go(id)}
                             disabled={!can}
-                            aria-label={labels[id]}
                             aria-current={active ? "step" : undefined}
                             className={`inline-flex items-center gap-2.5 px-2.5 sm:px-4 py-2.5 rounded-full border-[1.5px] text-[13.5px] font-bold whitespace-nowrap ${skin} ${can ? "cursor-pointer" : "cursor-not-allowed"}`}
                         >
                             <span
+                                aria-hidden="true"
                                 className={`w-[22px] h-[22px] rounded-full flex items-center justify-center font-mono text-xs shrink-0 ${badge}`}
                             >
                                 {done ? <Check className="w-3.5 h-3.5" /> : i + 1}
                             </span>
-                            <span className={active ? "" : "hidden sm:inline"}>{labels[id]}</span>
+                            <span className={active ? "" : "sr-only sm:not-sr-only"}>{labels[id]}</span>
                         </button>
                     </div>
                 );
