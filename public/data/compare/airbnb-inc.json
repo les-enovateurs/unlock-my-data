@@ -52,14 +52,13 @@
     "com.sfr.android.console.permission.partner.READ_STATISTICS"
   ],
   "trackers": [
-    207,
-    188,
-    67,
-    70,
     48,
     49,
-    412,
-    251
+    67,
+    70,
+    207,
+    251,
+    412
   ],
   "slug_playstore": "com.airbnb.android"
 }

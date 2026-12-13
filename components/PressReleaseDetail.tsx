@@ -21,6 +21,7 @@ const T = {
         read: "Lecture",
         dateline: (loc: string, date: string) => `${loc}, le ${date} — `,
         boilerTitle: "À propos d'Unlock My Data",
+        correction: (d: string) => `Rectificatif du ${d}`,
         end: "— FIN —",
         pdf: "Télécharger en PDF",
         print: "Imprimer / PDF",
@@ -44,6 +45,7 @@ const T = {
         read: "Read",
         dateline: (loc: string, date: string) => `${loc}, ${date} — `,
         boilerTitle: "About Unlock My Data",
+        correction: (d: string) => `Correction, ${d}`,
         end: "— END —",
         pdf: "Download as PDF",
         print: "Print / PDF",
@@ -250,6 +252,13 @@ export default function PressReleaseDetail({ slug, lang = "fr" }: { slug: string
                     </header>
 
                     <p className="mb-6 border-l-4 border-umd-indigo-200 pl-5 text-lg font-medium leading-relaxed text-umd-slate-800">{glue(c.chapo)}</p>
+
+                    {c.corrections?.map((k) => (
+                        <p key={k.date} className="mb-6 border-l-4 border-amber-400 pl-5 text-lg font-medium leading-relaxed text-umd-slate-800">
+                            <span className="font-bold">{t.correction(k.date)} — </span>
+                            {glue(k.text)}
+                        </p>
+                    ))}
 
                     <div className="max-w-prose">
                         <p className="mb-4 leading-relaxed text-umd-slate-700">

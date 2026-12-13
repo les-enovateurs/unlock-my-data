@@ -3713,6 +3713,14 @@
     "contacts": [
       {
         "type": "email",
+        "value": "privacy@lexibook.com",
+        "purposes": [
+          "delete",
+          "export"
+        ]
+      },
+      {
+        "type": "email",
         "value": "savcomfr@lexibook.com",
         "purposes": [
           "delete",
@@ -3795,11 +3803,11 @@
     "slug": "loona",
     "name": "Loona",
     "logo": "/img/logos/loona.webp",
-    "easy_access_data": 1,
+    "easy_access_data": "",
     "contacts": [
       {
         "type": "email",
-        "value": "feedback@global.keyirobot.com",
+        "value": "dataprivacy@keyirobot.com",
         "purposes": [
           "delete",
           "export"

@@ -1,0 +1,22 @@
+{
+  "app": "vtech-bear",
+  "package": "com.vtech.p6232.gbeng",
+  "version": "23.01.0051",
+  "version_code": 23010051,
+  "apk_sha256": "496b571864210c66ff5f1405186ce0e0bc0c0f919edafde5754587f73c87f3a5",
+  "downloaded_at": "2026-09-18T10:43:06+00:00",
+  "source": "google-play",
+  "permissions": [
+    "android.permission.ACCESS_FINE_LOCATION",
+    "android.permission.ACCESS_NETWORK_STATE",
+    "android.permission.BLUETOOTH",
+    "android.permission.BLUETOOTH_ADMIN",
+    "android.permission.BLUETOOTH_CONNECT",
+    "android.permission.BLUETOOTH_SCAN",
+    "android.permission.INTERNET",
+    "android.permission.KILL_BACKGROUND_PROCESSES",
+    "com.android.vending.CHECK_LICENSE",
+    "com.vtech.p6232.gbeng.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+  ],
+  "trackers": []
+}

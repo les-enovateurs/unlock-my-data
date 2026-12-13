@@ -45,7 +45,5 @@
     "com.google.android.c2dm.permission.RECEIVE",
     "com.lexibook.lexibox.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
   ],
-  "trackers": [
-    363
-  ]
+  "trackers": []
 }
