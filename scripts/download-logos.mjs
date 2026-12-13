@@ -48,9 +48,10 @@ async function convertLocalLogo(fullPath, slug) {
 }
 
 // The contribution guide sends people to Wikipedia, whose media viewer gives
-// ".../wiki/Deezer#/media/Fichier:Logo.svg": an HTML page, not the image.
+// ".../wiki/Deezer#/media/Fichier:Logo.svg", and Commons gives
+// ".../wiki/File:Logo.svg": HTML pages, not the image.
 export function toDirectImageUrl(url) {
-  const match = url.match(/^(https?:\/\/[^/]+)\/wiki\/[^#]*#\/media\/[^:]+:(.+)$/);
+  const match = url.match(/^(https?:\/\/[^/]+)\/wiki\/(?:[^#]*#\/media\/[^:]+|File|Fichier):(.+)$/);
   return match ? `${match[1]}/wiki/Special:FilePath/${match[2]}` : url;
 }
 
