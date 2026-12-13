@@ -3,6 +3,9 @@
    From the design system UI kit (fiche.css). Éco-conçu : aucun mouvement.
    ============================================================================ */
 
+@property --umd-ftabs-fade { syntax: "<length>"; inherits: false; initial-value: 0px; }
+@keyframes umd-ftabs-fade { 0%, 92% { --umd-ftabs-fade: 48px; } 100% { --umd-ftabs-fade: 0px; } }
+
 @layer components {
   /* ---- Onglets ---- */
   /* Single row: labels are kept short enough to fit, and the strip scrolls
@@ -11,8 +14,12 @@
   /* overflow-y must stay explicit: `overflow-x: auto` alone computes overflow-y
      to auto, and the tabs' -1px bottom overhang is enough to raise a vertical
      scrollbar on a strip that never scrolls vertically. */
-  .umd-ftabs { display: flex; gap: 10px; border-bottom: 1px solid var(--slate-200); flex-wrap: nowrap; overflow-x: auto; overflow-y: hidden; scrollbar-width: thin; }
-  .umd-ftab { text-decoration: none; white-space: nowrap; flex: 0 0 auto; display: inline-flex; align-items: center; gap: 9px; background: none; border: none; border-bottom: 2.5px solid transparent; padding: 13px 10px; font-size: 15px; font-weight: 600; color: var(--fg2); margin-bottom: -1px; cursor: pointer; }
+  .umd-ftabs { display: flex; gap: 10px; border-bottom: 1px solid var(--slate-200); flex-wrap: nowrap; overflow-x: auto; overflow-y: hidden; scrollbar-width: thin; scroll-snap-type: x proximity;
+    /* Fade at the right edge while more tabs are hidden, gone once scrolled to the end.
+       Driven by the strip's own scroll position: a strip that fits gets no fade, and
+       browsers without scroll timelines keep the plain strip. */
+    mask-image: linear-gradient(to right, #000 calc(100% - var(--umd-ftabs-fade)), transparent); animation: umd-ftabs-fade linear both; animation-timeline: scroll(self inline); }
+  .umd-ftab { scroll-snap-align: start; text-decoration: none; white-space: nowrap; flex: 0 0 auto; display: inline-flex; align-items: center; gap: 9px; background: none; border: none; border-bottom: 2.5px solid transparent; padding: 13px 10px; font-size: 15px; font-weight: 600; color: var(--fg2); margin-bottom: -1px; cursor: pointer; }
   .umd-ftab:hover { color: var(--indigo-700); }
   .umd-ftab:focus-visible { outline: none; box-shadow: var(--umd-shadow-focus); border-radius: 6px; }
   .umd-ftab.active { color: var(--indigo-800); border-bottom-color: var(--indigo-700); }
@@ -200,6 +207,6 @@
     .umd-memo { grid-template-columns: 1fr; gap: 4px; }
   }
   @media (max-width: 560px) {
-    .umd-stat-row, .umd-trk-grid, .umd-steps, .umd-perm-grid { grid-template-columns: 1fr; }
+    .umd-trk-grid, .umd-steps, .umd-perm-grid { grid-template-columns: 1fr; }
   }
 }

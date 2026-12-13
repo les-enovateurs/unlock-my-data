@@ -5,6 +5,9 @@ const historyDir = path.join(__dirname, '../public/data/contributions-history');
 const manualDataPath = path.join(__dirname, '../public/data/manual');
 const reviewsPath = path.join(__dirname, '../public/data/reviews.json');
 const outputPath = path.join(__dirname, '../public/data/contributors-stats.json');
+// The published fiche count is the catalogue's, the figure the home page shows. History
+// files outlive deleted or renamed services, which put /contributeurs/ one fiche ahead.
+const publishedFiches = () => JSON.parse(fs.readFileSync(path.join(__dirname, '../public/data/services.json'), 'utf8')).length;
 
 // One person, several spellings across forms and years: credit them once.
 const NAME_ALIASES = require('../public/data/contributor-aliases.json');
@@ -232,7 +235,7 @@ function analyzeContributors() {
   Object.keys(reviewerStats).forEach(author => allAuthors.add(author)); // Add reviewers just in case
 
   const stats = {
-    totalFiles: Object.keys(history.contributions).length,
+    totalFiles: publishedFiches(),
     totalContributions: Object.values(history.contributions).flat().length,
     uniqueContributors: allAuthors.size,
     topCreators,
@@ -333,7 +336,7 @@ function analyzeFromManualFiles() {
   const topUpdaters = Object.values(updaterStats).sort((a, b) => b.count - a.count);
 
   const stats = {
-    totalFiles: files.length,
+    totalFiles: publishedFiches(),
     topCreators,
     topUpdaters,
     topReviewers: [], // Add empty for frontend compatibility

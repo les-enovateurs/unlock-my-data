@@ -142,7 +142,7 @@ export default function ServiceSelection({
                 <p className="text-[14.5px] leading-[1.55] text-umd-slate-600 max-w-[680px]">{t.t("selectServicesDesc")}</p>
             </div>
 
-            <div className="grid gap-3.5 [grid-template-columns:repeat(auto-fit,minmax(190px,1fr))]">
+            <div className="grid gap-2.5 sm:gap-3.5 [grid-template-columns:repeat(auto-fit,minmax(150px,1fr))]">
                 {DIGITAL_CLEAN_UP_SUITES.map((suite) => {
                     const isSelected = isSuiteFullySelected(suite);
                     const isPartial = isSuitePartiallySelected(suite);
@@ -160,7 +160,7 @@ export default function ServiceSelection({
                                     if (selectedServices.length > 0) onNext();
                                 }
                             }}
-                            className={`umd-card relative flex flex-col items-center gap-3 px-[18px] py-6 text-center cursor-pointer border-2 ${on
+                            className={`umd-card relative flex flex-col items-center gap-2 sm:gap-3 px-3 sm:px-[18px] py-4 sm:py-6 text-center cursor-pointer border-2 ${on
                                 ? "border-umd-green-500 bg-umd-green-50"
                                 : "border-umd-slate-200 bg-white"
                                 }`}
@@ -174,7 +174,7 @@ export default function ServiceSelection({
                                 {on && <Check className="w-4 h-4" />}
                             </span>
 
-                            <span className="w-14 h-14 rounded-xl bg-white border border-umd-slate-200 flex items-center justify-center overflow-hidden p-2.5 shadow-sm shrink-0">
+                            <span className="w-11 h-11 sm:w-14 sm:h-14 rounded-xl bg-white border border-umd-slate-200 flex items-center justify-center overflow-hidden p-2 sm:p-2.5 shadow-sm shrink-0">
                                 {suite.logo ? (
                                     <img src={suite.logo} alt={suite.name} className="w-full h-full object-contain" />
                                 ) : (

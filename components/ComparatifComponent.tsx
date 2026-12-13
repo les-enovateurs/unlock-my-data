@@ -127,14 +127,17 @@ function CmpHead({ m, locale, onDelete }: { m: ServiceModel; locale: string; onD
             </span>
             <h3 className="umd-heading-3" style={{ fontSize: 19, overflowWrap: "anywhere" }}>{svc.name}</h3>
             <p style={{ fontSize: 13, margin: "2px 0 0", color: "var(--fg2)" }}>
-                {CATEGORY_LABELS[m.category]?.[fr ? "fr" : "en"] ?? m.category} · {localizedCountry(locale, svc.country_code, "—")}
+                {/* nowrap per part: a narrow card broke "États-Unis" at its hyphen. */}
+                <span className="whitespace-nowrap">{CATEGORY_LABELS[m.category]?.[fr ? "fr" : "en"] ?? m.category}</span> · <span className="whitespace-nowrap">{localizedCountry(locale, svc.country_code, "—")}</span>
             </p>
             <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: 6, marginTop: 10 }}>
                 <Link href={ficheHref(locale, m.slug)} prefetch={false} className="umd-btn umd-btn-ghost umd-btn-sm">
                     {fr ? "Voir la fiche" : "See the fiche"}<ArrowRight className="h-4 w-4" aria-hidden="true" />
                 </Link>
-                <button type="button" className="umd-btn umd-btn-ghost umd-btn-sm" onClick={onDelete}>
-                    <Trash2 className="h-4 w-4" aria-hidden="true" />{fr ? "Supprimer mes données" : "Delete my data"}
+                {/* Phone: the card is too narrow for the full label, which wrapped onto 3 lines. */}
+                <button type="button" className="umd-btn umd-btn-ghost umd-btn-sm whitespace-nowrap" onClick={onDelete}
+                    aria-label={fr ? "Supprimer mes données" : "Delete my data"}>
+                    <Trash2 className="h-4 w-4" aria-hidden="true" /><span>{fr ? "Supprimer" : "Delete"}<span className="hidden sm:inline">{fr ? " mes données" : " my data"}</span></span>
                 </button>
             </div>
         </div>
@@ -423,11 +426,12 @@ export default function ComparatifComponent({ locale }: ComparatifComponentProps
             </div>
 
             {/* Best by domain — simple tag shortcuts */}
-            <div className="mb-10">
+            <div className="mb-6 sm:mb-10">
                 <span style={{ display: "block", fontSize: 11, fontWeight: 700, textTransform: "uppercase", letterSpacing: ".08em", color: "var(--indigo-600)", marginBottom: 8 }}>
                     {isFr ? "Raccourcis · quitter un géant" : "Shortcuts · leave a giant"}
                 </span>
-                <div style={{ display: "flex", flexWrap: "wrap", gap: 8 }}>
+                {/* Phone: one sideways row, so the shortcuts don't fill the first screen before the pickers. */}
+                <div className="flex gap-2 overflow-x-auto pb-1 [scrollbar-width:none] sm:flex-wrap sm:overflow-visible">
                     {DOMAIN_COMPARISONS.map(d => {
                         const sa = byId[d.a], sb = byId[d.b];
                         if (!sa || !sb) return null;
@@ -437,7 +441,7 @@ export default function ComparatifComponent({ locale }: ComparatifComponentProps
                                 key={d.key}
                                 onClick={() => loadDomain(d)}
                                 aria-pressed={active}
-                                className="umd-chip"
+                                className="umd-chip shrink-0 whitespace-nowrap"
                                 style={{
                                     cursor: "pointer",
                                     border: active ? "1px solid var(--indigo-500)" : "1px solid var(--slate-200)",

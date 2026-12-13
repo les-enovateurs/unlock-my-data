@@ -47,7 +47,7 @@ const C = {
 
 const HOME = "fr";
 // The SVG is drawn at its on-screen pixel size so labels keep one size; below this width it scrolls.
-const MIN_W = 640;
+const MIN_W = 320;
 // Plate carrée looks squashed at European latitudes; stretching y reads closer to a real map.
 const Y_STRETCH = 1.15;
 
@@ -143,7 +143,9 @@ function fitView(codes: string[], w: number, h: number): View {
   // Room above home for the EU zone and its label, else Europe hugs the top edge on wide screens.
   const lats = [...pts.map((p) => p[1]), pts[0][1] + 22];
   const LAT_MIN = LAND_MASK.lat0 - LAND_MASK.rows * LAND_MASK.step;
-  let lonSpan = Math.max(Math.max(...lons) - Math.min(...lons) + 28, 110);
+  // The margin is for markers and their labels, whose size is in pixels: a narrow map needs more degrees.
+  const pad = 28 * Math.max(1, 640 / w);
+  let lonSpan = Math.max(Math.max(...lons) - Math.min(...lons) + pad, 110);
   let latSpan = Math.max(Math.max(...lats) - Math.min(...lats) + 28, 50);
   // Projected height of a span: H = W * latSpan / lonSpan * Y_STRETCH.
   const ratio = h / (w * Y_STRETCH);
@@ -195,7 +197,15 @@ function placeLabels(items: Label[], w: number, h: number, obstacles: Box[]) {
       ];
       return ring.map(([x, y]) => [x, y, gap > 6]);
     });
-    const [x, y, far] = slots.find(([x, y]) => !hit({ x0: x, y0: y, x1: x + it.w, y1: y + LH })) ?? slots[0];
+    const free = ([x, y]: [number, number, boolean]) => !hit({ x0: x, y0: y, x1: x + it.w, y1: y + LH });
+    // Phone-width maps run out of room: retry each slot pushed back inside the frame, then any
+    // free row above or below the marker (with a leader line); as a last resort overlap a
+    // neighbour rather than leave the frame.
+    const inside = ([x, y]: [number, number, boolean]): [number, number, boolean] =>
+      [Math.min(Math.max(x, 2), w - it.w - 2), Math.min(Math.max(y, 2), h - LH - 2), true];
+    const column = Array.from({ length: Math.floor(h / LH) }, (_, k): [number, number, boolean] => inside([it.x - it.w / 2, k * LH, true]))
+      .sort((a, b) => Math.abs(a[1] - it.y) - Math.abs(b[1] - it.y));
+    const [x, y, far] = slots.find(free) ?? slots.map(inside).find(free) ?? column.find(free) ?? inside(slots[0]);
     it.box = { x0: x, y0: y, x1: x + it.w, y1: y + LH };
     it.far = far;
     taken.push(it.box);

@@ -14,7 +14,7 @@
  * hues whose contrast on light stays under 3:1.
  */
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 
 export type ApkSizePoint = {
     version: string;
@@ -85,14 +85,25 @@ export function comparableSeries(points: ApkSizePoint[]): ApkSizePoint[] {
 /** The story of the weight, version by version. */
 export function ApkWeightChart({ points, lang, t }: { points: ApkSizePoint[]; lang: string; t: T }) {
     const [active, setActive] = useState<number | null>(null);
+    /* The drawing width follows the box: a fixed 760-wide viewBox shrunk to a phone
+       turned the 11 px labels into 5 px ones. */
+    const [L, setL] = useState(760);
+    const box = useRef<HTMLDivElement>(null);
+    useEffect(() => {
+        // Absent in jsdom: the chart then keeps the 760 drawing width.
+        if (!box.current || typeof ResizeObserver === "undefined") return;
+        const ro = new ResizeObserver(([e]) => setL(Math.max(300, Math.round(e.contentRect.width))));
+        ro.observe(box.current);
+        return () => ro.disconnect();
+    }, []);
     const series = comparableSeries(points);
     const dropped = points.length - series.length;
     /* No story under two comparable readings — least of all the one the full series would
        draw. The current weight stays displayed above. */
     if (series.length < 2) return null;
 
-    const L = 760, H = 220;
-    const margin = { top: 16, right: 16, bottom: 34, left: 54 };
+    const H = 220;
+    const margin = { top: 26, right: 16, bottom: 34, left: 54 };
     const width = L - margin.left - margin.right;
     const height = H - margin.top - margin.bottom;
 
@@ -128,7 +139,7 @@ export function ApkWeightChart({ points, lang, t }: { points: ApkSizePoint[]; la
 
     return (
         <figure className="m-0">
-            <div className="relative">
+            <div className="relative" ref={box}>
                 <svg viewBox={`0 0 ${L} ${H}`} className="w-full h-auto" role="img"
                     aria-label={t("chartWeightAria", {
                         a: first.version, b: last.version,
@@ -142,7 +153,7 @@ export function ApkWeightChart({ points, lang, t }: { points: ApkSizePoint[]; la
                                 fontSize="11" fill={INK}>{Math.round(v / 1e6)}</text>
                         </g>
                     ))}
-                    <text x={margin.left - 8} y={margin.top - 4} textAnchor="end" fontSize="10" fill={INK}>Mo</text>
+                    <text x={margin.left - 8} y={margin.top - 12} textAnchor="end" fontSize="10" fill={INK}>Mo</text>
 
                     {paths.map((tr, i) => (
                         <g key={i}>

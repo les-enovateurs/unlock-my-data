@@ -10,6 +10,11 @@ import { useEffect, useRef, type ReactNode } from "react";
  * The text shown here is the exact text the analysis ran on — which is also why
  * a hash mismatch is worth saying out loud rather than silently trusting.
  */
+/* Emphasis left in the extracted Markdown (`**…**`, `<u>…</u>`) read as noise. Stripped at
+   display only, segment by segment once the text is cut at the highlight, so the hashed
+   file and the quote offsets stay untouched. */
+const plain = (s: string) => s.replace(/\*\*|<\/?(?:u|sup)>/g, "");
+
 export default function PolicySourcePane({
   text, activeSpan, matchesAnalysis, lang, toolbar,
 }: {
@@ -36,12 +41,12 @@ export default function PolicySourcePane({
     });
   }, [activeSpan]);
 
-  const before = activeSpan ? text.slice(0, activeSpan[0]) : text;
-  const hit = activeSpan ? text.slice(activeSpan[0], activeSpan[1]) : "";
-  const after = activeSpan ? text.slice(activeSpan[1]) : "";
+  const before = plain(activeSpan ? text.slice(0, activeSpan[0]) : text);
+  const hit = activeSpan ? plain(text.slice(activeSpan[0], activeSpan[1])) : "";
+  const after = activeSpan ? plain(text.slice(activeSpan[1])) : "";
 
   return (
-    <div className="umd-card" style={{ padding: 0, overflow: "hidden", display: "flex", flexDirection: "column", position: "sticky", top: "var(--pane-top, 12px)", alignSelf: "start", height: "var(--pane-h, calc(100vh - 120px))", zIndex: 1 }}>
+    <div className="umd-card" style={{ padding: 0, overflow: "hidden", display: "flex", flexDirection: "column", position: "sticky", top: "var(--pane-top, 12px)", bottom: "var(--pane-bottom, auto)", alignSelf: "start", height: "var(--pane-h, calc(100vh - 120px))", zIndex: 1 }}>
       <div style={{ padding: "10px 14px", borderBottom: "1px solid var(--slate-200)", background: "var(--slate-50)", display: "flex", alignItems: "center", gap: 10 }}>
         <b style={{ fontSize: 12 }}>{lang === "fr" ? "Texte analysé" : "Analysed text"}</b>
         {toolbar}

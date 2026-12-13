@@ -274,6 +274,9 @@
   .umd-ftr-legal:hover { color: var(--indigo-700); }
   @media (max-width: 880px) {
     .umd-ftr-top { grid-template-columns: 1fr 1fr; }
+    /* 44 px touch targets: at 6 px padding the links sat ~31 px apart. */
+    .umd-ftr-link { display: flex; align-items: center; min-height: 44px; padding: 0; }
+    .umd-ftr-legal-nav .umd-ftr-legal { display: inline-flex; align-items: center; min-height: 44px; }
   }
   @media (max-width: 480px) {
     .umd-ftr-top { grid-template-columns: 1fr; }
