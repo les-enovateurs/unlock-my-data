@@ -39,7 +39,7 @@
   "leaks": [
     {
       "date": "2026-01-04",
-      "type": "Incident de sécurité chez un sous-traitant chargé de traiter certaines demandes en ligne (entre le 4 et le 9 janvier 2026) : exposition de données personnelles (noms, adresses, numéros de documents, pièces justificatives). Usagers prévenus par e-mail le 15 janvier 2026",
+      "type_fr": "Incident de sécurité chez un sous-traitant chargé de traiter certaines demandes en ligne (entre le 4 et le 9 janvier 2026) : exposition de données personnelles (noms, adresses, numéros de documents, pièces justificatives). Usagers prévenus par e-mail le 15 janvier 2026",
       "type_en": "Security incident at a subcontractor handling some online requests (between 4 and 9 January 2026): exposure of personal data (names, addresses, document numbers, supporting documents). Users notified by email on 15 January 2026",
       "proof_url": "https://www.journaldugeek.com/2026/01/16/service-public-pirate-2026-demarre-par-une-fuite-massive-de-donnees-et-vous-netes-sans-doute-pas-epargne/",
       "contributor": "wassym"

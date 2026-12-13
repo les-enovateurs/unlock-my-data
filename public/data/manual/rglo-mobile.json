@@ -16,7 +16,7 @@
   "leaks": [
     {
       "date": "2026-02-18",
-      "type": "Données personnelles",
+      "type_fr": "Données personnelles",
       "type_en": "Personal data",
       "proof_url": "https://www.reglomobile.fr/information-clients-A",
       "media_link": "https://www.commentcamarche.net/securite/piratage/37135-piratage-reglo-mobile/",

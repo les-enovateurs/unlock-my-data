@@ -25,7 +25,7 @@
   "leaks": [
     {
       "date": "2026-02-23",
-      "type": "Exposition de données personnelles, CNI, photos, documents signés, certificats d'hébergement...",
+      "type_fr": "Exposition de données personnelles, CNI, photos, documents signés, certificats d'hébergement...",
       "type_en": "Exposure of personal data, CNI, photos, signed documents, certificates of accommodation...",
       "proof_url": "https://frenchbreaches.com/blog/piratage-unis-cite-80-000-personnes-ciblees-des-documents-sensibles-exposes",
       "contributor": "dominique_usa"

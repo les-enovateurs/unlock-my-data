@@ -28,7 +28,7 @@
   "leaks": [
     {
       "date": "2026-07-31",
-      "type": "Cyberattaque chez Shipup, prestataire de suivi des colis et des notifications de livraison : accès non autorisé entre le 31 juillet et le 17 août 2026 à des données de clients Aroma-Zone (nom, prénom, e-mail, téléphone si renseigné). Pas de mot de passe, commande ni donnée bancaire. Clients prévenus par e-mail le 8 septembre 2026, CNIL notifiée",
+      "type_fr": "Cyberattaque chez Shipup, prestataire de suivi des colis et des notifications de livraison : accès non autorisé entre le 31 juillet et le 17 août 2026 à des données de clients Aroma-Zone (nom, prénom, e-mail, téléphone si renseigné). Pas de mot de passe, commande ni donnée bancaire. Clients prévenus par e-mail le 8 septembre 2026, CNIL notifiée",
       "type_en": "Cyberattack on Shipup, parcel tracking and delivery notification provider: unauthorised access between 31 July and 17 August 2026 to Aroma-Zone customer data (name, email, phone if provided). No passwords, orders or bank data. Customers notified by email on 8 September 2026, CNIL notified",
       "proof_url": "https://www.lemondeinformatique.fr/actualites/lire-carrefour-alerte-ses-clients-apres-une-fuite-de-donnees-chez-le-prestataire-shipup-100822.html",
       "contributor": "wassym"

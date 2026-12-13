@@ -29,7 +29,7 @@
   "leaks": [
     {
       "date": "2019-01-01",
-      "type": "piratage de comptes, donnant accès aux informations bancaires  rattachées aux comptes",
+      "type_fr": "piratage de comptes, donnant accès aux informations bancaires  rattachées aux comptes",
       "type_en": "hacking of accounts, leading to access to the financial information linked to these accounts",
       "proof_url": "https://www.fdazar.com/class-action/fortnite-data-breach/",
       "contributor": "noel.b"

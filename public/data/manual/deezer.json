@@ -80,7 +80,7 @@
   "leaks": [
     {
       "date": "2023-01-04",
-      "type": "Adresses e-mail, Nom, date de naissance",
+      "type_fr": "Adresses e-mail, Nom, date de naissance",
       "type_en": "Email addresses, Nom, date de naissance",
       "proof_url": "/proofs/proof-deezer-1795544408880.png",
       "contributor": "wassym",

@@ -27,6 +27,14 @@ describe("renameLegacyFields", () => {
     ]);
   });
 
+  it("renames the old leak label inside each leak", () => {
+    const leaks = [{ date: "2025-01-01", type: "IBAN" }, { date: "2025-02-02", type_fr: "nom" }];
+    expect(renameLegacyFields({ leaks }).leaks).toEqual([
+      { date: "2025-01-01", type_fr: "IBAN" },
+      { date: "2025-02-02", type_fr: "nom" },
+    ]);
+  });
+
   it("leaves a current fiche untouched", () => {
     const fiche = { name: "Umay", data_access_type_fr: "x" };
     expect(renameLegacyFields(fiche)).toEqual(fiche);

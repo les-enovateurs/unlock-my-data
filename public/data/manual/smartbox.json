@@ -5,7 +5,7 @@
   "leaks": [
     {
       "date": "2026-11-03",
-      "type": "Adresses e-mail, Nom",
+      "type_fr": "Adresses e-mail, Nom",
       "type_en": "Email addresses, Name",
       "proof_url": "/proofs/proof-smartbox-1794298745166.png",
       "contributor": "Jérémy Pastouret",

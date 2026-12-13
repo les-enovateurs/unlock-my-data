@@ -352,7 +352,7 @@ export default function ServiceForm({
                         leaks: [
                             {
                                 date: "",
-                                type: "",
+                                type_fr: "",
                                 type_en: "",
                                 proof_url: "",
                                 media_link: "",
@@ -599,7 +599,7 @@ export default function ServiceForm({
                     ...(prev.leaks || []),
                     {
                         date: "",
-                        type: "",
+                        type_fr: "",
                         type_en: "",
                         proof_url: "",
                         media_link: "",
@@ -865,7 +865,7 @@ export default function ServiceForm({
                 response_format_en: englishFor("response_format", responseFormatOptions, responseFormat),
                 example_data_export: processedExamples,
                 leaks: (formData.leaks || [])
-                    .filter((l) => (l.date || "").trim() || (l.type || "").trim() || (l.proof_url || "").trim())
+                    .filter((l) => (l.date || "").trim() || (l.type_fr || "").trim() || (l.proof_url || "").trim())
                     .map((l) => ({
                         ...l,
                         contributor: l.contributor || formData.author || "Unlock My Data Team",
@@ -2330,8 +2330,8 @@ export default function ServiceForm({
                                                         </label>
                                                         <input
                                                             type="text"
-                                                            value={leak.type || ""}
-                                                            onChange={(e) => updateLeak(index, "type", e.target.value)}
+                                                            value={leak.type_fr || ""}
+                                                            onChange={(e) => updateLeak(index, "type_fr", e.target.value)}
                                                             className="umd-input"
                                                             placeholder={t.placeholderLeakType}
                                                             required

@@ -38,7 +38,7 @@
   "leaks": [
     {
       "date": "2026-10-06",
-      "type": "Ingénierie sociale : identifiants d'un salarié volés puis utilisés pour accéder à des plateformes tierces utilisées par ASOS. Le 6 octobre 2026, les pirates ont envoyé une notification push via l'appli ASOS. Données exposées selon ASOS : nom complet, coordonnées et certaines informations de compte non personnelles. Pas de cartes bancaires ni de mots de passe.",
+      "type_fr": "Ingénierie sociale : identifiants d'un salarié volés puis utilisés pour accéder à des plateformes tierces utilisées par ASOS. Le 6 octobre 2026, les pirates ont envoyé une notification push via l'appli ASOS. Données exposées selon ASOS : nom complet, coordonnées et certaines informations de compte non personnelles. Pas de cartes bancaires ni de mots de passe.",
       "type_en": "Social engineering: an employee's credentials were stolen and used to access third-party platforms used by ASOS. On 6 October 2026 the attackers sent a push notification through the ASOS app. Data exposed according to ASOS: full names, contact details and certain non-personal account information. No payment cards or passwords.",
       "proof_url": "https://www.bleepingcomputer.com/news/security/asos-links-data-breach-to-social-engineering-attack-credential-theft/",
       "media_link": "https://www.bleepingcomputer.com/news/security/asos-links-data-breach-to-social-engineering-attack-credential-theft/",

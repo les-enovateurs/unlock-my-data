@@ -23,7 +23,7 @@
   "leaks": [
     {
       "date": "2025-08-04",
-      "type": "Accès non autorisé aux données",
+      "type_fr": "Accès non autorisé aux données",
       "proof_url": "https://mag.bouyguestelecom.fr/cybersecurite/cyberattaque-fuite-de-donnees-questions/",
       "media_link": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/violation-de-donnees-personnelles-bouygues-telecom-202508",
       "contributor": "Charlotte L",

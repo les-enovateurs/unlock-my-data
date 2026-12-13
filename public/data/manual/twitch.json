@@ -42,7 +42,7 @@
   "leaks": [
     {
       "date": "2021-10-06",
-      "type": "Montants des paiements versés aux créateurs (125 Go publiés, avec le code source)",
+      "type_fr": "Montants des paiements versés aux créateurs (125 Go publiés, avec le code source)",
       "type_en": "Creator payout amounts (125 GB published, along with the source code)",
       "proof_url": "/proofs/proof-twitch-1795544476453.png",
       "contributor": "wassym",

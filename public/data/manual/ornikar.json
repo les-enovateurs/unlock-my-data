@@ -39,7 +39,7 @@
   "leaks": [
     {
       "date": "2024-10-24",
-      "type": "Intrusion externe dans le système d'information d'Ornikar : nom, prénom, e-mail, numéro de téléphone, date de naissance et adresse postale exposés. Pas de données bancaires ni de mot de passe. Incident déclaré à la CNIL ; clients notifiés par e-mail le 24 octobre 2024",
+      "type_fr": "Intrusion externe dans le système d'information d'Ornikar : nom, prénom, e-mail, numéro de téléphone, date de naissance et adresse postale exposés. Pas de données bancaires ni de mot de passe. Incident déclaré à la CNIL ; clients notifiés par e-mail le 24 octobre 2024",
       "type_en": "External intrusion into Ornikar information system: name, email, phone number, date of birth and postal address exposed. No bank data or passwords. Incident reported to the CNIL; customers notified by email on 24 October 2024",
       "proof_url": "https://www.bitdefender.com/fr-fr/blog/hotforsecurity/ornikar-les-donnees-clients-exposees",
       "contributor": "wassym"

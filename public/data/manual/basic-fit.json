@@ -22,7 +22,7 @@
   "leaks": [
     {
       "date": "2026-04-14",
-      "type": "Exposition données personnelles, informations financières",
+      "type_fr": "Exposition données personnelles, informations financières",
       "type_en": "Personal data explosure, financial information",
       "proof_url": "https://bonjourlafuite.eu.org/img/basic-fit.png",
       "media_link": "https://www.01net.com/actualites/basic-fit-pirate-hackers-vole-donnees-membres-dont-coordonnees-bancaires.html",

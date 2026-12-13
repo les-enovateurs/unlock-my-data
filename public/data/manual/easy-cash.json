@@ -28,7 +28,7 @@
   "leaks": [
     {
       "date": "2025-04-25",
-      "type": "Fuite survenue « sur le poste d'un magasin », annoncée aux clients en avril 2025 : environ 92 000 clients concernés, plus des collaborateurs du magasin. Données : nom, prénom, date de naissance. Pas de données bancaires ni de mots de passe selon l'enseigne.",
+      "type_fr": "Fuite survenue « sur le poste d'un magasin », annoncée aux clients en avril 2025 : environ 92 000 clients concernés, plus des collaborateurs du magasin. Données : nom, prénom, date de naissance. Pas de données bancaires ni de mots de passe selon l'enseigne.",
       "type_en": "Breach that occurred 'on a store computer', announced to customers in April 2025: about 92,000 customers affected, plus store employees. Data: first name, last name, date of birth. No bank data or passwords according to the company.",
       "proof_url": "https://next.ink/brief-article/easy-cash-victime-dun-vol-de-donnees-92-000-clients-concernes/",
       "media_link": "https://next.ink/brief-article/easy-cash-victime-dun-vol-de-donnees-92-000-clients-concernes/",

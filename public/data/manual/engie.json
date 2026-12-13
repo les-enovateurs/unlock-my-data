@@ -35,7 +35,7 @@
   "leaks": [
     {
       "date": "2026-10-27",
-      "type": "Accès inhabituel à un outil utilisé par des partenaires pour la prospection et la commercialisation d'offres d'énergie ; clients en France uniquement, nombre non communiqué. Données selon les lettres de notification : nom, prénom, adresse postale, e-mail, téléphone, numéro PDL ou PCE, identifiant client, numéro de contrat. Pas de données bancaires selon ENGIE.",
+      "type_fr": "Accès inhabituel à un outil utilisé par des partenaires pour la prospection et la commercialisation d'offres d'énergie ; clients en France uniquement, nombre non communiqué. Données selon les lettres de notification : nom, prénom, adresse postale, e-mail, téléphone, numéro PDL ou PCE, identifiant client, numéro de contrat. Pas de données bancaires selon ENGIE.",
       "type_en": "Unusual data access in a tool used by partners for prospecting and marketing energy offers; customers in France only, number not disclosed. Data according to notification letters: first and last name, postal address, e-mail, phone number, PDL or PCE number, customer ID, contract number. No bank data according to ENGIE.",
       "proof_url": "https://www.bleepingcomputer.com/news/security/energy-giant-engie-discloses-data-breach-affecting-customers/",
       "media_link": "https://www.bleepingcomputer.com/news/security/energy-giant-engie-discloses-data-breach-affecting-customers/",

@@ -1,6 +1,6 @@
 import type { ServiceContact } from "@/lib/contacts";
 import type { Playstore } from "@/lib/playstore";
-import type { Vulnerability } from "@/types/form";
+import type { Leak, Vulnerability } from "@/types/form";
 export interface Mission {
     id: string;
     category: string;
@@ -98,15 +98,7 @@ export type EntrepriseData = {
         verified_by_manual?: boolean;
         manual_contributor?: string;
     }>;
-    leaks?: Array<{
-        date: string;
-        type: string;
-        type_en?: string;
-        proof_url: string;
-        contributor: string;
-        media_link?: string;
-        replaces_breach_date?: string;
-    }>;
+    leaks?: Leak[];
     vulnerabilities?: Vulnerability[];
     alternatives?: string[];
 };

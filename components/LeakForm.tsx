@@ -61,17 +61,17 @@ export default function LeakForm({ lang }: LeakFormProps) {
     const [success, setSuccess] = useState<string>("");
     const [error, setError] = useState<string>("");
     const [isDragging, setIsDragging] = useState(false);
-    // leaked-data type pills (multi-select) + optional custom type — both feed formData.type / type_en
+    // leaked-data type pills (multi-select) + optional custom type — both feed formData.type_fr / type_en
     const [selectedTypes, setSelectedTypes] = useState<string[]>([]);
     const [customType, setCustomType] = useState("");
 
-    // Rebuild formData.type (fr) and type_en (en) from selected pills + custom entry.
+    // Rebuild formData.type_fr (fr) and type_en (en) from selected pills + custom entry.
     const syncTypes = (sel: string[], custom: string) => {
         const chosen = LEAK_DATA_TYPES.filter(d => sel.includes(d.fr));
         const extra = custom.trim() ? [custom.trim()] : [];
         const fr = [...chosen.map(c => c.fr), ...extra].join(", ");
         const en = [...chosen.map(c => c.en), ...extra].join(", ");
-        setFormData(fd => ({ ...fd, type: fr, type_en: en }));
+        setFormData(fd => ({ ...fd, type_fr: fr, type_en: en }));
     };
 
     const toggleType = (frLabel: string) => {
@@ -174,7 +174,7 @@ export default function LeakForm({ lang }: LeakFormProps) {
             return;
         }
 
-        if (!proofFile || !formData.date || !formData.type) {
+        if (!proofFile || !formData.date || !formData.type_fr) {
             setError(t.t('error')); // Basic validation
             return;
         }
@@ -237,7 +237,7 @@ export default function LeakForm({ lang }: LeakFormProps) {
 
             const newLeak: Leak = {
                 date: formData.date,
-                type: formData.type,
+                type_fr: formData.type_fr,
                 type_en: formData.type_en || "",
                 proof_url: proofUrl,
                 contributor,

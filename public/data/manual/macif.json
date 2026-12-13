@@ -29,7 +29,7 @@
   "leaks": [
     {
       "date": "2026-06-07",
-      "type": "Cyberattaque chez le prestataire de tiers payant Almerys : exposition des noms, prénoms, dates de naissance, numéros de sécurité sociale et numéros de contrat santé d'adhérents Macif Santé Prévoyance et de leurs ayants droit",
+      "type_fr": "Cyberattaque chez le prestataire de tiers payant Almerys : exposition des noms, prénoms, dates de naissance, numéros de sécurité sociale et numéros de contrat santé d'adhérents Macif Santé Prévoyance et de leurs ayants droit",
       "type_en": "Cyberattack on third-party payment provider Almerys: exposure of names, dates of birth, social security numbers and health contract numbers of Macif Santé Prévoyance members and their beneficiaries",
       "proof_url": "https://frenchbreaches.com/alertes/macif-via-almerys-mq3cmxw6ulptcooxzn",
       "contributor": "wassym"

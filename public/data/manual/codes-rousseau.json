@@ -48,7 +48,7 @@
   "leaks": [
     {
       "date": "2026-01-26",
-      "type": "Accès non autorisé à l'application Easysystème utilisée par les auto-écoles : données d'élèves potentiellement exposées (nom, sexe, date de naissance, adresse postale, e-mail, téléphone, photo d'identité, numéro NEPH du permis, données ASR, signature). CNIL notifiée sous 72 h et plainte déposée ; élèves prévenus par e-mail le 31 janvier 2026",
+      "type_fr": "Accès non autorisé à l'application Easysystème utilisée par les auto-écoles : données d'élèves potentiellement exposées (nom, sexe, date de naissance, adresse postale, e-mail, téléphone, photo d'identité, numéro NEPH du permis, données ASR, signature). CNIL notifiée sous 72 h et plainte déposée ; élèves prévenus par e-mail le 31 janvier 2026",
       "type_en": "Unauthorised access to the Easysystème app used by driving schools: student data potentially exposed (name, sex, date of birth, postal address, email, phone, ID photo, NEPH licence number, ASR data, signature). CNIL notified within 72 h and complaint filed; students notified by email on 31 January 2026",
       "proof_url": "https://public.codesrousseau.fr/media/faq-eleves-26-01-2026.pdf",
       "contributor": "wassym"

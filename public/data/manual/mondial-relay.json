@@ -24,7 +24,7 @@
   "leaks": [
     {
       "date": "2025-11-23",
-      "type": "accès non autorisés à notre plateforme en ligne dédiée aux e-commerçants pour suivre les colis et demandes clients, ayant entraîné l'exposition de données personnelles",
+      "type_fr": "accès non autorisés à notre plateforme en ligne dédiée aux e-commerçants pour suivre les colis et demandes clients, ayant entraîné l'exposition de données personnelles",
       "proof_url": "https://www.mondialrelay.fr/phishing/",
       "contributor": "noel.b"
     }

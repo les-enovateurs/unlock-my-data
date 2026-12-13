@@ -38,7 +38,7 @@
   "leaks": [
     {
       "date": "2026-03-05",
-      "type": "Incident de sécurité chez le prestataire du système informatique de la Carte Jeune, signalé à la Région le 5 mars 2026 et révélé le 10 mars 2026. Environ 310 000 jeunes concernés, base mise en vente sur le darkweb. Données citées : nom, prénom, coordonnées, photo, établissement scolaire ; l'e-mail d'information envoyé aux bénéficiaires mentionne nom, prénom, date de naissance, adresse e-mail et téléphone.",
+      "type_fr": "Incident de sécurité chez le prestataire du système informatique de la Carte Jeune, signalé à la Région le 5 mars 2026 et révélé le 10 mars 2026. Environ 310 000 jeunes concernés, base mise en vente sur le darkweb. Données citées : nom, prénom, coordonnées, photo, établissement scolaire ; l'e-mail d'information envoyé aux bénéficiaires mentionne nom, prénom, date de naissance, adresse e-mail et téléphone.",
       "type_en": "Security incident at the IT provider of the Carte Jeune system, reported to the Region on 5 March 2026 and revealed on 10 March 2026. About 310,000 young people affected; database put up for sale on the dark web. Data cited: first and last name, contact details, photo, school; the notification e-mail sent to beneficiaries mentions name, date of birth, e-mail address and phone number.",
       "proof_url": "https://www.solutions-numeriques.com/cyberattaque-en-occitanie-les-donnees-de-310-000-jeunes-beneficiaires-de-la-carte-jeune-mises-en-vente-sur-le-darkweb/",
       "media_link": "https://www.solutions-numeriques.com/cyberattaque-en-occitanie-les-donnees-de-310-000-jeunes-beneficiaires-de-la-carte-jeune-mises-en-vente-sur-le-darkweb/",

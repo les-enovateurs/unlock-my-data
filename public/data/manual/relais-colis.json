@@ -36,7 +36,7 @@
   "leaks": [
     {
       "date": "2026-01-15",
-      "type": "Cyberattaque via un prestataire technique, reconnue par Relais Colis mi-janvier 2026 et notifiée à la CNIL. Base d'environ 10 millions de lignes mise en vente : noms, prénoms, noms d'entreprises, adresses postales, téléphones, e-mails. Pas de données bancaires ni de mots de passe selon l'entreprise. L'e-mail de notification du 15 janvier exposait en clair 10 000 adresses e-mail d'autres clients.",
+      "type_fr": "Cyberattaque via un prestataire technique, reconnue par Relais Colis mi-janvier 2026 et notifiée à la CNIL. Base d'environ 10 millions de lignes mise en vente : noms, prénoms, noms d'entreprises, adresses postales, téléphones, e-mails. Pas de données bancaires ni de mots de passe selon l'entreprise. L'e-mail de notification du 15 janvier exposait en clair 10 000 adresses e-mail d'autres clients.",
       "type_en": "Cyberattack through a technical provider, acknowledged by Relais Colis in mid-January 2026 and notified to the CNIL. Database of about 10 million rows put up for sale: names, company names, postal addresses, phone numbers, e-mails. No bank data or passwords according to the company. The 15 January notification e-mail exposed 10,000 other customers' e-mail addresses in plain text.",
       "proof_url": "https://www.mediaterranee.com/1022026-relais-colis-victime-dune-cyberattaque-10-millions-de-donnees-personnelles-dans-la-nature",
       "media_link": "https://www.mediaterranee.com/1022026-relais-colis-victime-dune-cyberattaque-10-millions-de-donnees-personnelles-dans-la-nature",
@@ -44,7 +44,7 @@
     },
     {
       "date": "2026-02-13",
-      "type": "Nouvel incident annoncé par e-mail aux clients concernés (intrusion en janvier 2026 via un identifiant compromis de l'application) : nom, prénom, adresse postale, e-mail, téléphone. Pas de données bancaires ni de mots de passe selon l'entreprise.",
+      "type_fr": "Nouvel incident annoncé par e-mail aux clients concernés (intrusion en janvier 2026 via un identifiant compromis de l'application) : nom, prénom, adresse postale, e-mail, téléphone. Pas de données bancaires ni de mots de passe selon l'entreprise.",
       "type_en": "New incident announced by e-mail to affected customers (intrusion in January 2026 through a compromised application login): name, postal address, e-mail, phone number. No bank data or passwords according to the company.",
       "proof_url": "https://www.phonandroid.com/encore-une-fuite-de-donnees-chez-relais-colis-avec-des-dangers-concrets-pour-les-victimes.html",
       "media_link": "https://www.phonandroid.com/encore-une-fuite-de-donnees-chez-relais-colis-avec-des-dangers-concrets-pour-les-victimes.html",

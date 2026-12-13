@@ -8,7 +8,7 @@ type BlfBreach = {
     source?: string | null; verified_by_manual?: boolean;
 };
 type ContributedLeak = {
-    date: string; type?: string; type_en?: string; proof_url?: string; media_link?: string;
+    date: string; type_fr?: string; type_en?: string; proof_url?: string; media_link?: string;
     contributor?: string; replaces_breach_date?: string;
 };
 
