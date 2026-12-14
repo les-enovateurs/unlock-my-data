@@ -12,7 +12,7 @@ const T = {
     fr: {
         relevant: "Pertinente", notRelevant: "Pas pertinente",
         propose: "Proposer une alternative…", create: (v: string) => `Proposer « ${v} »`,
-        thanks: "Merci ! Un bénévole relira votre avis avant tout ajout.",
+        thanks: "Merci ! Un bénévole relira votre avis avant tout ajout.",
         failed: "Envoi impossible pour le moment.",
     },
     en: {

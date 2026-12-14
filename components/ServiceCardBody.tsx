@@ -28,7 +28,7 @@ const T: Record<string, Record<string, string>> = {
         accessEasy: "Facile",
         accessMedium: "Moyen",
         accessHard: "Difficile",
-        accessHelp: "Facile : export en ligne. Difficile : pièce d'identité exigée.",
+        accessHelp: "Facile : export en ligne. Difficile : pièce d'identité exigée.",
         outsideEULabel: "Données hors UE",
         permsLabel: "Permissions sensibles",
         yes: "Oui",

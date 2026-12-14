@@ -16,8 +16,9 @@ import { useEffect, useRef, type ReactNode } from "react";
 const plain = (s: string) => s.replace(/\*\*|<\/?(?:u|sup)>/g, "");
 
 export default function PolicySourcePane({
-  text, activeSpan, matchesAnalysis, lang, toolbar,
+  id, text, activeSpan, matchesAnalysis, lang, toolbar,
 }: {
+  id?: string;
   text: string;
   activeSpan: [number, number] | null;
   matchesAnalysis: boolean;
@@ -46,7 +47,7 @@ export default function PolicySourcePane({
   const after = activeSpan ? plain(text.slice(activeSpan[1])) : "";
 
   return (
-    <div className="umd-card" style={{ padding: 0, overflow: "hidden", display: "flex", flexDirection: "column", position: "sticky", top: "var(--pane-top, 12px)", bottom: "var(--pane-bottom, auto)", alignSelf: "start", height: "var(--pane-h, calc(100vh - 120px))", zIndex: 1 }}>
+    <div id={id} className="umd-card" style={{ padding: 0, overflow: "hidden", display: "flex", flexDirection: "column", position: "sticky", top: "var(--pane-top, 12px)", bottom: "var(--pane-bottom, auto)", alignSelf: "start", height: "var(--pane-h, calc(100vh - 120px))", zIndex: 1 }}>
       <div style={{ padding: "10px 14px", borderBottom: "1px solid var(--slate-200)", background: "var(--slate-50)", display: "flex", alignItems: "center", gap: 10 }}>
         <b style={{ fontSize: 12 }}>{lang === "fr" ? "Texte analysé" : "Analysed text"}</b>
         {toolbar}

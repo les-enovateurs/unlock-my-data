@@ -12,7 +12,7 @@ const T = {
     fr: {
         pill: "Soutenir",
         title: "Gardez Unlock My Data libre et gratuit",
-        lead: "Unlock My Data est porté par l'association Les e-novateurs. Pas de publicité, pas de pisteur, pas de données revendues : le site vit grâce aux dons, aux bénévoles et aux structures qui nous font confiance.",
+        lead: "Unlock My Data est porté par l'association Les e-novateurs. Pas de publicité, pas de pisteur, pas de données revendues : le site vit grâce aux dons, aux bénévoles et aux structures qui nous font confiance.",
         whyTitle: "Pourquoi nous soutenir",
         why: [
             { title: "Indépendant", text: "Aucune entreprise analysée ne nous finance. Nos fiches disent ce que font les services, sans arrangement." },
@@ -20,13 +20,13 @@ const T = {
             { title: "Respectueux", text: "Le site ne vous piste pas. Les e-mails de suppression partent de votre propre messagerie." },
         ],
         donateTitle: "Faire un don",
-        donateText: "Un don mensuel, même de quelques euros, nous permet de prévoir : mettre à jour les fiches, suivre les sanctions, publier des études. Un don ponctuel aide aussi.",
-        donateNote: "66 % de votre don est déductible de vos impôts : un don de 10 € par mois vous revient à 3,40 €. Le reçu fiscal est envoyé automatiquement par J'aime l'info, notre partenaire de gestion des dons. Don mensuel sans engagement, arrêt en un clic.",
+        donateText: "Un don mensuel, même de quelques euros, nous permet de prévoir : mettre à jour les fiches, suivre les sanctions, publier des études. Un don ponctuel aide aussi.",
+        donateNote: "66 % de votre don est déductible de vos impôts : un don de 10 € par mois vous revient à 3,40 €. Le reçu fiscal est envoyé automatiquement par J'aime l'info, notre partenaire de gestion des dons. Don mensuel sans engagement, arrêt en un clic.",
         waysTitle: "Autres façons d'aider",
         ways: {
             member: { title: "Devenir adhérent", text: "Découvrez l'association, ses projets et comment la rejoindre, comme bénévole ou comme adhérent.", cta: "Nous rejoindre" },
-            company: { title: "Mécénat d'entreprise", text: "Votre entreprise partage nos valeurs ? Soutenez un outil d'intérêt public.", cta: "Nous écrire" },
-            grants: { title: "Fondations et appels à projets", text: "Votre fondation soutient le numérique responsable, la vie privée ou l'éducation aux médias ? Parlons-en.", cta: "Nous écrire" },
+            company: { title: "Mécénat d'entreprise", text: "Votre entreprise partage nos valeurs ? Soutenez un outil d'intérêt public.", cta: "Nous écrire" },
+            grants: { title: "Fondations et appels à projets", text: "Votre fondation soutient le numérique responsable, la vie privée ou l'éducation aux médias ? Parlons-en.", cta: "Nous écrire" },
             workshop: { title: "Organiser un atelier", text: "Pour votre entreprise, votre école, votre médiathèque ou votre collectivité.", cta: "Voir les ateliers" },
             contribute: { title: "Donner de votre temps", text: "Analysez un service, relisez une fiche ou mettez à jour un guide. Aucune compétence technique requise.", cta: "Contribuer" },
             share: { title: "Faire connaître", text: "Parlez-en autour de vous ou affichez nos analyses sur votre site.", cta: "Intégrer nos analyses" },

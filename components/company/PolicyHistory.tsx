@@ -31,7 +31,7 @@ const T = {
         title: "Ce qui a changé dans sa politique",
         sub: "Changements repérés par notre veille hebdomadaire, résumés en clair et relus avant publication.",
         detected: (d: string) => `Repéré le ${d}`,
-        printed: (a: string, b: string) => `date affichée : ${a} → ${b}`,
+        printed: (a: string, b: string) => `date affichée : ${a} → ${b}`,
         added: (n: number) => `${n} passage${n > 1 ? "s" : ""} ajouté${n > 1 ? "s" : ""}`,
         removed: (n: number) => `${n} passage${n > 1 ? "s" : ""} retiré${n > 1 ? "s" : ""}`,
         gone: (n: number) => (n > 1 ? "Phrases citées ici qui ont disparu" : "Phrase citée ici qui a disparu"),

@@ -84,9 +84,9 @@ const COPY = {
     groupTracker: "Seulement via des traceurs",
     colon: " : ",
     legendEu: "Union européenne (RGPD)",
-    legendWidth: "épaisseur : nombre d'applications",
+    legendWidth: "épaisseur : nombre d'applications",
     countryLabel: (name: string, n: number) => `${name} ${n} application${n > 1 ? "s" : ""}`,
-    caption: "Pays d'un traceur : siège de la société qui l'édite, d'après une source officielle.",
+    caption: "Pays d'un traceur : siège de la société qui l'édite, d'après une source officielle.",
   },
   en: {
     you: "You",
@@ -439,6 +439,8 @@ export default function DataRadar({
 
   return (
     <div className={`grid border-y border-umd-slate-200 md:h-[calc(100svh-5rem)] md:min-h-[560px] ${picker ? "md:grid-cols-[minmax(0,1fr)_400px]" : ""}`}>
+      {/* The legend sits under the map on phones: pinned over it, it hid the southern labels. */}
+      <div className="relative md:h-full md:min-h-0">
       <div
         ref={mapRef}
         className="relative h-[60svh] min-h-[380px] overflow-x-auto overflow-y-hidden md:h-full"
@@ -520,8 +522,9 @@ export default function DataRadar({
             <text x={home[0]} y={home[1] + 30} textAnchor="middle" fontSize={16} fontWeight={700} fill="#fff">{c.you}</text>
           </svg>
         )}
+      </div>
 
-        <div className="sticky bottom-0 left-0 flex w-max max-w-full flex-wrap gap-x-5 gap-y-1.5 rounded-tr-xl bg-[#0b0e1a]/85 px-4 py-2.5 text-xs text-white/85 md:absolute">
+        <div className="flex flex-wrap gap-x-5 gap-y-1.5 bg-[#0b0e1a] px-4 py-2.5 text-xs text-white/85 md:absolute md:bottom-0 md:left-0 md:w-max md:max-w-full md:rounded-tr-xl md:bg-[#0b0e1a]/85">
           <span className="inline-flex items-center gap-2">
             <svg width="28" height="8" aria-hidden="true"><line x1="0" y1="4" x2="28" y2="4" stroke={C.red} strokeWidth="3" /></svg>
             {c.legendDeclared}

@@ -87,7 +87,7 @@ export default function CleanUpAuditClient({ params }: { params: { suiteId: stri
 
     return (
         <div className="min-h-screen bg-umd-slate-50">
-            <div className="max-w-[860px] mx-auto px-6 pt-8 pb-28">
+            <div className="max-w-[860px] mx-auto px-4 sm:px-6 pt-8 pb-28">
                 <CleanUpStepper current="audit" />
 
                 <div className="mb-[22px]">
@@ -108,7 +108,7 @@ export default function CleanUpAuditClient({ params }: { params: { suiteId: stri
                         <div className="flex-1 min-w-0">
                             <div className="font-display font-bold text-lg">{currentSuite.name}</div>
                             <div className="text-[12.5px] text-umd-slate-500">
-                                {childCount} {childCount > 1 ? "services concernés" : "service concerné"}
+                                {childCount > 1 ? t.t("servicesMany", { n: String(childCount) }) : t.t("servicesOne")}
                             </div>
                         </div>
                         {parentTotal > 0 && (
@@ -116,7 +116,7 @@ export default function CleanUpAuditClient({ params }: { params: { suiteId: stri
                         )}
                     </div>
 
-                    <div className="p-[22px] flex flex-col gap-[18px]">
+                    <div className="p-4 sm:p-[22px] flex flex-col gap-[18px]">
                         {/* Volume total */}
                         <div className="bg-umd-green-50 border border-umd-green-200 rounded-2xl p-4">
                             <label className="block font-bold text-sm text-umd-green-700 mb-2.5">{t.t("auditTotalLabel")}</label>
@@ -124,7 +124,7 @@ export default function CleanUpAuditClient({ params }: { params: { suiteId: stri
                                 <input
                                     type="number"
                                     step="any"
-                                    placeholder="Ex : 15"
+                                    placeholder={t.t("examplePlaceholder", { n: "15" })}
                                     className="umd-input font-bold text-lg"
                                     value={usedVolumes[currentSuite.id] || ""}
                                     onChange={e => setUsedVolumes({ ...usedVolumes, [currentSuite.id]: e.target.value })}
@@ -197,13 +197,13 @@ export default function CleanUpAuditClient({ params }: { params: { suiteId: stri
                 </div>
 
                 {/* NAV */}
-                <div className="flex justify-between items-center gap-3.5 mt-7">
-                    <button onClick={handleBack} className="umd-btn umd-btn-ghost cursor-pointer">
+                <div className="flex flex-col-reverse items-stretch gap-3 mt-7 sm:flex-row sm:justify-between sm:items-center sm:gap-3.5">
+                    <button onClick={handleBack} className="umd-btn umd-btn-ghost cursor-pointer self-start sm:self-auto">
                         <ChevronLeft className="w-4 h-4" />
                         {t.t("back")}
                     </button>
 
-                    <div className="flex items-center gap-2.5">
+                    <div className="flex items-center gap-2.5 max-sm:w-full">
                         {suites.length > 1 && (
                             <div className="hidden md:flex items-center gap-1.5">
                                 <button
@@ -234,7 +234,7 @@ export default function CleanUpAuditClient({ params }: { params: { suiteId: stri
                                 </button>
                             </div>
                         )}
-                        <button onClick={handleNext} className="umd-btn umd-btn-safe umd-btn-lg cursor-pointer">
+                        <button onClick={handleNext} className="umd-btn umd-btn-safe umd-btn-lg cursor-pointer max-sm:w-full">
                             {t.t("auditNextBtn")} <ArrowRight className="w-5 h-5" />
                         </button>
                     </div>

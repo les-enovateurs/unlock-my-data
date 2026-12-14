@@ -3,8 +3,8 @@ import { Heart } from "lucide-react";
 
 const T = {
     fr: {
-        title: "Cet outil vous a été utile ?",
-        text: "Unlock My Data est gratuit, sans publicité ni pisteur, et tenu par une association. Un don, même petit, nous aide à continuer : 66 % est déductible de vos impôts.",
+        title: "Cet outil vous a été utile ?",
+        text: "Unlock My Data est gratuit, sans publicité ni pisteur, et tenu par une association. Un don, même petit, nous aide à continuer : 66 % est déductible de vos impôts.",
         cta: "Soutenir l'association",
         href: "/soutenir",
     },

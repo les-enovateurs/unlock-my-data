@@ -3,41 +3,41 @@
         "back": "Retour aux ateliers",
         "hero": {
             "chip": "Atelier pratique",
-            "h1a": "Mes données ont fuité ?",
+            "h1a": "Mes données ont fuité ?",
             "h1b": "Réagir et sécuriser",
             "lead": "Ce guide interactif vous accompagne pas-à-pas pour sécuriser vos comptes. Que vous ayez reçu une alerte ou que vous souhaitiez simplement vérifier.",
-            "duration": "Durée : 1 h",
-            "prereq": "Pré-requis : une feuille et un stylo"
+            "duration": "Durée : 1 h",
+            "prereq": "Pré-requis : une feuille et un stylo"
         },
         "step1": {
             "title": "Identifier votre situation",
             "scenarioA": {
-                "title": "Situation A : j'ai reçu une alerte",
+                "title": "Situation A : j'ai reçu une alerte",
                 "badge": "Cas confirmé",
                 "p": "Vous avez reçu un email ou un SMS officiel vous informant d'une fuite.",
-                "exampleLabel": "Exemple de message :",
+                "exampleLabel": "Exemple de message :",
                 "exampleText": "« Bonjour, nous avons détecté un accès non autorisé à nos systèmes. Vos données personnelles (nom, email) sont concernées… »"
             },
             "scenarioB": {
-                "title": "Situation B : j'ai un doute",
+                "title": "Situation B : j'ai un doute",
                 "badge": "Vérification",
                 "p": "Pas d'alerte officielle, mais vous voulez vérifier si votre email apparaît dans des bases de données piratées.",
                 "button": "Vérifier sur Have I Been Pwned",
                 "caption": "Service sécurisé de référence. Entrez votre email, le site vous dira si vos données ont déjà fuité."
             },
             "scenarioC": {
-                "title": "Situation C : je m'exerce",
+                "title": "Situation C : je m'exerce",
                 "badge": "Exercice",
-                "p": "Rien à signaler ? C'est le meilleur moment pour agir. Choisissez un service critique pour dérouler l'atelier."
+                "p": "Rien à signaler ? C'est le meilleur moment pour agir. Choisissez un service critique pour dérouler l'atelier."
             },
             "sheet": {
-                "title": "Action : préparez votre feuille de suivi",
+                "title": "Action : préparez votre feuille de suivi",
                 "p1": "Pour ne pas vous perdre, recopiez ce tableau. En ligne 1, notez le service concerné (scénarios A & C) ou le ",
                 "pBold": "résultat de votre recherche",
-                "p2": " (scénario B : notez le nom du site qui apparaît en rouge, ou « RAS » si tout est vert).",
+                "p2": " (scénario B : notez le nom du site qui apparaît en rouge, ou « RAS » si tout est vert).",
                 "th1": "Service / Résultat",
                 "th2": "Risque",
-                "th3": "Nouveau mot de passe ?",
+                "th3": "Nouveau mot de passe ?",
                 "th4": "Date & heure",
                 "row1c1": "1. [Service / résultat Have I Been Pwned]",
                 "row1c2": "Origine",
@@ -52,17 +52,17 @@
         },
         "step2": {
             "title": "Comprendre les risques",
-            "card1Title": "C'est quoi une « fuite » ?",
+            "card1Title": "C'est quoi une « fuite » ?",
             "card1P1": "C'est une perte, altération ou divulgation non autorisée de données personnelles. Elle peut être ",
             "card1Bold1": "accidentelle",
             "card1P2": " (panne serveur, erreur d'envoi) ou",
             "card1Bold2": " malveillante",
             "card1P3": " (cyberattaque).",
-            "card2Title": "Comment le savoir ?",
+            "card2Title": "Comment le savoir ?",
             "card2P1": "Selon l'article 34 du RGPD, l'entreprise ",
             "card2Bold": "doit vous informer",
-            "card2P2": " en cas de risque élevé (email, SMS, ou bandeau sur leur site). L'alerte doit préciser : nature de la fuite, conséquences et contact DPO.",
-            "statsTitle": "Pourquoi c'est grave ? (stats CNIL / Harris 2024)",
+            "card2P2": " en cas de risque élevé (email, SMS, ou bandeau sur leur site). L'alerte doit préciser : nature de la fuite, conséquences et contact DPO.",
+            "statsTitle": "Pourquoi c'est grave ? (stats CNIL / Harris 2024)",
             "statL1": "des Français touchés",
             "statL2": "préjudice moyen",
             "statL3": "si fraude à l'identité"
@@ -71,7 +71,7 @@
             "title": "Comment agit un pirate après une fuite",
             "stepsTitle": "Les étapes",
             "steps": [
-                "Le pirate récupère une liste email : mot de passe.",
+                "Le pirate récupère une liste email : mot de passe.",
                 "Il teste ces paires automatiquement sur beaucoup de sites (Amazon, banque, email).",
                 "Quand une paire marche, il prend le contrôle du compte (change le mot de passe).",
                 "Il cherche ensuite l'email pour réinitialiser d'autres comptes.",
@@ -80,8 +80,8 @@
             "dangerTitle": "Pourquoi c'est dangereux — et quoi faire",
             "danger": [
                 "Un seul compte compromis peut permettre d'accéder à beaucoup d'autres.",
-                "Les attaques sont rapides et automatisées : il faut agir vite.",
-                "Priorisez : changez d'abord votre email, puis la banque, les impôts et la santé.",
+                "Les attaques sont rapides et automatisées : il faut agir vite.",
+                "Priorisez : changez d'abord votre email, puis la banque, les impôts et la santé.",
                 "Déconnectez tous les appareils et activez la double connexion (2FA).",
                 "Utilisez un coffre (gestionnaire de mots de passe) pour avoir des mots uniques."
             ]
@@ -108,7 +108,7 @@
                 "mockTitle": "Connexion",
                 "mockEmail": "Email",
                 "mockBtn": "Se connecter",
-                "mockForgot": "Mot de passe oublié ?",
+                "mockForgot": "Mot de passe oublié ?",
                 "pmTitle": "Comprendre le gestionnaire de mots de passe",
                 "pmYou": "Vous",
                 "pmVault": "Coffre-fort",
@@ -116,12 +116,12 @@
                 "pmCap1": "Vous ne retenez qu'",
                 "pmCapBold": "UN SEUL",
                 "pmCap2": " mot de passe (celui du coffre). Le coffre retient tous les autres pour vous.",
-                "pmWhyTitle": "Pourquoi l'utiliser ?",
+                "pmWhyTitle": "Pourquoi l'utiliser ?",
                 "pmWhy1": "Plus besoin de retenir 50 mots de passe.",
                 "pmWhy2a": "Chaque site a un code impossible à deviner (ex. ",
                 "pmWhy2b": ").",
                 "pmWhy3": "Si un site fuite, seul ce site est touché.",
-                "brTitle": "Et si je garde mes mots de passe dans le navigateur ?",
+                "brTitle": "Et si je garde mes mots de passe dans le navigateur ?",
                 "brP": "C'est très pratique, mais moins sûr qu'un vrai coffre. Voici pourquoi, et quoi faire.",
                 "brRisksLabel": "Risques simples",
                 "brRisk1a": "Quelqu'un peut ",
@@ -142,27 +142,27 @@
                 "ol2Bold": "Changez",
                 "ol2Text": " le mot de passe sur les comptes critiques (email, banque, impôts, santé) en priorité.",
                 "listTitle": "Petite liste des services que vous utilisez peut-être",
-                "li1Label": "Messagerie :",
+                "li1Label": "Messagerie :",
                 "li1Rest": " Gmail, Outlook, Yahoo",
-                "li2Label": "Banque / paiement :",
+                "li2Label": "Banque / paiement :",
                 "li2Rest": " Crédit Mutuel, LCL, Crédit Agricole, La Banque Postale, PayPal",
-                "li3Label": "Administratif :",
+                "li3Label": "Administratif :",
                 "li3Rest": " impots.gouv.fr, Ameli, CAF",
-                "li4Label": "Réseaux sociaux :",
+                "li4Label": "Réseaux sociaux :",
                 "li4Rest": " Facebook, Instagram, X, LinkedIn",
-                "li5Label": "Commerce :",
+                "li5Label": "Commerce :",
                 "li5Rest": " Amazon, Vinted, Cdiscount, Temu",
-                "li6Label": "Stockage :",
+                "li6Label": "Stockage :",
                 "li6Rest": " Google Drive, iCloud, OneDrive",
                 "note": "Écrivez ces services sur votre feuille et cochez-les une fois le mot de passe changé."
             },
             "acc3": {
                 "title": "3. Surveillance des comptes",
-                "bankTitle": "Fuite bancaire (IBAN / CB) ?",
-                "bankP1": "Surveillez vos comptes. Au moindre mouvement suspect : ",
+                "bankTitle": "Fuite bancaire (IBAN / CB) ?",
+                "bankP1": "Surveillez vos comptes. Au moindre mouvement suspect : ",
                 "bankBold": "opposition immédiate",
                 "bankP2": ". Informez votre banque de la fuite pour qu'elle renforce la vigilance.",
-                "suspTitle": "Activité suspecte ?",
+                "suspTitle": "Activité suspecte ?",
                 "suspP": "Vérifiez l'historique de connexion, les commandes récentes, ou les messages envoyés depuis votre compte."
             },
             "acc4": {
@@ -173,14 +173,14 @@
                 "note2": " d'opérations bancaires urgentes par téléphone. En cas de doute, raccrochez et rappelez le numéro officiel de votre banque."
             },
             "acc5": {
-                "title": "Contribuer : signaler la fuite à la communauté",
+                "title": "Contribuer : signaler la fuite à la communauté",
                 "p": "Si vous le pouvez, signalez cette fuite pour prévenir d'autres personnes. Ne partagez jamais d'informations sensibles (mot de passe, pièce d'identité) dans un signalement public.",
                 "p2": "Le signalement centralise les incidents, alerte d'autres utilisateurs et améliore les ressources d'aide.",
                 "btn": "Signaler une fuite"
             }
         },
         "kit": {
-            "title": "Ne plus subir : le kit de survie",
+            "title": "Ne plus subir : le kit de survie",
             "lead": "Voici les réflexes à mettre en place dès maintenant pour que la prochaine fuite ait moins d'impact.",
             "c1Title": "1. Justificatifs sécurisés",
             "c1P1": "N'envoyez plus jamais votre CNI ou RIB « nus ». Utilisez ",
@@ -188,7 +188,7 @@
             "c1P2": " (service de l'État) pour ajouter un filigrane de protection.",
             "c1Btn": "Filigrane Facile",
             "c2Title": "2. Hygiène des mots de passe",
-            "c2P": "Impossible de tout retenir ? C'est normal. Utilisez un gestionnaire de mots de passe certifié par l'ANSSI.",
+            "c2P": "Impossible de tout retenir ? C'est normal. Utilisez un gestionnaire de mots de passe certifié par l'ANSSI.",
             "c3Title": "3. Paiements uniques",
             "c3P1": "Sur les sites de commerce, n'enregistrez pas votre carte. Utilisez des ",
             "c3Bold": "« e-cartes bleues »",
@@ -200,10 +200,10 @@
             "toggle": "Sources et références officielles",
             "li": [
                 "Règlement (UE) 2016/679 (RGPD) — articles 33 & 34",
-                "CNIL : sondage « Les Français, leurs données et le consentement » (Harris Interactive, déc. 2024)",
-                "ANSSI : liste des produits certifiés",
-                "Cybermalveillance.gouv.fr : fiches réflexes fuite de données",
-                "Communiqués officiels : France Travail (oct. 2025), Pajemploi (nov. 2025), opérateurs télécom"
+                "CNIL : sondage « Les Français, leurs données et le consentement » (Harris Interactive, déc. 2024)",
+                "ANSSI : liste des produits certifiés",
+                "Cybermalveillance.gouv.fr : fiches réflexes fuite de données",
+                "Communiqués officiels : France Travail (oct. 2025), Pajemploi (nov. 2025), opérateurs télécom"
             ]
         }
     },

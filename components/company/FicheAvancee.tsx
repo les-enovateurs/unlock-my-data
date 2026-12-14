@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { Fragment, useEffect, useRef, useState } from "react";
 import {
     CATEGORY_META, CATEGORY_ORDER, HEALTH_THEMES, healthTheme, healthThemesOf,
     permissionCategory, shortName,
@@ -36,7 +36,7 @@ import { loadPolicyText, type PolicyText } from "@/components/review/policyText"
 import { resolveSpan } from "@/components/review/policyReviewModel";
 import PolicyHistory, { type PolicyChange } from "./PolicyHistory";
 import UsefulCounter from "./UsefulCounter";
-import { KeyQuoteCard, quoteIn, type KeyQuote, type KeyQuoteEntry } from "./KeyQuotes";
+import { KeyQuoteCard, keyQuotesCredit, quoteIn, type KeyQuote, type KeyQuoteEntry } from "./KeyQuotes";
 
 /* ---------- Types (props prepared server-side in manual.tsx) ---------- */
 
@@ -275,7 +275,7 @@ const TR: Record<string, Record<string, string>> = {
         group: "Groupe",
         getData: "Récupérer mes données",
         exposure: "Mon exposition",
-        alternative: "Une alternative ?",
+        alternative: "Une alternative ?",
         yesOnline: "Oui, en ligne",
         yesEmail: "Oui, par e-mail",
         yesPostal: "Oui, par courrier",
@@ -337,12 +337,12 @@ const TR: Record<string, Record<string, string>> = {
         labMinSdkSpec: "Android minimum",
         labScopeMerged: "Poids de l'archive complète, parts de configuration incluses.",
         chartWeightTitle: "Le poids, version après version",
-        chartWeightSub: "Chaque point est une version que nous avons téléchargée et mesurée. L'axe suit les versions, pas le calendrier : nos collectes sont manuelles et irrégulières.",
+        chartWeightSub: "Chaque point est une version que nous avons téléchargée et mesurée. L'axe suit les versions, pas le calendrier : nos collectes sont manuelles et irrégulières.",
         chartWeightCaption: "{n} versions mesurées, {p} % entre la première et la dernière.",
         chartWeightAria: "Poids du binaire de la version {a} à la version {b}, de {x} à {y}.",
         chartVariantNote: "Un segment en pointillé sépare deux paquets de nature différente — l'écart qu'il enjambe vient de l'empaquetage, pas de l'application.",
         chartVariantCell: "autre variante",
-        chartScopeNote: "{n} relevé(s) écarté(s) : paquet d'un autre format, dont le poids ne se compare pas à celui-ci.",
+        chartScopeNote: "{n} relevé(s) écarté(s) : paquet d'un autre format, dont le poids ne se compare pas à celui-ci.",
         chartAbis: "{n} architecture(s)",
         chartTable: "Voir les chiffres",
         chartColVersion: "Version",
@@ -374,7 +374,7 @@ const TR: Record<string, Record<string, string>> = {
         labSizeDown: "Poids du binaire en baisse de {n}",
         labHostsTitle: "Sociétés tierces inscrites dans l'application",
         labHostsSub: "{d} domaines, {n} adresses au total.",
-        labHostsCaveat: "Les adresses sont présentes dans l'application ; cela ne veut pas dire qu'elle les contacte à chaque usage.",
+        labHostsCaveat: "Les adresses sont présentes dans l'application ; cela ne veut pas dire qu'elle les contacte à chaque usage.",
         labHostsCountryNote: "Le pays est celui du siège de la société, pas celui où vos données sont traitées. Les domaines sans nom sont ceux qu'Unlock My Data n'a pas pu attribuer avec certitude.",
         labHostAddresses: "{n} adresse",
         labHostAddressesP: "{n} adresses",
@@ -442,20 +442,20 @@ const TR: Record<string, Record<string, string>> = {
         easeOf: "sur",
         notRated: "Non notée",
         missingTitle: "Exemples manquants",
-        missingDesc: "Le format de réponse et des captures de la démarche ne sont pas encore documentés. Vous l'avez faite ? Partagez vos exemples.",
+        missingDesc: "Le format de réponse et des captures de la démarche ne sont pas encore documentés. Vous l'avez faite ? Partagez vos exemples.",
         contribute: "Contribuer à la fiche",
         breachesTitle: "Fuites de données",
         noBreaches: "Aucune fuite recensée pour ce service, ni par Have I Been Pwned, ni par Bonjour la Fuite, ni par nos contributeurs.",
-        srcHibp: "Source : Have I Been Pwned",
-        srcBlf: "Source : Bonjour la Fuite",
+        srcHibp: "Source : Have I Been Pwned",
+        srcBlf: "Source : Bonjour la Fuite",
         srcContributor: "Signalée par {name}",
         srcContributorAnon: "Signalée par un contributeur",
         sensitive: "Données sensibles",
         linkN: "Lien {n}",
         vulnsTitle: "Failles signalées",
         vulnsSub: "Failles déjà publiques, signalées par nos contributeurs.",
-        vulnRisk: "Risque :",
-        vulnMitigation: "Se protéger :",
+        vulnRisk: "Risque :",
+        vulnMitigation: "Se protéger :",
         reportedBy: "Signalée par {name}",
         intrusion: "Intrusion",
         scrape: "Extraction massive",
@@ -480,7 +480,7 @@ const TR: Record<string, Record<string, string>> = {
         euFinesTotal: "Total des amendes",
         euFinesCount: "Amendes recensées",
         euFinesTopCountry: "Autorité la plus active",
-        euFinesCountries: "Autorités ayant sanctionné :",
+        euFinesCountries: "Autorités ayant sanctionné :",
         euFinesCountryCount: "{c} ({n})",
         euFinesNoAmountNote: "{n} amende sans montant publié.",
         euFinesNoAmountNotePlural: "{n} amendes sans montant publié.",
@@ -492,37 +492,37 @@ const TR: Record<string, Record<string, string>> = {
         euFinesNone: "Aucune amende retenue",
         euFinesDecision: "Voir la décision",
         euFinesOriginal: "Source du régulateur",
-        euFinesCredit: "Données :",
+        euFinesCredit: "Données :",
         noSanction: "Aucune sanction directe à ce jour",
         sanctioned: "Sanctionné par la CNIL",
         context: "Contexte.",
         createdOn: "Fiche créée le {d} par {b}",
         updatedOn: "Mise à jour le {d} par {b}",
-        techSource: "Analyse technique : Exodus Privacy, rapport du {d}",
+        techSource: "Analyse technique : Exodus Privacy, rapport du {d}",
         labSource: "Binaire analysé par Unlock My Data le {d}, version {v}",
-        finesSource: "Amendes européennes : enforcementtracker.com, données récupérées le {d}",
+        finesSource: "Amendes européennes : enforcementtracker.com, données récupérées le {d}",
         seeFiche: "Voir la fiche",
         mailCopyBtn: "Préparer l'e-mail de demande",
         mailDeleteBtn: "Préparer l'e-mail de suppression",
         mailCopyTitle: "Modèle de mail · accès aux données ·",
         mailDeleteTitle: "Modèle de mail · suppression ·",
-        mailTo: "À :",
+        mailTo: "À :",
         mailNoRecipient: "adresse à trouver sur le service",
-        mailSubjectLabel: "Objet :",
+        mailSubjectLabel: "Objet :",
         mailCopy: "Copier le mail",
-        mailCopied: "Copié !",
+        mailCopied: "Copié !",
         mailSend: "Ouvrir Appli Mail",
-        mailOpenVia: "Ou ouvrir avec :",
+        mailOpenVia: "Ou ouvrir avec :",
         anaAnalysedOn: "analysée le",
         anaReduce: "Réduire",
         anaVerified: "Vérifié",
         anaToReverify: "À re-vérifier",
-        anaPixelsUnreliable: "Extraction incomplète : ce résultat n'est pas fiable.",
+        anaPixelsUnreliable: "Extraction incomplète : ce résultat n'est pas fiable.",
         anaStatusNeedsReview: "Relecture en cours",
         anaStatusProcessed: "Traité par l'IA",
         anaStatusReviewed: "Relu par un humain",
         anaStatusPublished: "Publié",
-        anaSource: "Analyse de la politique de confidentialité : Mistral Large, le {d}",
+        anaSource: "Analyse de la politique de confidentialité : Mistral Large, le {d}",
         anaSourceReviewed: "Analyse relue et vérifiée par un humain, le {d}",
         keyQuotesTitle: "Ce que dit sa politique",
         keyQuotesSub: "Phrases copiées mot pour mot dans la politique de {n}, relues par notre équipe.",
@@ -2027,7 +2027,7 @@ function TabGouv({ p, t }: { p: FicheProps; t: ReturnType<typeof useT> }) {
                 </p>
                 {p.quote && (
                     <blockquote className="umd-quotebox">
-                        « {p.quote} »
+                        « {quoteLines(p.quote).map((line, i) => <Fragment key={i}>{i > 0 && <br />}{line}</Fragment>)} »
                         <cite>— {t("privacyPolicy")} {p.name}</cite>
                     </blockquote>
                 )}
@@ -2167,21 +2167,29 @@ function TabDonnees({ a, lang, focus, keyQuotes, history = [], name, t }: {
         showKey(keyQuotes!.quotes[i]);
     };
 
+    // On a phone the pane sits under the quotes, so the button has to bring it into view.
+    const revealPaneOnPhone = () => {
+        const pane = document.getElementById("policy-pane");
+        if (!pane || window.matchMedia("(min-width: 1024px)").matches) return;
+        window.scrollTo({ top: pane.getBoundingClientRect().top + window.scrollY - 88 });
+    };
+
     const quotesBlock = (keyQuotes || history.length > 0) && (<>
         {keyQuotes && <KeyQuotesSection entry={keyQuotes} name={name} lang={lang} t={t}
             action={(q, i) => policy && (
                 <button type="button" className={"umd-btn umd-btn-sm w-fit " + (isShown(q) ? "umd-btn-primary" : "umd-btn-outline")}
-                    aria-pressed={isShown(q)} onClick={() => showKey(q)} id={`quote-${i}`}>
+                    aria-pressed={isShown(q)} onClick={() => { showKey(q); revealPaneOnPhone(); }} id={`quote-${i}`}>
                     <FileText aria-hidden="true" />{t("keyQuotesShow")}
                 </button>
             )} />}
         <PolicyHistory changes={history} lang={lang} />
     </>);
-    // Mobile: the quotes come first and the text pane docks at the bottom of the screen,
-    // the list scrolling above it. Desktop: the pane sticks under the site header (76px).
+    // Mobile: the quotes come first and the text pane follows in the flow. Docked at the
+    // bottom it kept 42% of a phone screen over the quotes. Desktop: the pane sticks under
+    // the site header (76px).
     const withPolicy = (content: React.ReactNode) => !paneText ? content : (
-        <div className="grid gap-6 lg:grid-cols-2 items-start [--pane-top:auto] [--pane-bottom:8px] [--pane-h:42vh] lg:[--pane-top:84px] lg:[--pane-bottom:auto] lg:[--pane-h:calc(100vh-110px)]">
-            <PolicySourcePane text={paneText.text} activeSpan={activeSpan} matchesAnalysis={paneText.matchesAnalysis} lang={lang === "fr" ? "fr" : "en"}
+        <div className="grid gap-6 lg:grid-cols-2 items-start [--pane-top:auto] [--pane-bottom:auto] [--pane-h:70svh] lg:[--pane-top:84px] lg:[--pane-bottom:auto] lg:[--pane-h:calc(100vh-110px)]">
+            <PolicySourcePane id="policy-pane" text={paneText.text} activeSpan={activeSpan} matchesAnalysis={paneText.matchesAnalysis} lang={lang === "fr" ? "fr" : "en"}
                 toolbar={quoteCount > 1 && (
                     <span className="ml-auto flex items-center gap-1 text-[12px] text-umd-slate-600">
                         <button type="button" className="umd-btn umd-btn-sm umd-btn-outline" aria-label={t("keyQuotesPrev")} onClick={() => step(-1)}>
@@ -2212,10 +2220,11 @@ function KeyQuotesSection({ entry, name, lang, action, t }: {
         <section className="mb-7">
             <SecHead first title={t("keyQuotesTitle")} sub={t("keyQuotesSub", { n: name })} />
             <div className="flex flex-col gap-3">
-                {entry.quotes.map((q, i) => <KeyQuoteCard key={i} q={q} name={name} agent={entry.agent} lang={lang} action={action(q, i)} />)}
+                {entry.quotes.map((q, i) => <KeyQuoteCard key={i} q={q} name={name} lang={lang} action={action(q, i)} />)}
             </div>
+            <p className="text-[12px] text-umd-slate-600 mt-2.5 m-0">{keyQuotesCredit(entry, lang)}</p>
             {entry.archive_url && checked && (
-                <p className="text-[12px] text-umd-slate-600 mt-2.5 m-0">
+                <p className="text-[12px] text-umd-slate-600 mt-1 m-0">
                     <a href={entry.archive_url} rel="noopener noreferrer" target="_blank">{t("keyQuotesArchive", { d: fmtDate(checked, lang) })}</a>
                 </p>
             )}
@@ -2226,6 +2235,12 @@ function KeyQuotesSection({ entry, name, lang, action, t }: {
             )}
         </section>
     );
+}
+
+/* Fiche quotes were pasted with HTML breaks (`<br>`), real newlines or a mistyped `/n`;
+   React prints all three as text. */
+function quoteLines(quote: string) {
+    return quote.split(/\s*(?:<br\s*\/?>|\n|\/n(?=[A-ZÀ-Ý]))\s*/).filter(Boolean);
 }
 
 /* ---------- Shell ---------- */

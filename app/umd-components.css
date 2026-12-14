@@ -194,6 +194,8 @@
   /* ---- Alerts ---- */
   .umd-alert {
     display: flex;
+    /* An action button drops below the text on a phone instead of running off-screen. */
+    flex-wrap: wrap;
     gap: 14px;
     align-items: flex-start;
     border-radius: var(--umd-radius-lg);

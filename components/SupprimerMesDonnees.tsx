@@ -26,7 +26,7 @@ const TR: Record<string, Record<string, string>> = {
         pill: "Droit à l'effacement · RGPD article 17",
         title: "Supprimer mes données",
         titleFor: "Supprimer mes données {name}",
-        lead: "Sélectionnez les services à quitter. Nous préparons des demandes d'effacement ; vous les envoyez <strong>une par une depuis votre propre messagerie</strong> (l'envoi vous appartient, nous ne collectons rien).",
+        lead: "Sélectionnez les services à quitter. Nous préparons des demandes d'effacement ; vous les envoyez <strong>une par une depuis votre propre messagerie</strong> (l'envoi vous appartient, nous ne collectons rien).",
         infoChip: "Chaque bouton ouvre l'e-mail pré-rédigé dans votre application de messagerie.",
         auditTitle: "Sélection de votre audit disponible",
         auditDesc: "{n} services sélectionnés dans Protéger mes données.",
@@ -36,26 +36,26 @@ const TR: Record<string, Record<string, string>> = {
         col2: "2 · Vos demandes",
         searchPlaceholder: "Rechercher un service…",
         emptyTitle: "Sélectionnez au moins un service.",
-        toLabel: "À :",
-        subjectLabel: "Objet :",
+        toLabel: "À :",
+        subjectLabel: "Objet :",
         open: "Ouvrir Appli Mail",
         copyMail: "Copier le mail",
-        copied: "Copié !",
-        openVia: "Ou ouvrir avec :",
+        copied: "Copié !",
+        openVia: "Ou ouvrir avec :",
         noMailTitle: "Pas de canal e-mail documenté",
         noMailDesc: "Ce service ne propose pas d'adresse de contact connue pour l'effacement. Consultez sa fiche pour la démarche en ligne, ou aidez-nous à la documenter.",
-        postalLabel: "Par courrier :",
+        postalLabel: "Par courrier :",
         seeFiche: "Voir la fiche",
         contribute: "Contribuer",
         subject: "Demande de suppression de données personnelles (RGPD - Art. 17)",
         noResult: "Aucun service trouvé.",
         body: `Madame, Monsieur,
 
-En application de l'article 17.1 du Règlement général sur la protection des données (RGPD), je vous prie d'effacer de vos fichiers les données personnelles suivantes me concernant :
+En application de l'article 17.1 du Règlement général sur la protection des données (RGPD), je vous prie d'effacer de vos fichiers les données personnelles suivantes me concernant :
 
 Toutes les données personnelles associées à mon compte et mon utilisation de {service}.
 
-Je demande que ces informations soient supprimées car :
+Je demande que ces informations soient supprimées car :
 
 Je n'utilise plus ce service et souhaite exercer mon droit à l'effacement.
 

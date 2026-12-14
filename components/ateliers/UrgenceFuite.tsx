@@ -77,8 +77,11 @@ function UFScenario({
 }) {
     return (
         <div className="umd-card" style={{ padding: '22px 24px' }}>
-            <div style={{ display: 'flex', gap: 18, alignItems: 'flex-start' }}>
-                <div style={{ flex: 1, minWidth: 0 }}>
+            {/* Badge first in a reversed row: beside the text on wide cards, on its own line
+                above it on a phone, where as a side column it squeezed the text to ~200 px. */}
+            <div style={{ display: 'flex', flexDirection: 'row-reverse', flexWrap: 'wrap', gap: '10px 18px', alignItems: 'flex-start' }}>
+                <span className={'umd-chip ' + badgeClass} style={{ flexShrink: 0, fontSize: 11.5 }}>{badge}</span>
+                <div style={{ flex: 1, minWidth: 'min(100%, 300px)' }}>
                     <h3
                         style={{
                             fontFamily: 'var(--font-display)',
@@ -96,7 +99,6 @@ function UFScenario({
                     </h3>
                     {children}
                 </div>
-                <span className={'umd-chip ' + badgeClass} style={{ flexShrink: 0, fontSize: 11.5 }}>{badge}</span>
             </div>
         </div>
     );
@@ -218,6 +220,16 @@ const TWO_COLS = 'repeat(auto-fit, minmax(min(100%, 260px), 1fr))';
 
 export default function UrgenceFuite({ lang }: { lang: string }) {
     const t = new Translator(dict as unknown as Record<string, Record<string, string>>, lang);
+    const sheetHeads = [t.t('step1.sheet.th1'), t.t('step1.sheet.th2'), t.t('step1.sheet.th3'), t.t('step1.sheet.th4')];
+    const sheetRows = ([1, 2, 3] as const).map((n) => ({
+        service: t.t(`step1.sheet.row${n}c1`),
+        risk: t.t(`step1.sheet.row${n}c2`),
+        when: t.t(`step1.sheet.row${n}c4`),
+        origin: n === 1,
+    }));
+    const checkBox = (origin: boolean) => (
+        <span style={{ display: 'inline-block', width: 22, height: 22, border: `1.5px solid var(${origin ? '--indigo-300' : '--slate-300'})`, borderRadius: 5, background: origin ? '#fff' : undefined }}></span>
+    );
     const isFr = lang === 'fr';
     const backHref = isFr ? '/ateliers' : '/workshops';
     const reportHref = isFr ? '/contribuer/signaler-fuite/' : '/contribute/report-leak/';
@@ -378,7 +390,34 @@ export default function UrgenceFuite({ lang }: { lang: string }) {
                         <p style={{ ...MUTED, fontSize: 13.5, lineHeight: 1.6, margin: '0 0 16px' }}>
                             {t.t('step1.sheet.p1')}<strong>{t.t('step1.sheet.pBold')}</strong>{t.t('step1.sheet.p2')}
                         </p>
+                        {/* Phones: one small card per row; four columns left ~70 px per cell. */}
+                        <ol className="sm:hidden" style={{ display: 'flex', flexDirection: 'column', gap: 10, padding: 0, margin: 0, listStyle: 'none' }}>
+                            {sheetRows.map((r) => (
+                                <li
+                                    key={r.service}
+                                    style={{
+                                        background: r.origin ? 'var(--indigo-50)' : '#fff',
+                                        border: '1px solid var(--slate-200)',
+                                        borderRadius: 'var(--umd-radius-md)',
+                                        padding: '12px 14px',
+                                        display: 'grid',
+                                        gridTemplateColumns: '1fr auto',
+                                        gap: '6px 12px',
+                                        fontSize: 13.5,
+                                    }}
+                                >
+                                    <span style={{ fontWeight: 700, color: r.origin ? 'var(--indigo-800)' : undefined }}>{r.service}</span>
+                                    <span className="umd-chip umd-chip-neutral" style={{ fontSize: 11.5 }}>{r.risk}</span>
+                                    <span style={{ display: 'flex', alignItems: 'center', gap: 8, color: 'var(--fg2)' }}>
+                                        {checkBox(r.origin)}
+                                        {sheetHeads[2]}
+                                    </span>
+                                    <span style={{ ...DATA, color: 'var(--fg3)' }}>{r.when}</span>
+                                </li>
+                            ))}
+                        </ol>
                         <div
+                            className="hidden sm:block"
                             style={{
                                 overflowX: 'auto',
                                 background: '#fff',
@@ -389,7 +428,7 @@ export default function UrgenceFuite({ lang }: { lang: string }) {
                             <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: 13.5 }}>
                                 <thead>
                                     <tr>
-                                        {[t.t('step1.sheet.th1'), t.t('step1.sheet.th2'), t.t('step1.sheet.th3'), t.t('step1.sheet.th4')].map((h, i) => (
+                                        {sheetHeads.map((h, i) => (
                                             <th
                                                 key={h}
                                                 style={{
@@ -410,32 +449,17 @@ export default function UrgenceFuite({ lang }: { lang: string }) {
                                     </tr>
                                 </thead>
                                 <tbody>
-                                    <tr style={{ background: 'var(--indigo-50)' }}>
-                                        <td style={{ padding: '10px 16px', borderBottom: '1px solid var(--slate-100)', fontWeight: 700, color: 'var(--indigo-800)' }}>
-                                            {t.t('step1.sheet.row1c1')}
-                                        </td>
-                                        <td style={{ padding: '10px 16px', borderBottom: '1px solid var(--slate-100)' }}>{t.t('step1.sheet.row1c2')}</td>
-                                        <td style={{ padding: '10px 16px', borderBottom: '1px solid var(--slate-100)', textAlign: 'center' }}>
-                                            <span style={{ display: 'inline-block', width: 22, height: 22, border: '1.5px solid var(--indigo-300)', borderRadius: 5, background: '#fff' }}></span>
-                                        </td>
-                                        <td style={{ ...DATA, padding: '10px 16px', borderBottom: '1px solid var(--slate-100)', color: 'var(--fg3)' }}>{t.t('step1.sheet.row1c4')}</td>
-                                    </tr>
-                                    <tr>
-                                        <td style={{ padding: '10px 16px', borderBottom: '1px solid var(--slate-100)', fontWeight: 600 }}>{t.t('step1.sheet.row2c1')}</td>
-                                        <td style={{ padding: '10px 16px', borderBottom: '1px solid var(--slate-100)' }}>{t.t('step1.sheet.row2c2')}</td>
-                                        <td style={{ padding: '10px 16px', borderBottom: '1px solid var(--slate-100)', textAlign: 'center' }}>
-                                            <span style={{ display: 'inline-block', width: 22, height: 22, border: '1.5px solid var(--slate-300)', borderRadius: 5 }}></span>
-                                        </td>
-                                        <td style={{ ...DATA, padding: '10px 16px', borderBottom: '1px solid var(--slate-100)', color: 'var(--fg3)' }}>{t.t('step1.sheet.row2c4')}</td>
-                                    </tr>
-                                    <tr>
-                                        <td style={{ padding: '10px 16px', fontWeight: 600 }}>{t.t('step1.sheet.row3c1')}</td>
-                                        <td style={{ padding: '10px 16px' }}>{t.t('step1.sheet.row3c2')}</td>
-                                        <td style={{ padding: '10px 16px', textAlign: 'center' }}>
-                                            <span style={{ display: 'inline-block', width: 22, height: 22, border: '1.5px solid var(--slate-300)', borderRadius: 5 }}></span>
-                                        </td>
-                                        <td style={{ ...DATA, padding: '10px 16px', color: 'var(--fg3)' }}>{t.t('step1.sheet.row3c4')}</td>
-                                    </tr>
+                                    {sheetRows.map((r, i) => {
+                                        const cell = { padding: '10px 16px', borderBottom: i < sheetRows.length - 1 ? '1px solid var(--slate-100)' : undefined };
+                                        return (
+                                            <tr key={r.service} style={r.origin ? { background: 'var(--indigo-50)' } : undefined}>
+                                                <td style={{ ...cell, fontWeight: r.origin ? 700 : 600, color: r.origin ? 'var(--indigo-800)' : undefined }}>{r.service}</td>
+                                                <td style={cell}>{r.risk}</td>
+                                                <td style={{ ...cell, textAlign: 'center' }}>{checkBox(r.origin)}</td>
+                                                <td style={{ ...DATA, ...cell, color: 'var(--fg3)' }}>{r.when}</td>
+                                            </tr>
+                                        );
+                                    })}
                                 </tbody>
                             </table>
                         </div>

@@ -30,7 +30,7 @@ type Props = {
 const TR: Record<string, Record<string, string>> = {
     fr: {
         title: "Catalogue des applications",
-        lead: "Découvrez les pratiques de confidentialité de chaque service : localisation, traceurs, fuites de données.",
+        lead: "Découvrez les pratiques de confidentialité de chaque service : localisation, traceurs, fuites de données.",
         searchPlaceholder: "Rechercher une application…",
         allCountries: "Tous les pays",
         countryAria: "Filtrer par pays",

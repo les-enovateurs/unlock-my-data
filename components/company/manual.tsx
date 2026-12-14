@@ -158,11 +158,11 @@ export default async function Manual({ slug, lang = 'fr', tab = 'ess' }: { slug:
 
 const TAB_DESCRIPTIONS: Record<Exclude<FicheTabId, 'ess'>, { fr: (n: string) => string; en: (n: string) => string }> = {
     tech: {
-        fr: (n) => `Permissions et pisteurs de l'application ${n} : ce que l'analyse de son APK révèle.`,
+        fr: (n) => `Permissions et pisteurs de l'application ${n} : ce que l'analyse de son APK révèle.`,
         en: (n) => `Permissions and trackers in the ${n} app: what its APK analysis reveals.`,
     },
     droits: {
-        fr: (n) => `Récupérer ou supprimer vos données chez ${n} : démarche, contact et délai de réponse.`,
+        fr: (n) => `Récupérer ou supprimer vos données chez ${n} : démarche, contact et délai de réponse.`,
         en: (n) => `Get or delete your data at ${n}: procedure, contact and response time.`,
     },
     fuites: {

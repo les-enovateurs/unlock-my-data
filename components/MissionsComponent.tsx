@@ -116,7 +116,7 @@ const translations = {
         drawerFootNote: 'La première fiche est relue avec vous — aucune compétence technique requise.',
         howItWorks: 'Comment ça marche',
         close: 'Fermer',
-        ctaNote: 'Un service vous tient à cœur ? Lancez-vous — la première fiche est relue avec vous.',
+        ctaNote: 'Un service vous tient à cœur ? Lancez-vous — la première fiche est relue avec vous.',
         createSheetBtn: 'Créer une fiche',
         newFormPath: '/contribuer/nouvelle-fiche',
         listAppPath: '/liste-applications',
