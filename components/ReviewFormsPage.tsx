@@ -19,7 +19,8 @@ import { ucfirst } from "@/lib/text";
 import FieldWithComments from "./review/FieldWithComments";
 import { buildFieldCommentEntries } from "@/components/review/reviewComments";
 import { closeComment, mergeReviewHistory } from "@/components/review/reviewInvariant";
-import { ReviewItem, ReviewReply } from "@/types/form";
+import { Leak, ReviewItem, ReviewReply } from "@/types/form";
+import { pickLang } from "@/lib/pickLang";
 import { appFormValue, isValidAppLink, withPlaystore } from "@/lib/playstore";
 import { toTransferCode } from "@/lib/map/country-coordinates";
 import { getReviewFieldDefinition, isReviewMarkdownField } from "@/components/review/fieldDefinitions";
@@ -1238,9 +1239,7 @@ export default function ReviewFormsPage({ lang, contributePath }: ReviewFormsPag
 
                 {/* Data leaks (read-only) */}
                 {(() => {
-                  const leaks = ((fullServiceData[service.slug] as any)?.leaks || []) as Array<{
-                    date?: string; type_fr?: string; type_en?: string; proof_url?: string; media_link?: string; contributor?: string;
-                  }>;
+                  const leaks: Partial<Leak>[] = (fullServiceData[service.slug] as any)?.leaks || [];
                   if (!leaks.length) return null;
                   return (
                     <div className="umd-acc" style={{ marginTop: 4 }}>
@@ -1271,9 +1270,9 @@ export default function ReviewFormsPage({ lang, contributePath }: ReviewFormsPag
                                 </span>
                               )}
                             </div>
-                            {(lang === "en" && leak.type_en ? leak.type_en : leak.type_fr) && (
+                            {pickLang(leak, "type", lang) && (
                               <div style={{ fontSize: 14, color: "var(--fg1)" }}>
-                                {lang === "en" && leak.type_en ? leak.type_en : leak.type_fr}
+                                {pickLang(leak, "type", lang)}
                               </div>
                             )}
                             <div style={{ display: "flex", gap: 14, flexWrap: "wrap" }}>

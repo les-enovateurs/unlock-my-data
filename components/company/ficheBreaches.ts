@@ -1,5 +1,6 @@
 import type { FicheBreach } from "./FicheAvancee";
 import { pickLang } from "@/lib/pickLang";
+import type { Leak } from "@/types/form";
 
 type HibpBreach = { title?: string; name?: string; breachDate: string; pwnCount?: number; description?: string; dataClasses?: string[] };
 type BlfBreach = {
@@ -7,10 +8,8 @@ type BlfBreach = {
     description?: string | null; links?: string[];
     source?: string | null; verified_by_manual?: boolean;
 };
-type ContributedLeak = {
-    date: string; type_fr?: string; type_en?: string; proof_url?: string; media_link?: string;
-    contributor?: string; replaces_breach_date?: string;
-};
+// Contributor reports in the data don't always carry every field `Leak` requires.
+type ContributedLeak = Partial<Leak> & Pick<Leak, "date">;
 
 const day = (iso: string) => (iso || "").slice(0, 10);
 
