@@ -14,29 +14,29 @@ const T: Record<Lang, { heading: string; home: string; hub: string; entries: (na
         hub: "Supprimer mes données",
         entries: (name) => [
             {
-                q: `Désactiver ou supprimer mon compte ${name} : quelle différence ?`,
-                a: "Désactiver met le compte en pause : vos données restent chez l'entreprise et vous pouvez revenir. Supprimer ferme le compte. Pour exiger que vos données personnelles soient effacées, demandez-le par écrit en citant le droit à l'effacement : c'est l'e-mail que nous préparons ci-dessus.",
+                q: `Désactiver ou supprimer mon compte ${name} : quelle différence ?`,
+                a: "Désactiver met le compte en pause : vos données restent chez l'entreprise et vous pouvez revenir. Supprimer ferme le compte. Pour exiger que vos données personnelles soient effacées, demandez-le par écrit en citant le droit à l'effacement : c'est l'e-mail que nous préparons ci-dessus.",
             },
             {
-                q: "Sur quel droit repose ma demande ?",
-                a: "Sur l'article 17 du RGPD, le « droit à l'effacement ». Il s'applique dans de nombreux cas : quand l'entreprise n'a plus besoin de vos données, quand vous retirez votre accord ou quand vous refusez qu'elle s'en serve. La demande est gratuite.",
+                q: "Sur quel droit repose ma demande ?",
+                a: "Sur l'article 17 du RGPD, le « droit à l'effacement ». Il s'applique dans de nombreux cas : quand l'entreprise n'a plus besoin de vos données, quand vous retirez votre accord ou quand vous refusez qu'elle s'en serve. La demande est gratuite.",
             },
             {
-                q: "En combien de temps l'entreprise doit-elle répondre ?",
+                q: "En combien de temps l'entreprise doit-elle répondre ?",
                 a: "Dans un délai d'un mois après avoir reçu votre demande. Si la demande est complexe ou si elle en reçoit beaucoup, elle peut prolonger ce délai de deux mois, à condition de vous prévenir et de vous dire pourquoi avant la fin du premier mois.",
             },
             {
-                q: "Et si l'entreprise ne répond pas ?",
+                q: "Et si l'entreprise ne répond pas ?",
                 a: "Relancez-la par écrit en rappelant la date de votre première demande et gardez une copie de vos échanges. Sans réponse ou en cas de refus injustifié, vous pouvez porter plainte auprès de la CNIL, gratuitement et en ligne.",
                 link: { href: CNIL_COMPLAINT, label: "Porter plainte auprès de la CNIL" },
             },
             {
-                q: "J'ai créé ce compte quand j'étais mineur. Ça change quelque chose ?",
+                q: "J'ai créé ce compte quand j'étais mineur. Ça change quelque chose ?",
                 a: "Oui. Le RGPD prévoit expressément l'effacement des données collectées par un service en ligne auprès d'un enfant sur la base de son accord (article 17, paragraphe 1, point f). Ce droit reste valable même si vous êtes majeur aujourd'hui.",
             },
             {
-                q: "L'entreprise peut-elle garder certaines de mes données ?",
-                a: "Oui, dans des cas limités : quand la loi l'oblige à les conserver (par exemple les factures, pour la comptabilité) ou quand elle en a besoin pour se défendre en justice. Si elle refuse d'effacer tout ou partie de vos données, elle doit vous expliquer pourquoi et vous dire que vous pouvez saisir la CNIL.",
+                q: "L'entreprise peut-elle garder certaines de mes données ?",
+                a: "Oui, dans des cas limités : quand la loi l'oblige à les conserver (par exemple les factures, pour la comptabilité) ou quand elle en a besoin pour se défendre en justice. Si elle refuse d'effacer tout ou partie de vos données, elle doit vous expliquer pourquoi et vous dire que vous pouvez saisir la CNIL.",
             },
         ],
     },

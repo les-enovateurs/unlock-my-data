@@ -34,7 +34,7 @@ const COPY = {
         mapTitle: "Vos données s'éloignent de vous",
         selectPrompt: "Ajoutez au moins une application depuis la recherche, à côté de la carte.",
         migrateTitle: "Migrer, application par application",
-        migrateLead: "Alternatives européennes éprouvées pour les grands services ; sinon, on vous accompagne pour limiter l'exposition.",
+        migrateLead: "Alternatives européennes éprouvées pour les grands services ; sinon, on vous accompagne pour limiter l'exposition.",
         sovereign: "Souverain",
         europe: "Europe",
         hostedIn: (c: string) => `Données hébergées en Europe (${c}).`,

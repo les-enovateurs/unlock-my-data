@@ -207,6 +207,7 @@ export default function Header() {
     // La subnav Contribution s'affiche dès qu'on est sur une route /contribuer ou /contributeurs.
     const onContrib = currentPathname.startsWith(isFr ? "/contribuer" : "/contribute")
         || currentPathname.startsWith(isFr ? "/contributeurs" : "/contributors");
+    const activeTab = contribTabs.find((tab) => isActiveSubItem(tab.href));
     const activeAction = contribActions.find(
         (a): a is ContribAction => a !== "sep" && currentPathname.startsWith(a.href)
     );
@@ -269,7 +270,9 @@ export default function Header() {
     )?.name ?? null;
 
     const openMobile = () => {
-        setMobileOpenGroup(activeGroupName ?? navigation.find((i) => i.leaves || i.submenuGroups)?.name ?? null);
+        // Only the current page's group: opening one by default pushed the other
+        // entries (Contribuer, Soutenir) below the fold on a phone.
+        setMobileOpenGroup(activeGroupName);
         setMobileOpen(true);
     };
 
@@ -402,8 +405,9 @@ export default function Header() {
                                 aria-haspopup="menu"
                                 aria-expanded={contribMenu}
                             >
-                                <Zap className="w-[15px] h-[15px]" aria-hidden="true" />
-                                {activeAction ? activeAction.name : ht.t("actions")}
+                                <Zap className="subnav-zap w-[15px] h-[15px]" aria-hidden="true" />
+                                <span className="subnav-label-desk">{activeAction ? activeAction.name : ht.t("actions")}</span>
+                                <span className="subnav-label-mob">{(activeTab ?? activeAction)?.name ?? ht.t("contribute")}</span>
                                 {contribMenu
                                     ? <ChevronUp className="w-[14px] h-[14px]" aria-hidden="true" />
                                     : <ChevronDown className="w-[14px] h-[14px]" aria-hidden="true" />}
@@ -412,6 +416,20 @@ export default function Header() {
                                 <>
                                     <div className="subnav-scrim" onClick={() => setContribMenu(false)} aria-hidden="true" />
                                     <div className="subnav-menu" role="menu">
+                                        <div className="subnav-pages">
+                                            {contribTabs.map((tab) => (
+                                                <Link
+                                                    key={tab.href}
+                                                    href={tab.href}
+                                                    role="menuitem"
+                                                    className={isActiveSubItem(tab.href) ? "on" : ""}
+                                                    onClick={() => setContribMenu(false)}
+                                                >
+                                                    <span className="mi-txt">{tab.name}</span>
+                                                </Link>
+                                            ))}
+                                            <div className="subnav-sep" />
+                                        </div>
                                         {contribActions.map((it, i) => {
                                             if (it === "sep") return <div key={`sep-${i}`} className="subnav-sep" />;
                                             const Ic = it.icon;

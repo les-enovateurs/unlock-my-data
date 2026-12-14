@@ -11,7 +11,7 @@ const T = {
     fr: {
         title: "Lu dans leurs politiques de confidentialité",
         sub: "Des phrases recopiées mot pour mot, avec leur traduction en clair.",
-        plain: "En clair :",
+        plain: "En clair :",
         checked: (v: string | null) => v ? `Vérifiée par ${v}` : "Pas encore relue par un bénévole",
         show: (n: string) => `Le passage dans la politique de ${n}`,
     },

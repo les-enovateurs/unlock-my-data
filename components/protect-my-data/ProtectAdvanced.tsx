@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useRef, useState } from "react";
 import Image from "next/image";
 import {
   ListChecks,
@@ -65,7 +65,14 @@ export default function ProtectAdvanced({ lang }: { lang: string }) {
     toggleService,
   } = useProtectData();
 
-  const [step, setStep] = useState<Step>("select");
+  const [step, setStepState] = useState<Step>("select");
+  // A new step must start at its top: on a phone the button that changes step sits
+  // at the bottom of a long list, and the next step would open on its last screen.
+  const stepNavRef = useRef<HTMLElement>(null);
+  const setStep = (s: Step) => {
+    setStepState(s);
+    if ((stepNavRef.current?.getBoundingClientRect().top ?? 0) < 0) stepNavRef.current?.scrollIntoView({ block: "start" });
+  };
   const [drawer, setDrawer] = useState<{ mode: DrawerMode; service: Service; alt: RichService | null } | null>(null);
   const reachable = (s: Step) => (s === "select" ? true : selectedSlugs.size > 0);
   const idx = STEPS.findIndex((s) => s.id === step);
@@ -132,7 +139,7 @@ export default function ProtectAdvanced({ lang }: { lang: string }) {
   return (
     <div>
       {/* Step nav */}
-      <nav className="mb-7 flex items-center justify-center gap-1" aria-label={t.t("progressGlobal")}>
+      <nav ref={stepNavRef} className="mb-7 flex scroll-mt-24 items-center justify-center gap-1" aria-label={t.t("progressGlobal")}>
         {STEPS.map((s, i) => {
           const active = step === s.id;
           const done = i < idx;
@@ -147,6 +154,7 @@ export default function ProtectAdvanced({ lang }: { lang: string }) {
                 type="button"
                 disabled={!can}
                 onClick={() => can && setStep(s.id)}
+                aria-label={t.t(s.labelKey)}
                 aria-current={active ? "step" : undefined}
                 className={`inline-flex items-center gap-2 rounded-full px-3 py-1.5 text-sm font-bold transition-colors ${
                   active
@@ -165,7 +173,8 @@ export default function ProtectAdvanced({ lang }: { lang: string }) {
                 >
                   {done ? <Check className="h-3.5 w-3.5" /> : <Icon className="h-3.5 w-3.5" />}
                 </span>
-                <span className="whitespace-nowrap">{t.t(s.labelKey)}</span>
+                {/* Phones: only the current step is named, or the three labels run off both edges. */}
+                <span className={`whitespace-nowrap ${active ? "" : "hidden sm:inline"}`}>{t.t(s.labelKey)}</span>
               </button>
             </div>
           );
@@ -190,7 +199,7 @@ export default function ProtectAdvanced({ lang }: { lang: string }) {
       {/* STEP: analyse */}
       {step === "analyse" && (
         <div className="space-y-6">
-          <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
+          <div className="grid grid-cols-3 gap-2 sm:gap-3">
             {[
               { value: outEU.length, label: t.t("outsideEU"), danger: outEU.length > 0 },
               { value: breachCount, label: t.t("dataBreaches"), danger: breachCount > 0 },
@@ -202,9 +211,9 @@ export default function ProtectAdvanced({ lang }: { lang: string }) {
                   ? { text: "text-umd-red-700", bg: "bg-umd-red-50" }
                   : { text: "text-umd-green-700", bg: "bg-umd-green-50" };
               return (
-                <div key={tile.label} className={`rounded-2xl px-5 py-4 ${tone.bg}`}>
-                  <div className={`font-display text-3xl font-bold leading-none ${tone.text}`}>{tile.value}</div>
-                  <div className="mt-1.5 text-[13px] font-bold text-umd-slate-700">{tile.label}</div>
+                <div key={tile.label} className={`rounded-2xl px-3 py-3 sm:px-5 sm:py-4 ${tone.bg}`}>
+                  <div className={`font-display text-2xl font-bold leading-none sm:text-3xl ${tone.text}`}>{tile.value}</div>
+                  <div className="mt-1.5 text-[12.5px] font-bold leading-tight text-umd-slate-700 sm:text-[13px]">{tile.label}</div>
                 </div>
               );
             })}

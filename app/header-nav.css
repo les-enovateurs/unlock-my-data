@@ -103,13 +103,18 @@
 .subnav-menu .mi-txt { flex: 1; min-width: 0; }
 .subnav-menu .mi-sub { display: block; font-size: 11.5px; font-weight: 500; color: var(--fg3); margin-top: 1px; }
 .subnav-sep { height: 1px; background: var(--slate-100); margin: 6px 10px; }
-/* Phones: one scrolling row, not two wrapped ones — the sticky header grew to ~210 px.
-   The active tab is centred on navigation (useActiveTabInView) and the right-edge
-   fade is the fiche tabs' one (umd-fiche.css). */
+.subnav-pages, .subnav-label-mob { display: none; }
+/* Phones: wrapped tabs made the sticky header ~210 px tall, and a scrolling row cut
+   them mid-word. One full-width button naming the current page opens every page
+   and action instead. */
 @media (max-width: 640px) {
-  .subnav-in { padding: 0 0 0 12px; }
-  .subnav-tabs { scrollbar-width: none; mask-image: linear-gradient(to right, #000 calc(100% - var(--umd-ftabs-fade)), transparent); animation: umd-ftabs-fade linear both; animation-timeline: scroll(self inline); }
-  .subnav-in a, .subnav-trigger { padding: 10px; }
+  .subnav-in { padding: 0 12px; }
+  .subnav-tabs, .subnav-label-desk, .subnav-trigger > .subnav-zap { display: none; }
+  .subnav-pages { display: block; }
+  .subnav-label-mob { display: inline; flex: 1; text-align: left; }
+  .subnav-drop { flex: 1; margin-left: 0; }
+  .subnav-trigger, .subnav-trigger.active { flex: 1; min-height: 46px; padding: 10px 4px; border-bottom-color: transparent; background: none; }
+  .subnav-menu { left: 0; min-width: 0; max-height: calc(100dvh - 140px); overflow-y: auto; }
 }
 
 /* ---- Responsive switch ---- */

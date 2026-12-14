@@ -191,7 +191,8 @@ export default function ContributorsHallOfFame({ lang = "fr" }: Props) {
                         </a>
                     </div>
 
-                    <div className="flex flex-wrap justify-center">
+                    {/* Phones: 2×2 grid; a wrapped flex row left one figure per line with stray dividers. */}
+                    <div className="grid grid-cols-2 gap-y-7 sm:flex sm:flex-wrap sm:justify-center">
                         {[
                             [stats.totalFiles, t.t("statAnalysed")],
                             [stats.totalContributions ?? stats.totalFiles, t.t("statContributions")],
@@ -200,7 +201,7 @@ export default function ContributorsHallOfFame({ lang = "fr" }: Props) {
                         ].map(([value, label], i) => (
                             <div
                                 key={label as string}
-                                className={`px-7 text-center ${i ? "border-l border-umd-slate-200" : ""}`}
+                                className={`px-3 text-center sm:px-7 ${i ? "sm:border-l sm:border-umd-slate-200" : ""}`}
                             >
                                 <div className="data text-4xl font-bold leading-none text-umd-indigo-800">{value}</div>
                                 <div className="mt-2 text-[13px] text-umd-slate-600">{label}</div>
@@ -324,7 +325,7 @@ export default function ContributorsHallOfFame({ lang = "fr" }: Props) {
                     <div className="flex flex-wrap gap-2.5">
                         {recent.map(r => {
                             const link = linkFor(r.service);
-                            const cls = "umd-card umd-card-hover inline-flex items-center gap-2.5 rounded-full px-3.5 py-2 shadow-none";
+                            const cls = "umd-card umd-card-hover inline-flex flex-wrap items-baseline gap-x-2.5 gap-y-0.5 rounded-2xl px-3.5 py-2 shadow-none sm:rounded-full";
                             const inner = (
                                 <>
                                     <span className="text-[13.5px] font-bold">{r.service}</span>
@@ -333,7 +334,7 @@ export default function ContributorsHallOfFame({ lang = "fr" }: Props) {
                             );
                             if (!link) {
                                 return (
-                                    <span key={r.service + r.date} className="umd-card inline-flex items-center gap-2.5 rounded-full px-3.5 py-2 shadow-none">
+                                    <span key={r.service + r.date} className="umd-card inline-flex flex-wrap items-baseline gap-x-2.5 gap-y-0.5 rounded-2xl px-3.5 py-2 shadow-none sm:rounded-full">
                                         {inner}
                                     </span>
                                 );

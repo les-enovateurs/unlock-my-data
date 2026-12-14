@@ -5,9 +5,9 @@ import { ThumbsUp } from "lucide-react";
 
 const T = {
     fr: {
-        ask: "Fiche utile ?",
-        thanked: "Merci !",
-        label: "Fiche utile ? Remerciez les bénévoles qui l'ont rédigée",
+        ask: "Fiche utile ?",
+        thanked: "Merci !",
+        label: "Fiche utile ? Remerciez les bénévoles qui l'ont rédigée",
     },
     en: {
         ask: "Useful page?",

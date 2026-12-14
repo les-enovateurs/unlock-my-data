@@ -8,7 +8,7 @@
 
 @layer components {
   /* ---- Onglets ---- */
-  /* Single row: labels are kept short enough to fit, and the strip scrolls
+  /* Single row above 640 px (pills below): labels are kept short enough to fit, and the strip scrolls
      sideways on narrow screens rather than wrapping onto a second line where a
      lone tab reads as a section heading. */
   /* overflow-y must stay explicit: `overflow-x: auto` alone computes overflow-y
@@ -205,6 +205,14 @@
     .umd-perm-rows { grid-template-columns: 1fr; }
     .umd-speclist { grid-template-columns: 1fr; }
     .umd-memo { grid-template-columns: 1fr; gap: 4px; }
+  }
+  /* Phones: a sideways strip showed 3 of the 5 tabs with nothing hinting at the rest.
+     Wrapped pills keep all five in sight; as pills, a tab alone on its row no longer
+     reads as a section heading. */
+  @media (max-width: 640px) {
+    .umd-ftabs { flex-wrap: wrap; gap: 8px; overflow: visible; border-bottom: none; mask-image: none; animation: none; }
+    .umd-ftab { min-height: 44px; padding: 8px 14px; font-size: 14px; border: 1.5px solid var(--slate-200); border-radius: var(--umd-radius-pill); margin-bottom: 0; }
+    .umd-ftab.active { background: var(--indigo-800); border-color: var(--indigo-800); color: #fff; }
   }
   @media (max-width: 560px) {
     .umd-trk-grid, .umd-steps, .umd-perm-grid { grid-template-columns: 1fr; }

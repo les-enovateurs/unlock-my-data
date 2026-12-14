@@ -28,17 +28,29 @@ export function quoteIn(q: KeyQuote, lang: string) {
 
 const T = {
     fr: {
-        plain: "En clair :", plainBy: (n: string) => ` · « En clair » réécrit par ${n}`, source: (n: string) => `Politique de confidentialité de ${n}`,
-        by: (a: string | undefined, v: string | null) => `Proposée par ${a || "un agent IA"} · ${v ? `validée par ${v}` : "publiée sans validation humaine"}`,
+        plain: "En clair :", plainBy: (n: string) => `« En clair » réécrit par ${n}`, source: (n: string) => `Politique de confidentialité de ${n}`,
+        validatedBy: (v: string) => `Validée par ${v}`,
+        credit: (a: string | undefined, unchecked: number, n: number) =>
+            `Phrases proposées par ${a || "un agent IA"}` + (unchecked === 0 ? ", toutes validées par une personne."
+                : unchecked === n ? ", publiées sans validation humaine." : ` ; ${unchecked} sur ${n} publiées sans validation humaine.`),
     },
     en: {
-        plain: "In plain words:", plainBy: (n: string) => ` · plain-words line rewritten by ${n}`, source: (n: string) => `${n} privacy policy`, frenchOnly: " (French version: no matching sentence in the English one)",
-        by: (a: string | undefined, v: string | null) => `Proposed by ${a || "an AI agent"} · ${v ? `validated by ${v}` : "published without human validation"}`,
+        plain: "In plain words:", plainBy: (n: string) => `Plain-words line rewritten by ${n}`, source: (n: string) => `${n} privacy policy`, frenchOnly: " (French version: no matching sentence in the English one)",
+        validatedBy: (v: string) => `Validated by ${v}`,
+        credit: (a: string | undefined, unchecked: number, n: number) =>
+            `Sentences proposed by ${a || "an AI agent"}` + (unchecked === 0 ? ", all validated by a person."
+                : unchecked === n ? ", published without human validation." : `; ${unchecked} of ${n} published without human validation.`),
     },
 };
 
-export function KeyQuoteCard({ q, name, agent, lang, action }: {
-    q: KeyQuote; name: string; agent?: string; lang: string; action?: ReactNode;
+/** Who proposed the sentences, said once under the list rather than on every card. */
+export function keyQuotesCredit(entry: KeyQuoteEntry, lang: string) {
+    const unchecked = entry.quotes.filter((q) => !q.validated_by).length;
+    return T[lang === "fr" ? "fr" : "en"].credit(entry.agent, unchecked, entry.quotes.length);
+}
+
+export function KeyQuoteCard({ q, name, lang, action }: {
+    q: KeyQuote; name: string; lang: string; action?: ReactNode;
 }) {
     const l = lang === "fr" ? "fr" : "en";
     const topic = KEY_QUOTE_TOPICS[q.topic];
@@ -50,7 +62,11 @@ export function KeyQuoteCard({ q, name, agent, lang, action }: {
             <blockquote lang={shown.frenchOnly ? "fr" : undefined}>{shown.text}</blockquote>
             <figcaption>— {T[l].source(name)}{shown.frenchOnly && T.en.frenchOnly}</figcaption>
             <p className="umd-keyquote-plain"><b>{T[l].plain}</b> {q.plain[l]}</p>
-            <p className="umd-keyquote-credit">{T[l].by(agent, q.validated_by)}{q.plain_by && T[l].plainBy(q.plain_by)}</p>
+            {(q.validated_by || q.plain_by) && (
+                <p className="umd-keyquote-credit">
+                    {[q.validated_by && T[l].validatedBy(q.validated_by), q.plain_by && T[l].plainBy(q.plain_by)].filter(Boolean).join(" · ")}
+                </p>
+            )}
             {action}
         </figure>
     );

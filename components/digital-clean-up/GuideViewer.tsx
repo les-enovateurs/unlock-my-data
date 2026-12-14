@@ -83,7 +83,9 @@ export default memo(function GuideViewer({ slug, type, lang, variant = "plain" }
 
     if (variant === "card") {
         return (
-            <div className="bg-white rounded-2xl p-6 shadow-sm border border-base-200">
+            // Flat on phones: it always sits inside another card, and a third nested
+            // frame left the guide text a ~250 px column.
+            <div className="sm:bg-white sm:rounded-2xl sm:p-6 sm:shadow-sm sm:border sm:border-base-200">
                 {guideBody}
             </div>
         );

@@ -16,6 +16,10 @@ const ONBOARDING_URL = "https://onboarding.les-enovateurs.com/";
 const FRAMATEAM_URL = "https://framateam.org/signup_user_complete/?id=6a6dmngyhpri8qsewowg4mrt6r&md=link&sbr=su";
 const GITHUB_URL = "https://github.com/les-enovateurs/unlock-my-data";
 
+// Phones: icon and title share the first row and the description runs full width
+// below; beside a 44 px icon it was squeezed into a ~200 px column. Flex row from sm up.
+const CARD_GRID = "umd-card umd-card-hover grid grid-cols-[auto_1fr_auto] items-center gap-x-3 gap-y-2 px-4 py-4 text-left sm:flex sm:items-start sm:gap-4";
+
 export default function ContributePage({ lang }: { lang: string }) {
     const t = new Translator(dict, lang);
     const isFr = lang === 'fr';
@@ -134,19 +138,19 @@ export default function ContributePage({ lang }: { lang: string }) {
                     </p>
                     <div className="grid grid-cols-2 gap-[14px] max-md:grid-cols-1">
                         {actions.map(({ Ic, t: title, pts, tag, to, d }) => (
-                            <Link key={title} href={to} className="umd-card umd-card-hover flex items-start gap-4 px-[22px] py-5 text-left">
+                            <Link key={title} href={to} className={CARD_GRID + " sm:px-[22px] sm:py-5"}>
                                 <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-umd-indigo-800 text-white">
                                     <Ic className="h-5 w-5" aria-hidden="true" />
                                 </span>
-                                <span className="min-w-0 flex-1">
+                                <span className="contents sm:block sm:min-w-0 sm:flex-1">
                                     <span className="flex flex-wrap items-center gap-[10px]">
                                         <span className="text-[16.5px] font-bold font-display">{title}</span>
                                         {pts && <span className="umd-pill umd-pill-gold px-[10px] py-[3px] text-[11px]">{pts}</span>}
                                         {tag && <span className="umd-pill umd-pill-indigo px-[10px] py-[3px] text-[11px]">{tag}</span>}
                                     </span>
-                                    <span className="mt-[6px] block text-[13.5px] leading-[1.55] text-umd-slate-500">{d}</span>
+                                    <span className="col-span-3 block text-[13.5px] sm:mt-[6px] leading-[1.55] text-umd-slate-500">{d}</span>
                                 </span>
-                                <ArrowRight className="mt-1 h-[17px] w-[17px] shrink-0 text-umd-indigo-400" aria-hidden="true" />
+                                <ArrowRight className="col-start-3 row-start-1 h-[17px] w-[17px] shrink-0 sm:mt-1 text-umd-indigo-400" aria-hidden="true" />
                             </Link>
                         ))}
                     </div>
@@ -161,18 +165,18 @@ export default function ContributePage({ lang }: { lang: string }) {
                     </div>
                     <div className="grid grid-cols-2 gap-[14px] max-md:grid-cols-1">
                         {security.map(({ Ic, t: title, pts, to, d }) => (
-                            <Link key={title} href={to} className="umd-card umd-card-hover flex items-start gap-4 border-umd-red-200 px-[22px] py-[18px] text-left">
+                            <Link key={title} href={to} className={CARD_GRID + " border-umd-red-200 sm:px-[22px] sm:py-[18px]"}>
                                 <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-umd-red-50 text-umd-red-600">
                                     <Ic className="h-[19px] w-[19px]" aria-hidden="true" />
                                 </span>
-                                <span className="min-w-0 flex-1">
+                                <span className="contents sm:block sm:min-w-0 sm:flex-1">
                                     <span className="flex flex-wrap items-center gap-[10px]">
                                     <span className="text-[15.5px] font-bold font-display">{title}</span>
                                     <span className="umd-pill umd-pill-gold px-[10px] py-[3px] text-[11px]">{pts}</span>
                                 </span>
-                                    <span className="mt-[5px] block text-[13px] leading-[1.55] text-umd-slate-500">{d}</span>
+                                    <span className="col-span-3 block text-[13px] sm:mt-[5px] leading-[1.55] text-umd-slate-500">{d}</span>
                                 </span>
-                                <ArrowRight className="mt-1 h-[17px] w-[17px] shrink-0 text-umd-red-200" aria-hidden="true" />
+                                <ArrowRight className="col-start-3 row-start-1 h-[17px] w-[17px] shrink-0 sm:mt-1 text-umd-red-200" aria-hidden="true" />
                             </Link>
                         ))}
                     </div>
@@ -182,7 +186,7 @@ export default function ContributePage({ lang }: { lang: string }) {
             {/* Community & developers */}
             <section className="py-14">
                 <div className="mx-auto grid max-w-6xl grid-cols-2 gap-4 px-6 max-md:grid-cols-1">
-                    <div className="umd-card flex items-start gap-[18px] px-[26px] py-6">
+                    <div className="umd-card flex flex-col items-start gap-3 px-5 py-5 sm:flex-row sm:gap-[18px] sm:px-[26px] sm:py-6">
                         <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-umd-indigo-50 text-umd-indigo-700">
                             <MessagesSquare className="h-5 w-5" aria-hidden="true" />
                         </span>
@@ -197,7 +201,7 @@ export default function ContributePage({ lang }: { lang: string }) {
                             </a>
                         </div>
                     </div>
-                    <div className="umd-card flex items-start gap-[18px] px-[26px] py-6">
+                    <div className="umd-card flex flex-col items-start gap-3 px-5 py-5 sm:flex-row sm:gap-[18px] sm:px-[26px] sm:py-6">
                         <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-umd-indigo-50 text-umd-indigo-700">
                             {/* lucide-react 1.x removed brand icons: inline GitHub mark (same as Footer) */}
                             <svg viewBox="0 0 98 96" className="h-5 w-5" fill="currentColor" aria-hidden="true">
@@ -221,7 +225,7 @@ export default function ContributePage({ lang }: { lang: string }) {
             {/* Final CTA */}
             <section className="pb-[72px]">
                 <div className="mx-auto max-w-6xl px-6">
-                    <div className="flex flex-wrap items-center justify-between gap-7 rounded-3xl bg-umd-indigo-950 px-11 py-10 text-white">
+                    <div className="flex flex-wrap items-center justify-between gap-7 rounded-3xl bg-umd-indigo-950 px-6 py-8 text-white sm:px-11 sm:py-10">
                         <div className="max-w-[560px]">
                             <h2 className="umd-heading-2 mb-[10px] text-white">{t.t('ctaTitle')}</h2>
                             <p className="m-0 text-[16px] leading-[1.6] text-white/80">

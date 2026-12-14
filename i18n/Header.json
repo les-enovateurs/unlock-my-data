@@ -25,7 +25,7 @@
     "contributionActions": "Actions de contribution",
     "guide": "Guide du contributeur•se",
     "security": "Sécurité",
-    "howToContributeQuestion": "Comment contribuer ?",
+    "howToContributeQuestion": "Comment contribuer ?",
     "featureUnderDevelopment": "Cette fonctionnalité est en cours de développement. Pour le moment, vous pouvez proposer des modifications directement sur notre dépôt GitHub.",
     "migrationGuideExplanation": "Les guides de migration sont stockés au format Markdown dans le dossier public/data/migrations/. Chaque service possède son propre dossier avec des fichiers clean.en.md, volume.en.md, etc.",
     "cleanupExplanation": "Les guides de nettoyage sont stockés au format Markdown dans le dossier public/data/cleanup/. Ils incluent des conseils pour réduire son empreinte numérique sur différents services.",

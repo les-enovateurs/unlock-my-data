@@ -51,7 +51,7 @@ function Segmented({
             aria-checked={on}
             type="button"
             onClick={() => onChange(o.v)}
-            className={`px-4 py-[7px] text-[13.5px] font-bold transition-colors ${
+            className={`min-h-10 px-4 py-2 text-[13.5px] font-bold transition-colors ${
               on
                 ? "bg-umd-indigo-700 text-white"
                 : "bg-white text-umd-slate-600 hover:bg-umd-slate-50"
@@ -111,25 +111,10 @@ export default function ProtectEasy({ lang, onSwitchAdvanced }: ProtectEasyProps
           ))}
         </div>
 
-        {/* Upsell to advanced */}
-        <div className="mt-4 flex flex-wrap items-center gap-4 rounded-2xl border border-umd-indigo-200 bg-umd-indigo-50 px-5 py-4">
-          <Layers className="h-5 w-5 shrink-0 text-umd-indigo-700" />
-          <p className="m-0 min-w-[220px] flex-1 text-[13.5px] leading-relaxed text-umd-slate-600">
-            {t.t("goAdvancedPrompt")}
-          </p>
-          <button
-            type="button"
-            onClick={onSwitchAdvanced}
-            className="inline-flex items-center gap-2 rounded-full bg-umd-indigo-800 px-5 py-2.5 font-display text-sm font-bold text-white transition-colors hover:bg-umd-indigo-900"
-          >
-            <SlidersHorizontal className="h-4 w-4" />
-            {t.t("passAdvanced")}
-          </button>
-        </div>
       </div>
 
       {/* Risk gauge (sticky) */}
-      <div className="rounded-2xl border border-umd-slate-200 bg-white p-6 shadow-sm lg:sticky lg:top-24">
+      <div className="rounded-2xl border border-umd-slate-200 bg-white p-6 shadow-sm lg:sticky lg:top-24 lg:col-start-2 lg:row-span-2 lg:row-start-1">
         <p className="m-0 mb-3 text-xs font-bold uppercase tracking-[0.1em] text-umd-slate-500">
           {t.t("riskLevelTitle")}
         </p>
@@ -177,6 +162,21 @@ export default function ProtectEasy({ lang, onSwitchAdvanced }: ProtectEasyProps
             {t.t("excellentHabits")}
           </p>
         )}
+      </div>
+      {/* Upsell to advanced: after the gauge in the DOM, so on a phone the score sits right under the questions. */}
+      <div className="flex flex-wrap items-center gap-4 rounded-2xl border border-umd-indigo-200 lg:col-start-1 lg:row-start-2 lg:-mt-3 bg-umd-indigo-50 px-5 py-4">
+        <Layers className="h-5 w-5 shrink-0 text-umd-indigo-700" />
+        <p className="m-0 min-w-[220px] flex-1 text-[13.5px] leading-relaxed text-umd-slate-600">
+          {t.t("goAdvancedPrompt")}
+        </p>
+        <button
+          type="button"
+          onClick={onSwitchAdvanced}
+          className="inline-flex items-center gap-2 rounded-full bg-umd-indigo-800 px-5 py-2.5 font-display text-sm font-bold text-white transition-colors hover:bg-umd-indigo-900"
+        >
+          <SlidersHorizontal className="h-4 w-4" />
+          {t.t("passAdvanced")}
+        </button>
       </div>
     </div>
   );

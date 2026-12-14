@@ -10,7 +10,7 @@ const T = {
     fr: {
         load: "Afficher le formulaire de don",
         loadNote: "Le formulaire est fourni par Donorbox, qui charge ses propres scripts de paiement (Stripe, PayPal). Il ne s'affiche que si vous le demandez.",
-        fallback: "Le formulaire ne s'affiche pas ?",
+        fallback: "Le formulaire ne s'affiche pas ?",
         fallbackLink: "Faites votre don sur la page sécurisée Donorbox",
         failed: "Le formulaire de don n'a pas pu être chargé (bloqueur de publicité, réseau…). Utilisez le lien ci-dessus.",
     },

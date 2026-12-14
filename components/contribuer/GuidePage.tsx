@@ -105,7 +105,7 @@ const STR: Record<Lang, GuideStrings> = {
         fillForm: "Remplir une fiche",
         tocTitle: "Sommaire",
         toc: [
-            { id: "ou-chercher", n: "I", label: "Où chercher l'information ?" },
+            { id: "ou-chercher", n: "I", label: "Où chercher l'information ?" },
             { id: "infos-generales", n: "II", label: "Informations générales" },
             { id: "acces-donnees", n: "III", label: "Accès aux données personnelles" },
             { id: "sanctions-transferts", n: "IV", label: "Sanctions et transferts de données" },
@@ -113,7 +113,7 @@ const STR: Record<Lang, GuideStrings> = {
             { id: "application-mobile", n: "VI", label: "Application mobile" },
             { id: "citations-cles", n: "VII", label: "Vérifier les citations clés" },
         ],
-        ctaTitle: "Prêt·e à contribuer ?",
+        ctaTitle: "Prêt·e à contribuer ?",
         ctaBody: "Gardez ce guide ouvert dans un onglet pendant que vous remplissez la fiche.",
         ctaButton: "Remplir une nouvelle fiche",
         credits: (
@@ -128,7 +128,7 @@ const STR: Record<Lang, GuideStrings> = {
                 <section id="ou-chercher" className="guide-sec">
                     <h2 className="guide-h2">
                         <span className="guide-h2-ic"><Search className="w-[18px] h-[18px]" /></span>
-                        <span><span className="guide-h2-num">I.</span> Où chercher l&apos;information ?</span>
+                        <span><span className="guide-h2-num">I.</span> Où chercher l&apos;information ?</span>
                     </h2>
                     <p>
                         La majorité des informations recherchées se trouvent dans la{" "}
@@ -161,7 +161,7 @@ const STR: Record<Lang, GuideStrings> = {
                         auquel elle appartient, ni avec un simple établissement.
                     </p>
                     <p>
-                        Exemple BlaBlaCar : c&apos;est un établissement possédant son propre numéro SIRET. Il faut
+                        Exemple BlaBlaCar : c&apos;est un établissement possédant son propre numéro SIRET. Il faut
                         cependant faire apparaître qu&apos;il appartient à l&apos;entreprise <strong>COMUTO</strong>,
                         qui a un numéro SIREN et est moins connue.
                     </p>
@@ -172,11 +172,11 @@ const STR: Record<Lang, GuideStrings> = {
                     <Figure
                         src={`${IMG}/form-infos-generales.webp`}
                         alt="Section Informations générales de la fiche, remplie pour BlaBlaCar"
-                        caption="Concrètement : nom connu « Blabla Car », case « appartient à un groupe » cochée, groupe « COMUTO »."
+                        caption="Concrètement : nom connu « Blabla Car », case « appartient à un groupe » cochée, groupe « COMUTO »."
                     />
 
                     <p>
-                        <strong>Comment savoir s&apos;il s&apos;agit d&apos;un établissement appartenant à un groupe ?</strong>{" "}
+                        <strong>Comment savoir s&apos;il s&apos;agit d&apos;un établissement appartenant à un groupe ?</strong>{" "}
                         Si le site est bien fait, l&apos;information figure dans les mentions légales ou la politique de
                         confidentialité. Pour BlaBlaCar, on retrouve Comuto dans la{" "}
                         <Ext href="https://legal.blablacar.com/fr-fr/privacy-policy/">politique de confidentialité</Ext> :
@@ -188,7 +188,7 @@ const STR: Record<Lang, GuideStrings> = {
                     </blockquote>
                     <p>
                         La mention d&apos;une filiale doit vous mettre la puce à l&apos;oreille. Vérifiez l&apos;information
-                        via plusieurs sources :
+                        via plusieurs sources :
                     </p>
                     <ul className="guide-ul">
                         <li><Ext href="https://annuaire-entreprises.data.gouv.fr/">Annuaire des entreprises (data.gouv.fr)</Ext></li>
@@ -199,13 +199,13 @@ const STR: Record<Lang, GuideStrings> = {
                     <Figure
                         src={`${IMG}/wikipedia-blablacar.webp`}
                         alt="Page Wikipédia de BlaBlaCar mentionnant la société Comuto"
-                        caption="La fiche Wikipédia confirme : BlaBlaCar est développé par la société française Comuto."
+                        caption="La fiche Wikipédia confirme : BlaBlaCar est développé par la société française Comuto."
                     />
 
                     <h3 className="guide-h3">b. URL du logo</h3>
-                    <p>Deux options :</p>
+                    <p>Deux options :</p>
                     <ul className="guide-ul">
-                        <li>Téléchargez l&apos;image sur votre ordinateur et insérez-la via « choisir un fichier » ;</li>
+                        <li>Téléchargez l&apos;image sur votre ordinateur et insérez-la via « choisir un fichier » ;</li>
                         <li>ou copiez-collez l&apos;adresse de l&apos;image.</li>
                     </ul>
                     <Tip>
@@ -218,15 +218,15 @@ const STR: Record<Lang, GuideStrings> = {
                         caption="Clic droit → « Copier l'adresse de l'image »."
                     />
                     <p>
-                        <strong>Où trouver le logo ?</strong> Sur Wikipédia, Wikimédia ou{" "}
+                        <strong>Où trouver le logo ?</strong> Sur Wikipédia, Wikimédia ou{" "}
                         <Ext href="https://companieslogo.com/">companieslogo.com</Ext>. Prenez toujours la{" "}
                         <strong>dernière version</strong>{" "}du logo. Sur Wikipédia, vous trouverez parfois
-                        l&apos;évolution de l&apos;identité visuelle :
+                        l&apos;évolution de l&apos;identité visuelle :
                     </p>
                     <Figure
                         src={`${IMG}/wikipedia-logos.webp`}
                         alt="Évolution des logos de BlaBlaCar sur Wikipédia"
-                        caption="Section « Identités visuelles » : choisissez le logo le plus récent."
+                        caption="Section « Identités visuelles » : choisissez le logo le plus récent."
                     />
 
                     <h3 className="guide-h3">c. Pays du siège</h3>
@@ -236,7 +236,7 @@ const STR: Record<Lang, GuideStrings> = {
                         établissement avec celui du siège social.
                     </p>
                     <Tip>
-                        Vérifiez l&apos;information via plusieurs sources : la politique de confidentialité peut ne pas
+                        Vérifiez l&apos;information via plusieurs sources : la politique de confidentialité peut ne pas
                         être à jour d&apos;un rachat. La <strong>date de dernière mise à jour</strong>{" "}de la page est un
                         bon indicateur.
                     </Tip>
@@ -277,9 +277,9 @@ const STR: Record<Lang, GuideStrings> = {
                     </p>
 
                     <h3 className="guide-h3">d. Précision sur la demande</h3>
-                    <p>Détaillez la marche à suivre, en restant concis. Par exemple :</p>
+                    <p>Détaillez la marche à suivre, en restant concis. Par exemple :</p>
                     <ul className="guide-ul">
-                        <li>Envoi d&apos;un mail à l&apos;adresse … ;</li>
+                        <li>Envoi d&apos;un mail à l&apos;adresse … ;</li>
                         <li>Remplir le formulaire de collecte (lien).</li>
                     </ul>
 
@@ -326,10 +326,10 @@ const STR: Record<Lang, GuideStrings> = {
                         (détailler) ».
                     </p>
                     <p>
-                        <strong>Détail de la sanction :</strong> date, autorité, et manquement sanctionné. Soyez bref
-                        (ex. : « manquement cookies », « manquement lié à la transparence »).
+                        <strong>Détail de la sanction :</strong> date, autorité, et manquement sanctionné. Soyez bref
+                        (ex. : « manquement cookies », « manquement lié à la transparence »).
                     </p>
-                    <p>Sites utiles :</p>
+                    <p>Sites utiles :</p>
                     <ul className="guide-ul">
                         <li><Ext href="https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil">Sanctions prononcées par la CNIL</Ext></li>
                         <li>
@@ -341,13 +341,13 @@ const STR: Record<Lang, GuideStrings> = {
                     <Figure
                         src={`${IMG}/legifrance-recherche.webp`}
                         alt="Recherche filtrée sur Légifrance"
-                        caption="Légifrance : filtrez par fonds « CNIL » et nature « Sanctions »."
+                        caption="Légifrance : filtrez par fonds « CNIL » et nature « Sanctions »."
                     />
 
                     <h3 className="guide-h3">b. Politique de transfert de données</h3>
                     <p>
                         Cochez la case si l&apos;entreprise mentionne que les données peuvent être transférées vers
-                        d&apos;autres pays que la France. Cette partie est délicate : peu d&apos;entreprises indiquent
+                        d&apos;autres pays que la France. Cette partie est délicate : peu d&apos;entreprises indiquent
                         clairement leurs transferts et sous-traitants — ce qui révèle leur manque de transparence.
                     </p>
                     <p>
@@ -357,7 +357,7 @@ const STR: Record<Lang, GuideStrings> = {
                     <Figure
                         src={`${IMG}/blablacar-transfert.webp`}
                         alt="Extrait de la politique de confidentialité BlaBlaCar sur les transferts"
-                        caption="Exemple BlaBlaCar : mention de transfert vers des « Pays Tiers » dans la politique de confidentialité."
+                        caption="Exemple BlaBlaCar : mention de transfert vers des « Pays Tiers » dans la politique de confidentialité."
                     />
                     <Tip>
                         Si des transferts hors UE sont indiqués sans préciser les pays, laissez « Pays de destination »
@@ -368,7 +368,7 @@ const STR: Record<Lang, GuideStrings> = {
                     <h3 className="guide-h3">c. Stockage hors U.E.</h3>
                     <p>
                         Cochez la case si les données peuvent être transmises hors Union Européenne. Souvent non
-                        explicite : les entreprises évoquent des « partenaires » sans préciser leur localisation. En cas
+                        explicite : les entreprises évoquent des « partenaires » sans préciser leur localisation. En cas
                         de doute, cochez la case ou demandez à l&apos;équipe Unlock sur Framateam.
                     </p>
 
@@ -380,17 +380,17 @@ const STR: Record<Lang, GuideStrings> = {
 
                     <h3 className="guide-h3">e. URL de la politique de confidentialité</h3>
                     <p>
-                        Indiquez l&apos;URL du document. <strong>Version anglaise :</strong> uniquement si elle existe
+                        Indiquez l&apos;URL du document. <strong>Version anglaise :</strong> uniquement si elle existe
                         sur le site, sinon laissez vide.
                     </p>
 
                     <h3 className="guide-h3">f. Citation de la politique de confidentialité</h3>
                     <p>
                         Collez uniquement l&apos;extrait sur le <strong>transfert de données</strong>{" "}(5 lignes max).
-                        Inutile de citer un paragraphe générique sur la collecte : cela n&apos;apporte rien à l&apos;analyse.
+                        Inutile de citer un paragraphe générique sur la collecte : cela n&apos;apporte rien à l&apos;analyse.
                     </p>
                     <Tip>
-                        <strong>Version anglaise :</strong> utilisez la politique anglaise si elle existe, sinon un
+                        <strong>Version anglaise :</strong> utilisez la politique anglaise si elle existe, sinon un
                         traducteur type <Ext href="https://www.deepl.com/fr/translator">DeepL</Ext> — en relisant le résultat.
                     </Tip>
                 </section>
@@ -408,7 +408,7 @@ const STR: Record<Lang, GuideStrings> = {
                     <Figure
                         src={`${IMG}/exemples-alternatives.webp`}
                         alt="Exemples d'alternatives plus respectueuses des données"
-                        caption="Exemples : Signal plutôt que WhatsApp, PeerTube plutôt que YouTube, Proton plutôt que Gmail…"
+                        caption="Exemples : Signal plutôt que WhatsApp, PeerTube plutôt que YouTube, Proton plutôt que Gmail…"
                     />
                 </section>
 
@@ -421,8 +421,8 @@ const STR: Record<Lang, GuideStrings> = {
 
                     <h3 className="guide-h3">a. Nom de l&apos;application</h3>
                     <p>
-                        Indiquez le nom tel qu&apos;il apparaît sur le Play Store ou l&apos;App Store. Pour BlaBlaCar :
-                        « BlaBlaCar : Bus, Train, Covoit ».
+                        Indiquez le nom tel qu&apos;il apparaît sur le Play Store ou l&apos;App Store. Pour BlaBlaCar :
+                        « BlaBlaCar : Bus, Train, Covoit ».
                     </p>
                     <Figure
                         src={`${IMG}/playstore-blablacar.webp`}
@@ -433,12 +433,12 @@ const STR: Record<Lang, GuideStrings> = {
                     <h3 className="guide-h3">b. Lien Play Store / App Store</h3>
                     <p>
                         Indiquez l&apos;adresse de l&apos;application. Clic droit sur le nom de l&apos;application →
-                        « Copier l&apos;adresse du lien ». Pour BlaBlaCar :{" "}
+                        « Copier l&apos;adresse du lien ». Pour BlaBlaCar :{" "}
                         <Ext href="https://play.google.com/store/apps/details?id=com.comuto">play.google.com/store/apps/details?id=com.comuto</Ext>.
                     </p>
                     <Figure
                         src={`${IMG}/playstore-copier-lien.webp`}
-                        alt="Menu contextuel : Copier l'adresse du lien"
+                        alt="Menu contextuel : Copier l'adresse du lien"
                         caption="Clic droit → « Copier l'adresse du lien »."
                     />
                 </section>
@@ -451,9 +451,9 @@ const STR: Record<Lang, GuideStrings> = {
                     </h2>
                     <p>
                         Pour chaque service, un agent IA propose 5 à 8 phrases recopiées mot pour mot dans sa
-                        politique de confidentialité. Rien n&apos;est publié sans un regard humain : vous gardez
+                        politique de confidentialité. Rien n&apos;est publié sans un regard humain : vous gardez
                         les phrases qui comptent, vous écartez les autres et vous choisissez leur ordre. Pas besoin
-                        de compte, ni de connaissances juridiques : 10 minutes par service suffisent.
+                        de compte, ni de connaissances juridiques : 10 minutes par service suffisent.
                     </p>
                     <p>
                         Ça se passe sur la page{" "}
@@ -464,7 +464,7 @@ const STR: Record<Lang, GuideStrings> = {
 
                     <h3 className="guide-h3">a. Choisir un service</h3>
                     <p>
-                        Écrivez d&apos;abord votre pseudo dans « Vous êtes » : c&apos;est lui qui vous crédite dans
+                        Écrivez d&apos;abord votre pseudo dans « Vous êtes » : c&apos;est lui qui vous crédite dans
                         le classement des contributeurs. Puis cliquez sur un service de l&apos;onglet « À relire ».
                     </p>
                     <Figure
@@ -475,23 +475,23 @@ const STR: Record<Lang, GuideStrings> = {
 
                     <h3 className="guide-h3">b. Vérifier chaque citation</h3>
                     <p>
-                        Cliquez sur une citation : le passage s&apos;éclaire en jaune dans la politique, à gauche.
-                        Lisez les phrases autour et posez-vous trois questions :
+                        Cliquez sur une citation : le passage s&apos;éclaire en jaune dans la politique, à gauche.
+                        Lisez les phrases autour et posez-vous trois questions :
                     </p>
                     <ul className="guide-ul">
-                        <li>La phrase est-elle bien dans le texte, telle quelle ?</li>
-                        <li>Est-elle sortie de son contexte ? La phrase d&apos;avant ou d&apos;après ne dit-elle pas le contraire ?</li>
-                        <li>Apprend-elle quelque chose d&apos;utile à une personne qui utilise le service ?</li>
+                        <li>La phrase est-elle bien dans le texte, telle quelle ?</li>
+                        <li>Est-elle sortie de son contexte ? La phrase d&apos;avant ou d&apos;après ne dit-elle pas le contraire ?</li>
+                        <li>Apprend-elle quelque chose d&apos;utile à une personne qui utilise le service ?</li>
                     </ul>
                     <p>
-                        Trois oui : <strong>Garder</strong>. Sinon : <strong>Écarter</strong>. Un nouveau clic
-                        annule. Une citation ne se corrige pas : elle est publiée mot pour mot, donc si elle est
+                        Trois oui : <strong>Garder</strong>. Sinon : <strong>Écarter</strong>. Un nouveau clic
+                        annule. Une citation ne se corrige pas : elle est publiée mot pour mot, donc si elle est
                         fausse, on l&apos;écarte.
                     </p>
                     <p>
-                        Le chiffre à gauche du titre règle l&apos;ordre sur la fiche ; la première citation gardée
+                        Le chiffre à gauche du titre règle l&apos;ordre sur la fiche ; la première citation gardée
                         (★) est mise à la une sur la fiche et sur la page d&apos;accueil. La ligne « En clair » est
-                        notre traduction : si elle exagère ou reste floue, cliquez sur « modifier ». Une phrase
+                        notre traduction : si elle exagère ou reste floue, cliquez sur « modifier ». Une phrase
                         courte, factuelle, sans opinion, qui ne dit rien de plus que la citation.
                     </p>
                     <Figure
@@ -503,18 +503,18 @@ const STR: Record<Lang, GuideStrings> = {
                     <h3 className="guide-h3">c. Publier</h3>
                     <p>
                         Vos choix restent sur votre appareil tant que vous n&apos;avez pas cliqué sur{" "}
-                        <strong>Publier</strong>, en bas de page. Un seul clic à la fin suffit ; vous pouvez aussi
+                        <strong>Publier</strong>, en bas de page. Un seul clic à la fin suffit ; vous pouvez aussi
                         publier une partie et revenir plus tard. L&apos;équipe relit l&apos;envoi, et les citations
                         gardées apparaissent sur la fiche à la mise en ligne suivante.
                     </p>
                     <Figure
                         src={`${IMG}/citations-fr-4-publish.webp`}
-                        alt="Barre du bas : décisions enregistrées et bouton Publier"
+                        alt="Barre du bas : décisions enregistrées et bouton Publier"
                         caption="Publier une fois, quand vous avez fini."
                     />
                     <Tip>
                         Sans réponse au bout de 7 jours, les 3 premières citations sont publiées d&apos;office. La
-                        date est affichée en haut du service : votre relecture passe avant, à tout moment.
+                        date est affichée en haut du service : votre relecture passe avant, à tout moment.
                     </Tip>
                     <Figure
                         src={`${IMG}/citations-fr-2-header.webp`}
