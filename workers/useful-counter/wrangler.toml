@@ -6,9 +6,9 @@ routes = [
     { pattern = "unlock-my-data.com/api/alternatives/*", zone_name = "unlock-my-data.com" },
 ]
 
-# Weekly thanks digest to Mattermost, Monday 08:00 UTC.
+# Weekly thanks digest to Mattermost, Monday 08:00 UTC (Cloudflare counts 1 = Sunday, so use "mon").
 [triggers]
-crons = ["0 8 * * 1"]
+crons = ["0 8 * * mon"]
 
 [vars]
 SITE_URL = "https://unlock-my-data.com"
