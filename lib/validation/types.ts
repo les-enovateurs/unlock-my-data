@@ -54,7 +54,8 @@ export interface ServiceData extends ServiceMetadata {
   }>;
   example_form_export?: any[];
   message_exchange?: any[];
-  url_export?: string;
+  url_export_fr?: string;
+  url_export_en?: string;
   address_export?: string;
   response_delay_fr?: string;
   response_delay_en?: string;

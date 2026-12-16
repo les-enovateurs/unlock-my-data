@@ -50,7 +50,7 @@ export type EntrepriseData = {
         description_en?: string;
         date: string;
     }>;
-    url_export?: string;
+    url_export_fr?: string;
     url_export_en?: string;
     address_export?: string;
     response_delay_fr?: string;

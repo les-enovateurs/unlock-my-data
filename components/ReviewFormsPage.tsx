@@ -55,7 +55,8 @@ interface FullServiceData extends ReviewService {
   data_access_via_other?: boolean;
   response_format_fr?: string;
   response_format_en?: string;
-  url_export?: string;
+  url_export_fr?: string;
+  url_export_en?: string;
   address_export?: string;
   response_delay_fr?: string;
   response_delay_en?: string;
@@ -102,7 +103,7 @@ const FIELD_CATEGORIES = {
       "data_access_via_postal", "data_access_via_form", "data_access_via_email",
       "data_access_via_other",
       "data_access_type_fr", "data_access_type_en",
-      "url_export", "address_export", "response_delay_fr", "response_delay_autre", "response_delay_en",
+      "url_export_fr", "url_export_en", "address_export", "response_delay_fr", "response_delay_autre", "response_delay_en",
       "response_format_fr", "response_format_autre", "response_format_en"]
   },
   privacy: {

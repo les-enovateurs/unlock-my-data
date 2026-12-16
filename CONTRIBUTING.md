@@ -29,7 +29,8 @@ Below are the fields with explanations:
 | `data_access_via_email`          | Boolean: is data access possible via email?                                                                     |
 | `response_format_en`             | Format of the response (file, zip, PDF, etc.).                                                                  |
 | `response_format_fr`             | Format of the response (fichier, zip, PDF, etc.).                                                               |
-| `url_export`                     | Url for ask to export your data                                                                                 |
+| `url_export_fr`                  | Url for ask to export your data (FR)                                                                            |
+| `url_export_en`                  | Url for ask to export your data (EN)                                                                            |
 | `example_data_export`            | Array of object (see for example carrefour.json) list of elements that contains url, type, description and date |
 | `example_form_export`            | Array of object (see for example carrefour.json) list of elements that contains url, type, description and date |
 | `message_exchange`               | Array of object (see for example carrefour.json) list of elements that contains url, type, description and date |

@@ -29,7 +29,8 @@ Voici la liste des champs et leur explication :
 | `data_access_via_email`          | Booléen : l’accès aux données est-il possible par email ?                                                                           |
 | `response_format_en`             | Format de la réponse (file, zip, PDF, etc.).                                                                                        |
 | `response_format_fr`             | Format de la réponse (fichier, zip, PDF, etc.).                                                                                     |
-| `url_export`                     | URL pour demander l'export de vos données.                                                                                          |
+| `url_export_fr`                  | URL pour demander l'export de vos données (FR).                                                                                     |
+| `url_export_en`                  | URL pour demander l'export de vos données (EN).                                                                                     |
 | `example_data_export`            | Tableau d'objets (voir par exemple carrefour.json) liste d'éléments contenant url, type, description et date.                       |
 | `example_form_export`            | Tableau d'objets (voir par exemple carrefour.json) liste d'éléments contenant url, type, description et date.                       |
 | `message_exchange`               | Tableau d'objets (voir par exemple carrefour.json) liste d'éléments contenant url, type, description et date.                       |
