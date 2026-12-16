@@ -233,6 +233,15 @@
             "description": "Author of last document update",
             "$ref": "#/$defs/string"
         },
+        "url_export_en": {
+            "description": "Web address to request data access (EN)",
+            "$ref": "#/$defs/url"
+        },
+        "url_export_fr": {
+            "description": "Web address to request data access (FR)",
+            "$ref": "#/$defs/url"
+        },
+        "url_export": false,
         "volume_guide_en": {
             "description": "Find data volume guide (EN)",
             "type": "string",
