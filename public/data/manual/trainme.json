@@ -26,12 +26,6 @@
   "data_access_via_email": true,
   "data_access_via_other": false,
   "response_format_fr": "Non précisé",
-  "example_data_export": [
-    {
-      "type": "customer_data",
-      "date": "2026-11-03"
-    }
-  ],
   "leaks": [
     {
       "date": "2026-10-08",
