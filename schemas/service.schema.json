@@ -347,8 +347,7 @@
             "type": "array",
             "items": {
                 "$ref": "#/$defs/destination"
-            },
-            "minItems": 1
+            }
         },
         "email": {
             "description": "Email address",
