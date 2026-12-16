@@ -101,6 +101,10 @@
             "description": "Is data access possible via postal mail?",
             "type": "boolean"
         },
+        "data_breaches": {
+            "description": "Known data breaches",
+            "$ref": "#/$defs/breaches"
+        },
         "data_transfer_policy": {
             "description": "Does the company have a data transfer policy?",
             "type": "boolean"
@@ -263,6 +267,69 @@
         "name"
     ],
     "$defs": {
+        "breach": {
+            "description": "Data breach record",
+            "type": "object",
+            "properties": {
+                "date": {
+                    "description": "Date of breach",
+                    "$ref": "#/$defs/date"
+                },
+                "data_types": {
+                    "$comment": "FIXME: clarify if can be empty (#821)",
+                    "description": "Affected data",
+                    "$ref": "#/$defs/strings?"
+                },
+                "links": {
+                    "description": "Media links",
+                    "$ref": "#/$defs/urls"
+                },
+                "manual_contributor": {
+                    "description": "Contributor name",
+                    "$ref": "#/$defs/string"
+                },
+                "processor": {
+                    "description": "Service processing the data",
+                    "$ref": "#/$defs/string"
+                },
+                "sensitive": {
+                    "description": "Does this include sensitive data?",
+                    "type": "boolean"
+                },
+                "source": {
+                    "description": "Source URL",
+                    "$ref": "#/$defs/url"
+                },
+                "source_name": {
+                    "description": "Source name",
+                    "$ref": "#/$defs/string"
+                },
+                "verified_by_manual": {
+                    "description": "Verified by contributor",
+                    "type": "boolean"
+                },
+                "volume": {
+                    "description": "Information about the data volume",
+                    "$ref": "#/$defs/string"
+                }
+            },
+            "additionalProperties": false,
+            "required": [
+                "date",
+                "processor",
+                "sensitive",
+                "source",
+                "source_name"
+            ]
+        },
+        "breaches": {
+            "description": "Data breach records",
+            "type": "array",
+            "items": {
+                "$ref": "#/$defs/breach"
+            },
+            "minItems": 1
+        },
         "contact": {
             "description": "Contact",
             "type": "object",
@@ -637,6 +704,13 @@
                 "$ref": "#/$defs/string"
             },
             "minItems": 1
+        },
+        "strings?": {
+            "description": "Non empty strings (trimmed)",
+            "type": "array",
+            "items": {
+                "$ref": "#/$defs/string"
+            }
         },
         "timestamp": {
             "description": "Timestamp in YYYY-MM-DDTHH:MM:SS.SSSZ format",
