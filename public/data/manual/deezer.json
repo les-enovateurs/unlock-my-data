@@ -15,7 +15,7 @@
   "data_access_via_email": false,
   "data_access_via_other": true,
   "response_format_fr": "zip",
-  "url_export": "https://support.deezer.com/hc/en-gb/requests/new?ticket_form_id=360000057869",
+  "url_export_fr": "https://support.deezer.com/hc/en-gb/requests/new?ticket_form_id=360000057869",
   "response_delay_fr": "1 mois conformément au RGPD",
   "sanctioned_by_cnil": false,
   "data_transfer_policy": true,

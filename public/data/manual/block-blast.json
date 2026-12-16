@@ -48,7 +48,7 @@
   "status": "published",
   "review": [
     {
-      "field": "url_export",
+      "field": "url_export_fr",
       "message": "Celle là marche aussi: https://hungrystudio.com/privacyus.html",
       "reviewer_name": "lcg74160",
       "timestamp": "2026-08-18T07:18:52.135Z",

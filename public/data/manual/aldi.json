@@ -12,7 +12,7 @@
   "data_access_via_form": true,
   "data_access_via_email": false,
   "data_access_via_other": false,
-  "url_export": "https://www.aldi.fr/aide/contact.html",
+  "url_export_fr": "https://www.aldi.fr/aide/contact.html",
   "address_export": "ALDI Services SARL, Protection des données personnelles, Bâtiment Exelmans, 33 rue des Vanesses, 93420 Villepinte",
   "sanctioned_by_cnil": false,
   "data_transfer_policy": false,

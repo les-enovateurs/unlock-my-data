@@ -44,7 +44,7 @@
       "date": "2024-01-19"
     }
   ],
-  "url_export": "https://www.booking.com/content/dsar.fr.html",
+  "url_export_fr": "https://www.booking.com/content/dsar.fr.html",
   "url_export_en": "https://www.booking.com/content/dsar.en.html",
   "response_delay_fr": "J+1",
   "response_delay_en": "D+1",

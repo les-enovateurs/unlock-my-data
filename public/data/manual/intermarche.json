@@ -22,7 +22,7 @@
       "contributor": "Gildas Kiendrebéogo"
     }
   ],
-  "url_export": "https://www.intermarche.com/aide-et-contact/mes-donnees-personnelles/contact-par-email?theme=Mes+donn%C3%A9es+personnelles&formType=DEFAULT&phoneGuide=3&subjectList=Mes+donn%C3%A9es+personnelles",
+  "url_export_fr": "https://www.intermarche.com/aide-et-contact/mes-donnees-personnelles/contact-par-email?theme=Mes+donn%C3%A9es+personnelles&formType=DEFAULT&phoneGuide=3&subjectList=Mes+donn%C3%A9es+personnelles",
   "address_export": "ITM Entreprises, Direction Juridique, Service du Délégué à la protection des Données, Parc de Tréville, 1 allée des Mousquetaires, 91070 Bondoufle.",
   "sanctioned_by_cnil": false,
   "data_transfer_policy": true,

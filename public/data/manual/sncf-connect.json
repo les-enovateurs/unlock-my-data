@@ -31,7 +31,7 @@
   "data_access_via_form": true,
   "data_access_via_email": true,
   "data_access_via_other": false,
-  "url_export": "https://api.dastra.eu/v1/client/data-subject-request/page?id=828&key=rw7vbcpx5SzooozuRVSr2n9GmyjOCE1QAufmDgmSsaf",
+  "url_export_fr": "https://api.dastra.eu/v1/client/data-subject-request/page?id=828&key=rw7vbcpx5SzooozuRVSr2n9GmyjOCE1QAufmDgmSsaf",
   "address_export": "Service Clients SNCF Connect – 1-3 rue Camille Moke - CS 20012 - 93212 La Plaine Saint-Denis Cedex",
   "response_delay_fr": "1 mois conformément au RGPD",
   "sanctioned_by_cnil": true,

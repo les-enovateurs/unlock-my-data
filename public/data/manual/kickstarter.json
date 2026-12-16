@@ -25,7 +25,7 @@
   "data_access_via_email": true,
   "data_access_type_fr": "Téléchargement depuis le compte ou centre de confidentialité (legal.kickstarter.com)",
   "data_access_type_en": "Download from account settings or privacy center (legal.kickstarter.com)",
-  "url_export": "https://legal.kickstarter.com/policies/",
+  "url_export_fr": "https://legal.kickstarter.com/policies/",
   "address_export": "Privacy Rep Office Limited, Attn: Kickstarter PBC, The Sidings, 4th Floor, Grand Canal Quay, Dublin D02 E7K8, Ireland",
   "sanctioned_by_cnil": false,
   "data_transfer_policy": true,

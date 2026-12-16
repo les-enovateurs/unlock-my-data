@@ -20,7 +20,7 @@
   "data_access_via_form": true,
   "data_access_type_fr": "Être connecté à son compte",
   "data_access_via_email": true,
-  "url_export": "https://myprivacy.uber.com/exploreyourdata/download",
+  "url_export_fr": "https://myprivacy.uber.com/exploreyourdata/download",
   "address_export": "Burgerweeshuispad 301, 1076 HR Amsterdam, Pays-Bas",
   "response_delay_fr": "1 mois conformément au RGPD",
   "sanctioned_by_cnil": true,

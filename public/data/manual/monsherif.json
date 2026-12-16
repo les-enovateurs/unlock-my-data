@@ -18,7 +18,7 @@
   "data_access_via_form": true,
   "data_access_via_email": true,
   "data_access_via_other": false,
-  "url_export": "https://archive.monsherif.com/contact/",
+  "url_export_fr": "https://archive.monsherif.com/contact/",
   "address_export": "MONSHERIF® – Protection des données personnelles – BP 51525 – Avignon Technopôle, Secteur Agroparc – 84916 Avignon Cedex 9.",
   "response_delay_fr": "1 mois conformément au RGPD",
   "sanctioned_by_cnil": false,

@@ -35,7 +35,7 @@
       "contributor": "wassym"
     }
   ],
-  "url_export": "https://www.macif.fr/assurance/particuliers/donnees-personnelles/gestion-des-donnees-personnelles",
+  "url_export_fr": "https://www.macif.fr/assurance/particuliers/donnees-personnelles/gestion-des-donnees-personnelles",
   "address_export": "MACIF, Protection des Données Personnelles, 1 rue Jacques Vandier, 79000 Niort",
   "sanctioned_by_cnil": true,
   "sanction_details_fr": "Pas de sanction de la CNIL à ce jour mais procédure en cours contre Macif Vie (filiale) : le 15 octobre 2026, le rapporteur de la CNIL a requis une amende de 7 millions d'euros avec publicité nominative. Manquements relevés lors d'un contrôle de mai 2024 : sécurité (1,8 million de mots de passe conservés en clair) et durées de conservation excessives (données parfois gardées jusqu'à 30 ans). Décision non encore rendue.",

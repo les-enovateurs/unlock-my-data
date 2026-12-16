@@ -19,7 +19,7 @@
   "data_access_via_form": true,
   "data_access_via_email": true,
   "data_access_via_other": false,
-  "url_export": "https://www.free.fr/freebox/formulaire-rgpd",
+  "url_export_fr": "https://www.free.fr/freebox/formulaire-rgpd",
   "address_export": "FREE MOBILE – Données personnelles – 75371 Paris Cedex 08",
   "response_delay_fr": "1 mois conformément au RGPD",
   "sanctioned_by_cnil": true,

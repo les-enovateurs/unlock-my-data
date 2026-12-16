@@ -18,7 +18,7 @@
   "data_access_type_fr": "Formulaire de contact d'un DPO externalisé",
   "data_access_type_en": "Contact an outsourced DPO using a reclamation form online",
   "data_access_via_email": true,
-  "url_export": "https://edpo.com/gdpr-data-request/",
+  "url_export_fr": "https://edpo.com/gdpr-data-request/",
   "address_export": "EDPO à l'Avenue Huart Hamoir 71, 1030 Bruxelles, Belgique",
   "response_delay_fr": "Réponse automatique",
   "sanctioned_by_cnil": false,

@@ -18,7 +18,7 @@
   "data_access_via_postal": false,
   "data_access_via_form": true,
   "data_access_via_email": true,
-  "url_export": "https://login.alibaba.com/newlogin/icbuLogin.htm?return_url=http%3A%2F%2Fmyprivacy.alibaba.com%2Fhome#/",
+  "url_export_fr": "https://login.alibaba.com/newlogin/icbuLogin.htm?return_url=http%3A%2F%2Fmyprivacy.alibaba.com%2Fhome#/",
   "sanctioned_by_cnil": false,
   "sanction_details_fr": "/",
   "data_transfer_policy": true,

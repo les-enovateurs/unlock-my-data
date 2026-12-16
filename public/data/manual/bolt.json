@@ -21,7 +21,7 @@
   "data_access_type_fr": "Remplir le formulaire Demande de données personnelles",
   "data_access_type_en": "Fill out the personal data request form",
   "data_access_via_email": false,
-  "url_export": "https://bolt.eu/fr-fr/privacy/data-subject/",
+  "url_export_fr": "https://bolt.eu/fr-fr/privacy/data-subject/",
   "address_export": "Bolt Operations OÜ Vana‑Lõuna 15 10134 Tallinn Estonie",
   "sanctioned_by_cnil": false,
   "data_transfer_policy": true,

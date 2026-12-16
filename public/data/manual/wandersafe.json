@@ -19,7 +19,7 @@
   "data_access_via_form": true,
   "data_access_via_email": true,
   "data_access_via_other": false,
-  "url_export": "https://www.wandersafe.com/contact/",
+  "url_export_fr": "https://www.wandersafe.com/contact/",
   "address_export": "WanderSafe LLC  2245 Texas Drive, Suite 300  Sugar Land, Texas 77479 USA",
   "response_delay_fr": "1 mois conformément au RGPD",
   "sanctioned_by_cnil": false,

@@ -14,7 +14,7 @@
   "data_access_via_email": true,
   "data_access_via_other": true,
   "response_format_fr": "JSON (export portabilité)",
-  "url_export": "https://n26-privacy.my.onetrust.com/webform/e6969c9f-ac87-40b3-8ef6-66f0cd90a48b/58b5de95-f188-4236-8c30-4b6bbe70716e",
+  "url_export_fr": "https://n26-privacy.my.onetrust.com/webform/e6969c9f-ac87-40b3-8ef6-66f0cd90a48b/58b5de95-f188-4236-8c30-4b6bbe70716e",
   "response_delay_fr": "1 mois conformément au RGPD",
   "sanctioned_by_cnil": true,
   "data_transfer_policy": false,
