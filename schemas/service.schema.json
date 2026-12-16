@@ -531,7 +531,10 @@
             "additionalProperties": false,
             "required": [
                 "date",
-                "type"
+                "description_en",
+                "description_fr",
+                "type",
+                "url"
             ]
         },
         "records": {
