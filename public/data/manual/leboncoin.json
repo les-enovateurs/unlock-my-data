@@ -24,7 +24,7 @@
   "data_access_type_en": "Log in to their account, then head to the settings. You will find at the bottom of the page the option to retrieve my data, which will be sent to your account email.",
   "data_access_via_email": true,
   "response_format_fr": "zip",
-  "url_export": "https://www.leboncoin.fr/account/settings",
+  "url_export_fr": "https://www.leboncoin.fr/account/settings",
   "address_export": "Adevinta France, Délégué à la protection des données, 24 rue des Jeûneurs – 75002 Paris",
   "response_delay_fr": "1 mois conformément au RGPD",
   "sanctioned_by_cnil": false,

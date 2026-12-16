@@ -29,7 +29,7 @@
       "date": "2026-03-09"
     }
   ],
-  "url_export": "https://privacy.aliexpress.com/home#/request/backup",
+  "url_export_fr": "https://privacy.aliexpress.com/home#/request/backup",
   "response_delay_fr": "1 mois conformément au RGPD",
   "sanctioned_by_cnil": false,
   "data_transfer_policy": true,

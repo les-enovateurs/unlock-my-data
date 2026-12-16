@@ -30,7 +30,7 @@
       "contributor": "Gildas Kiendrebéogo"
     }
   ],
-  "url_export": "https://www.direct-assurance.fr/direct-assurance/declaration-donnees-personnelles",
+  "url_export_fr": "https://www.direct-assurance.fr/direct-assurance/declaration-donnees-personnelles",
   "address_export": "AVANSSUR, Service Consommateurs, 48 rue Carnot, CS 50025, 92158 Suresnes Cedex",
   "response_delay_fr": "1 mois conformément au RGPD",
   "sanctioned_by_cnil": false,

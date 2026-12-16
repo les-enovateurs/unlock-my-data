@@ -30,7 +30,7 @@
       "date": "2026-02-24"
     }
   ],
-  "url_export": "https://account.jetbrains.com/profile-details",
+  "url_export_fr": "https://account.jetbrains.com/profile-details",
   "address_export": "JetBrains s.r.o., Praha 4, Na Hřebenech II 1718/8, PSČ 140 00, Czech Republic",
   "response_delay_fr": "Réponse automatique",
   "sanctioned_by_cnil": false,

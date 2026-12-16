@@ -109,7 +109,8 @@ const initialFormData: FormData = {
     data_access_via_other: false,
     response_format_fr: "",
     response_format_en: "",
-    url_export: "",
+    url_export_fr: "",
+    url_export_en: "",
     address_export: "",
     response_delay_fr: "",
     response_delay_en: "",
@@ -394,7 +395,8 @@ export default function ServiceForm({
                     data_access_via_other: data.data_access_via_other || false,
                     response_format_fr: data.response_format_fr || "",
                     response_format_en: data.response_format_en || "",
-                    url_export: data.url_export || "",
+                    url_export_fr: data.url_export_fr || "",
+                    url_export_en: data.url_export_en || "",
                     address_export: data.address_export || "",
                     response_delay_fr: data.response_delay_fr || "",
                     response_delay_en: data.response_delay_en || "",
@@ -870,7 +872,8 @@ export default function ServiceForm({
                         ...l,
                         contributor: l.contributor || formData.author || "Unlock My Data Team",
                     })),
-                url_export: formData.url_export,
+                url_export_fr: formData.url_export_fr,
+                url_export_en: formData.url_export_en,
                 address_export: formData.address_export,
                 response_delay_fr: responseDelay,
                 response_delay_en: englishFor("response_delay", responseDelayOptions, responseDelay),
@@ -1827,8 +1830,27 @@ export default function ServiceForm({
                                                 <div className="umd-field">
                                                     <input
                                                         type="url"
-                                                        name="url_export"
-                                                        value={formData?.url_export || ""}
+                                                        name="url_export_fr"
+                                                        value={formData?.url_export_fr || ""}
+                                                        onChange={handleInputChange}
+                                                        className="umd-input umd-has-ic"
+                                                        placeholder={t.placeholderWebsiteUrl}
+                                                    />
+                                                    <Globe className="" />
+                                                </div>
+                                            </div>
+
+                                            <div>
+                                                <label>
+                                                    <span className="umd-label">
+                                                        {t.websiteUrlEn}
+                                                    </span>
+                                                </label>
+                                                <div className="umd-field">
+                                                    <input
+                                                        type="url"
+                                                        name="url_export_en"
+                                                        value={formData?.url_export_en || ""}
                                                         onChange={handleInputChange}
                                                         className="umd-input umd-has-ic"
                                                         placeholder={t.placeholderWebsiteUrl}

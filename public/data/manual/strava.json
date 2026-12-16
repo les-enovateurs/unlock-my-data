@@ -21,7 +21,7 @@
   "data_access_type_en": "Retrieval of data accessible in the \"settings\" strava, then in the \"My account\" section, then \"Download or delete the account",
   "data_access_via_email": true,
   "response_format_fr": "zip",
-  "url_export": "https://www.strava.com/athlete/delete_your_account",
+  "url_export_fr": "https://www.strava.com/athlete/delete_your_account",
   "address_export": "Making it Work Magennis Court Pearse Street Dublin 2 D02 FK76 Irlande",
   "response_delay_fr": "Réponse automatique",
   "sanctioned_by_cnil": false,

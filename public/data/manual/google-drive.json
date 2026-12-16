@@ -12,7 +12,7 @@
   "data_access_via_email": false,
   "response_format_fr": "HTML et Excel",
   "response_format_en": "HTML and Excel",
-  "url_export": "https://takeout.google.com/settings/takeout",
+  "url_export_fr": "https://takeout.google.com/settings/takeout",
   "response_delay_fr": "Réponse automatique",
   "response_delay_en": "Automatic response",
   "sanctioned_by_cnil": true,

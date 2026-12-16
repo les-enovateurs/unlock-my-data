@@ -11,7 +11,7 @@
   "data_access_via_form": true,
   "data_access_via_email": false,
   "response_format_fr": "HTML et Excel",
-  "url_export": "https://takeout.google.com/settings/takeout",
+  "url_export_fr": "https://takeout.google.com/settings/takeout",
   "response_delay_fr": "Réponse automatique",
   "sanctioned_by_cnil": true,
   "sanction_details_fr": "Sanction CNIL de 325 millions d'euros pour GOOGLE LLC et GOOGLE IRELAND LIMITED du 31 décembre 2021:/n*Manquement au recueil de consentement.",

@@ -20,7 +20,7 @@
   "data_access_type_fr": "Envoyer un mail avec un justificatif d'identité/ Remplir un formulaire",
   "data_access_type_en": "Send an email with Indentity proof/ Fill out a form",
   "data_access_via_email": true,
-  "url_export": "https://securetransfert.biogroup.fr",
+  "url_export_fr": "https://securetransfert.biogroup.fr",
   "address_export": "BIOGROUP, 79-83 rue Baudin, Immeuble la Chocolaterie, 92300 Levallois-Perret",
   "response_delay_fr": "1 mois conformément au RGPD",
   "sanctioned_by_cnil": false,

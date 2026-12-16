@@ -30,7 +30,7 @@
       "replaces_breach_date": "2025-08-04"
     }
   ],
-  "url_export": "https://www.assistance.bouyguestelecom.fr/s/gestion-des-droits",
+  "url_export_fr": "https://www.assistance.bouyguestelecom.fr/s/gestion-des-droits",
   "address_export": "Service DPO, 13-15 avenue du Marechal Juin 92360 Meudon-la-Forêt",
   "response_delay_fr": "1 mois conformément au RGPD",
   "sanctioned_by_cnil": true,

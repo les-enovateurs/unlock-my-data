@@ -161,7 +161,7 @@ function transformToServiceFormat(slug, manualData, compareData) {
         data_access_via_postal: baseData.data_access_via_postal || null,
         data_access_via_form: baseData.data_access_via_form || null,
         data_access_via_email: baseData.data_access_via_email || null,
-        url_export: baseData.url_export || additional.url_export || '',
+        url_export: baseData.url_export_fr || '',
         last_update_breach: baseData.last_update_breach || null,
         country_code: baseData.country_code || additional.country_code || '',
         // Same rule as reportFor (lib/playstore.ts): a report of another package does not count.

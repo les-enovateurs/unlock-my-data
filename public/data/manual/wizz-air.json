@@ -11,7 +11,7 @@
   "data_access_via_form": true,
   "data_access_via_email": false,
   "data_access_via_other": false,
-  "url_export": "https://www.wizzair.com/en-gb/information-and-services/about-us/data-subject-rights",
+  "url_export_fr": "https://www.wizzair.com/en-gb/information-and-services/about-us/data-subject-rights",
   "sanctioned_by_cnil": false,
   "data_transfer_policy": true,
   "outside_eu_storage": true,

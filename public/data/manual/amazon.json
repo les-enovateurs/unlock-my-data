@@ -26,7 +26,7 @@
   "data_access_via_email": false,
   "response_format_fr": "Fichier compressé au format Zip",
   "response_format_en": "File compressed in Zip format",
-  "url_export": "https://www.amazon.fr/hz/privacy-central/data-requests/preview.html",
+  "url_export_fr": "https://www.amazon.fr/hz/privacy-central/data-requests/preview.html",
   "url_export_en": "https://www.amazon.com/hz/privacy-central/data-requests/preview.html",
   "response_delay_fr": "J+3",
   "response_delay_en": "D+3",

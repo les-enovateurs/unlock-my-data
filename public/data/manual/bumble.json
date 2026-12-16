@@ -19,7 +19,7 @@
   "data_access_via_postal": true,
   "data_access_via_form": true,
   "data_access_via_email": true,
-  "url_export": "https://bumble.com/contact-us",
+  "url_export_fr": "https://bumble.com/contact-us",
   "url_export_en": "https://support.bumble.com/hc/en-us/requests/new",
   "address_export": "1st Floor 6 Lapps Quay, Cork, Irlande",
   "sanctioned_by_cnil": false,

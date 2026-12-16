@@ -18,7 +18,7 @@
   "data_access_via_form": true,
   "data_access_via_email": true,
   "data_access_via_other": false,
-  "url_export": "https://www.amours-bio.com/contact2.php",
+  "url_export_fr": "https://www.amours-bio.com/contact2.php",
   "sanctioned_by_cnil": false,
   "data_transfer_policy": false,
   "privacy_policy_quote_fr": "Les données que vous fournissez ne sont communiquées à aucun tiers.",

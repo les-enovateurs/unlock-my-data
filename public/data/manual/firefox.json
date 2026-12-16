@@ -21,7 +21,7 @@
   "data_access_type_fr": "envoyer un email(celui de votre compte), incluant votre Nom et Prénom/Pareil pour le formulaire mais avec une confirmation par mail.",
   "data_access_type_en": "send an email (that of your account), including your Last name and First name/Same for the form but with a confirmation by email.",
   "data_access_via_email": true,
-  "url_export": "https://privacyportal.onetrust.com/webform/1350748f-7139-405c-8188-22740b3b5587/4ba08202-2ede-4934-a89e-f0b0870f95f0",
+  "url_export_fr": "https://privacyportal.onetrust.com/webform/1350748f-7139-405c-8188-22740b3b5587/4ba08202-2ede-4934-a89e-f0b0870f95f0",
   "address_export": "Bird & Bird DPO Services SRL Avenue Louise 235 b 1 1050 Bruxelles Belgique",
   "response_delay_fr": "1 mois conformément au RGPD",
   "sanctioned_by_cnil": false,

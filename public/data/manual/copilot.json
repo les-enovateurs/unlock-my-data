@@ -18,7 +18,7 @@
   "data_access_via_postal": true,
   "data_access_via_form": true,
   "data_access_via_email": true,
-  "url_export": "https://account.microsoft.com/privacy",
+  "url_export_fr": "https://account.microsoft.com/privacy",
   "address_export": "39, quai du Président Roosevelt 92130 Issy-les-Moulineaux",
   "response_delay_fr": "1 mois conformément ou RGPD",
   "sanctioned_by_cnil": false,

@@ -11,7 +11,7 @@
   "data_access_via_postal": true,
   "data_access_via_form": true,
   "data_access_via_email": false,
-  "url_export": "https://www.meetic.fr/faq/#privacyRequest",
+  "url_export_fr": "https://www.meetic.fr/faq/#privacyRequest",
   "address_export": "Meetic SAS Meetic 53 rue de Châteaudun Paris 9 FRANCE",
   "sanctioned_by_cnil": true,
   "sanction_details_fr": "Sanctionnée par la CNIL en décembre 2016: manquement à l'obligation de recueillir le consentement pour le traitement de données sensibles. (lien vers la décision : [https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000033738199/](https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000033738199/) )",

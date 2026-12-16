@@ -16,7 +16,7 @@
   "data_access_via_postal": true,
   "data_access_via_form": true,
   "data_access_via_email": true,
-  "url_export": "https://survey.zohopublic.com/zs/QZCziK",
+  "url_export_fr": "https://survey.zohopublic.com/zs/QZCziK",
   "address_export": "2711 Centerville Road, Suite 400 Wilmington, DE 19808, United States of America",
   "sanctioned_by_cnil": false,
   "data_transfer_policy": true,

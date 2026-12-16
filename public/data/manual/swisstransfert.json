@@ -19,7 +19,7 @@
   "data_access_via_form": true,
   "data_access_via_email": true,
   "data_access_via_other": false,
-  "url_export": "https://manager.infomaniak.com/",
+  "url_export_fr": "https://manager.infomaniak.com/",
   "address_export": "Infomaniak Network SA, Rue Eugène-Marziano 25, 1227 Les Acacias (GE), Suisse",
   "response_delay_fr": "1 mois conformément au RGPD",
   "sanctioned_by_cnil": false,

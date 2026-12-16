@@ -20,7 +20,7 @@
   "data_access_type_en": "At the bottom of the website page, click “Contact” and fill out the form",
   "data_access_via_email": true,
   "data_access_via_other": false,
-  "url_export": "https://www.staderochelais.com/contact",
+  "url_export_fr": "https://www.staderochelais.com/contact",
   "address_export": "Siège social, SAS Stade Rochelais, 27 avenue du Maréchal Juin, 17000, La Rochelle.",
   "response_delay_fr": "Aucun délai spécifié",
   "sanctioned_by_cnil": false,

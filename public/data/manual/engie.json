@@ -42,7 +42,7 @@
       "contributor": "wassym"
     }
   ],
-  "url_export": "https://particuliers.engie.fr/formulaire-stop.html",
+  "url_export_fr": "https://particuliers.engie.fr/formulaire-stop.html",
   "address_export": "ENGIE - Service Clients, TSA 87494, 76934 ROUEN CEDEX 09",
   "response_delay_fr": "1 mois conformément au RGPD",
   "sanctioned_by_cnil": true,

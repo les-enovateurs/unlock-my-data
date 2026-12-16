@@ -16,7 +16,7 @@
   "data_access_via_postal": false,
   "data_access_via_form": true,
   "data_access_via_email": true,
-  "url_export": "https://support.kahoot.com/hc/nb/requests/new?lang=fr",
+  "url_export_fr": "https://support.kahoot.com/hc/nb/requests/new?lang=fr",
   "response_delay_fr": "1 mois conformément au RGPD",
   "sanctioned_by_cnil": false,
   "data_transfer_policy": false,

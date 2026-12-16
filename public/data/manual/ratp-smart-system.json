@@ -21,7 +21,7 @@
   "data_access_type_fr": "Selon la méthode choisi par la personne concernée (envoi postale ou mail), fournir une photocopie de la pièce d'identité.",
   "data_access_type_en": "Depending on the method chosen by the person concerned (postal way or email), provide a photocopy of the identity document",
   "data_access_via_email": true,
-  "url_export": "https://centrederelationclientsratp.typeform.com/demandedpo?typeform-source=www.ratp.fr",
+  "url_export_fr": "https://centrederelationclientsratp.typeform.com/demandedpo?typeform-source=www.ratp.fr",
   "address_export": "Délégué à la protection des données de la RATP, 54 quai de la Rapée, LAC LT73, 75599 Paris cedex 12",
   "response_delay_fr": "1 mois conformément au RGPD",
   "sanctioned_by_cnil": true,

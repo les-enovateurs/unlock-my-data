@@ -10,7 +10,7 @@
   "data_access_via_form": true,
   "data_access_via_email": false,
   "response_format_fr": "JSON, CSV",
-  "url_export": "https://www.vtech-jouets.com/mes-donnees",
+  "url_export_fr": "https://www.vtech-jouets.com/mes-donnees",
   "address_export": "VTech Electronics Europe B.V., PO Box 10042, 6000 GA Weert, Pays-Bas",
   "response_delay_fr": "1 mois maximum à compter de la réception de la demande",
   "sanctioned_by_cnil": false,
@@ -42,7 +42,7 @@
       "resolved": false
     },
     {
-      "field": "url_export",
+      "field": "url_export_fr",
       "message": "Deux canaux distincts. Droits RGPD (accès, effacement, portabilité) : formulaire au Délégué à la protection des données, https://www.vtech-jouets.com/mes-donnees, cité dans la politique. Droits Data Act sur les données produit (accès, effacement, portage vers un tiers) : service client, https://assistance.vtech-jouets.com/hc/fr. Aucun export en libre-service dans l'application ni dans le compte.",
       "reviewer_name": "Jérémy Pastouret",
       "timestamp": "2026-09-18T00:00:00.000Z",

@@ -17,7 +17,7 @@
   "data_access_via_postal": true,
   "data_access_via_form": true,
   "data_access_via_email": true,
-  "url_export": "https://www.take2games.com/data-request/fr/#2-form",
+  "url_export_fr": "https://www.take2games.com/data-request/fr/#2-form",
   "address_export": "Take Two Interactive Software Europe Limited  Take-Two House 30 Cleveland Street, London W1T 4JD, UK",
   "response_delay_fr": "1 mois conformément au RGPD",
   "sanctioned_by_cnil": false,

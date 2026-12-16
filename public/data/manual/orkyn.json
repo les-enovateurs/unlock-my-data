@@ -36,7 +36,7 @@
       "contributor": "wassym"
     }
   ],
-  "url_export": "https://www.airliquide.com/fr/groupe/contactez-nous-rgpd",
+  "url_export_fr": "https://www.airliquide.com/fr/groupe/contactez-nous-rgpd",
   "response_delay_fr": "1 mois conformément au RGPD",
   "response_delay_en": "1 month according to GDPR",
   "sanctioned_by_cnil": false,

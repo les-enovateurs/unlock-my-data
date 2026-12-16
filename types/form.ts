@@ -22,7 +22,8 @@ export interface FormData {
     data_access_via_other: boolean;
     response_format_fr: string;
     response_format_en: string;
-    url_export: string;
+    url_export_fr: string;
+    url_export_en: string;
     address_export: string;
     response_delay_fr: string;
     response_delay_en: string;
@@ -121,7 +122,8 @@ export interface Service {
     country_code: string;
     contacts?: ServiceContact[];
     need_id_card: boolean;
-    url_export: string;
+    url_export_fr: string;
+    url_export_en: string;
     // Guide fields
     volume_guide_fr?: string;
     volume_guide_en?: string;

@@ -18,7 +18,7 @@
   "data_access_via_postal": true,
   "data_access_via_form": true,
   "data_access_via_email": true,
-  "url_export": "https://cerballiance.zendesk.com/hc/fr/requests/new?ticket_form_id=360003350737",
+  "url_export_fr": "https://cerballiance.zendesk.com/hc/fr/requests/new?ticket_form_id=360003350737",
   "address_export": "DPO Groupe Cerba Healthcare – 11-13 Rue René Jacques, 92130 Issy-les-Moulineaux",
   "sanctioned_by_cnil": false,
   "data_transfer_policy": true,

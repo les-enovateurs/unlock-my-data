@@ -20,7 +20,7 @@
   "data_access_via_email": true,
   "data_access_via_other": true,
   "response_format_fr": "JSON",
-  "url_export": "https://space.toogoodtogo.com/privacy",
+  "url_export_fr": "https://space.toogoodtogo.com/privacy",
   "response_delay_fr": "Réponse automatique",
   "sanctioned_by_cnil": false,
   "data_transfer_policy": true,
@@ -45,7 +45,7 @@
       "resolved": false
     },
     {
-      "field": "url_export",
+      "field": "url_export_fr",
       "message": "Ce lien mène à la connexion de la boutique avec des paramètres de suivi canadiens (locale=en-ca, referring_domain). Pour un utilisateur français, la politique indique d'exercer ses droits directement dans l'appli (section 1.1) ; mieux vaut retirer ce lien ou le remplacer par une page neutre.",
       "reviewer_name": "wassym",
       "timestamp": "2026-11-24T18:23:52.982Z",
