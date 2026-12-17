@@ -8,7 +8,9 @@
     {
       "type": "email",
       "value": "DataProtection@service.alibaba.com",
-      "purposes": ["export"]
+      "purposes": [
+        "export"
+      ]
     }
   ],
   "easy_access_data": 2,
@@ -28,16 +30,18 @@
   "outside_eu_storage": true,
   "created_at": "2025-05-25",
   "created_by": "Unlock My Data Team",
-  "updated_at": "2025-06-19",
-  "updated_by": "Charlotte Leriche",
-  "playstore": {
-    "id": "com.alibaba.intl.android.apps.poseidon",
-    "name": "Alibaba.com - B2B marketplace"
-  },
+  "updated_at": "2026-12-17",
+  "updated_by": "Unlock My Data Team",
   "alternatives": [
     "rue-du-commerce",
     "boulanger"
   ],
   "confidentiality_policy_url_fr": "https://rule.alibaba.com/rule/detail/2034.htm?spm=a2700.8293689.0.0.2ce267afFZ93cT",
-  "policy_analysis": "policy-analysis/alibaba.json"
+  "policy_analysis": "policy-analysis/alibaba.json",
+  "data_access_via_other": false,
+  "better_alternative": false,
+  "playstore": {
+    "id": "com.alibaba.intl.android.apps.poseidon",
+    "name": "Alibaba.com - B2B marketplace"
+  }
 }
