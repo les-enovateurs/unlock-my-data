@@ -20,9 +20,10 @@ type Config = { lang: "fr" | "en"; view: EmbedView; variant: CardVariant; groups
 // URL contract, kept short enough to hand-write:
 //   ?s=Title:slug-a,slug-b&s=slug-c&card=compact|standard|detailed&lang=fr|en&view=cards|map
 // Each `s` is one group; the title before the colon is optional. The map ignores groups.
+// An Android package id (com.whatsapp) works wherever a slug does.
 function parseConfig(search: string, referrer: string, services: CatalogService[]): Config {
     const params = new URLSearchParams(search);
-    const bySlug = new Map(services.map((s) => [s.slug, s]));
+    const bySlug = new Map(services.flatMap((s) => [[s.slug, s], ...(s.playstoreId ? [[s.playstoreId, s] as const] : [])]));
     const groups = params.getAll("s").map((raw) => {
         const colon = raw.lastIndexOf(":");
         const slugs = raw.slice(colon + 1).split(",").map((x) => x.trim());

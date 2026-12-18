@@ -70,7 +70,7 @@ export function buildCatalog(): CatalogService[] {
 
     return (servicesData as any[])
         .map((s): CatalogService => {
-            const fiche = readJson<{ outside_eu_storage?: boolean | null }>(path.join(DATA_DIR, "manual", `${s.slug}.json`));
+            const fiche = readJson<{ outside_eu_storage?: boolean | null; playstore?: { id?: string } }>(path.join(DATA_DIR, "manual", `${s.slug}.json`));
             return {
                 slug: s.slug,
                 name: s.name,
@@ -82,6 +82,7 @@ export function buildCatalog(): CatalogService[] {
                 easyAccess: Number(s.easy_access_data) || null,
                 outsideEU: typeof fiche?.outside_eu_storage === "boolean" ? fiche.outside_eu_storage : null,
                 sensitivePermissions: s.exodus ? sensitiveCategories(s.slug) : null,
+                playstoreId: fiche?.playstore?.id,
                 apkBytes: citable.has(s.slug) ? (readApkLabApp(s.slug)?.static?.total_bytes ?? null) : null,
             };
         })

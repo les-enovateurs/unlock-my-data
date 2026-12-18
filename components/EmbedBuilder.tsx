@@ -6,6 +6,7 @@ import { Check, Copy, HeartHandshake, Plus, Search, X } from "lucide-react";
 import { CARD_VARIANTS, type CardVariant } from "@/components/ServiceCardBody";
 import type { CatalogService } from "@/components/CatalogContent";
 import type { EmbedView } from "@/components/EmbedWidget";
+import { FICHE_TAB_LABELS, type FicheTabId } from "@/components/company/ficheTabs";
 import { EMBED_PRESETS, resolvePreset, type EmbedPreset } from "@/data/embedPresets";
 
 const SITE_URL = "https://unlock-my-data.com";
@@ -13,6 +14,9 @@ const DONATION_URL = "https://les-enovateurs.com/dons#dons";
 const SUBSCRIPTION_URL = "https://les-enovateurs.com/abonnement";
 const MAP_HEIGHT = 800;
 const MIN_PREVIEW_HEIGHT = 200;
+const ANDROID_BUTTON_SNIPPET = `val url = "${SITE_URL}/app/${'$'}{packageName}"  // "/en/app/…" in English
+startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(url)))`;
+const APP_LINK_TABS: FicheTabId[] = ["ess", "tech", "droits", "fuites", "donnees"];
 
 const T = {
     fr: {
@@ -47,6 +51,11 @@ const T = {
         supportText: "Unlock My Data est porté par Les e-novateurs, média et association indépendants. Si le widget vous est utile, contribuez du montant qui vous semble juste : chaque fiche analysée demande des heures de travail.",
         supportCta: "Faire un don",
         subscribeCta: "S'abonner au média",
+        appLinksTitle: "Lien direct par nom de paquet Android",
+        appLinksLead: "Votre outil connaît le nom de paquet d'une appli (com.whatsapp) ? Ces adresses ouvrent sa fiche directement, et restent stables même si la fiche est renommée.",
+        appLinksEn: "La même chose en anglais",
+        appLinksButton: "Par exemple, un bouton « Voir sur Unlock My Data » dans une appli Android :",
+        appLinksNote: "Si la fiche n'a pas l'onglet demandé, la page affiche l'essentiel. Si l'appli n'est pas encore analysée, la page le dit et propose de la suggérer.",
         faqTitle: "Questions fréquentes",
         faq: [
             ["Dois-je mettre le code à jour quand une analyse change ?", "Non. Le widget affiche toujours la dernière version publiée de chaque fiche."],
@@ -86,6 +95,11 @@ const T = {
         supportText: "Unlock My Data is run by Les e-novateurs, an independent media outlet and non-profit. If the widget is useful to you, contribute whatever amount feels fair: every analysed fiche takes hours of work.",
         supportCta: "Donate",
         subscribeCta: "Subscribe to the media",
+        appLinksTitle: "Direct link by Android package name",
+        appLinksLead: "Does your tool know an app's package name (com.whatsapp)? These addresses open its fiche directly, and stay stable even if the fiche is renamed.",
+        appLinksEn: "The same, in English",
+        appLinksButton: "For instance, a \"See on Unlock My Data\" button in an Android app:",
+        appLinksNote: "If the fiche has no such tab, the page shows the essentials. If the app has not been analysed yet, the page says so and offers to suggest it.",
         faqTitle: "Frequently asked questions",
         faq: [
             ["Do I need to update the code when an analysis changes?", "No. The widget always shows the latest published version of each fiche."],
@@ -353,6 +367,25 @@ export default function EmbedBuilder({ lang, services }: { lang: "fr" | "en"; se
                         style={{ minHeight: MIN_PREVIEW_HEIGHT }} className="border border-umd-slate-200 rounded-[16px] bg-white" />
                 </section>
             </div>
+
+            <section aria-labelledby="app-links" className="mt-16 max-w-3xl">
+                <h2 id="app-links" className="umd-heading-2 mb-3">{t.appLinksTitle}</h2>
+                <p className="text-umd-slate-600 mb-4">{t.appLinksLead}</p>
+                <dl className="umd-card p-5 grid grid-cols-[auto_1fr] gap-x-6 gap-y-2 m-0">
+                    {[
+                        ...APP_LINK_TABS.map((tab) => [`/app/com.whatsapp${tab === "ess" ? "" : `/${tab}`}`, FICHE_TAB_LABELS[tab][lang]]),
+                        ["/en/app/com.whatsapp", t.appLinksEn],
+                    ].map(([href, label]) => (
+                        <div key={href} className="contents">
+                            <dt><code className="text-sm break-all">{href}</code></dt>
+                            <dd className="m-0 text-umd-slate-600">{label}</dd>
+                        </div>
+                    ))}
+                </dl>
+                <p className="text-sm text-umd-slate-600 mt-3">{t.appLinksNote}</p>
+                <p className="text-umd-slate-600 mt-6 mb-2">{t.appLinksButton}</p>
+                <pre className="umd-card p-4 text-xs overflow-x-auto m-0"><code>{ANDROID_BUTTON_SNIPPET}</code></pre>
+            </section>
 
             <section aria-labelledby="embed-faq" className="mt-16 max-w-3xl">
                 <h2 id="embed-faq" className="umd-heading-2 mb-6">{t.faqTitle}</h2>

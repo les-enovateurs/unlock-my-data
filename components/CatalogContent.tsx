@@ -20,6 +20,7 @@ export type CatalogService = {
     outsideEU: boolean | null;
     sensitivePermissions: PermissionCategoryId[] | null;  // null = app not analysed
     apkBytes: number | null;  // only when the measure passed the APK gates
+    playstoreId?: string;  // lets the embed widget take an Android package id in place of a slug
 };
 
 type Props = {
