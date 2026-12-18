@@ -2207,5 +2207,52 @@
         "url": "https://www.ilovepdf.com"
       }
     ]
+  },
+  {
+    "id": "data-brokers",
+    "category": "Courtiers en données",
+    "category_en": "Data brokers",
+    "icon": "Search",
+    "color": "warning",
+    "description": "Vous ne leur avez rien donné : ils récupèrent votre nom, votre e-mail ou votre téléphone ailleurs et les revendent. Une fiche dit à qui écrire pour les faire effacer.",
+    "description_en": "You never gave them anything: they collect your name, email or phone elsewhere and resell them. A fiche says who to write to to get them erased.",
+    "priority": "high",
+    "apps": [
+      {
+        "name": "Kaspr",
+        "slug": "kaspr",
+        "url": "https://www.kaspr.io"
+      },
+      {
+        "name": "Lusha",
+        "slug": "lusha",
+        "url": "https://www.lusha.com"
+      },
+      {
+        "name": "ZoomInfo",
+        "slug": "zoominfo",
+        "url": "https://www.zoominfo.com"
+      },
+      {
+        "name": "Apollo.io",
+        "slug": "apollo-io",
+        "url": "https://www.apollo.io"
+      },
+      {
+        "name": "RocketReach",
+        "slug": "rocketreach",
+        "url": "https://rocketreach.co"
+      },
+      {
+        "name": "Hunter",
+        "slug": "hunter",
+        "url": "https://hunter.io"
+      },
+      {
+        "name": "Acxiom",
+        "slug": "acxiom",
+        "url": "https://www.acxiom.com"
+      }
+    ]
   }
 ]
