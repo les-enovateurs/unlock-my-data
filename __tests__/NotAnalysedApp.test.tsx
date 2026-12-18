@@ -13,6 +13,14 @@ describe("NotAnalysedApp", () => {
     expect(screen.getByRole("link", { name: "Nouvelle fiche" })).toHaveAttribute("href", "/contribuer/nouvelle-fiche");
   });
 
+  it("speaks English under /en/app/", async () => {
+    window.history.pushState({}, "", "/en/app/org.example.not_analysed2/");
+    render(<NotAnalysedApp><p>Page introuvable</p></NotAnalysedApp>);
+
+    expect(await screen.findByRole("heading", { name: "This app has not been analysed yet" })).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: "New fiche" })).toHaveAttribute("href", "/contribute/new-form");
+  });
+
   it("keeps the generic 404 elsewhere", () => {
     window.history.pushState({}, "", "/liste-applications/nope/");
     render(<NotAnalysedApp><p>Page introuvable</p></NotAnalysedApp>);
