@@ -211,10 +211,12 @@ jobs:
       pull-requests: write
     steps:
       - name: Run Release Please
-        uses: google-github-actions/release-please-action@v4
+        # GITHUB_TOKEN rather than a PAT: a PAT that loses write access still reads,
+        # so release-please only fails at the commit ("Error adding to tree").
+        # The release PR it opens won't trigger CI, which skips release-please branches anyway.
+        uses: googleapis/release-please-action@v4
         with:
           release-type: node
-          token: ${{ secrets.RELEASE_PAT }}
 
   deploy:
     name: Deploy to Server
