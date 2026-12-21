@@ -8,7 +8,9 @@
     {
       "type": "email",
       "value": "dataprotectionoffice@booking.com",
-      "purposes": ["export"]
+      "purposes": [
+        "export"
+      ]
     }
   ],
   "need_id_card": true,
@@ -62,12 +64,8 @@
   "outside_eu_storage": true,
   "created_at": "2025-05-25",
   "created_by": "Unlock My Data Team",
-  "updated_at": "2025-07-03",
+  "updated_at": "2026-12-21",
   "updated_by": "Unlock My Data Team",
-  "playstore": {
-    "id": "com.booking",
-    "name": "Booking"
-  },
   "data_breaches": [
     {
       "date": "2026-04-12",
@@ -91,5 +89,35 @@
   "policy_analysis": "policy-analysis/booking.json",
   "enforcement_aliases": [
     "Booking.com B.V."
-  ]
+  ],
+  "easy_access_data": 3,
+  "data_access_via_other": false,
+  "leaks": [
+    {
+      "date": "2026-12-16",
+      "type_fr": "Exposition de données personnelles",
+      "proof_url": "https://www.lepoint.fr/services/fuite-de-donnees-bookingcom-quels-risques-et-que-faire-7C4HOA566BDH5C5MENAHL4PO5U/",
+      "media_link": "https://www.journaldugeek.com/2026/12/18/passeports-cartes-didentite-et-selfies-ce-nouveau-piratage-chez-booking-com-va-vous-donner-des-sueurs-froides/",
+      "contributor": "Unlock My Data Team"
+    },
+    {
+      "date": "2026-04-12",
+      "type_fr": "Exposition de données personnelles",
+      "proof_url": "https://www.01net.com/actualites/fuite-donnees-booking-reservation-compromises-faux-messages.html",
+      "media_link": "https://www.malwarebytes.com/fr/blog/data-breaches/2026/04/booking-com-breach-gives-scammers-what-they-need-to-target-guests",
+      "contributor": "Unlock My Data Team"
+    },
+    {
+      "date": "2019-01-13",
+      "type_fr": "Exposition de données personnelles",
+      "proof_url": "https://www.autoriteitpersoonsgegevens.nl/en/current/bookingcom-fined-for-delay-in-reporting-data-breach",
+      "media_link": "https://www.usine-digitale.fr/article/booking-ecope-d-une-amende-de-475-000-euros-a-la-suite-d-une-violation-de-donnees-personnelles.N1078304",
+      "contributor": "Unlock My Data Team"
+    }
+  ],
+  "better_alternative": false,
+  "playstore": {
+    "id": "com.booking",
+    "name": "Booking"
+  }
 }
