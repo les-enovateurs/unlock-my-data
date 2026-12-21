@@ -1,0 +1,49 @@
+{
+  "name": "Kaspr",
+  "logo": "https://www.kaspr.io/hs-fs/hubfs/2023%20-%20Kaspr%20Brand%20Logos/Logo%20on%20White%20BG%20-%20No%20Cognism%20company.png?width=109&height=39&name=Logo%20on%20White%20BG%20-%20No%20Cognism%20company.png",
+  "country_code": "fr",
+  "belongs_to_group": true,
+  "group_name": "Cognism",
+  "contacts": [
+    {
+      "type": "email",
+      "value": "privacy@kaspr.io",
+      "purposes": [
+        "export",
+        "delete"
+      ],
+      "comment_fr": "Si vous êtes basé en France, vous avez le droit de définir des lignes directrices générales ou spécifiques concernant vos données personnelles en cas de décès",
+      "comment_en": "If you are based in France, you can define either general or specific guidelines regarding your personal data in the event of your death"
+    }
+  ],
+  "easy_access_data": 3,
+  "need_id_card": false,
+  "details_required_documents_fr": "Lien LinkedIn public",
+  "confidentiality_policy_url_fr": "https://www.kaspr.io/fr/politique-de-confidentialite",
+  "confidentiality_policy_url_en": "https://www.kaspr.io/privacy-policy",
+  "data_access_via_postal": false,
+  "data_access_via_form": true,
+  "data_access_type_fr": "Envoyez un email avec son lien LinkedIn public",
+  "data_access_type_en": "Send an email with Public LinkedIn link",
+  "data_access_via_email": true,
+  "data_access_via_other": false,
+  "leaks": [
+    {
+      "date": "2024-12-19",
+      "type_fr": "collecte et exposition de données personnelles protégées et sans consentement",
+      "proof_url": "https://www.lefigaro.fr/flash-eco/la-societe-kaspr-sanctionnee-par-la-cnil-pour-aspiration-de-donnees-20241219?msockid=27d839200652654616782116076264ea",
+      "contributor": "Gildas Kiendrebéogo"
+    }
+  ],
+  "url_export_fr": "https://kaspr.privacy.saymine.io/kaspr",
+  "url_export_en": "https://kaspr.privacy.saymine.io/kaspr",
+  "sanctioned_by_cnil": true,
+  "sanction_details_fr": "Le 5 décembre 2024, la CNIL a prononcé une amende de **240 000 euros** à l’encontre de la société KASPR, notamment pour avoir collecté sur LinkedIn les coordonnées d’utilisateurs qui avaient pourtant choisi d’en limiter la visibilité.",
+  "data_transfer_policy": true,
+  "privacy_policy_quote_fr": "Dans la mesure du possible, vos données personnelles sont traitées au sein du Royaume-Uni/l’Union européenne/l’Espace économique européen. Toutefois, certains de nos prestataires de services étant situés en dehors du Royaume-Uni/de l’UE/EEE, vos données personnelles sont donc susceptibles d’être transférées dans des pays tiers.",
+  "privacy_policy_quote_en": "As far as possible, your personal data are processed within the UK/European Union (EU)/European Economic Area (EEA). However, some of our service providers being located outside of the UK/EU/EEA, your personal data may therefore be transferred in third countries.",
+  "better_alternative": false,
+  "created_at": "2026-12-21",
+  "created_by": "Gildas Kiendrebéogo",
+  "status": "draft"
+}
