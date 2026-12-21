@@ -413,7 +413,7 @@ export default function ServiceForm({
                     comments_en: data.comments_en || "",
                     app_name: appFormValue(data).name || "",
                     app_link: appFormValue(data).link || "",
-                    author: data.created_by || "",
+                    author: "",
                     example_data_export: data.example_data_export || [],
                     leaks: Array.isArray(data.leaks) ? data.leaks : [],
                     details_required_documents_fr: (() => {
@@ -870,7 +870,7 @@ export default function ServiceForm({
                     .filter((l) => (l.date || "").trim() || (l.type_fr || "").trim() || (l.proof_url || "").trim())
                     .map((l) => ({
                         ...l,
-                        contributor: l.contributor || formData.author || "Unlock My Data Team",
+                        contributor: l.contributor || formData.author,
                     })),
                 url_export_fr: formData.url_export_fr,
                 url_export_en: formData.url_export_en,
@@ -894,7 +894,7 @@ export default function ServiceForm({
                 ...(mode === "new"
                     ? {
                         created_at: new Date().toISOString().split("T")[0],
-                        created_by: formData.author || "Unlock My Data Team",
+                        created_by: formData.author,
                     }
                     : {
                         updated_at: new Date().toISOString().split("T")[0],
