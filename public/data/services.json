@@ -897,7 +897,7 @@
     "slug": "booking",
     "name": "Booking",
     "logo": "/img/logos/booking.webp",
-    "easy_access_data": "",
+    "easy_access_data": 3,
     "contacts": [
       {
         "type": "email",
