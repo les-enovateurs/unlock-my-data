@@ -68,6 +68,14 @@
     "id": "com.booking",
     "name": "Booking"
   },
+  "leaks": [
+    {
+      "date": "2026-12-16",
+      "type_fr": "Piratage chez un prestataire de vérification d'identité utilisé par Booking (non nommé par Booking) : un tiers non autorisé a pu accéder aux données transmises pour vérifier l'identité de certains clients. Données concernées selon la notification : informations des pièces d'identité, photos envoyées dont les selfies, résultat de la vérification. Booking indique que ses propres systèmes n'ont pas été touchés. Clients prévenus par e-mail à partir du 16 décembre 2026 ; nombre de personnes, pays et date de l'intrusion non communiqués",
+      "type_en": "Breach at an identity verification provider used by Booking (not named by Booking): an unauthorised third party may have accessed data submitted to verify some customers' identity. Data concerned according to the notice: personal details from ID documents, images submitted including selfies, and the verification result. Booking says its own systems were not affected. Customers notified by email from 16 December 2026; number of people, countries and intrusion date not disclosed",
+      "proof_url": "https://www.journaldugeek.com/2026/12/18/passeports-cartes-didentite-et-selfies-ce-nouveau-piratage-chez-booking-com-va-vous-donner-des-sueurs-froides/"
+    }
+  ],
   "data_breaches": [
     {
       "date": "2026-04-12",
