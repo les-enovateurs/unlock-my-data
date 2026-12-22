@@ -1,8 +1,8 @@
 {
   "app_name": "Spotify",
   "handle": "com.spotify.music",
-  "version": "9.2.8.2987",
-  "report_date": "2026-12-09T08:43:52.000Z",
+  "version": "9.2.10.3040",
+  "report_date": "2026-12-19T08:22:25.000Z",
   "permissions": [
     "android.permission.ACCESS_ADSERVICES_AD_ID",
     "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
@@ -30,6 +30,7 @@
     "android.permission.NEARBY_WIFI_DEVICES",
     "android.permission.NFC",
     "android.permission.POST_NOTIFICATIONS",
+    "android.permission.POST_PROMOTED_NOTIFICATIONS",
     "android.permission.READ_EXTERNAL_STORAGE",
     "android.permission.READ_MEDIA_AUDIO",
     "android.permission.READ_MEDIA_IMAGES",

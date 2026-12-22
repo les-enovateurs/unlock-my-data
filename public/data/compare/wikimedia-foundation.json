@@ -1,8 +1,8 @@
 {
   "app_name": "Wikipedia",
   "handle": "org.wikipedia",
-  "version": "50622-r-2026-12-02",
-  "report_date": "2026-12-05T09:12:55.000Z",
+  "version": "50626-r-2026-12-16",
+  "report_date": "2026-12-20T10:53:25.000Z",
   "permissions": [
     "android.permission.ACCESS_COARSE_LOCATION",
     "android.permission.ACCESS_FINE_LOCATION",
@@ -14,8 +14,6 @@
     "android.permission.INTERNET",
     "android.permission.MANAGE_ACCOUNTS",
     "android.permission.POST_NOTIFICATIONS",
-    "android.permission.READ_EXTERNAL_STORAGE",
-    "android.permission.READ_PHONE_STATE",
     "android.permission.RECEIVE_BOOT_COMPLETED",
     "android.permission.VIBRATE",
     "android.permission.WAKE_LOCK",
