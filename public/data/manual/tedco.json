@@ -22,15 +22,11 @@
   "sanctioned_by_cnil": false,
   "data_transfer_policy": true,
   "outside_eu_storage": false,
-  "comments_fr": "Application compagnon de la peluche « Ted, Smart Teddy », vendue par Ted&Co, une société parisienne créée en juillet 2025. La politique liée depuis Google Play est hébergée chez Tuya, une plateforme chinoise d'objets connectés ; elle est en anglais seulement et ne porte pas de date. Le site tedco.ai en publie une version plus longue.\n\nLa voix de l'enfant peut être envoyée à des fournisseurs d'IA qui ne sont pas nommés. Selon la politique, ni l'audio ni les conversations complètes ne restent dans le cloud, et les données techniques de la peluche y sont gardées 7 jours au plus. Des prestataires peuvent se trouver hors d'Europe, sans que les pays soient nommés. L'application est construite sur le kit de développement de Tuya et demande l'accès au micro, à la caméra et à la localisation précise.",
-  "comments_en": "Companion app for the \"Ted, Smart Teddy\" plush, sold by Ted&Co, a Paris company set up in July 2025. The policy linked from Google Play is hosted by Tuya, a Chinese connected-device platform; it is in English only and carries no date. The tedco.ai website publishes a longer version.\n\nThe child's voice may be sent to AI providers that are not named. According to the policy, neither the audio nor full conversations stay in the cloud, and the plush's technical data is kept there for 7 days at most. Some providers may be outside Europe, with no country named. The app is built on Tuya's development kit and asks for access to the microphone, the camera and precise location.",
+  "comments_fr": "Application compagnon de la peluche « Ted, Smart Teddy », vendue par Ted\\&Co, une société parisienne créée en juillet 2025. La politique liée depuis Google Play est hébergée chez Tuya, une plateforme chinoise d'objets connectés ; elle est en anglais seulement et ne porte pas de date. Le site tedco.ai en publie une version plus longue.\n\nLa voix de l'enfant peut être envoyée à des fournisseurs d'IA qui ne sont pas nommés. Selon la politique, ni l'audio ni les conversations complètes ne restent dans le cloud, et les données techniques de la peluche y sont gardées 7 jours au plus. Des prestataires peuvent se trouver hors d'Europe, sans que les pays soient nommés. L'application est construite sur le kit de développement de Tuya et demande l'accès au micro, à la caméra et à la localisation précise.",
+  "comments_en": "Companion app for the \"Ted, Smart Teddy\" plush, sold by Ted\\&Co, a Paris company set up in July 2025. The policy linked from Google Play is hosted by Tuya, a Chinese connected-device platform; it is in English only and carries no date. The tedco.ai website publishes a longer version.\n\nThe child's voice may be sent to AI providers that are not named. According to the policy, neither the audio nor full conversations stay in the cloud, and the plush's technical data is kept there for 7 days at most. Some providers may be outside Europe, with no country named. The app is built on Tuya's development kit and asks for access to the microphone, the camera and precise location.",
   "created_at": "2026-12-12",
   "created_by": "Jérémy Pastouret",
-  "status": "draft",
-  "playstore": {
-    "id": "ai.tedco.app",
-    "name": "Ted&Co"
-  },
+  "status": "changes_requested",
   "confidentiality_policy_url_fr": "https://qin.tuyaus.com/app-agreement/auto/1199239611/latest/1/2/smart/app/package/1199239611/privacyUrl_1779188286861.html",
   "confidentiality_policy_url_en": "https://qin.tuyaus.com/app-agreement/auto/1199239611/latest/1/2/smart/app/package/1199239611/privacyUrl_1779188286861.html",
   "privacy_policy_quote_fr": "Operational cloud data retention is limited to seven (7) days.",
@@ -98,6 +94,19 @@
       "resolved": false,
       "reviewer_name": "Jérémy Pastouret",
       "timestamp": "2026-12-12T00:00:00.000Z"
+    },
+    {
+      "field": "data_access_type_en",
+      "message": "Users may exercise these rights by contacting Ted&Co at:\nhello@tedco.ai",
+      "reviewer_name": "dominique_usa",
+      "timestamp": "2026-12-21T15:19:57.092Z",
+      "resolved": false
     }
-  ]
+  ],
+  "updated_by": "dominique_usa",
+  "updated_at": "2026-12-21",
+  "playstore": {
+    "id": "ai.tedco.app",
+    "name": "Ted&Co"
+  }
 }
