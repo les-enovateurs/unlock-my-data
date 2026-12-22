@@ -1,8 +1,8 @@
 {
   "app_name": "X",
   "handle": "com.twitter.android",
-  "version": "12.49.0-prod.01",
-  "report_date": "2026-12-06T15:19:22.000Z",
+  "version": "12.53.0-prod.01",
+  "report_date": "2026-12-22T08:20:06.000Z",
   "permissions": [
     "android.permission.ACCESS_ADSERVICES_AD_ID",
     "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",

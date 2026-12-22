@@ -1,8 +1,8 @@
 {
   "app_name": "IKEA",
   "handle": "com.ingka.ikea.app",
-  "version": "5.15.1",
-  "report_date": "2026-11-28T08:06:16.000Z",
+  "version": "5.16.1",
+  "report_date": "2026-12-22T08:08:21.000Z",
   "permissions": [
     "android.permission.ACCESS_ADSERVICES_AD_ID",
     "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
@@ -28,6 +28,7 @@
     "android.permission.SCHEDULE_EXACT_ALARM",
     "android.permission.USE_BIOMETRIC",
     "android.permission.USE_FINGERPRINT",
+    "android.permission.USE_LOCATION_BUTTON",
     "android.permission.VIBRATE",
     "android.permission.WAKE_LOCK",
     "com.google.android.c2dm.permission.RECEIVE",

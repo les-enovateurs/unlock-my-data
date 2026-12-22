@@ -1,8 +1,8 @@
 {
   "app_name": "Slack",
   "handle": "com.Slack",
-  "version": "26.12.10.0",
-  "report_date": "2026-12-05T09:04:48.000Z",
+  "version": "26.12.30.0",
+  "report_date": "2026-12-21T08:12:42.000Z",
   "permissions": [
     "android.permission.ACCESS_NETWORK_STATE",
     "android.permission.ACCESS_NOTIFICATION_POLICY",

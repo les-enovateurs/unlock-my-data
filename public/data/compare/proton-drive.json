@@ -1,8 +1,8 @@
 {
   "app_name": "Proton Drive",
   "handle": "me.proton.android.drive",
-  "version": "3.4.0",
-  "report_date": "2026-11-26T08:34:42.000Z",
+  "version": "3.5.0",
+  "report_date": "2026-12-18T08:18:46.000Z",
   "permissions": [
     "android.permission.ACCESS_MEDIA_LOCATION",
     "android.permission.ACCESS_NETWORK_STATE",

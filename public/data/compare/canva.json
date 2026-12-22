@@ -1,8 +1,8 @@
 {
   "app_name": "Canva",
   "handle": "com.canva.editor",
-  "version": "2.377.0",
-  "report_date": "2026-09-15T20:38:42.000Z",
+  "version": "2.392.0",
+  "report_date": "2026-12-22T20:48:41.000Z",
   "permissions": [
     "android.permission.ACCESS_ADSERVICES_AD_ID",
     "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
@@ -14,6 +14,8 @@
     "android.permission.BLUETOOTH_SCAN",
     "android.permission.CAMERA",
     "android.permission.FOREGROUND_SERVICE",
+    "android.permission.FOREGROUND_SERVICE_DATA_SYNC",
+    "android.permission.FOREGROUND_SERVICE_MEDIA_PROCESSING",
     "android.permission.INTERNET",
     "android.permission.MODIFY_AUDIO_SETTINGS",
     "android.permission.POST_NOTIFICATIONS",

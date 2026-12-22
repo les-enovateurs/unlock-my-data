@@ -93,10 +93,11 @@
     "com.instagram.direct.permission.DIRECT_APP_THREAD_STORE_SERVICE",
     "com.instagram.direct.permission.PROTECTED_DEEPLINKING",
     "com.motorola.launcher3.permission.UNREAD_BADGE",
+    "com.oplus.systemui.permission.LOCKSCREEN_SHORTCUTS",
     "com.samsung.android.app.smartcapture.permission.PENDING_UPDATE",
     "com.sonyericsson.home.permission.BROADCAST_BADGE",
     "com.sonymobile.home.permission.PROVIDER_INSERT_BADGE"
   ],
-  "version": "458.0.0.58.163",
-  "report_date": "2026-12-09T08:34:44.000Z"
+  "version": "460.0.0.45.74",
+  "report_date": "2026-12-22T08:09:16.000Z"
 }

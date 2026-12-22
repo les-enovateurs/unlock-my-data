@@ -1,8 +1,8 @@
 {
   "app_name": "Bolt",
   "handle": "ee.mtakso.client",
-  "version": "CA.237.0",
-  "report_date": "2026-12-10T08:03:36.000Z",
+  "version": "CA.238.0",
+  "report_date": "2026-12-19T08:08:30.000Z",
   "permissions": [
     "android.permission.ACCESS_COARSE_LOCATION",
     "android.permission.ACCESS_FINE_LOCATION",

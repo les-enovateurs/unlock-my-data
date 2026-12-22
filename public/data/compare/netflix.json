@@ -1,8 +1,8 @@
 {
   "app_name": "Netflix",
   "handle": "com.netflix.mediaclient",
-  "version": "9.95.0 build 3 74836",
-  "report_date": "2026-12-04T16:27:32.000Z",
+  "version": "9.96.1 build 16 74920",
+  "report_date": "2026-12-16T08:56:08.000Z",
   "permissions": [
     "android.permission.ACCESS_LOCAL_NETWORK",
     "android.permission.ACCESS_NETWORK_STATE",

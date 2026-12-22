@@ -1,8 +1,8 @@
 {
   "app_name": "Tinder",
   "handle": "com.tinder",
-  "version": "17.46.1",
-  "report_date": "2026-12-08T08:22:36.000Z",
+  "version": "17.47.0",
+  "report_date": "2026-12-17T08:21:21.000Z",
   "permissions": [
     "android.permission.ACCESS_ADSERVICES_AD_ID",
     "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",

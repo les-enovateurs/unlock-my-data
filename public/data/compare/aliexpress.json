@@ -1,8 +1,8 @@
 {
   "app_name": "AliExpress",
   "handle": "com.alibaba.aliexpresshd",
-  "version": "8.181.0",
-  "report_date": "2026-12-08T08:07:54.000Z",
+  "version": "8.182.2",
+  "report_date": "2026-12-12T08:24:41.000Z",
   "permissions": [
     "android.permission.ACCESS_COARSE_LOCATION",
     "android.permission.ACCESS_FINE_LOCATION",

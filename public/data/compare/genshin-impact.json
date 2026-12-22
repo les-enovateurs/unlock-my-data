@@ -1,8 +1,8 @@
 {
   "app_name": "Genshin Impact",
   "handle": "com.miHoYo.GenshinImpact",
-  "version": "7.2.0_48751704_49008628",
-  "report_date": "2026-11-18T08:12:25.000Z",
+  "version": "7.3.0_49735282_49816948",
+  "report_date": "2026-12-16T08:48:02.000Z",
   "permissions": [
     "android.permission.ACCESS_ADSERVICES_AD_ID",
     "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
