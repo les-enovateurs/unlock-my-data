@@ -208,13 +208,12 @@ const supersedes = (ours: ApkLabStatic | null | undefined, reportVersion?: strin
     Boolean(ours?.permissions && ours.trackers && compareVersions(ours.version_name, reportVersion) > 0);
 
 /**
- * A new app analysis, policy analysis, review or key quotes refresh the fiche too, without
+ * A new app analysis, review or key quotes refresh the fiche too, without
  * touching its JSON.
  * Not source.checked_at: the pipeline stamps it on every check, even when the text is unchanged.
  */
 export async function ficheLastChangeAt(slug: string): Promise<string | undefined> {
     const entreprise = await getEntrepriseData(slug);
-    const analysis = await loadJson<FicheAnalysis>(() => import(`../../public/data/policy-analysis/${slug}.json`));
     const review = await loadJsonFile<ReviewSidecar>(`public/data/policy-analysis/reviews/${slug}.json`);
     const keyQuotes = (publishedQuotes as Record<string, KeyQuoteEntry>)[slug];
     const policyHistory = (publishedHistory as Record<string, PolicyChange[]>)[slug];
@@ -223,7 +222,7 @@ export async function ficheLastChangeAt(slug: string): Promise<string | undefine
         : null);
     const ours = findApkLabApp({ slug, handle: entreprise?.playstore?.id })?.static;
     const appAnalysedAt = supersedes(ours, appReport?.version) ? ours?.observed_at : appReport?.report_date;
-    return [entreprise?.created_at, entreprise?.updated_at, appAnalysedAt, analysis?.analyzed_at, review?.updated_at, keyQuotes?.updated_at, keyQuotes?.created_at, policyHistory?.[0]?.created_at]
+    return [entreprise?.created_at, entreprise?.updated_at, appAnalysedAt, review?.updated_at, keyQuotes?.updated_at, keyQuotes?.created_at, policyHistory?.[0]?.created_at]
         .filter((d): d is string => Boolean(d)).sort().at(-1);
 }
 
@@ -549,7 +548,6 @@ export async function buildFicheProps(slug: string, lang: string): Promise<Fiche
         betterAlternativeWhy: pickLang(entreprise, "better_alternative_explication", lang),
         compareServicesParam,
         analysis,
-        review,
         keyQuotes,
         policyHistory,
     };
