@@ -1,0 +1,54 @@
+{
+  "name": "Place des salariés",
+  "logo": "https://www.placedessalaries.com/modules/rdvitrine/views/img/logos/logo-1ligne-noir.svg",
+  "country_code": "fr",
+  "belongs_to_group": true,
+  "group_name": "HAXONEO",
+  "contacts": [
+    {
+      "type": "email",
+      "value": "rgpd@placedessalaries.com",
+      "purposes": [
+        "export",
+        "delete"
+      ]
+    },
+    {
+      "type": "postal",
+      "value": "HAXONEO — Place des Salariés, 130 rue de l'Union, 59118 Wambrechies",
+      "purposes": [
+        "export",
+        "delete"
+      ]
+    }
+  ],
+  "easy_access_data": 4,
+  "need_id_card": false,
+  "details_required_documents_fr": "\"Nous ne vous demanderons une pièce d'identité que si nous avons un doute raisonnable sur votre identité\"",
+  "confidentiality_policy_url_fr": "https://www.placedessalaries.com/content/66-confidentialite#section-8",
+  "data_access_via_postal": true,
+  "data_access_via_form": false,
+  "data_access_type_fr": "Envoyer une demande par mail ou par voie postale",
+  "data_access_via_email": true,
+  "data_access_via_other": false,
+  "leaks": [
+    {
+      "date": "2026-09-16",
+      "type_fr": "les données suivantes ont pu être consultées et copiées par un tiers non autorisé :  votre identité : civilité, nom, prénom et, si vous l'aviez renseignée, votre date de naissance vos coordonnées : adresse e-mail et, si vous les aviez renseignés, adresse postale et numéro de téléphone les informations relatives à votre employeur (raison sociale, adresse, numéro SIRET) l'état civil et les coordonnées de vos proches (conjoints) et enfants que vous avez déclarés sur votre compte (nom, prénom, date de naissance, e-mail), si vous les aviez renseignés votre historique de commandes et d'utilisation de vos éventuels avantages (titres, cagnottes et cartes cadeaux) l'IBAN que vous nous avez communiqué pour le versement de vos remboursements, si vous aviez utilisé le système de remboursement documents officiels justificatifs (livrets de famille, actes de naissance, PACS, certificat de scolarité, carte étudiante, etc.), si vous les aviez renseignés pour ajouter les données de vos proches (conjoints), de vos enfants données d'identification : adresse e-mail et mot de passe.",
+      "proof_url": "https://www.placedessalaries.com/content/72-incident-securite",
+      "media_link": "https://fuitesinfos.fr/article/2026-09-22-place-des-salaries",
+      "contributor": "noel.b"
+    }
+  ],
+  "address_export": "HAXONEO — Place des Salariés, 130 rue de l'Union, 59118 Wambrechies",
+  "response_delay_fr": "1 mois conformément au RGPD",
+  "response_delay_en": "1 month according to GDPR",
+  "sanctioned_by_cnil": false,
+  "data_transfer_policy": true,
+  "privacy_policy_quote_fr": "Les données sont hébergées en France. Certains prestataires peuvent y accéder depuis les États-Unis :\n\nGoogle Analytics, uniquement après votre consentement ;\nCloudflare, pour la sécurité du Site ;\nExpo, Apple et Google, pour le fonctionnement de l'application mobile (notifications, mises à jour, contrôle d'intégrité, carte).\nCes transferts sont encadrés par la décision d'adéquation de la Commission européenne du 10 juillet 2023 relative au Data Privacy Framework, complétée par les clauses contractuelles types de la Commission européenne.",
+  "outside_eu_storage": false,
+  "better_alternative": false,
+  "created_at": "2026-12-22",
+  "created_by": "noel.b",
+  "status": "draft"
+}
