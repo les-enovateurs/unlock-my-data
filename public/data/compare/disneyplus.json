@@ -1,29 +1,27 @@
 {
   "app_name": "Disney+",
   "handle": "com.disney.disneyplus",
-  "version": "26.16.0",
-  "report_date": "2026-09-15T02:19:00.000Z",
+  "version": "26.23.1+rc1-2026.12.17",
+  "report_date": "2026-12-22T20:48:08.000Z",
   "permissions": [
-    "android.permission.ACCESS_COARSE_LOCATION",
-    "android.permission.ACCESS_FINE_LOCATION",
     "android.permission.ACCESS_NETWORK_STATE",
     "android.permission.FOREGROUND_SERVICE",
     "android.permission.INTERNET",
     "android.permission.POST_NOTIFICATIONS",
     "android.permission.RECEIVE_BOOT_COMPLETED",
     "android.permission.RECORD_AUDIO",
-    "android.permission.VIBRATE",
     "android.permission.WAKE_LOCK",
-    "com.disney.disneyplus.darkwing.REQUEST_PRELOAD_INFORMATION",
+    "com.android.providers.tv.permission.READ_EPG_DATA",
+    "com.android.providers.tv.permission.WRITE_EPG_DATA",
     "com.disney.disneyplus.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
     "com.google.android.c2dm.permission.RECEIVE",
     "com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE",
-    "com.google.android.gms.permission.AD_ID",
-    "com.samsung.android.mapsagent.permission.READ_APP_INFO"
+    "com.google.android.gms.permission.AD_ID"
   ],
   "trackers": [
-    202,
-    49
+    17,
+    49,
+    202
   ],
   "slug_playstore": "com.disney.disneyplus"
 }
