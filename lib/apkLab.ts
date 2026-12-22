@@ -162,3 +162,16 @@ export function findApkLabApp(
   const bySlug = slug ? apps.find((a) => a.slug === slug) : undefined;
   return readEntry(bySlug || (handle ? apps.find((a) => a.handle === handle) : undefined), dir);
 }
+
+// Since this day, only apk-lab writes public/data/compare/.
+const EXODUS_SYNC_ENDED = "2026-11-30";
+
+export function isOwnReport(
+  report: { version?: string; report_date?: string },
+  doc: Pick<ApkLabDoc, "static" | "size_history"> | null,
+): boolean {
+  if ((report.report_date ?? "") >= EXODUS_SYNC_ENDED) return true;
+  if (!report.version || !doc) return false;
+  return doc.static?.version_name === report.version
+    || (doc.size_history ?? []).some((point) => point.version_name === report.version);
+}

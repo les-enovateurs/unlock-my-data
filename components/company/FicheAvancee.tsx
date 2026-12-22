@@ -47,6 +47,8 @@ export type FicheTracker = {
     country?: string;
     countryEu?: boolean;
     apps: { name: string; slug: string }[];
+    /** Seen in an earlier report, not found in the analysed version. */
+    unconfirmed?: boolean;
 };
 
 export type FichePerm = {
@@ -109,8 +111,6 @@ export type FicheApk = {
     versionCode?: string;
     reportDate?: string; // ISO
     apkHash?: string;
-    /** Version of the Exodus report our analysis superseded, when there is one. */
-    exodusVersion?: string;
 } | null;
 
 /**
@@ -217,7 +217,7 @@ export type FicheProps = {
     belongsToGroup?: boolean;
     updatedAt?: string;
     updatedBy?: string;
-    /** Latest of the fiche, its policy analysis, review and key quotes — no author attached. */
+    lastChangeAt?: string;
     contributors: FicheContributor[];
     createdAt?: string;
     createdBy?: string;
@@ -310,8 +310,9 @@ const TR: Record<string, Record<string, string>> = {
         trackersCount: "traceurs intégrés",
         analysedOn: "analysée le",
         trackersTitle: "Traceurs intégrés",
-        trackersSub: "Bibliothèques tierces détectées dans l'application Android (analyse statique Exodus Privacy). Sélectionnez un traceur pour voir où il se trouve aussi.",
+        trackersSub: "Bibliothèques tierces détectées dans l'application Android (analyse statique, signatures d'Exodus Privacy). Sélectionnez un traceur pour voir où il se trouve aussi.",
         sharedIn: "Présent dans {n} applications du catalogue",
+        trkUnconfirmed: "Repéré dans une analyse précédente, pas dans la version {v}. Retrait à confirmer.",
         sharedAlone: "Seule application du catalogue à l'embarquer",
         sharedTitle: "{t} est aussi intégré à {n} autres applications du catalogue",
         sharedDesc: "Un même traceur embarqué dans plusieurs applications observe à chaque fois son contexte d'usage — de quoi, potentiellement, recouper les habitudes d'une même personne d'une application à l'autre.",
@@ -398,8 +399,7 @@ const TR: Record<string, Record<string, string>> = {
         apkHash: "Empreinte APK (SHA-256)",
         reportOf: "rapport du",
         playLink: "Fiche Google Play",
-        exodusLink: "Rapport Exodus Privacy",
-        exodusOlder: "Rapport Exodus Privacy (v{v}, plus ancien)",
+        exodusLink: "Comparer avec Exodus Privacy",
         labAnalyzer: "{s}, binaire analysé par Unlock My Data",
         noTechData: "Pas d'analyse technique disponible pour ce service.",
         rightsTitle: "Demander une copie de vos données",
@@ -497,9 +497,11 @@ const TR: Record<string, Record<string, string>> = {
         sanctioned: "Sanctionné par la CNIL",
         context: "Contexte.",
         createdOn: "Fiche créée le {d} par {b}",
-        updatedOn: "Mise à jour le {d} par {b}",
+        updatedOn: "Fiche modifiée le {d} par {b}",
+        lastUpdateOn: "Dernière mise à jour le {d}",
+        appVersion: "application analysée en version {v}",
         techSource: "Analyse technique : Exodus Privacy, rapport du {d}",
-        labSource: "Binaire analysé par Unlock My Data le {d}, version {v}",
+        labSource: "Application analysée par Unlock My Data le {d}, version {v}",
         finesSource: "Amendes européennes : enforcementtracker.com, données récupérées le {d}",
         seeFiche: "Voir la fiche",
         mailCopyBtn: "Préparer l'e-mail de demande",
@@ -575,8 +577,9 @@ const TR: Record<string, Record<string, string>> = {
         trackersCount: "embedded trackers",
         analysedOn: "analysed on",
         trackersTitle: "Embedded trackers",
-        trackersSub: "Third-party libraries detected in the Android app (Exodus Privacy static analysis). Select a tracker to see where else it is found.",
+        trackersSub: "Third-party libraries detected in the Android app (static analysis, Exodus Privacy signatures). Select a tracker to see where else it is found.",
         sharedIn: "Found in {n} apps of the catalog",
+        trkUnconfirmed: "Seen in an earlier analysis, not in version {v}. Removal to be confirmed.",
         sharedAlone: "Only app of the catalog embedding it",
         sharedTitle: "{t} is also embedded in {n} other apps of the catalog",
         sharedDesc: "The same tracker embedded in several apps observes its usage context each time — potentially enough to cross-reference one person's habits from one app to another.",
@@ -663,8 +666,7 @@ const TR: Record<string, Record<string, string>> = {
         apkHash: "APK fingerprint (SHA-256)",
         reportOf: "report of",
         playLink: "Google Play page",
-        exodusLink: "Exodus Privacy report",
-        exodusOlder: "Exodus Privacy report (v{v}, older)",
+        exodusLink: "Compare with Exodus Privacy",
         labAnalyzer: "{s}, binary analysed by Unlock My Data",
         noTechData: "No technical analysis available for this service.",
         rightsTitle: "Request a copy of your data",
@@ -762,9 +764,11 @@ const TR: Record<string, Record<string, string>> = {
         sanctioned: "Sanctioned by the CNIL",
         context: "Context.",
         createdOn: "Record created on {d} by {b}",
-        updatedOn: "Updated on {d} by {b}",
+        updatedOn: "Record edited on {d} by {b}",
+        lastUpdateOn: "Last updated on {d}",
+        appVersion: "app analysed in version {v}",
         techSource: "Technical analysis: Exodus Privacy, report of {d}",
-        labSource: "Binary analysed by Unlock My Data on {d}, version {v}",
+        labSource: "App analysed by Unlock My Data on {d}, version {v}",
         finesSource: "European fines: enforcementtracker.com, data retrieved on {d}",
         seeFiche: "See the record",
         mailCopyBtn: "Prepare the request email",
@@ -1664,6 +1668,9 @@ function TabTech({ p, t }: { p: FicheProps; t: ReturnType<typeof useT> }) {
                                                 <Flag aria-hidden="true" />{tr.country}
                                             </span>
                                         )}
+                                        {tr.unconfirmed && (
+                                            <span className="umd-trk-shared">{t("trkUnconfirmed", { v: p.apk?.versionAnalysed || "—" })}</span>
+                                        )}
                                         <span className="umd-trk-shared">
                                             {tr.apps.length > 0 ? t("sharedIn", { n: tr.apps.length + 1 }) : t("sharedAlone")}
                                         </span>
@@ -1712,7 +1719,7 @@ function TabTech({ p, t }: { p: FicheProps; t: ReturnType<typeof useT> }) {
                     <div className="umd-card px-6 py-5">
                         <dl className="umd-speclist">
                             <dt>{t("pkg")}</dt><dd>{p.apk.handle}</dd>
-                            <dt>{t("source")}</dt><dd>{p.apk.analyzer === "apk-lab" ? t("labAnalyzer", { s: p.apk.source }) : p.apk.source}</dd>
+                            <dt>{t("source")}</dt><dd>{p.apk.analyzer === "exodus" ? "Exodus Privacy" : p.apk.source ? t("labAnalyzer", { s: p.apk.source }) : "Unlock My Data"}</dd>
                             {p.apk.versionAnalysed && <><dt>{t("versionAnalysed")}</dt><dd>{p.apk.versionAnalysed} · {t(p.apk.analyzer === "apk-lab" ? "analysedOn" : "reportOf")} {fmtDate(p.apk.reportDate, lang)}</dd></>}
                             {p.apk.versionName && <><dt>{t("versionArchived")}</dt><dd>{p.apk.versionName}{p.apk.versionCode ? ` (code ${p.apk.versionCode})` : ""}</dd></>}
                             {p.apk.apkHash && <><dt>{t("apkHash")}</dt><dd>{p.apk.apkHash}</dd></>}
@@ -1721,12 +1728,9 @@ function TabTech({ p, t }: { p: FicheProps; t: ReturnType<typeof useT> }) {
                             <a className="umd-btn umd-btn-outline umd-btn-sm" href={`https://play.google.com/store/apps/details?id=${p.apk.handle}`} target="_blank" rel="noreferrer">
                                 <ExternalLink aria-hidden="true" />{t("playLink")}
                             </a>
-                            {(p.apk.analyzer === "exodus" || p.apk.exodusVersion) && (
-                                <a className="umd-btn umd-btn-outline umd-btn-sm" href={`https://reports.exodus-privacy.eu.org/fr/reports/${p.apk.handle}/latest/`} target="_blank" rel="noreferrer">
-                                    <ExternalLink aria-hidden="true" />
-                                    {p.apk.exodusVersion ? t("exodusOlder", { v: p.apk.exodusVersion }) : t("exodusLink")}
-                                </a>
-                            )}
+                            <a className="umd-btn umd-btn-outline umd-btn-sm" href={`https://reports.exodus-privacy.eu.org/${lang}/reports/search/${p.apk.handle}/`} target="_blank" rel="noreferrer">
+                                <ExternalLink aria-hidden="true" />{t("exodusLink")}
+                            </a>
                         </div>
                     </div>
                 </>
@@ -2316,7 +2320,10 @@ export default function FicheAvancee({ tab = "ess", ...p }: FicheProps & { tab?:
                 </div>
             </div>
             <div className="mt-5 flex flex-wrap items-center justify-between gap-x-4 gap-y-2 border-y border-umd-slate-200 py-1.5 text-[13px] text-umd-slate-600">
-                <span>{p.updatedAt && t("updatedOn", { d: fmtDate(p.updatedAt, lang), b: p.updatedBy || "—" })}</span>
+                <span>
+                    {p.lastChangeAt && t("lastUpdateOn", { d: fmtDate(p.lastChangeAt, lang) })}
+                    {p.apk?.versionAnalysed && ` · ${t("appVersion", { v: p.apk.versionAnalysed })}`}
+                </span>
                 <UsefulCounter slug={p.slug} lang={lang} />
             </div>
 
@@ -2369,11 +2376,11 @@ export default function FicheAvancee({ tab = "ess", ...p }: FicheProps & { tab?:
             {/* Metadata */}
             <div className="umd-meta-strip">
                 {p.createdAt && <span><History aria-hidden="true" />{t("createdOn", { d: fmtDate(p.createdAt, lang), b: p.createdBy || "—" })}</span>}
-                {p.apk?.analyzer === "exodus" && p.apk.reportDate && <span><Database aria-hidden="true" />{t("techSource", { d: fmtDate(p.apk.reportDate, lang) })}</span>}
-                {p.apkLab?.measures?.observedAt && (
-                    <span><Database aria-hidden="true" />{t("labSource", {
-                        d: fmtDate(p.apkLab.measures.observedAt, lang),
-                        v: p.apkLab.measures.versionName || "—",
+                {p.updatedAt && <span><History aria-hidden="true" />{t("updatedOn", { d: fmtDate(p.updatedAt, lang), b: p.updatedBy || "—" })}</span>}
+                {p.apk?.reportDate && (
+                    <span><Database aria-hidden="true" />{t(p.apk.analyzer === "exodus" ? "techSource" : "labSource", {
+                        d: fmtDate(p.apk.reportDate, lang),
+                        v: p.apk.versionAnalysed || "—",
                     })}</span>
                 )}
                 {/* Third-party data is a snapshot, not a live feed: the date it was
