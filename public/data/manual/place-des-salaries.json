@@ -1,6 +1,6 @@
 {
   "name": "Place des salariés",
-  "logo": "https://www.placedessalaries.com/modules/rdvitrine/views/img/logos/logo-1ligne-noir.svg",
+  "logo": "/img/logos/place-des-salaries.webp",
   "country_code": "fr",
   "belongs_to_group": true,
   "group_name": "HAXONEO",
