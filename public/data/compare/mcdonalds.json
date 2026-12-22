@@ -1,8 +1,8 @@
 {
   "app_name": "McDo+",
   "handle": "com.md.mcdonalds.gomcdo",
-  "version": "5.56.0",
-  "report_date": "2026-12-03T09:26:49.000Z",
+  "version": "5.57.0",
+  "report_date": "2026-12-19T08:15:09.000Z",
   "permissions": [
     "android.location.GPS_ENABLED_CHANGE",
     "android.permission.ACCESS_ADSERVICES_AD_ID",

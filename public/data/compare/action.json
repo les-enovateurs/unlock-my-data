@@ -1,8 +1,8 @@
 {
   "app_name": "Action",
   "handle": "com.action.consumerapp",
-  "version": "1.136.0",
-  "report_date": "2026-12-10T08:00:16.000Z",
+  "version": "1.137.0",
+  "report_date": "2026-12-11T08:01:26.000Z",
   "permissions": [
     "android.permission.ACCESS_ADSERVICES_AD_ID",
     "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
@@ -14,9 +14,11 @@
     "android.permission.HIDE_OVERLAY_WINDOWS",
     "android.permission.INTERNET",
     "android.permission.POST_NOTIFICATIONS",
+    "android.permission.READ_EXTERNAL_STORAGE",
     "android.permission.RECEIVE_BOOT_COMPLETED",
     "android.permission.VIBRATE",
     "android.permission.WAKE_LOCK",
+    "android.permission.WRITE_EXTERNAL_STORAGE",
     "com.action.consumerapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
     "com.google.android.c2dm.permission.RECEIVE",
     "com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE",

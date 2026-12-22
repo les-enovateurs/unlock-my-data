@@ -1,8 +1,8 @@
 {
   "app_name": "Snapchat",
   "handle": "com.snapchat.android",
-  "version": "14.35.1.0",
-  "report_date": "2026-12-05T09:05:46.000Z",
+  "version": "14.37.0.56",
+  "report_date": "2026-12-17T08:17:02.000Z",
   "permissions": [
     "android.permission.ACCESS_ADSERVICES_AD_ID",
     "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
