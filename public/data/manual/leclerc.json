@@ -7,7 +7,10 @@
     {
       "type": "email",
       "value": "dpo@e.leclerc",
-      "purposes": ["delete", "export"]
+      "purposes": [
+        "delete",
+        "export"
+      ]
     }
   ],
   "easy_access_data": 4,
@@ -52,5 +55,14 @@
       "processor": "E.Leclerc"
     }
   ],
-  "policy_analysis": "policy-analysis/leclerc.json"
+  "policy_analysis": "policy-analysis/leclerc.json",
+  "leaks": [
+    {
+      "date": "2026-12-18",
+      "type_fr": "Adresses e-mail, Téléphones, Adresses postales",
+      "type_en": "Email addresses, Phone numbers, Postal addresses",
+      "proof_url": "/proofs/proof-leclerc-1797864716708.png",
+      "contributor": "dominique_usa"
+    }
+  ]
 }
