@@ -1,8 +1,8 @@
 {
   "app_name": "Revolut",
   "handle": "com.revolut.revolut",
-  "version": "10.159",
-  "report_date": "2026-12-09T08:42:11.000Z",
+  "version": "10.160.1",
+  "report_date": "2026-12-13T10:00:23.000Z",
   "permissions": [
     "android.permission.ACCESS_ADSERVICES_AD_ID",
     "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
@@ -58,7 +58,8 @@
   "trackers": [
     12,
     27,
-    49
+    49,
+    447
   ],
   "slug_playstore": "com.revolut.revolut"
 }
