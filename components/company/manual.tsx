@@ -20,7 +20,7 @@ import { findSimilarServices } from './manual-components/helpers';
 import { altLabel } from './manual-components/altLabels';
 import { t } from './manual-components/i18n';
 
-import { compareVersions, findApkLabApp } from '@/lib/apkLab';
+import { compareVersions, findApkLabApp, isOwnReport, type ApkLabStatic } from '@/lib/apkLab';
 import { toEasyAccess } from '@/constants/formOptions';
 import { reportFor } from '@/lib/playstore';
 import { countryCoordinates, toTransferCode, transferCountryName } from '@/lib/map/country-coordinates';
@@ -203,8 +203,13 @@ export function ficheTabMetadata(slug: string, tab: Exclude<FicheTabId, 'ess'>, 
     };
 }
 
+/** Whether our analysis replaces the compare/ report: complete, and of a newer version. */
+const supersedes = (ours: ApkLabStatic | null | undefined, reportVersion?: string) =>
+    Boolean(ours?.permissions && ours.trackers && compareVersions(ours.version_name, reportVersion) > 0);
+
 /**
- * A new policy analysis, review or key quotes refresh the fiche too, without touching its JSON.
+ * A new app analysis, policy analysis, review or key quotes refresh the fiche too, without
+ * touching its JSON.
  * Not source.checked_at: the pipeline stamps it on every check, even when the text is unchanged.
  */
 export async function ficheLastChangeAt(slug: string): Promise<string | undefined> {
@@ -213,7 +218,12 @@ export async function ficheLastChangeAt(slug: string): Promise<string | undefine
     const review = await loadJsonFile<ReviewSidecar>(`public/data/policy-analysis/reviews/${slug}.json`);
     const keyQuotes = (publishedQuotes as Record<string, KeyQuoteEntry>)[slug];
     const policyHistory = (publishedHistory as Record<string, PolicyChange[]>)[slug];
-    return [entreprise?.updated_at, analysis?.analyzed_at, review?.updated_at, keyQuotes?.updated_at, keyQuotes?.created_at, policyHistory?.[0]?.created_at]
+    const appReport = entreprise && reportFor(entreprise, entreprise.playstore
+        ? await loadJson<any>(() => import(`../../public/data/compare/${slug}.json`))
+        : null);
+    const ours = findApkLabApp({ slug, handle: entreprise?.playstore?.id })?.static;
+    const appAnalysedAt = supersedes(ours, appReport?.version) ? ours?.observed_at : appReport?.report_date;
+    return [entreprise?.created_at, entreprise?.updated_at, appAnalysedAt, analysis?.analyzed_at, review?.updated_at, keyQuotes?.updated_at, keyQuotes?.created_at, policyHistory?.[0]?.created_at]
         .filter((d): d is string => Boolean(d)).sort().at(-1);
 }
 
@@ -247,7 +257,6 @@ export async function buildFicheProps(slug: string, lang: string): Promise<Fiche
     const isFr = lang === 'fr';
     const pick = (fr?: string | null, en?: string | null) => (isFr ? fr : (en || fr)) || undefined;
 
-    /* ---- Technical analysis: Exodus Privacy, or ours when it read a newer version ---- */
     let apk: FicheApk = null;
     let perms: FichePerm[] = [];
     let trackers: FicheTracker[] = [];
@@ -260,17 +269,16 @@ export async function buildFicheProps(slug: string, lang: string): Promise<Fiche
     // nom technique court — jamais sur une traduction improvisée.
     const label = (full: string) => permissionLabel(full, permCatalog[full]?.label, lang);
 
-    const exodus = reportFor(entreprise, entreprise.playstore
+    const report = reportFor(entreprise, entreprise.playstore
         ? await loadJson<any>(() => import(`../../public/data/compare/${slug}.json`))
         : null);
-    const exodusVersion: string | undefined = exodus ? exodus.version || exodus.version_name : undefined;
-    const labDoc = findApkLabApp({ slug, handle: exodus?.handle ?? entreprise.playstore?.id });
+    const reportVersion: string | undefined = report ? report.version || report.version_name : undefined;
+    const labDoc = findApkLabApp({ slug, handle: report?.handle ?? entreprise.playstore?.id });
     const ours = labDoc?.static;
-    // Same detection as Exodus (0 gap on Carrefour 23.4.0, see the apk-lab README), so the
-    // newer of the two wins: MonSherif showed a 2021 report against a 2026 binary. Without
-    // `trackers` ours was not searched and replaces nothing.
-    const useOurs = Boolean(ours?.permissions && ours.trackers
-        && compareVersions(ours.version_name, exodusVersion) > 0);
+    const useOurs = supersedes(ours, reportVersion);
+    const foundTrackers = ours?.trackers && ours.version_name === reportVersion
+        ? new Set(ours.trackers.map((tr) => tr.id))
+        : null;
 
     let apkAnalysis: { permissions: string[]; trackers: { id: number; name: string | null }[] } | null = null;
     if (labDoc && ours && useOurs) {
@@ -281,23 +289,22 @@ export async function buildFicheProps(slug: string, lang: string): Promise<Fiche
             versionAnalysed: ours.version_name,
             reportDate: ours.observed_at,
             apkHash: ours.apk_sha256,
-            exodusVersion,
         };
         apkAnalysis = { permissions: ours.permissions ?? [], trackers: ours.trackers ?? [] };
-    } else if (exodus) {
+    } else if (report) {
         apk = {
-            handle: exodus.handle,
-            analyzer: 'exodus',
-            source: exodus.source === 'google' ? 'Google Play' : exodus.source,
-            versionAnalysed: exodusVersion,
-            versionName: exodus.version_name,
-            versionCode: exodus.version_code,
-            reportDate: exodus.report_date || exodus.updated,
-            apkHash: exodus.apk_hash,
+            handle: report.handle,
+            analyzer: isOwnReport({ version: reportVersion, report_date: report.report_date }, labDoc) ? 'apk-lab' : 'exodus',
+            source: report.source === 'google' ? 'Google Play' : report.source,
+            versionAnalysed: reportVersion,
+            versionName: report.version_name,
+            versionCode: report.version_code,
+            reportDate: report.report_date || report.updated,
+            apkHash: report.apk_hash,
         };
         apkAnalysis = {
-            permissions: exodus.permissions || [],
-            trackers: ((exodus.trackers || []) as number[]).map((id) => ({ id, name: null })),
+            permissions: report.permissions || [],
+            trackers: ((report.trackers || []) as number[]).map((id) => ({ id, name: null })),
         };
     }
 
@@ -348,6 +355,7 @@ export async function buildFicheProps(slug: string, lang: string): Promise<Fiche
                 country: place ? (isFr ? place.name : place.nameEn) : undefined,
                 countryEu: place?.isEU,
                 apps,
+                unconfirmed: foundTrackers ? !foundTrackers.has(id) : undefined,
             };
         });
         // most shared first
@@ -504,6 +512,7 @@ export async function buildFicheProps(slug: string, lang: string): Promise<Fiche
         createdAt: entreprise.created_at,
         createdBy: entreprise.created_by,
         updatedAt: entreprise.updated_at,
+        lastChangeAt: await ficheLastChangeAt(slug),
         updatedBy: entreprise.updated_by,
         contributors: await ficheContributors(slug, review),
         easy: toEasyAccess(entreprise.easy_access_data),
