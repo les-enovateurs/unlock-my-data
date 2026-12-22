@@ -27,8 +27,6 @@ import { localizedCountry } from "@/lib/geo/serviceGeo";
 import { getEmailTemplate, webmailLinks } from "../../constants/emailTemplates";
 import type { Service } from "@/constants/protectData";
 import ProtectActionDrawer, { DrawerMode } from "../protect-my-data/ProtectActionDrawer";
-import type { ReviewSidecar } from "@/components/review/reviewTypes";
-import { buildFicheMerge } from "@/components/review/ficheReviewMerge";
 import { firstEmail, type ServiceContact } from "@/lib/contacts";
 import PolicySourcePane from "@/components/review/PolicySourcePane";
 import { useActiveTabInView } from "@/hooks/useActiveTabInView";
@@ -264,7 +262,6 @@ export type FicheProps = {
     betterAlternativeWhy?: string;
     compareServicesParam: string;
     analysis?: FicheAnalysis | null;
-    review?: ReviewSidecar | null;
 };
 
 /* ---------- i18n ---------- */
@@ -524,10 +521,9 @@ const TR: Record<string, Record<string, string>> = {
         anaStatusProcessed: "Traité par l'IA",
         anaStatusReviewed: "Relu par un humain",
         anaStatusPublished: "Publié",
-        anaSource: "Analyse de la politique de confidentialité : Mistral Large, le {d}",
-        anaSourceReviewed: "Analyse relue et vérifiée par un humain, le {d}",
+        policyAnalysedOn: "Politique de confidentialité analysée le {d}",
         keyQuotesTitle: "Ce que dit sa politique",
-        keyQuotesSub: "Phrases copiées mot pour mot dans la politique de {n}, relues par notre équipe.",
+        keyQuotesSub: "Phrases copiées mot pour mot dans la politique de {n}.",
         keyQuotesShow: "Voir dans la politique",
         keyQuotesNext: "Phrase suivante",
         keyQuotesSeeAll: "Voir les {n} phrases relevées",
@@ -791,10 +787,9 @@ const TR: Record<string, Record<string, string>> = {
         anaStatusProcessed: "Processed by AI",
         anaStatusReviewed: "Reviewed by a human",
         anaStatusPublished: "Published",
-        anaSource: "Privacy policy analysis: Mistral large, on {d}",
-        anaSourceReviewed: "Analysis reviewed and verified by a human, on {d}",
+        policyAnalysedOn: "Privacy policy analysed on {d}",
         keyQuotesTitle: "What its policy says",
-        keyQuotesSub: "Sentences copied word for word from {n}'s policy, checked by our team.",
+        keyQuotesSub: "Sentences copied word for word from {n}'s policy.",
         keyQuotesShow: "Show in the policy",
         keyQuotesNext: "Next sentence",
         keyQuotesSeeAll: "See all {n} sentences",
@@ -2271,10 +2266,11 @@ export default function FicheAvancee({ tab = "ess", ...p }: FicheProps & { tab?:
     const router = useRouter();
     const [focus, setFocus] = useState("");
     const lang = p.lang;
-    const merge = buildFicheMerge(p.review ?? null);
     /* No usable extraction means no verdict to show: hide the analysis rather
        than dedicating a tab to explaining that nothing could be read. */
     const analysis = p.analysis && !analysisExtractionFailed(p.analysis) ? p.analysis : null;
+    const policyAnalysedAt = [p.keyQuotes?.created_at, p.keyQuotes?.updated_at, p.policyHistory?.[0]?.created_at]
+        .filter((d): d is string => Boolean(d)).sort().at(-1);
     const finesRetrievedAt = p.enforcementFines.map((f) => f.retrieved_at).filter(Boolean).sort().pop();
 
     const tabIds = ficheTabIds(p);
@@ -2388,10 +2384,8 @@ export default function FicheAvancee({ tab = "ess", ...p }: FicheProps & { tab?:
                 {finesRetrievedAt && (
                     <span><Landmark aria-hidden="true" />{t("finesSource", { d: fmtDate(finesRetrievedAt, lang) })}</span>
                 )}
-                {analysis?.analyzed_at && (
-                    <span><ShieldCheck aria-hidden="true" />
-                        {t(merge.published ? "anaSourceReviewed" : "anaSource", { d: fmtDate(analysis.analyzed_at, lang) })}
-                    </span>
+                {policyAnalysedAt && (
+                    <span><FileText aria-hidden="true" />{t("policyAnalysedOn", { d: fmtDate(policyAnalysedAt, lang) })}</span>
                 )}
             </div>
         </div>
