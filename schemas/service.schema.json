@@ -221,6 +221,7 @@
             "description": "Has the CNIL sanctioned the company?",
             "type": "boolean"
         },
+        "sanctions": false,
         "status": {
             "description": "Document status",
             "enum": ["draft", "changes_requested", "published"]

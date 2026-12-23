@@ -44,20 +44,6 @@
     "id": "com.amazon.mShop.android.shopping",
     "name": "Amazon"
   },
-  "sanctions": [
-    {
-      "deliberation": "SAN-2023-021",
-      "date": "2024-01-23",
-      "amount_euros": 32000000,
-      "violations": [
-        "Article 6 du RGPD",
-        "Article 13 du RGPD",
-        "Article 32 du RGPD"
-      ],
-      "source_url": "https://www.cnil.fr/fr/surveillance-des-salaries-la-cnil-sanctionne-amazon-france-logistique-dune-amende-de-32-millions",
-      "title": "Surveillance des salariés : la CNIL sanctionne AMAZON FRANCE LOGISTIQUE d’une amende de 32 millions d’euros"
-    }
-  ],
   "alternatives": [
     "leboncoin",
     "boulanger"

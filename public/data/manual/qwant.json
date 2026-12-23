@@ -37,14 +37,6 @@
     "id": "com.qwant.liberty",
     "name": "Qwant – Moteur de recherche"
   },
-  "sanctions": [
-    {
-      "date": "2025-02-11",
-      "source_url": "https://www.cnil.fr/fr/qwant-cnil-traitement-des-donnees-personnelles-rappel-obligations-legales",
-      "title": "QWANT : la CNIL estime que le moteur de recherche traite des données personnelles et lui adresse un rappel à ses obligations légales",
-      "type": "reminder"
-    }
-  ],
   "privacy_policy_quote_en": "Qwant offers its users several new ways to use its Services. You can create a user account to gain unlimited access to new features. In this case, certain data processing is necessary to ensure the proper functioning of these Services (including the transmission of the IP address). Information about this processing is provided in the “[Non-Consent](https://about.qwant.com/en/legal/confidentialite/#non-consent)” processing table.",
   "better_alternative": true,
   "better_alternative_explication_fr": "Service français et avec une politique de confidentialité bien détaillée.",
