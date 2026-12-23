@@ -276,9 +276,8 @@
                     "$ref": "#/$defs/date"
                 },
                 "data_types": {
-                    "$comment": "FIXME: clarify if can be empty (#821)",
                     "description": "Affected data",
-                    "$ref": "#/$defs/strings?"
+                    "$ref": "#/$defs/strings"
                 },
                 "links": {
                     "description": "Media links",
@@ -704,13 +703,6 @@
                 "$ref": "#/$defs/string"
             },
             "minItems": 1
-        },
-        "strings?": {
-            "description": "Non empty strings (trimmed)",
-            "type": "array",
-            "items": {
-                "$ref": "#/$defs/string"
-            }
         },
         "timestamp": {
             "description": "Timestamp in YYYY-MM-DDTHH:MM:SS.SSSZ format",
