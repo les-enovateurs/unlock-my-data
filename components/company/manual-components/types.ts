@@ -14,9 +14,7 @@ export type EntrepriseData = {
     country_code?: string;
     belongs_to_group?: boolean;
     group_name?: string;
-    permissions?: string;
     contacts?: ServiceContact[];
-    url_delete?: string;
     easy_access_data?: string;
     need_id_card?: boolean;
     details_required_documents_fr?: string;
@@ -62,7 +60,7 @@ export type EntrepriseData = {
     privacy_policy_quote_fr?: string;
     privacy_policy_quote_en?: string;
     transfer_destination_countries?: string[];
-    outside_eu_storage?: boolean | null;
+    outside_eu_storage?: boolean;
     comments_fr?: string;
     comments_en?: string;
     better_alternative?: boolean;
