@@ -27,7 +27,6 @@
             "description": "Recommended alternative explanation (FR)",
             "$ref": "#/$defs/string"
         },
-        "better_alternative_explication": false,
         "clean_guide_en": {
             "description": "Heavy data deletion guide (EN)",
             "type": "string",
@@ -50,7 +49,6 @@
             "description": "Additional comments (FR)",
             "$ref": "#/$defs/string"
         },
-        "comments": false,
         "confidentiality_policy_url_en": {
             "description": "Privacy policy URL (EN)",
             "$ref": "#/$defs/url"
@@ -59,7 +57,6 @@
             "description": "Privacy policy URL (FR)",
             "$ref": "#/$defs/url"
         },
-        "confidentiality_policy_url": false,
         "contacts": {
             "description": "Contact information",
             "$ref": "#/$defs/contacts"
@@ -84,7 +81,6 @@
             "description": "How to request data access (FR)",
             "$ref": "#/$defs/string"
         },
-        "data_access_type": false,
         "data_access_via_email": {
             "description": "Is data access possible via email?",
             "type": "boolean"
@@ -117,7 +113,6 @@
             "description": "Required documents for data access (FR)",
             "$ref": "#/$defs/string"
         },
-        "details_required_documents": false,
         "enforcement_aliases": {
             "description": "Enforcement aliases (update-enforcement-tracker)",
             "$ref": "#/$defs/strings"
@@ -185,7 +180,6 @@
             "description": "Privacy policy quote (FR)",
             "$ref": "#/$defs/string"
         },
-        "privacy_policy_quote": false,
         "response_delay_en": {
             "description": "Response delay (EN)",
             "$ref": "#/$defs/string"
@@ -194,7 +188,6 @@
             "description": "Response delay (FR)",
             "$ref": "#/$defs/string"
         },
-        "response_delay": false,
         "response_format_en": {
             "description": "Response format (EN)",
             "$ref": "#/$defs/string"
@@ -203,7 +196,6 @@
             "description": "Response format (FR)",
             "$ref": "#/$defs/string"
         },
-        "response_format": false,
         "review": {
             "description": "Review history",
             "$ref": "#/$defs/reviews"
@@ -216,12 +208,10 @@
             "description": "Sanction details (FR)",
             "$ref": "#/$defs/string"
         },
-        "sanction_details": false,
         "sanctioned_by_cnil": {
             "description": "Has the CNIL sanctioned the company?",
             "type": "boolean"
         },
-        "sanctions": false,
         "status": {
             "description": "Document status",
             "enum": ["draft", "changes_requested", "published"]
@@ -246,7 +236,6 @@
             "description": "Web address to request data access (FR)",
             "$ref": "#/$defs/url"
         },
-        "url_export": false,
         "volume_guide_en": {
             "description": "Find data volume guide (EN)",
             "type": "string",
@@ -262,7 +251,7 @@
             "$ref": "#/$defs/vulnerabilities"
         }
     },
-    "additionalProperties": true,
+    "additionalProperties": false,
     "required": [
         "country_code",
         "name"
