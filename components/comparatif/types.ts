@@ -47,7 +47,6 @@ export interface Service {
     name: string;
     slug: string;
     url: string;
-    url_delete?: string;
     contacts?: ServiceContact[];
     exodus: string | boolean;
     logo: string;

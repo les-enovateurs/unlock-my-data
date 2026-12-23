@@ -237,7 +237,7 @@ export function ProtectDataProvider({ children, lang = "fr", preselectedSlug }: 
       if (breachData[slug]?.length > 0) stats.breachCount++;
       if (manualData[slug]?.sanctioned_by_cnil) stats.cnilCount++;
       if (service?.country_code && !EU_COUNTRIES.has(service.country_code.toLowerCase())) stats.outsideEUCount++;
-      if (service && !service.url_delete && contactsFor(service, "delete").length === 0) stats.noDeletionMethodCount++;
+      if (service && contactsFor(service, "delete").length === 0) stats.noDeletionMethodCount++;
     }
 
     if (selectedSlugs.size > 0) {

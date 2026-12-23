@@ -8,6 +8,8 @@ export interface Mission {
     apps: Array<{ name: string; slug: string }>;
 }
 
+// Only what the service page reads. schemas/service.schema.json is the reference:
+// every attribute here must exist there, not the other way round.
 export type EntrepriseData = {
     name: string;
     logo?: string;
