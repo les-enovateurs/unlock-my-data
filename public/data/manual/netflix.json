@@ -35,7 +35,6 @@
     "name": "Netflix"
   },
   "confidentiality_policy_url_fr": "https://help.netflix.com/legal/privacy",
-  "policy_analysis": "policy-analysis/netflix.json",
   "enforcement_aliases": [
     "Netflix International B.V."
   ]

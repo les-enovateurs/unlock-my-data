@@ -60,6 +60,5 @@
   "playstore": {
     "id": "com.manomano",
     "name": "Mano Mano : bricolage et jardin"
-  },
-  "policy_analysis": "policy-analysis/mano-mano.json"
+  }
 }

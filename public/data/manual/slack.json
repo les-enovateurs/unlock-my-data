@@ -70,6 +70,5 @@
       "link_en": "/data/migrations/slack/mattermost.en.md"
     }
   ],
-  "confidentiality_policy_url_fr": "https://slack.com/privacy-policy",
-  "policy_analysis": "policy-analysis/slack.json"
+  "confidentiality_policy_url_fr": "https://slack.com/privacy-policy"
 }

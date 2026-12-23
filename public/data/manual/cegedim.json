@@ -53,6 +53,5 @@
       "source_name": "Bonjour la Fuite",
       "processor": "Cegedim"
     }
-  ],
-  "policy_analysis": "policy-analysis/cegedim.json"
+  ]
 }

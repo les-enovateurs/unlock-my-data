@@ -16,6 +16,5 @@
     "id": "org.joinmastodon.android",
     "name": "Mastodon"
   },
-  "confidentiality_policy_url_fr": "https://mastodon.social/terms",
-  "policy_analysis": "policy-analysis/mastodon.json"
+  "confidentiality_policy_url_fr": "https://mastodon.social/terms"
 }

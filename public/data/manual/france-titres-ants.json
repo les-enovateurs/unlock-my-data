@@ -46,7 +46,6 @@
       "processor": "France Titre / ANTS"
     }
   ],
-  "policy_analysis": "policy-analysis/france-titres-ants.json",
   "data_access_via_other": false,
   "better_alternative": false,
   "updated_at": "2026-11-05",

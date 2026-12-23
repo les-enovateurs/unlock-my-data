@@ -37,6 +37,5 @@
   "playstore": {
     "id": "com.strava",
     "name": "Strava : course, vélo, rando"
-  },
-  "policy_analysis": "policy-analysis/strava.json"
+  }
 }

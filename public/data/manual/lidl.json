@@ -33,6 +33,5 @@
   "playstore": {
     "id": "com.lidl.eci.lidlplus",
     "name": "Lidl plus"
-  },
-  "policy_analysis": "policy-analysis/lidl.json"
+  }
 }

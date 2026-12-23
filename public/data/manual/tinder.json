@@ -49,6 +49,5 @@
       "source_name": "Bonjour la Fuite",
       "processor": "Match Group (Hinge, Match, OKCupid)"
     }
-  ],
-  "policy_analysis": "policy-analysis/tinder.json"
+  ]
 }

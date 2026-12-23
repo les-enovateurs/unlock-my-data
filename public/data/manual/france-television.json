@@ -49,7 +49,6 @@
     "id": "fr.francetv.pluzz",
     "name": "france.tv"
   },
-  "policy_analysis": "policy-analysis/france-television.json",
   "data_access_via_other": false,
   "better_alternative": false
 }

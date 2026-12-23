@@ -50,6 +50,5 @@
   "playstore": {
     "id": "com.bereal.ft",
     "name": "com.bereal.ft"
-  },
-  "policy_analysis": "policy-analysis/bereal.json"
+  }
 }

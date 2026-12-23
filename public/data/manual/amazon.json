@@ -62,7 +62,6 @@
     "leboncoin",
     "boulanger"
   ],
-  "policy_analysis": "policy-analysis/amazon.json",
   "enforcement_aliases": [
     "Amazon Europe Core S.à.r.l."
   ]

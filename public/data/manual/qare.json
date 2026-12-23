@@ -36,7 +36,6 @@
     "id": "com.karmamobile",
     "name": "Qare"
   },
-  "policy_analysis": "policy-analysis/qare.json",
   "data_breaches": [
     {
       "date": "2026-10-31",

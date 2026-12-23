@@ -55,6 +55,5 @@
   "alternatives": [
     "rue-du-commerce",
     "boulanger"
-  ],
-  "policy_analysis": "policy-analysis/aliexpress.json"
+  ]
 }

@@ -66,6 +66,5 @@
     "mattermost",
     "rocketchat"
   ],
-  "confidentiality_policy_url_fr": "https://discord.com/privacy",
-  "policy_analysis": "policy-analysis/discord.json"
+  "confidentiality_policy_url_fr": "https://discord.com/privacy"
 }

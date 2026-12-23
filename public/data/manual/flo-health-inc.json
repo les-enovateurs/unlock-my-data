@@ -38,6 +38,5 @@
   "playstore": {
     "id": "org.iggymedia.periodtracker",
     "name": "Flo : règles, ovulation, cycle"
-  },
-  "policy_analysis": "policy-analysis/flo-health-inc.json"
+  }
 }

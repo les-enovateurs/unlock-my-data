@@ -29,6 +29,5 @@
     "id": "com.ryanair.cheapflights",
     "name": "Ryanair"
   },
-  "confidentiality_policy_url_fr": "https://www.ryanair.com/ie/en/corporate/privacy-policy",
-  "policy_analysis": "policy-analysis/ryanair.json"
+  "confidentiality_policy_url_fr": "https://www.ryanair.com/ie/en/corporate/privacy-policy"
 }

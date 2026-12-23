@@ -35,6 +35,5 @@
   },
   "alternatives": [
     "mistral"
-  ],
-  "policy_analysis": "policy-analysis/copilot.json"
+  ]
 }

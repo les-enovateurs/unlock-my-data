@@ -70,7 +70,6 @@
     "id": "fr.phonelabs.fr.phonelabs.asr",
     "name": "Stade Rochelais"
   },
-  "policy_analysis": "policy-analysis/stade-rochelais.json",
   "details_required_documents_en": "last name, first name, email address, phone number, year of birth, ID card",
   "response_delay_en": "Not mentionned",
   "privacy_policy_quote_en": "Stade Rochelais is committed, as part of its operations, to ensuring the protection, confidentiality, and security of all personal data you provide to us in connection with the provision of our services. Stade Rochelais is also committed to respecting your privacy, in accordance with applicable European and French legislation (Regulation (EU) 2016/679), which aims to strengthen your rights regarding the protection of personal data.\n\nStade Rochelais may collect personal data directly from you or indirectly from third parties. However, the data collected is strictly related to the needs of our business and is limited exclusively to the purpose for which it is collected. Only data that is essential to the provision of our services is collected and used."

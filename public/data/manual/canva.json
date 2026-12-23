@@ -42,6 +42,5 @@
   "playstore": {
     "id": "com.canva.editor",
     "name": "Canva: Graphisme, Photo, Vidéo"
-  },
-  "policy_analysis": "policy-analysis/canva.json"
+  }
 }

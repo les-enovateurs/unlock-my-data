@@ -61,7 +61,6 @@
     "mistral"
   ],
   "confidentiality_policy_url_fr": "https://openai.com/fr-FR/policies/eu-privacy-policy/",
-  "policy_analysis": "policy-analysis/chatgpt.json",
   "enforcement_aliases": [
     "OpenAI OpCo LLC"
   ]

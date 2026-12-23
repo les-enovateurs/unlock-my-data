@@ -41,6 +41,5 @@
     "mattermost",
     "rocketchat"
   ],
-  "confidentiality_policy_url_fr": "https://privacy.microsoft.com/en-us/privacystatement",
-  "policy_analysis": "policy-analysis/microsoft-teams.json"
+  "confidentiality_policy_url_fr": "https://privacy.microsoft.com/en-us/privacystatement"
 }

@@ -30,6 +30,5 @@
   "playstore": {
     "id": "com.action.consumerapp",
     "name": "Action"
-  },
-  "policy_analysis": "policy-analysis/action.json"
+  }
 }

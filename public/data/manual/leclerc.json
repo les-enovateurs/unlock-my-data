@@ -55,7 +55,6 @@
       "processor": "E.Leclerc"
     }
   ],
-  "policy_analysis": "policy-analysis/leclerc.json",
   "leaks": [
     {
       "date": "2026-12-18",

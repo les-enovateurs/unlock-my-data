@@ -187,6 +187,5 @@
       "resolved": false
     }
   ],
-  "policy_analysis": "policy-analysis/famileo.json",
   "response_delay_en": "1 month in accordance with the GDPR"
 }

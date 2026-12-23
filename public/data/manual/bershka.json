@@ -37,6 +37,5 @@
   "playstore": {
     "id": "com.inditex.ecommerce.bershka",
     "name": "Bershka"
-  },
-  "policy_analysis": "policy-analysis/bershka.json"
+  }
 }

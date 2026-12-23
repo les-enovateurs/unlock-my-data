@@ -42,6 +42,5 @@
   "playstore": {
     "id": "com.shazam.android",
     "name": "Shazam"
-  },
-  "policy_analysis": "policy-analysis/shazam.json"
+  }
 }

@@ -40,6 +40,5 @@
   "alternatives": [
     "mastodon"
   ],
-  "confidentiality_policy_url_fr": "https://policy.pinterest.com/en/privacy-policy",
-  "policy_analysis": "policy-analysis/pinterest.json"
+  "confidentiality_policy_url_fr": "https://policy.pinterest.com/en/privacy-policy"
 }
