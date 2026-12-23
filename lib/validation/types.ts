@@ -32,7 +32,6 @@ export interface ServiceData extends ServiceMetadata {
   country_code?: string;
   belongs_to_group?: boolean;
   group_name?: string;
-  permissions?: string;
   contacts?: ServiceContact[];
   easy_access_data?: string;
   need_id_card?: boolean;
@@ -66,7 +65,7 @@ export interface ServiceData extends ServiceMetadata {
   privacy_policy_quote_fr?: string;
   privacy_policy_quote_en?: string;
   transfer_destination_countries?: string[];
-  outside_eu_storage?: boolean | null;
+  outside_eu_storage?: boolean;
   comments?: string;
   better_alternative?: boolean;
   better_alternative_explication_fr?: string;

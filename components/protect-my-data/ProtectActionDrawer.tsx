@@ -15,7 +15,6 @@ import {
   Copy,
   Check,
   Mail,
-  ExternalLink,
 } from "lucide-react";
 import { Service } from "@/constants/protectData";
 import { firstEmail } from "@/lib/contacts";
@@ -340,18 +339,6 @@ export default function ProtectActionDrawer({
                   {body}
                 </pre>
               </div>
-
-              {service.url_delete && (
-                <a
-                  href={service.url_delete}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 text-sm font-medium text-umd-indigo-700 hover:text-umd-indigo-900"
-                >
-                  <ExternalLink className="h-4 w-4" />
-                  {t.t("drawerDeleteUrl")}
-                </a>
-              )}
 
               {recipient && (
                 <div>

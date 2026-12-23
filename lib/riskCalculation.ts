@@ -41,13 +41,7 @@ export function calculateServiceRiskScore(input: RiskCalculationInput): number {
   }
 
   // 2. Deletion difficulty
-  const hasUrlDelete = !!service.url_delete;
-  const hasContactDelete = contactsFor(service, "delete").length > 0;
-  if (!hasUrlDelete && !hasContactDelete) {
-    riskScore += 25;
-  } else if (!hasUrlDelete && hasContactDelete) {
-    riskScore += 5;
-  }
+  riskScore += contactsFor(service, "delete").length > 0 ? 5 : 25;
 
   // 3. ID card requirement
   if (service.need_id_card === true) {

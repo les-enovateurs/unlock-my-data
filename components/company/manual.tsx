@@ -482,7 +482,7 @@ export async function buildFicheProps(slug: string, lang: string): Promise<Fiche
     const keyQuotes = (publishedQuotes as Record<string, KeyQuoteEntry>)[slug] ?? null;
     const policyHistory = (publishedHistory as Record<string, PolicyChange[]>)[slug] ?? [];
 
-    const hasDeleteOption = Boolean(entreprise.url_delete) || contactsFor(entreprise, 'delete').length > 0;
+    const hasDeleteOption = contactsFor(entreprise, 'delete').length > 0;
     const documents: FicheDocument[] = ([
         ['export', entreprise.example_data_export],
         ['form', entreprise.example_form_export],

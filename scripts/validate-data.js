@@ -179,8 +179,8 @@ class DataValidator {
       if (unknownDestinations.length > 0) {
         this.errors.push(`manual/${file}: transfer_destination_countries must hold codes (#367), got ${JSON.stringify(unknownDestinations)}`);
       }
-      if (data.outside_eu_storage !== undefined && data.outside_eu_storage !== null && typeof data.outside_eu_storage !== 'boolean') {
-        this.errors.push(`manual/${file}: outside_eu_storage must be true, false or null (got ${JSON.stringify(data.outside_eu_storage)})`);
+      if (data.outside_eu_storage !== undefined && typeof data.outside_eu_storage !== 'boolean') {
+        this.errors.push(`manual/${file}: outside_eu_storage must be true or false, or omitted when unknown (got ${JSON.stringify(data.outside_eu_storage)})`);
       }
 
       // Check required fields for services with status

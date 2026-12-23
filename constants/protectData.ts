@@ -51,7 +51,6 @@ export interface Service {
   country_code?: string;
   tosdr?: boolean | string;
   exodus?: boolean | string;
-  url_delete?: string | null;
   contacts?: ServiceContact[];
   need_id_card?: boolean | null;
   easy_access_data?: string | number;

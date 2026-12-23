@@ -87,7 +87,7 @@ const DOMAIN_COMPARISONS: { key: string; icon: string; a: string; b: string }[] 
 interface ManualData {
     belongs_to_group?: boolean;
     group_name?: string | null;
-    outside_eu_storage?: boolean | null;
+    outside_eu_storage?: boolean;
     sanctioned_by_cnil?: boolean;
     migrations?: { name: string; link_fr?: string; link_en?: string }[];
     transfer_destination_countries?: string[];

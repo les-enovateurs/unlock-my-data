@@ -8,15 +8,15 @@ export interface Mission {
     apps: Array<{ name: string; slug: string }>;
 }
 
+// Only what the service page reads. schemas/service.schema.json is the reference:
+// every attribute here must exist there, not the other way round.
 export type EntrepriseData = {
     name: string;
     logo?: string;
     country_code?: string;
     belongs_to_group?: boolean;
     group_name?: string;
-    permissions?: string;
     contacts?: ServiceContact[];
-    url_delete?: string;
     easy_access_data?: string;
     need_id_card?: boolean;
     details_required_documents_fr?: string;
@@ -62,7 +62,7 @@ export type EntrepriseData = {
     privacy_policy_quote_fr?: string;
     privacy_policy_quote_en?: string;
     transfer_destination_countries?: string[];
-    outside_eu_storage?: boolean | null;
+    outside_eu_storage?: boolean;
     comments_fr?: string;
     comments_en?: string;
     better_alternative?: boolean;

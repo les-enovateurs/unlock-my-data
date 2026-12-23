@@ -156,7 +156,6 @@ function transformToServiceFormat(slug, manualData, compareData) {
         contacts: baseData.contacts || [],
         recipient_address: baseData.recipient_address || additional.address_export || null,
         how_to_export: baseData.how_to_export || additional.response_format_fr || '',
-        url_delete: baseData.url_delete || null,
         need_id_card: baseData.need_id_card || null,
         data_access_via_postal: baseData.data_access_via_postal || null,
         data_access_via_form: baseData.data_access_via_form || null,

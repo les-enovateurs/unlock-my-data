@@ -70,7 +70,7 @@ export function buildCatalog(): CatalogService[] {
 
     return (servicesData as any[])
         .map((s): CatalogService => {
-            const fiche = readJson<{ outside_eu_storage?: boolean | null; playstore?: { id?: string } }>(path.join(DATA_DIR, "manual", `${s.slug}.json`));
+            const fiche = readJson<{ outside_eu_storage?: boolean; playstore?: { id?: string } }>(path.join(DATA_DIR, "manual", `${s.slug}.json`));
             return {
                 slug: s.slug,
                 name: s.name,
