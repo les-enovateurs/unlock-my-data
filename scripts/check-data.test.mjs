@@ -1,5 +1,8 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import Ajv from 'ajv/dist/2020.js';
+import addFormats from 'ajv-formats';
 import { checkUniqueAppIds, detectLanguage, findPairs } from './check-data.mjs';
 
 test('detectLanguage', () => {
@@ -41,4 +44,36 @@ test('checkUniqueAppIds flags a Play Store id used by two fiches', () => {
     (rule, where) => found.push(where),
   );
   assert.deepEqual(found, ['x: a, b']);
+});
+
+const schema = JSON.parse(fs.readFileSync(new URL('../schemas/service.schema.json', import.meta.url), 'utf8'));
+
+// The documentation is generated from these descriptions (#631).
+test('every schema attribute is described', () => {
+  const missing = [];
+  const visit = (node, at) => {
+    for (const [key, attribute] of Object.entries(node.properties ?? {})) {
+      if (!attribute.description) missing.push(`${at}${key}`);
+    }
+  };
+  visit(schema, '');
+  for (const [name, def] of Object.entries(schema.$defs)) {
+    if (!def.description) missing.push(name);
+    visit(def, `${name}.`);
+  }
+  assert.deepEqual(missing, []);
+});
+
+test('mandatory attributes, alone and in pairs', () => {
+  const ajv = new Ajv();
+  addFormats(ajv);
+  const validate = ajv.compile(schema);
+  const minimal = { name: 'Acme', country_code: 'fr', created_at: '2026-01-01', created_by: 'Alice' };
+  assert.ok(validate(minimal));
+  for (const key of Object.keys(minimal)) {
+    const { [key]: _omitted, ...rest } = minimal;
+    assert.ok(!validate(rest), `${key} should be mandatory`);
+  }
+  assert.ok(!validate({ ...minimal, status: 'published' }), 'status needs a logo');
+  assert.ok(!validate({ ...minimal, updated_at: '2026-01-02' }), 'updated_at needs updated_by');
 });

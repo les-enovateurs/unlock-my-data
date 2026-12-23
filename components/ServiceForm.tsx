@@ -2124,6 +2124,7 @@ export default function ServiceForm({
                                                     onChange={handleInputChange}
                                                     className="umd-input"
                                                     placeholder={t.placeholderAppName}
+                                                    required={Boolean(formData?.app_link)}
                                                 />
                                             </div>
 
@@ -2198,6 +2199,7 @@ export default function ServiceForm({
                                                             }
                                                             className="umd-input"
                                                             placeholder={t.placeholderExampleTitle}
+                                                            required
                                                         />
                                                     </div>
                                                     <div>
