@@ -64,15 +64,6 @@
   "created_by": "Unlock My Data Team",
   "updated_at": "2026-11-24",
   "updated_by": "wassym",
-  "sanctions": [
-    {
-      "deliberation": "SAN-2025-005",
-      "date": "2025-09-03",
-      "amount_euros": 150000000,
-      "source_url": "https://www.cnil.fr/fr/cookies-deposes-sans-consentement-la-cnil-sanctionne-shein-dune-amende-de-150-millions-deuros",
-      "title": "Cookies déposés sans consentement : la CNIL sanctionne SHEIN d’une amende de 150 millions d’euros"
-    }
-  ],
   "confidentiality_policy_url_fr": "https://fr.shein.com/Consumer-Privacy-Notice-s-101.html",
   "confidentiality_policy_url_en": "https://www.shein.co.uk/Consumer-Privacy-Notice-s-101.html",
   "data_access_via_other": false,
@@ -80,5 +71,8 @@
   "playstore": {
     "id": "com.zzkko",
     "name": "Shein"
-  }
+  },
+  "enforcement_aliases": [
+    "INFINITE STYLES SERVICES CO. LIMITED"
+  ]
 }

@@ -98,22 +98,6 @@ export function parseCasesBootstrap(html) {
   }));
 }
 
-/** French decisions are already collected from the CNIL directly and published
- *  as `sanctions[]` on the fiches. Taking them from here too would duplicate
- *  them. Keys on the authority's country, NOT the company's nationality: a
- *  French company fined in Dublin or Madrid is exactly the case the CNIL
- *  collection can never see, and is the point of this feature. */
-export const EXCLUDED_AUTHORITY_COUNTRIES = ["France"];
-
-export function excludeOwnedCountries(records) {
-  const kept = [];
-  const excluded = [];
-  for (const r of records) {
-    (EXCLUDED_AUTHORITY_COUNTRIES.includes(r.country) ? excluded : kept).push(r);
-  }
-  return { kept, excluded };
-}
-
 const MIN_ALIAS_LENGTH = 3;
 
 export function buildAliasMap(fiches) {

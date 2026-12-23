@@ -328,15 +328,6 @@ class DataValidator {
       }
     }
 
-    // French decisions belong to the CNIL collection; duplicating them here
-    // would show the same sanction twice on a fiche.
-    const french = fines.filter((f) => f.country === 'France');
-    if (french.length > 0) {
-      this.errors.push(
-        `enforcement: ${french.length} French records present, they belong to the CNIL collection`
-      );
-    }
-
     console.log(
       `✓ Enforcement data: ${fines.length} records, ${Object.keys(index).length} services linked`
     );

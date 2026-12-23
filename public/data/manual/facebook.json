@@ -57,7 +57,8 @@
   "clean_guide_en": "/data/cleanup/facebook/clean.en.md",
   "enforcement_aliases": [
     "Facebook Germany GmbH",
-    "Facebook Ireland Limited"
+    "Facebook Ireland Limited",
+    "Facebook Ireland Ltd."
   ],
   "enforcement_group_aliases": [
     "Meta Platforms Ireland Limited",

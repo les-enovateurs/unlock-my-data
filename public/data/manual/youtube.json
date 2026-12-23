@@ -32,15 +32,6 @@
     "id": "com.google.android.youtube",
     "name": "Youtube"
   },
-  "sanctions": [
-    {
-      "deliberation": "SAN-2025-004",
-      "date": "2022-08-24",
-      "amount_euros": 325000000,
-      "source_url": "https://www.cnil.fr/fr/publicites-inserees-entre-les-courriels-et-cookies-la-cnil-sanctionne-google-dune-amende-de-325",
-      "title": "Publicités insérées entre les courriels et cookies : la CNIL sanctionne GOOGLE d’une amende de 325 millions d’euros"
-    }
-  ],
   "alternatives": [
     "peertube"
   ],

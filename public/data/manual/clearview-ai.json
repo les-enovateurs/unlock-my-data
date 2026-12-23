@@ -30,5 +30,8 @@
   "updated_at": "2026-10-05",
   "updated_by": "Charlotte L",
   "status": "published",
-  "details_required_documents_en": "Not specified"
+  "details_required_documents_en": "Not specified",
+  "enforcement_aliases": [
+    "Clearview Al Inc."
+  ]
 }

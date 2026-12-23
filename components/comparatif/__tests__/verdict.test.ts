@@ -20,7 +20,7 @@ for (const s of services) {
         outsideEuStorage: manual.outside_eu_storage,
         sanctionedByCnil: manual.sanctioned_by_cnil,
         trackers: readIfAny(`compare/${s.slug}.json`).trackers,
-        euFines: enforcement[s.slug],
+        fines: enforcement[s.slug],
     });
 }
 
@@ -32,4 +32,12 @@ test("a one- or two-tracker gap stays in the same colour bucket", () => {
     expect(trackersGood(4)).toBe(trackersGood(5));
     expect(trackersGood(2)).toBe(true);
     expect(trackersGood(7)).toBe(false);
+});
+
+test("a French fine counts as CNIL, not as an EU fine", () => {
+    const kinds = (country: string, matched_on = "alias") =>
+        toVerdictInput({ name: "X", fines: [{ matched_on, country }] }).breachKinds;
+    expect(kinds("France")).toEqual(["cnil"]);
+    expect(kinds("Spain")).toEqual(["eu"]);
+    expect(kinds("France", "group")).toEqual([]);
 });

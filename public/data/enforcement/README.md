@@ -16,8 +16,6 @@ or of a work derived from them, must keep the same licence and the credit above.
 - Dates normalised: the source mixes full dates, year-month, year-only and the
   literal string `Unknown`. Whatever precision is genuinely present is kept, and
   anything unusable becomes `null` — no day is ever invented.
-- Decisions issued by the French authority (CNIL) removed, to avoid duplicating
-  the records already collected directly from the CNIL.
 - Records linked to Unlock My Data service slugs in `index-by-slug.json`.
 
 ## Files

@@ -22,6 +22,7 @@ import { FICHE_TAB_LABELS, analysisExtractionFailed, ficheHref, ficheTabIds, has
 import { ApkCompositionBar, ApkWeightChart, comparableSeries, type ApkSizePoint } from "./ApkCharts";
 import { translateDataClass } from "./manual-components/helpers";
 import ReactMarkdown from "react-markdown";
+import { isFineInText } from "./manual-components/fineInText";
 import { ENFORCEMENT_COUNTRY_CODE, type EnforcementFine } from "./manual-components/data";
 import { localizedCountry } from "@/lib/geo/serviceGeo";
 import { getEmailTemplate, webmailLinks } from "../../constants/emailTemplates";
@@ -765,7 +766,7 @@ const TR: Record<string, Record<string, string>> = {
         appVersion: "app analysed in version {v}",
         techSource: "Technical analysis: Exodus Privacy, report of {d}",
         labSource: "App analysed by Unlock My Data on {d}, version {v}",
-        finesSource: "European fines: enforcementtracker.com, data retrieved on {d}",
+        finesSource: "GDPR fines: enforcementtracker.com, data retrieved on {d}",
         seeFiche: "See the record",
         mailCopyBtn: "Prepare the request email",
         mailDeleteBtn: "Prepare the deletion email",
@@ -1994,10 +1995,57 @@ function TermsHistory({ p, t, first }: { p: FicheProps; t: ReturnType<typeof use
     );
 }
 
+function FineCard({ f, lang, t }: { f: EnforcementFine; lang: string; t: ReturnType<typeof useT> }) {
+    return (
+        <div className="bg-umd-slate-50 border border-umd-slate-200 rounded-(--umd-radius-md) px-4 py-3.5 flex flex-col gap-2">
+            <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+                <b className="text-[15px] text-umd-slate-800">
+                    {f.fine_eur === null ? t("euFinesUndisclosed") : f.fine_eur === 0 ? t("euFinesNone") : fmtEuro(f.fine_eur, lang)}
+                </b>
+                <span className="text-[13px] text-umd-slate-600">{f.authority}</span>
+                {f.date && <span className="text-[13px] text-umd-slate-600">{fmtFineDate(f.date, lang)}</span>}
+                {f.matched_on === "group" && (
+                    <span className="umd-chip umd-chip-warn">{t("euFinesGroup")}</span>
+                )}
+            </div>
+            {/* Only the short violation label: the tracker's `summary` and
+                article list are untranslated English legalese, kept out of the
+                fiche until a reviewed French version exists. */}
+            {f.violation_type && (
+                <p className="m-0 text-[13.5px] leading-relaxed text-umd-slate-600">{f.violation_type}</p>
+            )}
+            <div className="flex flex-wrap gap-2.5 mt-1">
+                <ExtLinkBtn href={f.url} label={t("euFinesDecision")} newWindow={t("newWindow")} />
+                {/* A regulator link the CLI proved dead is dropped: a 404
+                    behind "Source du régulateur" is worse than no button. */}
+                {f.original_source_url && !f.original_source_dead && (
+                    <ExtLinkBtn href={f.original_source_url} label={t("euFinesOriginal")} newWindow={t("newWindow")} />
+                )}
+            </div>
+        </div>
+    );
+}
+
+/* Required by CC BY-NC-SA 4.0. Do not remove or collapse. */
+function FinesCredit({ t }: { t: ReturnType<typeof useT> }) {
+    return (
+        <p className="m-0 text-[12px] text-umd-slate-600">
+            {t("euFinesCredit")}{" "}
+            <a href="https://www.enforcementtracker.com" target="_blank" rel="noopener noreferrer">enforcementtracker.com</a>
+            {", provided by CMS — "}
+            <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-NC-SA 4.0</a>
+        </p>
+    );
+}
+
 function TabGouv({ p, t }: { p: FicheProps; t: ReturnType<typeof useT> }) {
-    const undisclosed = p.enforcementFines.filter((f) => f.fine_eur === null).length;
-    const groupFines = p.enforcementFines.filter((f) => f.matched_on === "group").length;
-    const byCountry = finesByCountry(p.enforcementFines, p.lang);
+    const cnilFines = p.enforcementFines.filter((f) => f.country === "France");
+    const cnilCards = cnilFines.filter((f) => !isFineInText(f, p.sanctionDetails));
+    const euFines = p.enforcementFines.filter((f) => f.country !== "France");
+    const sanctioned = p.sanctioned || cnilFines.some((f) => f.matched_on === "alias");
+    const undisclosed = euFines.filter((f) => f.fine_eur === null).length;
+    const groupFines = euFines.filter((f) => f.matched_on === "group").length;
+    const byCountry = finesByCountry(euFines, p.lang);
     return (
         <div>
             <SecHead title={t("whoTitle")} />
@@ -2034,7 +2082,7 @@ function TabGouv({ p, t }: { p: FicheProps; t: ReturnType<typeof useT> }) {
 
             <SecHead title={t("cnilTitle")} />
             <div className="umd-card px-6 py-5 flex flex-col gap-3.5">
-                {p.sanctioned
+                {sanctioned
                     ? <span className="umd-chip umd-chip-danger w-fit"><AlertTriangle aria-hidden="true" />{t("sanctioned")}</span>
                     : <span className="umd-chip umd-chip-safe w-fit"><Check aria-hidden="true" />{t("noSanction")}</span>}
                 {p.sanctionDetails && (
@@ -2046,19 +2094,21 @@ function TabGouv({ p, t }: { p: FicheProps; t: ReturnType<typeof useT> }) {
                         </div>
                     </div>
                 )}
+                {cnilCards.map((f) => <FineCard key={f.etid} f={f} lang={p.lang} t={t} />)}
+                {cnilCards.length > 0 && <FinesCredit t={t} />}
             </div>
 
-            {p.enforcementFines.length > 0 && (
+            {euFines.length > 0 && (
                 <>
                     <SecHead title={t("euFinesTitle")} sub={t("euFinesSub")} />
                     <div className="umd-card px-6 py-5 flex flex-col gap-3.5">
                         <div className="umd-stat-row !grid-cols-2 sm:!grid-cols-3">
                             <div className="umd-stat accent">
-                                <b>{fmtEuro(p.enforcementFines.reduce((sum, f) => sum + (f.fine_eur ?? 0), 0), p.lang)}</b>
+                                <b>{fmtEuro(euFines.reduce((sum, f) => sum + (f.fine_eur ?? 0), 0), p.lang)}</b>
                                 <span>{t("euFinesTotal")}</span>
                             </div>
                             <div className="umd-stat">
-                                <b>{p.enforcementFines.length}</b>
+                                <b>{euFines.length}</b>
                                 <span>{t("euFinesCount")}</span>
                             </div>
                             {byCountry.length > 0 && (
@@ -2083,42 +2133,8 @@ function TabGouv({ p, t }: { p: FicheProps; t: ReturnType<typeof useT> }) {
                             </p>
                         )}
 
-                        {p.enforcementFines.map((f) => (
-                            <div key={f.etid} className="bg-umd-slate-50 border border-umd-slate-200 rounded-(--umd-radius-md) px-4 py-3.5 flex flex-col gap-2">
-                                <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-                                    <b className="text-[15px] text-umd-slate-800">
-                                        {f.fine_eur === null ? t("euFinesUndisclosed") : f.fine_eur === 0 ? t("euFinesNone") : fmtEuro(f.fine_eur, p.lang)}
-                                    </b>
-                                    <span className="text-[13px] text-umd-slate-600">{f.authority}</span>
-                                    {f.date && <span className="text-[13px] text-umd-slate-600">{fmtFineDate(f.date, p.lang)}</span>}
-                                    {f.matched_on === "group" && (
-                                        <span className="umd-chip umd-chip-warn">{t("euFinesGroup")}</span>
-                                    )}
-                                </div>
-                                {/* Only the short violation label: the tracker's `summary` and
-                                    article list are untranslated English legalese, kept out of the
-                                    fiche until a reviewed French version exists. */}
-                                {f.violation_type && (
-                                    <p className="m-0 text-[13.5px] leading-relaxed text-umd-slate-600">{f.violation_type}</p>
-                                )}
-                                <div className="flex flex-wrap gap-2.5 mt-1">
-                                    <ExtLinkBtn href={f.url} label={t("euFinesDecision")} newWindow={t("newWindow")} />
-                                    {/* A regulator link the CLI proved dead is dropped: a 404
-                                        behind "Source du régulateur" is worse than no button. */}
-                                    {f.original_source_url && !f.original_source_dead && (
-                                        <ExtLinkBtn href={f.original_source_url} label={t("euFinesOriginal")} newWindow={t("newWindow")} />
-                                    )}
-                                </div>
-                            </div>
-                        ))}
-
-                        {/* Required by CC BY-NC-SA 4.0. Do not remove or collapse. */}
-                        <p className="m-0 text-[12px] text-umd-slate-600">
-                            {t("euFinesCredit")}{" "}
-                            <a href="https://www.enforcementtracker.com" target="_blank" rel="noopener noreferrer">enforcementtracker.com</a>
-                            {", provided by CMS — "}
-                            <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-NC-SA 4.0</a>
-                        </p>
+                        {euFines.map((f) => <FineCard key={f.etid} f={f} lang={p.lang} t={t} />)}
+                        <FinesCredit t={t} />
                     </div>
                 </>
             )}

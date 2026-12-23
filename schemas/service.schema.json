@@ -217,6 +217,7 @@
             "$ref": "#/$defs/string"
         },
         "sanction_details": false,
+        "sanctions": false,
         "sanctioned_by_cnil": {
             "description": "Has the CNIL sanctioned the company?",
             "type": "boolean"
