@@ -73,17 +73,6 @@ export type EntrepriseData = {
     created_by?: string;
     updated_at?: string;
     updated_by?: string;
-    sanctions?: Array<{
-        deliberation: string | null;
-        date: string;
-        amount_euros: number | null;
-        violations: string[];
-        source_url: string;
-        pdf_url?: string | null;
-        title: string;
-        title_en?: string;
-        type?: string;
-    }>;
     data_breaches?: Array<{
         date: string;
         volume?: string | null;

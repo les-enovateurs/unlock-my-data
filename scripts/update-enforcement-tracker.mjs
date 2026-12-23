@@ -14,7 +14,7 @@
  *
  * One request pulls the whole database from the homepage JSON island; detail
  * pages are fetched only for records that matched a service, to fill in the
- * summary. French decisions are dropped — they are collected from the CNIL.
+ * summary.
  *
  * Every output is tracked in the repository: this is an open-source project and
  * a contributor must be able to reproduce and review the result from a clone.
@@ -22,7 +22,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import {
-  BASE_URL, parseCasesBootstrap, excludeOwnedCountries,
+  BASE_URL, parseCasesBootstrap,
   buildAliasMap, matchRecords, parseSummary, linkVerdict, applyLinkChecks,
 } from "./enforcementTracker.mjs";
 
@@ -163,16 +163,15 @@ async function main() {
     return;
   }
   const retrieved_at = new Date().toISOString().slice(0, 10);
-  const { kept, excluded } = excludeOwnedCountries(all);
-  console.log(`  ${all.length} records, ${excluded.length} French decisions excluded`);
+  console.log(`  ${all.length} records`);
 
   const aliasMap = buildAliasMap(loadFiches());
-  const { matched, candidates, skipped } = matchRecords(kept, aliasMap, rejectedMatches());
+  const { matched, candidates, skipped } = matchRecords(all, aliasMap, rejectedMatches());
   console.log(`  ${matched.length} exact matches, ${candidates.length} to review, ${skipped.length} anonymised`);
 
   // Summaries cost one request each, so only matched records earn one.
   const known = previousSummaries();
-  const byId = new Map(kept.map((r) => [r.etid, r]));
+  const byId = new Map(all.map((r) => [r.etid, r]));
   let failures = 0;
   for (const etid of new Set(matched.map((m) => m.etid))) {
     const rec = byId.get(etid);
@@ -197,7 +196,7 @@ async function main() {
     await sleep(1000 + Math.random() * 1000);
   }
 
-  let fines = kept.map((r) => ({ ...r, retrieved_at }));
+  let fines = all.map((r) => ({ ...r, retrieved_at }));
   if (CHECK_LINKS && !DRY_RUN) {
     const matchedIds = new Set(matched.map((m) => m.etid));
     fines = applyLinkChecks(fines, await checkSourceLinks(fines, matchedIds));
@@ -210,12 +209,14 @@ async function main() {
     fines = fines.map((r) => (previous.has(r.etid) ? { ...r, original_source_dead: true } : r));
   }
   const index = {};
-  for (const m of matched) (index[m.slug] ||= []).push({ etid: m.etid, matched_on: m.matched_on });
+  // `country` lets the comparator tell CNIL fines apart without loading fines.json.
+  for (const m of matched) {
+    (index[m.slug] ||= []).push({ etid: m.etid, matched_on: m.matched_on, country: byId.get(m.etid).country });
+  }
 
   const queue = {
     generated_at: new Date().toISOString(),
     total: all.length,
-    excluded_france: excluded.length,
     matched: matched.length,
     skipped_anonymised: skipped.length,
     a_valider: candidates,

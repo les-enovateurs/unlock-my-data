@@ -71,5 +71,8 @@
   "playstore": {
     "id": "com.zzkko",
     "name": "Shein"
-  }
+  },
+  "enforcement_aliases": [
+    "INFINITE STYLES SERVICES CO. LIMITED"
+  ]
 }

@@ -1,9 +1,8 @@
 {
-  "generated_at": "2026-11-30T19:10:17.784Z",
-  "total": 3446,
-  "excluded_france": 87,
-  "matched": 52,
-  "skipped_anonymised": 719,
+  "generated_at": "2026-12-23T08:45:42.617Z",
+  "total": 3470,
+  "matched": 69,
+  "skipped_anonymised": 733,
   "a_valider": [
     {
       "etid": "ETid-349",
@@ -67,6 +66,15 @@
       "alias": "orange",
       "slugs": [
         "orange"
+      ]
+    },
+    {
+      "etid": "ETid-2192",
+      "controller": "AMAZON FRANCE LOGISTIQUE",
+      "alias": "amazon",
+      "slugs": [
+        "amazon",
+        "amazon-prime-video"
       ]
     },
     {

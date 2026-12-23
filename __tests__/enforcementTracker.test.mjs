@@ -2,7 +2,6 @@
 import {
   applyLinkChecks,
   buildAliasMap,
-  excludeOwnedCountries,
   isGenericController,
   normalizeName,
   linkVerdict,
@@ -106,23 +105,6 @@ describe("parseCasesBootstrap", () => {
 
   test("returns an empty array when the bootstrap block is absent", () => {
     expect(parseCasesBootstrap("<html><body>nope</body></html>")).toEqual([]);
-  });
-});
-
-describe("excludeOwnedCountries", () => {
-  test("drops decisions issued by the French authority", () => {
-    const { kept, excluded } = excludeOwnedCountries([
-      { etid: "ETid-23", country: "France", controller: "Google LLC" },
-    ]);
-    expect(kept).toHaveLength(0);
-    expect(excluded).toHaveLength(1);
-  });
-
-  test("keeps a French company fined by a foreign authority", () => {
-    const { kept } = excludeOwnedCountries([
-      { etid: "ETid-2655", country: "Spain", controller: "CENTROS COMERCIALES CARREFOUR, S.A." },
-    ]);
-    expect(kept).toHaveLength(1);
   });
 });
 

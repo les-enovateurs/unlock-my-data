@@ -5361,7 +5361,7 @@
     "url_export": "",
     "last_update_breach": null,
     "country_code": "us",
-    "exodus": true,
+    "exodus": false,
     "better_alternative": false,
     "better_alternative_explication_fr": "",
     "better_alternative_explication_en": "",

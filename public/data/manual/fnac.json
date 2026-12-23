@@ -47,5 +47,9 @@
   "playstore": {
     "id": "fr.fnac.com",
     "name": "Fnac - Achat en ligne"
-  }
+  },
+  "enforcement_aliases": [
+    "FNAC DIRECT",
+    "FNAC DARTY PARTICIPATIONS ET SERVICES"
+  ]
 }

@@ -44,15 +44,16 @@ export interface VerdictSources {
     outsideEuStorage?: boolean | null;
     sanctionedByCnil?: boolean;
     trackers?: unknown[];
-    euFines?: { matched_on: string }[];
+    fines?: { matched_on: string; country: string | null }[];
 }
 
 export function toVerdictInput(s: VerdictSources): VerdictInput {
     const breachKinds: BreachKind[] = [];
     if (s.lastBreach) breachKinds.push("breach");
-    if (s.sanctionedByCnil === true) breachKinds.push("cnil");
     // A fine matched on the parent group is not a fine on this service.
-    if ((s.euFines || []).some(e => e.matched_on === "alias")) breachKinds.push("eu");
+    const ownFines = (s.fines || []).filter(f => f.matched_on === "alias");
+    if (s.sanctionedByCnil === true || ownFines.some(f => f.country === "France")) breachKinds.push("cnil");
+    if (ownFines.some(f => f.country !== "France")) breachKinds.push("eu");
     const euFromCountry = s.outsideEuStorage == null;
     return {
         euStorage: euFromCountry

@@ -287,7 +287,7 @@ export default function ComparatifComponent({ locale }: ComparatifComponentProps
             outsideEuStorage: manual?.outside_eu_storage,
             sanctionedByCnil: manual?.sanctioned_by_cnil,
             trackers: compareCache[slug]?.trackers,
-            euFines: (enforcementIndex as Record<string, { matched_on: string }[]>)[slug],
+            fines: (enforcementIndex as Record<string, { matched_on: string; country: string | null }[]>)[slug],
         });
         const migration = manual?.migrations?.[0] || null;
         const destinations = manual?.transfer_destination_countries?.map(toTransferCode) ?? null;
