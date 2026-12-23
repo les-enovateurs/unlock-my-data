@@ -27,6 +27,5 @@
   "playstore": {
     "id": "net.ilius.android.meetic",
     "name": "Meetic - Amour et Rencontre"
-  },
-  "policy_analysis": "policy-analysis/meetic.json"
+  }
 }

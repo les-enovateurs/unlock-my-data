@@ -35,6 +35,5 @@
     "id": "us.zoom.videomeetings",
     "name": "Zoom"
   },
-  "confidentiality_policy_url_fr": "https://zoom.us/privacy",
-  "policy_analysis": "policy-analysis/zoom.json"
+  "confidentiality_policy_url_fr": "https://zoom.us/privacy"
 }

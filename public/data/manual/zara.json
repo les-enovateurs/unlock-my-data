@@ -37,6 +37,5 @@
   "playstore": {
     "id": "com.inditex.zara",
     "name": "Zara"
-  },
-  "policy_analysis": "policy-analysis/zara.json"
+  }
 }

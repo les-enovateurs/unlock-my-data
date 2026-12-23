@@ -41,7 +41,6 @@
     "name": "Steam"
   },
   "confidentiality_policy_url_fr": "https://store.steampowered.com/privacy_agreement/?l=english",
-  "policy_analysis": "policy-analysis/steam.json",
   "data_breaches": [
     {
       "date": "2026-08-10",

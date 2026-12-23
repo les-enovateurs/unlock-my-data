@@ -63,6 +63,5 @@
   "response_delay_en": "File often ready quickly (sometimes the next day), available for 15 days before a new request is needed.",
   "details_required_documents_en": "Login credentials for your Epic Games account",
   "response_format_en": "PDF",
-  "policy_analysis": "policy-analysis/epic-games-store.json",
   "data_access_via_other": true
 }

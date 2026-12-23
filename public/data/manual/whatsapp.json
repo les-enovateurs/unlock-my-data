@@ -47,7 +47,6 @@
     "signal"
   ],
   "confidentiality_policy_url_fr": "https://www.whatsapp.com/legal/privacy-policy-eea?lang=fr_FR",
-  "policy_analysis": "policy-analysis/whatsapp.json",
   "enforcement_aliases": [
     "WhatsApp Ireland Ltd."
   ],

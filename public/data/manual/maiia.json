@@ -36,6 +36,5 @@
   "playstore": {
     "id": "com.cegedim.maiia.patient",
     "name": "Maiia - Téléconsultation & RDV"
-  },
-  "policy_analysis": "policy-analysis/maiia.json"
+  }
 }

@@ -50,6 +50,5 @@
   "playstore": {
     "id": "com.airbnb.android",
     "name": "Airbnb"
-  },
-  "policy_analysis": "policy-analysis/airbnb-inc.json"
+  }
 }

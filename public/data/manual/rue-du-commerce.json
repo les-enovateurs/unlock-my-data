@@ -18,7 +18,6 @@
     "name": "Rue du Commerce"
   },
   "confidentiality_policy_url_fr": "https://marketplace.rueducommerce.com/politique-de-confidentialite/",
-  "policy_analysis": "policy-analysis/rue-du-commerce.json",
   "data_breaches": [
     {
       "date": "2026-10-02",

@@ -44,6 +44,5 @@
   "alternatives": [
     "mistral"
   ],
-  "confidentiality_policy_url_fr": "https://www.anthropic.com/legal/privacy",
-  "policy_analysis": "policy-analysis/claude.json"
+  "confidentiality_policy_url_fr": "https://www.anthropic.com/legal/privacy"
 }

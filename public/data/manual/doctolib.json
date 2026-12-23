@@ -41,6 +41,5 @@
     "id": "fr.doctolib.www",
     "name": "Doctolib - Gérez votre santé"
   },
-  "confidentiality_policy_url_fr": "https://landing.doctolib.fr/pp-fr-B2C",
-  "policy_analysis": "policy-analysis/doctolib.json"
+  "confidentiality_policy_url_fr": "https://landing.doctolib.fr/pp-fr-B2C"
 }

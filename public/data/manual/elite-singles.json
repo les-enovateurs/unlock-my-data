@@ -35,6 +35,5 @@
   "playstore": {
     "id": "com.elitesingles.dating",
     "name": "EliteSingles: Elevated Dating"
-  },
-  "policy_analysis": "policy-analysis/elite-singles.json"
+  }
 }

@@ -33,6 +33,5 @@
     "qwant",
     "mistral"
   ],
-  "confidentiality_policy_url_fr": "https://www.perplexity.ai/privacy",
-  "policy_analysis": "policy-analysis/perplexity.json"
+  "confidentiality_policy_url_fr": "https://www.perplexity.ai/privacy"
 }

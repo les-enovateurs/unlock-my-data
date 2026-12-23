@@ -44,6 +44,5 @@
   "alternatives": [
     "peertube"
   ],
-  "confidentiality_policy_url_fr": "https://policies.google.com/privacy",
-  "policy_analysis": "policy-analysis/youtube.json"
+  "confidentiality_policy_url_fr": "https://policies.google.com/privacy"
 }

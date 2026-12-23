@@ -51,6 +51,5 @@
     "name": "Indeed"
   },
   "confidentiality_policy_url_fr": "https://fr.indeed.com/legal/privacyfaq",
-  "confidentiality_policy_url_en": "https://uk.indeed.com/legal/privacyfaq",
-  "policy_analysis": "policy-analysis/indeed.json"
+  "confidentiality_policy_url_en": "https://uk.indeed.com/legal/privacyfaq"
 }

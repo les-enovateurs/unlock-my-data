@@ -38,7 +38,6 @@
     "name": "Twitch"
   },
   "confidentiality_policy_url_fr": "https://www.twitch.tv/p/legal/privacy-notice/",
-  "policy_analysis": "policy-analysis/twitch.json",
   "leaks": [
     {
       "date": "2021-10-06",

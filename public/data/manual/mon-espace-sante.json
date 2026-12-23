@@ -27,6 +27,5 @@
   "playstore": {
     "id": "fr.assurancemaladie.monespacesante",
     "name": "Mon espace santé"
-  },
-  "policy_analysis": "policy-analysis/mon-espace-sante.json"
+  }
 }

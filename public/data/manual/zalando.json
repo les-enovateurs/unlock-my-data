@@ -37,6 +37,5 @@
   "playstore": {
     "id": "de.zalando.mobile",
     "name": "Zalando – la mode en ligne"
-  },
-  "policy_analysis": "policy-analysis/zalando.json"
+  }
 }

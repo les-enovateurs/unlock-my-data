@@ -29,6 +29,5 @@
     "id": "ai.mistral.chat",
     "name": "Le Chat by Mistral AI"
   },
-  "confidentiality_policy_url_fr": "https://legal.mistral.ai/terms/privacy-policy",
-  "policy_analysis": "policy-analysis/mistral.json"
+  "confidentiality_policy_url_fr": "https://legal.mistral.ai/terms/privacy-policy"
 }

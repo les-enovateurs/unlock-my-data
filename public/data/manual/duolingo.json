@@ -46,6 +46,5 @@
   "playstore": {
     "id": "com.duolingo",
     "name": "Duolingo : Cours de Langue"
-  },
-  "policy_analysis": "policy-analysis/duolingo.json"
+  }
 }

@@ -36,6 +36,5 @@
   "alternatives": [
     "mistral"
   ],
-  "confidentiality_policy_url_fr": "https://policies.google.com/privacy#",
-  "policy_analysis": "policy-analysis/gemini.json"
+  "confidentiality_policy_url_fr": "https://policies.google.com/privacy#"
 }

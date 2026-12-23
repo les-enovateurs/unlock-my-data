@@ -32,6 +32,5 @@
     "id": "fr.cnamts.it.activity",
     "name": "Compte Ameli"
   },
-  "confidentiality_policy_url_fr": "https://www.ameli.fr/assure/protection-donnees-personnelles",
-  "policy_analysis": "policy-analysis/caisse-nationale-dassurance-maladie.json"
+  "confidentiality_policy_url_fr": "https://www.ameli.fr/assure/protection-donnees-personnelles"
 }
