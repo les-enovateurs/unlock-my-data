@@ -135,8 +135,8 @@ const initialFormData: FormData = {
     example_data_export: [],
     leaks: [],
     better_alternative: false,
-    better_alternative_explication_fr: "",
-    better_alternative_explication_en: "",
+    better_alternative_explanation_fr: "",
+    better_alternative_explanation_en: "",
 };
 
 // Shared react-select look matching the UMD .umd-input field.
@@ -445,10 +445,10 @@ export default function ServiceForm({
                     confidentiality_policy_url_en:
                         data.confidentiality_policy_url_en || "",
                     better_alternative: data.better_alternative || false,
-                    better_alternative_explication_fr:
-                        data.better_alternative_explication_fr || "",
-                    better_alternative_explication_en:
-                        data.better_alternative_explication_en || "",
+                    better_alternative_explanation_fr:
+                        data.better_alternative_explanation_fr || "",
+                    better_alternative_explanation_en:
+                        data.better_alternative_explanation_en || "",
                     originalData,
                 });
                 setOpenAccordions(["form-accordion-1"]);
@@ -687,8 +687,8 @@ export default function ServiceForm({
             "privacy_policy_quote_en",
             "comments_fr",
             "comments_en",
-            "better_alternative_explication_fr",
-            "better_alternative_explication_en",
+            "better_alternative_explanation_fr",
+            "better_alternative_explanation_en",
         ];
         const isOverLimit = markdownFields.some(
             (field) => (formData[field] || "").length > MARKDOWN_MAX_LENGTH,
@@ -889,8 +889,8 @@ export default function ServiceForm({
                 comments_fr: formData.comments_fr,
                 comments_en: formData.comments_en,
                 better_alternative: formData.better_alternative || false,
-                better_alternative_explication_fr: formData.better_alternative_explication_fr,
-                better_alternative_explication_en: formData.better_alternative_explication_en,
+                better_alternative_explanation_fr: formData.better_alternative_explanation_fr,
+                better_alternative_explanation_en: formData.better_alternative_explanation_en,
                 ...(mode === "new"
                     ? {
                         created_at: new Date().toISOString().split("T")[0],

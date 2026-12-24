@@ -3,6 +3,8 @@
 // form reading only the new name would show it empty and drop it on save.
 const RENAMED: Record<string, string> = {
   data_access_type: "data_access_type_fr",
+  better_alternative_explication_en: "better_alternative_explanation_en",
+  better_alternative_explication_fr: "better_alternative_explanation_fr",
 };
 
 const RENAMED_IN_ITEMS: Record<string, Record<string, string>> = {
