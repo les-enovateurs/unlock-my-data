@@ -41,7 +41,7 @@
       "resolved": false
     },
     {
-      "field": "confidentiality_policy_url_fr",
+      "field": "privacy_policy_url_fr",
       "message": "https://tuta.com/privacy-policy",
       "reviewer_name": "dominique_usa",
       "timestamp": "2026-12-21T15:02:58.755Z",

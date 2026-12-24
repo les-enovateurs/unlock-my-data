@@ -37,7 +37,7 @@
     "id": "tv.twitch.android.app",
     "name": "Twitch"
   },
-  "confidentiality_policy_url_fr": "https://www.twitch.tv/p/legal/privacy-notice/",
+  "privacy_policy_url_fr": "https://www.twitch.tv/p/legal/privacy-notice/",
   "leaks": [
     {
       "date": "2021-10-06",

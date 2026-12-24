@@ -6,8 +6,8 @@
   "easy_access_data": 5,
   "need_id_card": false,
   "details_required_documents_fr": "adresse email",
-  "confidentiality_policy_url_fr": "https://www.toogoodtogo.com/fr/legal/privacy",
-  "confidentiality_policy_url_en": "https://www.toogoodtogo.com/en-gb/legal/privacy",
+  "privacy_policy_url_fr": "https://www.toogoodtogo.com/fr/legal/privacy",
+  "privacy_policy_url_en": "https://www.toogoodtogo.com/en-gb/legal/privacy",
   "contacts": [
     {
       "type": "email",
@@ -52,7 +52,7 @@
       "resolved": false
     },
     {
-      "field": "confidentiality_policy_url_en",
+      "field": "privacy_policy_url_en",
       "message": "Version canadienne (en-ca). Pour l'Europe, la version anglaise existe ici : https://www.toogoodtogo.com/en-gb/legal/privacy",
       "reviewer_name": "wassym",
       "timestamp": "2026-11-24T18:23:54.288Z",
