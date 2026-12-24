@@ -5,6 +5,8 @@ const RENAMED: Record<string, string> = {
   data_access_type: "data_access_type_fr",
   better_alternative_explication_en: "better_alternative_explanation_en",
   better_alternative_explication_fr: "better_alternative_explanation_fr",
+  confidentiality_policy_url_en: "privacy_policy_url_en",
+  confidentiality_policy_url_fr: "privacy_policy_url_fr",
 };
 
 const RENAMED_IN_ITEMS: Record<string, Record<string, string>> = {

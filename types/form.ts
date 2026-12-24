@@ -1,8 +1,8 @@
 import type { ServiceContact } from "@/lib/contacts";
 
 export interface FormData {
-    confidentiality_policy_url_fr: string | undefined;
-    confidentiality_policy_url_en: string | undefined;
+    privacy_policy_url_fr: string | undefined;
+    privacy_policy_url_en: string | undefined;
     name: string;
     logo: string;
     _logoFile?: File | null;
