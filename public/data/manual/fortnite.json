@@ -7,6 +7,14 @@
   "contacts": [
     {
       "type": "email",
+      "value": "privacy@support.epicgames.com",
+      "purposes": [
+        "delete",
+        "export"
+      ]
+    },
+    {
+      "type": "email",
       "value": "dpo@support.epicgames.com",
       "purposes": [
         "delete",
@@ -75,7 +83,7 @@
   "privacy_policy_quote_en": "### WHERE DO WE PROCESS INFORMATION?\n\nEpic Games, Inc. is based in the United States, but we operate globally to help provide users all around the world with a better experience on the Epic Services. This means that Epic may process, store, and transfer your information outside the country where you live.",
   "transfer_destination_countries": [
     "us",
-    "ch"
+    "world"
   ],
   "playstore": {
     "id": "com.epicgames.fortnite",

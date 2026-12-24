@@ -2334,6 +2334,14 @@
     "contacts": [
       {
         "type": "email",
+        "value": "privacy@support.epicgames.com",
+        "purposes": [
+          "delete",
+          "export"
+        ]
+      },
+      {
+        "type": "email",
         "value": "dpo@support.epicgames.com",
         "purposes": [
           "delete",
