@@ -216,6 +216,7 @@ export default function LeakForm({ lang }: LeakFormProps) {
                 serviceData = {
                     name: currentServiceName,
                     country_code: newServiceCountry,
+                    created_at: new Date().toISOString().split("T")[0],
                     created_by: contributor,
                     leaks: []
                 };
@@ -304,6 +305,7 @@ export default function LeakForm({ lang }: LeakFormProps) {
             setSelectedService(null);
             setIsNewService(false);
             setNewServiceName("");
+            setNewServiceCountry("");
         } catch (err) {
             console.error(err);
             setError(t.t('error'));
@@ -612,14 +614,15 @@ export default function LeakForm({ lang }: LeakFormProps) {
                                     <p className="umd-alert-desc">{error}</p>
                                 </div>
                             )}
-
-                            {success && (
-                                <div role="status" className="umd-alert umd-alert-safe">
-                                    <span className="umd-alert-ic"><CheckCircle /></span>
-                                    <p className="umd-alert-desc" dangerouslySetInnerHTML={{ __html: success }} />
-                                </div>
-                            )}
                         </form>
+                    )}
+
+                    {/* Outside the form, which closes once the report is sent. */}
+                    {!selectedService && !isNewService && success && (
+                        <div role="status" className="umd-alert umd-alert-safe">
+                            <span className="umd-alert-ic"><CheckCircle /></span>
+                            <p className="umd-alert-desc" dangerouslySetInnerHTML={{ __html: success }} />
+                        </div>
                     )}
                 </div>
             </div>

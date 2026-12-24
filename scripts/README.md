@@ -77,10 +77,11 @@ npm run test:check-data   # tests of the FR/EN language detection
   words are counted, no AI). Identical FR and EN text is reported as untranslated.
 - **`manual/slugs.json`** lists exactly the fiches present.
 
-The schema is a starter holding only the rules agreed in the issues (#366,
-#367, #368). Unknown keys are still accepted until #371 settles the list.
+The schema is the reference for service files: it lists every attribute, describes
+it, and says which ones are mandatory. Unknown attributes are rejected. An
+optional attribute with no value is left out, never written as `null` or `""`.
 
-In CI the step is report-only (`continue-on-error`) until the data is clean.
+CI blocks on any finding.
 
 ## GitHub Actions Integration
 

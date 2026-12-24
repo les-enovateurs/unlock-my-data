@@ -13,7 +13,7 @@ export interface Mission {
 export type EntrepriseData = {
     name: string;
     logo?: string;
-    country_code?: string;
+    country_code: string;
     belongs_to_group?: boolean;
     group_name?: string;
     contacts?: ServiceContact[];
@@ -69,8 +69,8 @@ export type EntrepriseData = {
     better_alternative_explication_fr?: string;
     better_alternative_explication_en?: string;
     playstore?: Playstore;
-    created_at?: string;
-    created_by?: string;
+    created_at: string;
+    created_by: string;
     updated_at?: string;
     updated_by?: string;
     data_breaches?: Array<{
