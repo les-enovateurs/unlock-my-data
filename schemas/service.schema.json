@@ -19,11 +19,11 @@
             "description": "Is this service itself recommended as a more privacy-friendly choice?",
             "type": "boolean"
         },
-        "better_alternative_explication_en": {
+        "better_alternative_explanation_en": {
             "description": "Why this service is, or is not, recommended as a more privacy-friendly choice, in Markdown (EN)",
             "$ref": "#/$defs/string"
         },
-        "better_alternative_explication_fr": {
+        "better_alternative_explanation_fr": {
             "description": "Why this service is, or is not, recommended as a more privacy-friendly choice, in Markdown (FR)",
             "$ref": "#/$defs/string"
         },
