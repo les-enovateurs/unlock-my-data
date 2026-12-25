@@ -1,0 +1,48 @@
+{
+  "name": "Dropbox",
+  "logo": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Dropbox_logo_2017.svg",
+  "country_code": "us",
+  "belongs_to_group": true,
+  "group_name": "Dropbox, Inc.",
+  "easy_access_data": 4,
+  "need_id_card": false,
+  "details_required_documents_fr": "Aucun",
+  "confidentiality_policy_url_fr": "https://www.dropbox.com/fr/privacy",
+  "confidentiality_policy_url_en": "https://www.dropbox.com/privacy",
+  "data_access_via_postal": false,
+  "data_access_via_form": true,
+  "data_access_type_fr": "Télécharger une copie de ses fichiers depuis le compte Dropbox, et demander une copie de ses données personnelles ou leur suppression via le formulaire de demande en ligne (une version existe pour les personnes sans compte). L'opposition au traitement se fait par e-mail à privacy@dropbox.com.",
+  "data_access_type_en": "Download a copy of your files from your Dropbox account, and request a copy of your personal data or its deletion through the online request form (a version exists for people without an account). Objection to processing is done by email to privacy@dropbox.com.",
+  "data_access_via_email": false,
+  "data_access_via_other": true,
+  "leaks": [
+    {
+      "date": "2024-04-24",
+      "type_fr": "Accès non autorisé à l'environnement de production de Dropbox Sign (ex-HelloSign), détecté le 24/04/2024 : e-mails, noms d'utilisateur, numéros de téléphone, mots de passe hachés, réglages de compte, clés API, jetons OAuth et données d'authentification multifacteur ; noms et e-mails des signataires sans compte.",
+      "type_en": "Unauthorised access to the Dropbox Sign (formerly HelloSign) production environment, detected 24/04/2024: emails, usernames, phone numbers, hashed passwords, account settings, API keys, OAuth tokens and multi-factor authentication data; names and emails of signers without an account.",
+      "proof_url": "https://www.sec.gov/Archives/edgar/data/1467623/000146762324000024/may2024exhibit991.htm",
+      "media_link": "https://www.malwarebytes.com/fr/blog/news/2024/05/dropbox-sign-customer-data-accessed-in-breach",
+      "contributor": "wassym"
+    }
+  ],
+  "url_export_fr": "https://www.dropbox.com/privacy/dsr/submission",
+  "url_export_en": "https://www.dropbox.com/privacy/dsr/submission",
+  "sanctioned_by_cnil": false,
+  "data_transfer_policy": true,
+  "privacy_policy_quote_fr": "nous pouvons conserver, traiter et transmettre des données aux États-Unis",
+  "privacy_policy_quote_en": "we may store, process, and transmit data in the United States",
+  "transfer_destination_countries": [
+    "us"
+  ],
+  "outside_eu_storage": true,
+  "comments_fr": "Hors Amérique du Nord, le responsable du traitement est Dropbox International Unlimited Company (Irlande), filiale de Dropbox, Inc. (États-Unis). La politique indique que les données peuvent être conservées, traitées et transmises aux États-Unis et ailleurs dans le monde ; les transferts depuis l'UE s'appuient sur les clauses contractuelles types, le cadre de protection des données UE–États-Unis et des décisions d'adéquation. Pas de délai ni de format de réponse précisés. Politique publiée le 30/05/2025 ; une nouvelle version s'appliquera à partir du 01/01/2027. La fuite renseignée concerne Dropbox Sign, service du groupe.",
+  "comments_en": "Outside North America, the data controller is Dropbox International Unlimited Company (Ireland), a subsidiary of Dropbox, Inc. (US). The policy says data may be stored, processed and transmitted in the US and elsewhere in the world; EU transfers rely on Standard Contractual Clauses, the EU-US Data Privacy Framework and adequacy decisions. No response time or format given. Policy posted 30/05/2025; a new version applies from 01/01/2027. The breach listed concerns Dropbox Sign, a service of the group.",
+  "better_alternative": false,
+  "created_at": "2026-12-25",
+  "created_by": "wassym",
+  "status": "draft",
+  "playstore": {
+    "id": "com.dropbox.android",
+    "name": "Dropbox"
+  }
+}
