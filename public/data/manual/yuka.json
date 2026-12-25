@@ -1,0 +1,60 @@
+{
+  "name": "Yuka",
+  "logo": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Logo_Yuka.png",
+  "country_code": "fr",
+  "belongs_to_group": false,
+  "contacts": [
+    {
+      "type": "email",
+      "value": "equipe@yuka.io",
+      "purposes": [
+        "export",
+        "delete"
+      ],
+      "comment_fr": "Écrire depuis l'adresse e-mail associée au compte Yuka.",
+      "comment_en": "Write from the email address linked to your Yuka account."
+    },
+    {
+      "type": "postal",
+      "value": "Yuca SAS - Data Protection Officer, 14 rue de Turbigo, 75001 Paris",
+      "purposes": [
+        "export",
+        "delete"
+      ],
+      "comment_fr": "Délégué à la protection des données (DPO), également joignable à dpo@yuka.io.",
+      "comment_en": "Data Protection Officer (DPO), also reachable at dpo@yuka.io."
+    }
+  ],
+  "easy_access_data": 4,
+  "need_id_card": false,
+  "details_required_documents_fr": "Aucun",
+  "confidentiality_policy_url_fr": "https://help.yuka.io/l/fr/article/jcejovibd3",
+  "confidentiality_policy_url_en": "https://help.yuka.io/l/en/article/jcejovibd3",
+  "data_access_via_postal": false,
+  "data_access_via_form": true,
+  "data_access_type_fr": "Écrire à equipe@yuka.io depuis l'adresse e-mail du compte, ou remplir le formulaire en ligne de Yuka, en précisant la demande (accès, rectification, suppression). La suppression du compte peut aussi se faire directement dans l'application.",
+  "data_access_type_en": "Email equipe@yuka.io from the address linked to your account, or fill in Yuka's online form, stating your request (access, correction, deletion). Account deletion can also be done directly in the app.",
+  "data_access_via_email": true,
+  "data_access_via_other": true,
+  "url_export_fr": "https://yuka.io/contact/user/form/",
+  "url_export_en": "https://yuka.io/contact/user/form/",
+  "address_export": "Yuca SAS - Data Protection Officer, 14 rue de Turbigo, 75001 Paris",
+  "sanctioned_by_cnil": false,
+  "data_transfer_policy": true,
+  "privacy_policy_quote_fr": "Nos serveurs sont situés aux États-Unis, aux Pays-Bas et en France.",
+  "privacy_policy_quote_en": "Our servers are located in the United States, Netherlands and France.",
+  "transfer_destination_countries": [
+    "us"
+  ],
+  "outside_eu_storage": true,
+  "comments_fr": "Yuca SAS (Yuka), 14 rue de Turbigo, 75001 Paris. La politique indique des serveurs aux États-Unis, aux Pays-Bas et en France ; les transferts hors EEE reposent sur les clauses contractuelles types de la Commission européenne. Pour l'Europe, la politique ne précise ni délai de réponse ni format d'export, et ne demande pas de pièce d'identité précise (des informations complémentaires peuvent être demandées pour vérifier l'identité). Aucune sanction CNIL ni fuite de données trouvée.",
+  "comments_en": "Yuca SAS (Yuka), 14 rue de Turbigo, 75001 Paris. The policy states servers in the United States, the Netherlands and France; transfers outside the EEA rely on the European Commission's Standard Contractual Clauses. For Europe, the policy gives no response time or export format and requires no specific ID document (extra information may be requested to verify identity). No CNIL sanction or data breach found.",
+  "better_alternative": false,
+  "created_at": "2026-12-25",
+  "created_by": "wassym",
+  "status": "draft",
+  "playstore": {
+    "id": "io.yuka.android",
+    "name": "Yuka - Scan de produits"
+  }
+}
