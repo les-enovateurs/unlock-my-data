@@ -1,6 +1,6 @@
 {
   "name": "Proton Mail",
-  "logo": "https://upload.wikimedia.org/wikipedia/commons/4/40/Proton_Mail_Logo_01.svg",
+  "logo": "/img/logos/proton-mail.webp",
   "country_code": "ch",
   "belongs_to_group": false,
   "easy_access_data": 5,
