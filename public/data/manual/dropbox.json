@@ -1,6 +1,6 @@
 {
   "name": "Dropbox",
-  "logo": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Dropbox_logo_2017.svg",
+  "logo": "/img/logos/dropbox.webp",
   "country_code": "us",
   "belongs_to_group": true,
   "group_name": "Dropbox, Inc.",
