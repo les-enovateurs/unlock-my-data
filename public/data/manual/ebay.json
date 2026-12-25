@@ -1,6 +1,6 @@
 {
   "name": "eBay",
-  "logo": "https://upload.wikimedia.org/wikipedia/commons/1/1b/EBay_logo.svg",
+  "logo": "/img/logos/ebay.webp",
   "country_code": "us",
   "belongs_to_group": true,
   "group_name": "eBay Inc.",
