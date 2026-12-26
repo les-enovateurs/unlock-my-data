@@ -1,8 +1,8 @@
 import type { ServiceContact } from "@/lib/contacts";
 
 export interface FormData {
-    confidentiality_policy_url_fr: string | undefined;
-    confidentiality_policy_url_en: string | undefined;
+    privacy_policy_url_fr: string | undefined;
+    privacy_policy_url_en: string | undefined;
     name: string;
     logo: string;
     _logoFile?: File | null;
@@ -44,8 +44,8 @@ export interface FormData {
     response_format_autre: string;
     response_delay_autre: string;
     better_alternative?: boolean;
-    better_alternative_explication_fr?: string;
-    better_alternative_explication_en?: string;
+    better_alternative_explanation_fr?: string;
+    better_alternative_explanation_en?: string;
     leaks?: Leak[]; // Added for leak reporting
     vulnerabilities?: Vulnerability[]; // Added for vulnerability reporting
     example_data_export?: ExampleDataExport[];

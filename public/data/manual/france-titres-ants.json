@@ -7,7 +7,7 @@
   "easy_access_data": 1,
   "need_id_card": true,
   "details_required_documents_fr": "Carte d'identité",
-  "confidentiality_policy_url_fr": "https://ants.gouv.fr/donnees-personnelles",
+  "privacy_policy_url_fr": "https://ants.gouv.fr/donnees-personnelles",
   "data_access_via_postal": true,
   "data_access_via_form": false,
   "data_access_type_fr": "Réaliser une demande par courrier au délégué à la protection des données en joignant la copie de votre pièce d’identité (passeport, carte d'identité, titre de séjour ou justificatif d'identité établi via l'application France Identité) à l'adresse indiquée",

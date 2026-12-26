@@ -6,7 +6,7 @@
   "group_name": "Wizz Air Holdings Plc",
   "easy_access_data": 4,
   "need_id_card": false,
-  "confidentiality_policy_url_en": "https://www.wizzair.com/cms/api/docs/default-source/downloadable-documents/privacy-notices/wizz-air---customer-privacy-notice---5-october-2026.pdf",
+  "privacy_policy_url_en": "https://www.wizzair.com/cms/api/docs/default-source/downloadable-documents/privacy-notices/wizz-air---customer-privacy-notice---5-october-2026.pdf",
   "data_access_via_postal": false,
   "data_access_via_form": true,
   "data_access_via_email": false,
@@ -21,7 +21,7 @@
   "status": "published",
   "review": [
     {
-      "field": "confidentiality_policy_url_fr",
+      "field": "privacy_policy_url_fr",
       "message": "Champ FR vide. Wizz Air ne publie pas de version française (la page fr-fr renvoie une erreur 404). On peut mettre la page qui liste les notices : https://www.wizzair.com/en-gb/legal/privacy-notice2 et préciser en commentaire qu'elle n'existe qu'en anglais.",
       "reviewer_name": "wassym",
       "timestamp": "2026-11-24T18:26:56.273Z",
