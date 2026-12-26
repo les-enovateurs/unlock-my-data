@@ -18,7 +18,7 @@
   "easy_access_data": 4,
   "need_id_card": false,
   "details_required_documents_fr": "Aucun",
-  "confidentiality_policy_url_fr": "https://wise.com/fr/legal/privacy-notice-personal",
+  "privacy_policy_url_fr": "https://wise.com/fr/legal/privacy-notice-personal",
   "data_access_via_postal": false,
   "data_access_via_form": false,
   "data_access_via_email": true,
@@ -51,7 +51,7 @@
   ],
   "updated_by": "Charlotte L",
   "updated_at": "2026-12-06",
-  "confidentiality_policy_url_en": "https://wise.com/gb/legal/privacy-notice-personal-en",
+  "privacy_policy_url_en": "https://wise.com/gb/legal/privacy-notice-personal-en",
   "privacy_policy_quote_en": "\"As a global provider of money transfer services and multi-currency accounts it is sometimes necessary to transfer your personal data to countries other than your country of residence or to use services supported by our staff (including those of outsourced partners) in other jurisdictions.\"",
   "playstore": {
     "id": "com.transferwise.android",

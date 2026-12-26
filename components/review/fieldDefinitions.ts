@@ -15,8 +15,8 @@ export const REVIEW_MARKDOWN_FIELDS = new Set([
   "privacy_policy_quote_en",
   "comments_fr",
   "comments_en",
-  "better_alternative_explication_fr",
-  "better_alternative_explication_en"
+  "better_alternative_explanation_fr",
+  "better_alternative_explanation_en"
 ]);
 
 export const REVIEW_BOOLEAN_FIELDS = new Set([

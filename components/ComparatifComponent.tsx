@@ -358,7 +358,7 @@ export default function ComparatifComponent({ locale }: ComparatifComponentProps
         const items = m.svc.alternatives?.length
             ? m.svc.alternatives.map(slug => ({ key: slug, ...toItem(slug) }))
             : m.migration ? [{ key: m.migration.name, label: m.migration.name }] : [];
-        const explanation = isFr ? m.svc.better_alternative_explication_fr : (m.svc.better_alternative_explication_en || m.svc.better_alternative_explication_fr);
+        const explanation = isFr ? m.svc.better_alternative_explanation_fr : (m.svc.better_alternative_explanation_en || m.svc.better_alternative_explanation_fr);
         const [v, g, why] = items.length
             ? [`${items.length} ${isFr ? "proposée" : "suggested"}${isFr && items.length > 1 ? "s" : ""}`, undefined, null]
             : m.svc.better_alternative

@@ -30,7 +30,7 @@ interface ProtectActionDrawerProps {
   lang: string;
   mode: DrawerMode;
   service: Service;
-  alt: (Service & { better_alternative_explication_fr?: string; better_alternative_explication_en?: string }) | null;
+  alt: (Service & { better_alternative_explanation_fr?: string; better_alternative_explanation_en?: string }) | null;
   onClose: () => void;
   onMode: (mode: DrawerMode) => void;
 }
@@ -120,7 +120,7 @@ export default function ProtectActionDrawer({
     `${flagEmoji(s.country_code)} ${localizedCountry(lang, s.country_code)}`.trim();
 
   const altWhy = (a: NonNullable<ProtectActionDrawerProps["alt"]>) =>
-    pickLang(a, "better_alternative_explication", lang) || t.t("planWhyFallback");
+    pickLang(a, "better_alternative_explanation", lang) || t.t("planWhyFallback");
 
   // --- Deletion email --------------------------------------------------------
   const tpl = EMAIL_TEMPLATES[lang === "fr" ? "fr" : "en"];

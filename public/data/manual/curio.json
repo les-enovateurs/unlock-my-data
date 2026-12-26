@@ -31,7 +31,7 @@
     "id": "com.curiomobileapp",
     "name": "Curio: Interactive Toys"
   },
-  "confidentiality_policy_url_fr": "https://heycurio.com/privacy",
+  "privacy_policy_url_fr": "https://heycurio.com/privacy",
   "review": [
     {
       "field": "permissions",

@@ -38,7 +38,7 @@
     "id": "com.lexibook.lexibox",
     "name": "Lexibook ELO A.I."
   },
-  "confidentiality_policy_url_fr": "https://qin.tuyacn.com/app-agreement/auto/1420969975/latest/1/2/smart/app/package/1420969975/privacyUrl_1759482460436.html",
+  "privacy_policy_url_fr": "https://qin.tuyacn.com/app-agreement/auto/1420969975/latest/1/2/smart/app/package/1420969975/privacyUrl_1759482460436.html",
   "review": [
     {
       "field": "group_name",
@@ -111,7 +111,7 @@
       "resolved": false
     },
     {
-      "field": "confidentiality_policy_url_fr",
+      "field": "privacy_policy_url_fr",
       "message": "Deux URL distinctes, française et anglaise : https://lexibook.ai/fr/policies/privacy-policy et https://lexibook.ai/policies/privacy-policy. La version française porte une section « Vos droits » qui cite la loi Informatique et Libertés et le RGPD — elle n'a pas d'équivalent dans la version anglaise, qui renvoie à une autre adresse de contact.",
       "reviewer_name": "Jérémy Pastouret",
       "timestamp": "2026-09-18T00:00:00.000Z",
@@ -125,7 +125,7 @@
       "resolved": true
     },
     {
-      "field": "confidentiality_policy_url_fr",
+      "field": "privacy_policy_url_fr",
       "message": "Politique propre à l'application, liée depuis la fiche Google Play de com.lexibook.lexibox (relevé le 2026-12-11) : « Lexibook ELO A.I. Privacy Policy », version 2.0, en vigueur le 1er septembre 2026, remplace la version 1.0 du 3 octobre 2025. Anglais seulement. Hébergée sur qin.tuyacn.com (Tuya). Les URL lexibook.ai/policies/privacy-policy (fr et en) sont la politique de la boutique en ligne. Texte figé : public/data/policy-analysis/text/lexibook-elo.md, sha256 37d9ccc6cc74bd69….",
       "reviewer_name": "Jérémy Pastouret",
       "timestamp": "2026-12-11T00:00:00.000Z",
@@ -181,7 +181,7 @@
       "timestamp": "2026-12-12T00:00:00.000Z"
     }
   ],
-  "confidentiality_policy_url_en": "https://qin.tuyacn.com/app-agreement/auto/1420969975/latest/1/2/smart/app/package/1420969975/privacyUrl_1759482460436.html",
+  "privacy_policy_url_en": "https://qin.tuyacn.com/app-agreement/auto/1420969975/latest/1/2/smart/app/package/1420969975/privacyUrl_1759482460436.html",
   "privacy_policy_quote_fr": "Text transcriptions are kept for the period we set, and in no case for more than 180 days from the day they are collected, after which they are deleted automatically.",
   "privacy_policy_quote_en": "Text transcriptions are kept for the period we set, and in no case for more than 180 days from the day they are collected, after which they are deleted automatically."
 }

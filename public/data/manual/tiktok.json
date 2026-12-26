@@ -36,7 +36,7 @@
     "id": "com.zhiliaoapp.musically",
     "name": "TikTok"
   },
-  "confidentiality_policy_url_fr": "https://www.tiktok.com/legal/page/eea/privacy-policy/fr",
+  "privacy_policy_url_fr": "https://www.tiktok.com/legal/page/eea/privacy-policy/fr",
   "enforcement_aliases": [
     "TikTok Limited"
   ]

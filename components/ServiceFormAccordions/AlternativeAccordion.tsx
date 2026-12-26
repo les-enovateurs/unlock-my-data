@@ -74,15 +74,15 @@ export function AlternativeAccordion({
                     <div>
                         <label>
                             <span className="umd-label">
-                                {labels.better_alternative_explication_fr || "Explication (FR)"}
+                                {labels.better_alternative_explanation_fr || "Explication (FR)"}
                             </span>
                         </label>
                         <MarkdownEditor
-                            value={formData?.better_alternative_explication_fr || ""}
+                            value={formData?.better_alternative_explanation_fr || ""}
                             onChange={(val: string) =>
                                 setFormData((prev) =>
                                     prev
-                                        ? { ...prev, better_alternative_explication_fr: val }
+                                        ? { ...prev, better_alternative_explanation_fr: val }
                                         : prev,
                                 )
                             }
@@ -95,16 +95,16 @@ export function AlternativeAccordion({
                     <div>
                         <label>
                             <span className="umd-label">
-                                {labels.better_alternative_explication_en ||
+                                {labels.better_alternative_explanation_en ||
                                     "Explanation (EN)"}
                             </span>
                         </label>
                         <MarkdownEditor
-                            value={formData?.better_alternative_explication_en || ""}
+                            value={formData?.better_alternative_explanation_en || ""}
                             onChange={(val: string) =>
                                 setFormData((prev) =>
                                     prev
-                                        ? { ...prev, better_alternative_explication_en: val }
+                                        ? { ...prev, better_alternative_explanation_en: val }
                                         : prev,
                                 )
                             }

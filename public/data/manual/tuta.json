@@ -14,7 +14,7 @@
   "data_transfer_policy": false,
   "comments_fr": "URL du service en français : [https://tuta.com/fr](https://tuta.com/fr)",
   "better_alternative": true,
-  "better_alternative_explication_fr": "Open source, chiffrement de bout en bout par défaut, chiffrement résistant aux ordinateurs quantiques.\nSécurisé, vert, sans publicité.\nDisponible sous Android, iOS, Linux, Windows, MacOS, navigateur.",
+  "better_alternative_explanation_fr": "Open source, chiffrement de bout en bout par défaut, chiffrement résistant aux ordinateurs quantiques.\nSécurisé, vert, sans publicité.\nDisponible sous Android, iOS, Linux, Windows, MacOS, navigateur.",
   "created_at": "2026-12-11",
   "created_by": "NumériqueResponsable",
   "status": "changes_requested",
@@ -41,7 +41,7 @@
       "resolved": false
     },
     {
-      "field": "confidentiality_policy_url_fr",
+      "field": "privacy_policy_url_fr",
       "message": "https://tuta.com/privacy-policy",
       "reviewer_name": "dominique_usa",
       "timestamp": "2026-12-21T15:02:58.755Z",
