@@ -29,7 +29,7 @@
   "easy_access_data": 4,
   "need_id_card": false,
   "details_required_documents_fr": "Adresse e-mail du compte, nom et prénom ; justificatif d'identité seulement en cas de doute sérieux sur l'identité",
-  "confidentiality_policy_url_fr": "https://www.cdiscount.com/vie-privee-et-cookies.html",
+  "privacy_policy_url_fr": "https://www.cdiscount.com/vie-privee-et-cookies.html",
   "data_access_via_postal": true,
   "data_access_via_form": false,
   "data_access_type_fr": "Écrire au délégué à la protection des données à informatique-et-libertes@cdiscount.com (depuis l'adresse e-mail du compte) ou par courrier à Cdiscount, DPD, 120-126 quai de Bacalan, 33000 Bordeaux, en indiquant l'e-mail du compte et ses nom et prénom. Les préférences de communication se gèrent dans le compte (Mes données personnelles).",
