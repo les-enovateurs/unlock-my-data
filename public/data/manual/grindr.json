@@ -12,7 +12,7 @@
   ],
   "easy_access_data": 4,
   "need_id_card": false,
-  "confidentiality_policy_url_en": "https://trust.grindr.com/en-US/privacy/grindr-privacy-and-cookie-policy/behavioral-advertising",
+  "privacy_policy_url_en": "https://trust.grindr.com/en-US/privacy/grindr-privacy-and-cookie-policy/behavioral-advertising",
   "data_access_via_postal": true,
   "data_access_via_form": true,
   "data_access_type_fr": "Formulaire de contact d'un DPO externalisé",

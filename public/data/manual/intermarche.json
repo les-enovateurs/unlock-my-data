@@ -7,7 +7,7 @@
   "easy_access_data": 3,
   "need_id_card": true,
   "details_required_documents_fr": "Carte d'identité",
-  "confidentiality_policy_url_fr": "https://www.intermarche.com/informations-legales/donnees-personnelles",
+  "privacy_policy_url_fr": "https://www.intermarche.com/informations-legales/donnees-personnelles",
   "data_access_via_postal": true,
   "data_access_via_form": true,
   "data_access_type_fr": "Envoyer un courrier ou remplir le formulaire",

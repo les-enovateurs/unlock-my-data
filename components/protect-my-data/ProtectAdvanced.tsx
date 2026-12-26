@@ -31,8 +31,8 @@ import ProtectActionDrawer, { DrawerMode } from "./ProtectActionDrawer";
 
 type RichService = Service & {
   better_alternative?: boolean;
-  better_alternative_explication_fr?: string;
-  better_alternative_explication_en?: string;
+  better_alternative_explanation_fr?: string;
+  better_alternative_explanation_en?: string;
 };
 
 type Step = "select" | "analyse" | "plan";
@@ -106,7 +106,7 @@ export default function ProtectAdvanced({ lang }: { lang: string }) {
   };
 
   const altWhy = (alt: RichService): string =>
-    pickLang(alt, "better_alternative_explication", lang) || t.t("planWhyFallback");
+    pickLang(alt, "better_alternative_explanation", lang) || t.t("planWhyFallback");
 
   // --- Logo / avatar tile ----------------------------------------------------
   const Avatar = ({ s, size = 38 }: { s: Service; size?: number }) => (
