@@ -64,8 +64,8 @@
   "created_by": "Unlock My Data Team",
   "updated_at": "2026-11-24",
   "updated_by": "wassym",
-  "confidentiality_policy_url_fr": "https://fr.shein.com/Consumer-Privacy-Notice-s-101.html",
-  "confidentiality_policy_url_en": "https://www.shein.co.uk/Consumer-Privacy-Notice-s-101.html",
+  "privacy_policy_url_fr": "https://fr.shein.com/Consumer-Privacy-Notice-s-101.html",
+  "privacy_policy_url_en": "https://www.shein.co.uk/Consumer-Privacy-Notice-s-101.html",
   "data_access_via_other": false,
   "better_alternative": false,
   "playstore": {

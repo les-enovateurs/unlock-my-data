@@ -29,7 +29,7 @@
     "id": "com.keyitech.loona",
     "name": "Loona"
   },
-  "confidentiality_policy_url_fr": "https://loonaweb.keyirobot.cn/web/protocol/index?lan=fr",
+  "privacy_policy_url_fr": "https://loonaweb.keyirobot.cn/web/protocol/index?lan=fr",
   "review": [
     {
       "field": "group_name",
@@ -67,7 +67,7 @@
       "resolved": false
     },
     {
-      "field": "confidentiality_policy_url_fr",
+      "field": "privacy_policy_url_fr",
       "message": "Correction du 2026-12-12 : la fiche reposait sur la politique de la boutique (keyirobot.com/policies/privacy-policy). La fiche Google Play de com.keyitech.loona renvoie vers la politique de l'application, https://loonaweb.keyirobot.cn/web/protocol/index?lan=en (« Last updated: Sep 1, 2023 ») ; la version française ?lan=fr est plus récente (« Dernière mise à jour : 17 novembre 2025 ») et fait foi pour la fiche. Elle traite de la voix, des enfants (moins de 16 ans, consentement écrit des parents), du lieu de stockage (« les informations personnelles susmentionnées que nous recueillons et traitons au sein de l’Union européenne seront stockées au sein de l’Union européenne »), et nomme l'éditeur : Beijing KEYi Technology Co., Ltd., Room 801, 8th Floor, Building B3, Huayuan Road, Haidian District, Beijing. Les notes « aucune citation », « feedback@ seul canal » et « 1/5 » ci-dessus sont caduques.",
       "resolved": false,
       "reviewer_name": "Jérémy Pastouret",
@@ -81,7 +81,7 @@
       "timestamp": "2026-12-12T00:00:00.000Z"
     }
   ],
-  "confidentiality_policy_url_en": "https://loonaweb.keyirobot.cn/web/protocol/index?lan=en",
+  "privacy_policy_url_en": "https://loonaweb.keyirobot.cn/web/protocol/index?lan=en",
   "response_delay_fr": "15 jours ouvrables",
   "response_delay_en": "15 working days (French version of the policy)",
   "privacy_policy_quote_fr": "Lorsque vous interagissez avec le robot Loona au moyen de commandes vocales, nous recueillons les informations relatives à vos commandes vocales afin de reconnaître et d’analyser leur contenu, et d’améliorer en continu la qualité du service sur la base de ce contenu.",

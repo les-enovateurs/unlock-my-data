@@ -34,7 +34,7 @@
     "id": "com.netflix.mediaclient",
     "name": "Netflix"
   },
-  "confidentiality_policy_url_fr": "https://help.netflix.com/legal/privacy",
+  "privacy_policy_url_fr": "https://help.netflix.com/legal/privacy",
   "enforcement_aliases": [
     "Netflix International B.V."
   ]
