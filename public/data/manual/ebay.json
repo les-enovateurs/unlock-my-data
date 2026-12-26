@@ -1,0 +1,47 @@
+{
+  "name": "eBay",
+  "logo": "/img/logos/ebay.webp",
+  "country_code": "us",
+  "belongs_to_group": true,
+  "group_name": "eBay Inc.",
+  "easy_access_data": 4,
+  "need_id_card": false,
+  "details_required_documents_fr": "Aucun",
+  "privacy_policy_url_fr": "https://www.ebay.fr/help/policies/member-behaviour-policies/user-privacy-notice-privacy-policy?id=4260",
+  "privacy_policy_url_en": "https://www.ebay.com/help/policies/member-behaviour-policies/user-privacy-notice-privacy-policy?id=4260",
+  "data_access_via_postal": false,
+  "data_access_via_form": true,
+  "data_access_type_fr": "Passer par la page « Nous contacter » du Centre de confidentialité d'eBay pour exercer ses droits (accès, rectification, effacement, portabilité). L'exercice des droits est en principe gratuit. Les préférences de communication se gèrent dans Mon eBay.",
+  "data_access_type_en": "Use the \"Contact us\" page of eBay's Privacy Center to exercise your rights (access, correction, deletion, portability). Exercising these rights is generally free. Communication preferences can be managed in My eBay.",
+  "data_access_via_email": false,
+  "data_access_via_other": false,
+  "leaks": [
+    {
+      "date": "2014-05-21",
+      "type_fr": "Cyberattaque annoncée le 21/05/2014 : accès à une base contenant les données d'environ 145 millions de comptes (noms, adresses e-mail et postales, numéros de téléphone, dates de naissance, mots de passe chiffrés), dont au moins 12 millions en France. eBay a demandé à tous ses utilisateurs de changer de mot de passe.",
+      "type_en": "Cyberattack announced 21/05/2014: access to a database holding data on about 145 million accounts (names, email and postal addresses, phone numbers, dates of birth, encrypted passwords), including at least 12 million in France. eBay asked all users to change their password.",
+      "proof_url": "https://www.journaldunet.com/retail/1138829-au-moins-12-millions-de-comptes-ebay-ont-ete-hackes-en-france/",
+      "media_link": "https://phys.org/news/2014-05-ebay-users-breach-mn.html",
+      "contributor": "wassym"
+    }
+  ],
+  "url_export_fr": "https://www.ebayinc.com/company/privacy-center/fr/privacy-contact/",
+  "url_export_en": "https://www.ebayinc.com/company/privacy-center/fr/privacy-contact/",
+  "sanctioned_by_cnil": false,
+  "data_transfer_policy": true,
+  "privacy_policy_quote_fr": "Certains destinataires de vos données personnelles se trouvent en dehors de votre juridiction",
+  "privacy_policy_quote_en": "Some recipients of your personal data are located outside your jurisdiction",
+  "transfer_destination_countries": [
+    "us"
+  ],
+  "comments_fr": "Pour les utilisateurs de l'Union européenne, le responsable du traitement est eBay GmbH, Albert-Einstein-Ring 26, 14532 Kleinmachnow (Allemagne), filiale d'eBay Inc. (États-Unis). Les transferts entre sociétés du groupe reposent sur des règles d'entreprise contraignantes ou des clauses types de la Commission européenne ; les transferts vers les États-Unis peuvent aussi s'appuyer sur le Data Privacy Framework. La politique indique des destinataires dans le monde entier sans lister de pays, et ne précise ni lieu de stockage, ni délai, ni format de réponse. Avis en vigueur depuis le 26/11/2026.",
+  "comments_en": "For EU users, the data controller is eBay GmbH, Albert-Einstein-Ring 26, 14532 Kleinmachnow (Germany), a subsidiary of eBay Inc. (US). Transfers between group companies rely on Binding Corporate Rules or European Commission standard clauses; transfers to the US may also rely on the Data Privacy Framework. The notice mentions recipients worldwide without listing countries, and gives no storage location, response time or format. Notice effective since 26/11/2026.",
+  "better_alternative": false,
+  "created_at": "2026-12-25",
+  "created_by": "wassym",
+  "status": "draft",
+  "playstore": {
+    "id": "com.ebay.mobile",
+    "name": "eBay"
+  }
+}
