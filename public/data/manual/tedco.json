@@ -27,8 +27,8 @@
   "created_at": "2026-12-12",
   "created_by": "Jérémy Pastouret",
   "status": "changes_requested",
-  "confidentiality_policy_url_fr": "https://qin.tuyaus.com/app-agreement/auto/1199239611/latest/1/2/smart/app/package/1199239611/privacyUrl_1779188286861.html",
-  "confidentiality_policy_url_en": "https://qin.tuyaus.com/app-agreement/auto/1199239611/latest/1/2/smart/app/package/1199239611/privacyUrl_1779188286861.html",
+  "privacy_policy_url_fr": "https://qin.tuyaus.com/app-agreement/auto/1199239611/latest/1/2/smart/app/package/1199239611/privacyUrl_1779188286861.html",
+  "privacy_policy_url_en": "https://qin.tuyaus.com/app-agreement/auto/1199239611/latest/1/2/smart/app/package/1199239611/privacyUrl_1779188286861.html",
   "privacy_policy_quote_fr": "Operational cloud data retention is limited to seven (7) days.",
   "privacy_policy_quote_en": "Operational cloud data retention is limited to seven (7) days.",
   "review": [
@@ -40,7 +40,7 @@
       "timestamp": "2026-12-12T00:00:00.000Z"
     },
     {
-      "field": "confidentiality_policy_url_fr",
+      "field": "privacy_policy_url_fr",
       "message": "URL liée depuis la fiche Google Play de ai.tedco.app (relevé le 2026-12-12) : https://qin.tuyaus.com/app-agreement/auto/1199239611/latest/1/2/smart/app/package/1199239611/privacyUrl_1779188286861.html. Domaine qin.tuyaus.com (Tuya, même gabarit que la politique Lexibook ELO sur qin.tuyacn.com). Anglais seulement, ni date ni numéro de version. HTML brut sha256 d8bcb080be1dd6e3fc547092b213550c9db5c5e39a43a4772745a61351ced22b. Le texte est une version condensée (formules « Ted&Co states: » suivies de puces) de https://tedco.ai/policies/privacy-policy, « Last Updated: 12/03/2026 » — 12 mars ou 3 décembre, à lever ; HTML brut sha256 c107185a074aaf1d95a878b954c51b3cce83e423d7cebec954a447adaeb52f4b. Aucune des deux ne cite Tuya. Texte non encore figé dans policy-analysis/text/ : passer /policy-quotes tedco.",
       "resolved": false,
       "reviewer_name": "Jérémy Pastouret",

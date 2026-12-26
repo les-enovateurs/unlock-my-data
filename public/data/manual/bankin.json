@@ -17,7 +17,7 @@
   ],
   "easy_access_data": 4,
   "need_id_card": false,
-  "confidentiality_policy_url_fr": "https://bankin.com/fr/politiqueconfidentialite.html",
+  "privacy_policy_url_fr": "https://bankin.com/fr/politiqueconfidentialite.html",
   "data_access_via_postal": false,
   "data_access_via_form": false,
   "data_access_type_fr": "Envoyer un e-mail au DPO à dpo@bankin.com en indiquant l'adresse e-mail renseignée lors de la souscription au service Bankin'. Pour les données traitées par l'agrégateur Powens : dpo@powens.com.",

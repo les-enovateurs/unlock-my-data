@@ -66,7 +66,7 @@
     "mattermost",
     "rocketchat"
   ],
-  "confidentiality_policy_url_fr": "https://discord.com/privacy",
+  "privacy_policy_url_fr": "https://discord.com/privacy",
   "enforcement_aliases": [
     "DISCORD INC."
   ]

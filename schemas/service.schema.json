@@ -19,11 +19,11 @@
             "description": "Is this service itself recommended as a more privacy-friendly choice?",
             "type": "boolean"
         },
-        "better_alternative_explication_en": {
+        "better_alternative_explanation_en": {
             "description": "Why this service is, or is not, recommended as a more privacy-friendly choice, in Markdown (EN)",
             "$ref": "#/$defs/string"
         },
-        "better_alternative_explication_fr": {
+        "better_alternative_explanation_fr": {
             "description": "Why this service is, or is not, recommended as a more privacy-friendly choice, in Markdown (FR)",
             "$ref": "#/$defs/string"
         },
@@ -48,14 +48,6 @@
         "comments_fr": {
             "description": "Free comments, in Markdown. On most services these are notes between contributors and are not shown on the public page (FR)",
             "$ref": "#/$defs/string"
-        },
-        "confidentiality_policy_url_en": {
-            "description": "Web address of the privacy policy (EN)",
-            "$ref": "#/$defs/url"
-        },
-        "confidentiality_policy_url_fr": {
-            "description": "Web address of the privacy policy (FR)",
-            "$ref": "#/$defs/url"
         },
         "contacts": {
             "description": "Email and postal addresses to contact to exercise your rights",
@@ -179,6 +171,14 @@
         "privacy_policy_quote_fr": {
             "description": "Excerpt copied word for word from the privacy policy (FR)",
             "$ref": "#/$defs/string"
+        },
+        "privacy_policy_url_en": {
+            "description": "Web address of the privacy policy (EN)",
+            "$ref": "#/$defs/url"
+        },
+        "privacy_policy_url_fr": {
+            "description": "Web address of the privacy policy (FR)",
+            "$ref": "#/$defs/url"
         },
         "response_delay_en": {
             "description": "Time the company takes to answer a request for a copy of your data (EN)",

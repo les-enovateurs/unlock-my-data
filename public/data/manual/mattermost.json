@@ -31,5 +31,5 @@
     "id": "com.mattermost.rn",
     "name": "Mattermost"
   },
-  "confidentiality_policy_url_fr": "https://mattermost.com/privacy-policy/"
+  "privacy_policy_url_fr": "https://mattermost.com/privacy-policy/"
 }

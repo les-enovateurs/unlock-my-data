@@ -54,8 +54,8 @@ export interface Service {
     easy_access_data?: string | number;
     better_alternative?: boolean;
     alternatives?: string[];
-    better_alternative_explication_fr?: string;
-    better_alternative_explication_en?: string;
+    better_alternative_explanation_fr?: string;
+    better_alternative_explanation_en?: string;
     country_code?: string;
     last_update_breach?: string | null;
 }

@@ -18,7 +18,7 @@
   "easy_access_data": 2,
   "need_id_card": false,
   "details_required_documents_fr": "Copie signée d'un titre d'identité",
-  "confidentiality_policy_url_fr": "https://www.easycash.fr/mentions-et-conditions/mentions-legales",
+  "privacy_policy_url_fr": "https://www.easycash.fr/mentions-et-conditions/mentions-legales",
   "data_access_via_postal": true,
   "data_access_via_form": false,
   "data_access_type_fr": "Envoyer la demande au responsable du traitement désigné (EASY CASH SAS) par e-mail à serviceclient@easycash.fr, accompagnée d'une copie signée d'un titre d'identité.",

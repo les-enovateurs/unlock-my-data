@@ -66,8 +66,8 @@ export type EntrepriseData = {
     comments_fr?: string;
     comments_en?: string;
     better_alternative?: boolean;
-    better_alternative_explication_fr?: string;
-    better_alternative_explication_en?: string;
+    better_alternative_explanation_fr?: string;
+    better_alternative_explanation_en?: string;
     playstore?: Playstore;
     created_at: string;
     created_by: string;

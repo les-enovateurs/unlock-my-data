@@ -60,7 +60,7 @@
   "alternatives": [
     "mistral"
   ],
-  "confidentiality_policy_url_fr": "https://openai.com/fr-FR/policies/eu-privacy-policy/",
+  "privacy_policy_url_fr": "https://openai.com/fr-FR/policies/eu-privacy-policy/",
   "enforcement_aliases": [
     "OpenAI OpCo LLC"
   ]
