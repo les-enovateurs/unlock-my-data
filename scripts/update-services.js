@@ -166,8 +166,8 @@ function transformToServiceFormat(slug, manualData, compareData) {
         // Same rule as reportFor (lib/playstore.ts): a report of another package does not count.
         exodus: Boolean(baseData.playstore?.id && additional.handle === baseData.playstore.id),
         better_alternative: baseData.better_alternative || false,
-        better_alternative_explication_fr: baseData.better_alternative_explication_fr || '',
-        better_alternative_explication_en: baseData.better_alternative_explication_en || '',
+        better_alternative_explanation_fr: baseData.better_alternative_explanation_fr || '',
+        better_alternative_explanation_en: baseData.better_alternative_explanation_en || '',
         alternatives: baseData.alternatives || []
     };
 }

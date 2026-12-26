@@ -50,6 +50,6 @@
     "id": "com.indeed.android.jobsearch",
     "name": "Indeed"
   },
-  "confidentiality_policy_url_fr": "https://fr.indeed.com/legal/privacyfaq",
-  "confidentiality_policy_url_en": "https://uk.indeed.com/legal/privacyfaq"
+  "privacy_policy_url_fr": "https://fr.indeed.com/legal/privacyfaq",
+  "privacy_policy_url_en": "https://uk.indeed.com/legal/privacyfaq"
 }

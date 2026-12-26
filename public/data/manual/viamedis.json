@@ -27,7 +27,7 @@
   ],
   "easy_access_data": 3,
   "need_id_card": false,
-  "confidentiality_policy_url_fr": "https://www.viamedis.fr/politique-de-confidentialite/",
+  "privacy_policy_url_fr": "https://www.viamedis.fr/politique-de-confidentialite/",
   "data_access_via_postal": true,
   "data_access_via_form": false,
   "data_access_via_email": true,

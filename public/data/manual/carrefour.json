@@ -76,7 +76,7 @@
     "id": "com.carrefour.fid.android",
     "name": "Carrefour"
   },
-  "confidentiality_policy_url_fr": "https://www.carrefour.fr/articles/politique-generale-protection-donnees-personnelles",
+  "privacy_policy_url_fr": "https://www.carrefour.fr/articles/politique-generale-protection-donnees-personnelles",
   "enforcement_group_aliases": [
     "CENTROS COMERCIALES CARREFOUR, S.A.",
     "SERVICIOS FINANCIEROS CARREFOUR, E.F.C.",

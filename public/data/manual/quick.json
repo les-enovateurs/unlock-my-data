@@ -27,7 +27,7 @@
   ],
   "easy_access_data": 4,
   "need_id_card": false,
-  "confidentiality_policy_url_fr": "https://www.quick.fr/politique-de-protection-des-donnees-personnelles",
+  "privacy_policy_url_fr": "https://www.quick.fr/politique-de-protection-des-donnees-personnelles",
   "data_access_via_postal": true,
   "data_access_via_form": false,
   "data_access_via_email": true,

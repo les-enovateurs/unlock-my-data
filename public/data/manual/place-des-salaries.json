@@ -25,7 +25,7 @@
   "easy_access_data": 4,
   "need_id_card": false,
   "details_required_documents_fr": "\"Nous ne vous demanderons une pièce d'identité que si nous avons un doute raisonnable sur votre identité\"",
-  "confidentiality_policy_url_fr": "https://www.placedessalaries.com/content/66-confidentialite#section-8",
+  "privacy_policy_url_fr": "https://www.placedessalaries.com/content/66-confidentialite#section-8",
   "data_access_via_postal": true,
   "data_access_via_form": false,
   "data_access_type_fr": "Envoyer une demande par mail ou par voie postale",

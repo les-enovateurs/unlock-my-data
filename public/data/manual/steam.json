@@ -40,7 +40,7 @@
     "id": "com.valvesoftware.android.steam.community",
     "name": "Steam"
   },
-  "confidentiality_policy_url_fr": "https://store.steampowered.com/privacy_agreement/?l=english",
+  "privacy_policy_url_fr": "https://store.steampowered.com/privacy_agreement/?l=english",
   "data_breaches": [
     {
       "date": "2026-08-10",
