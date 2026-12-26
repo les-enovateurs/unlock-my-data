@@ -1,0 +1,83 @@
+{
+  "name": "Cdiscount",
+  "logo": "/img/logos/cdiscount.webp",
+  "country_code": "fr",
+  "belongs_to_group": true,
+  "group_name": "Plesio (ex-groupe Casino)",
+  "contacts": [
+    {
+      "type": "email",
+      "value": "informatique-et-libertes@cdiscount.com",
+      "purposes": [
+        "export",
+        "delete"
+      ],
+      "comment_fr": "Indiquer l'adresse e-mail du compte client ainsi que ses nom et prénom.",
+      "comment_en": "Give the email address linked to your customer account and your full name."
+    },
+    {
+      "type": "postal",
+      "value": "Cdiscount, Délégué à la protection des données personnelles, 120-126 quai de Bacalan, 33000 Bordeaux",
+      "purposes": [
+        "export",
+        "delete"
+      ],
+      "comment_fr": "Délégué à la protection des données (DPD) de Cdiscount.",
+      "comment_en": "Cdiscount Data Protection Officer (DPO)."
+    }
+  ],
+  "easy_access_data": 4,
+  "need_id_card": false,
+  "details_required_documents_fr": "Adresse e-mail du compte, nom et prénom ; justificatif d'identité seulement en cas de doute sérieux sur l'identité",
+  "privacy_policy_url_fr": "https://www.cdiscount.com/vie-privee-et-cookies.html",
+  "data_access_via_postal": true,
+  "data_access_via_form": false,
+  "data_access_type_fr": "Écrire au délégué à la protection des données à informatique-et-libertes@cdiscount.com (depuis l'adresse e-mail du compte) ou par courrier à Cdiscount, DPD, 120-126 quai de Bacalan, 33000 Bordeaux, en indiquant l'e-mail du compte et ses nom et prénom. Les préférences de communication se gèrent dans le compte (Mes données personnelles).",
+  "data_access_type_en": "Write to the Data Protection Officer at informatique-et-libertes@cdiscount.com (from your account email) or by post to Cdiscount, DPD, 120-126 quai de Bacalan, 33000 Bordeaux, giving your account email and full name. Communication preferences can be managed in your account (My personal data).",
+  "data_access_via_email": true,
+  "data_access_via_other": false,
+  "leaks": [
+    {
+      "date": "2026-12-16",
+      "type_fr": "Données saisies sur le site captées par un tiers (annonce du 16/12/2026) : nom, prénom, date de naissance, adresse postale et mot de passe d'une petite partie des clients ; pas de données bancaires. Mots de passe réinitialisés.",
+      "type_en": "Data entered on the site captured by a third party (announced 16/12/2026): name, date of birth, postal address and password of a small share of customers; no bank details. Passwords were reset.",
+      "proof_url": "https://www.dhnet.be/dernieres-depeches/2026/12/16/cdiscount-victime-dune-cyberattaque-les-donnees-bancaires-des-clients-non-compromises-RNNM6CF6UZC4HLKJK2MZCVQHTY/",
+      "media_link": "https://www.moneyvox.fr/votre-argent/actualites/111749/cdiscount-victime-une-cyberattaque-les-donnees-bancaires-des-clients-non-compromises",
+      "contributor": "wassym"
+    }
+  ],
+  "address_export": "Cdiscount, Délégué à la protection des données personnelles, 120-126 quai de Bacalan, 33000 Bordeaux",
+  "response_delay_fr": "1 mois conformément au RGPD",
+  "response_delay_en": "1 month according to GDPR",
+  "sanctioned_by_cnil": true,
+  "sanction_details_fr": "Avertissement public de la formation restreinte de la CNIL (septembre 2016), assorti d'une mise en demeure : conservation sans limite de durée des données d'anciens clients et prospects, environ 4 179 numéros de cartes bancaires stockés en clair dans des champs commentaires, mots de passe trop faibles, cookies déposés sans consentement. Pas d'amende.",
+  "sanction_details_en": "Public warning from the CNIL's restricted committee (September 2016), with a formal notice: unlimited retention of former customers' and prospects' data, about 4,179 bank card numbers stored in clear text in comment fields, weak passwords, cookies set without consent. No fine.",
+  "data_transfer_policy": true,
+  "privacy_policy_quote_fr": "Des transferts hors Union européenne sont réalisés dans le cadre des activités suivantes",
+  "transfer_destination_countries": [
+    "au",
+    "ca",
+    "ci",
+    "us",
+    "ge",
+    "mu",
+    "in",
+    "il",
+    "ma",
+    "gb",
+    "sn",
+    "ch",
+    "tn",
+    "sg"
+  ],
+  "comments_fr": "Cdiscount SA, RCS Bordeaux B424059822, 120-126 quai de Bacalan, 33067 Bordeaux Cedex ; filiale de Plesio (ex-groupe Casino). La politique liste des transferts hors UE par finalité (vendeurs marketplace, lutte contre la fraude, relation client, recouvrement, avis clients, publicité ciblée, personnalisation) vers les pays indiqués, encadrés par des clauses contractuelles types, le Data Privacy Framework (États-Unis) ou des décisions d'adéquation. Elle ne précise pas où sont stockées les données. Réponse sous 1 mois, prolongeable de 2 mois. Pas de version anglaise de la politique. Les données de paiement fractionné relèvent de Cnova Pay et Floa (DPO propres).",
+  "comments_en": "Cdiscount SA, Bordeaux trade register B424059822, 120-126 quai de Bacalan, 33067 Bordeaux Cedex; part of Plesio (formerly Casino group). The policy lists non-EU transfers by purpose (marketplace sellers, fraud prevention, customer relations, debt collection, customer reviews, targeted ads, personalisation) to the countries listed, covered by Standard Contractual Clauses, the Data Privacy Framework (US) or adequacy decisions. It does not say where data is stored. Reply within 1 month, extendable by 2 months. No English version of the policy. Split-payment data is handled by Cnova Pay and Floa (own DPOs).",
+  "better_alternative": false,
+  "created_at": "2026-12-25",
+  "created_by": "wassym",
+  "status": "draft",
+  "playstore": {
+    "id": "cdiscount.mobile",
+    "name": "Cdiscount"
+  }
+}
