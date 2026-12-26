@@ -1,0 +1,41 @@
+{
+  "name": "Proton Mail",
+  "logo": "/img/logos/proton-mail.webp",
+  "country_code": "ch",
+  "belongs_to_group": false,
+  "easy_access_data": 5,
+  "need_id_card": false,
+  "details_required_documents_fr": "Aucun",
+  "privacy_policy_url_fr": "https://proton.me/fr/legal/privacy",
+  "privacy_policy_url_en": "https://proton.me/legal/privacy",
+  "data_access_via_postal": false,
+  "data_access_via_form": false,
+  "data_access_type_fr": "Directement depuis l'interface du compte Proton : accès, modification, suppression ou export des données personnelles. Si le compte a été suspendu, faire la demande auprès du support.",
+  "data_access_type_en": "Directly from the Proton account interface: access, edit, delete or export your personal data. If the account has been suspended, make the request to the support team.",
+  "data_access_via_email": false,
+  "data_access_via_other": true,
+  "url_export_fr": "https://account.proton.me/",
+  "url_export_en": "https://account.proton.me/",
+  "sanctioned_by_cnil": false,
+  "data_transfer_policy": true,
+  "privacy_policy_quote_fr": "Garanties pour les transferts internationaux : clauses contractuelles standards, règles d'entreprise contraignantes, certifications",
+  "privacy_policy_quote_en": "Guarantees for international transfer: Standard Contractual Clauses, Binding Corporate Rules, Certifications",
+  "transfer_destination_countries": [
+    "us",
+    "mk",
+    "sg",
+    "tw",
+    "gb"
+  ],
+  "outside_eu_storage": true,
+  "comments_fr": "Proton AG, Route de la Galaise 32, 1228 Plan-les-Ouates, Genève (Suisse) ; représentant dans l'UE : Proton Europe sàrl, Luxembourg. La politique est commune aux services Proton. Les données sont traitées par Proton en Suisse (pays bénéficiant d'une décision d'adéquation). Sous-traitants hors UE listés dans la politique : filiales Proton en Macédoine du Nord et à Taïwan (support), Zendesk, Stripe, Chargebee (États-Unis), PayPal (États-Unis, Singapour), Atlassian (UE, États-Unis, Royaume-Uni). La politique ne donne ni délai ni format de réponse. Aucune sanction CNIL ni fuite connue.",
+  "comments_en": "Proton AG, Route de la Galaise 32, 1228 Plan-les-Ouates, Geneva (Switzerland); EU representative: Proton Europe sàrl, Luxembourg. The policy covers all Proton services. Data is processed by Proton in Switzerland (covered by an adequacy decision). Non-EU processors listed: Proton subsidiaries in North Macedonia and Taiwan (support), Zendesk, Stripe, Chargebee (US), PayPal (US, Singapore), Atlassian (EU, US, UK). No response time or format is given. No CNIL sanction or known breach.",
+  "better_alternative": false,
+  "created_at": "2026-12-25",
+  "created_by": "wassym",
+  "status": "draft",
+  "playstore": {
+    "id": "ch.protonmail.android",
+    "name": "Proton Mail"
+  }
+}
