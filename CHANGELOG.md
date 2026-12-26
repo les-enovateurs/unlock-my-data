@@ -1,5 +1,26 @@
 # Changelog
 
+## [1.6.0](https://github.com/les-enovateurs/unlock-my-data/compare/v1.5.0...v1.6.0) (2026-12-26)
+
+
+### Features
+
+* **sanctions:** use enforcementtracker for CNIL fines and drop the CNIL import ([059edb9](https://github.com/les-enovateurs/unlock-my-data/commit/059edb9b36d7196331676ba6bc82bf182eb6473c))
+* **sanctions:** use enforcementtracker for CNIL fines and drop the CNIL import ([ce23b70](https://github.com/les-enovateurs/unlock-my-data/commit/ce23b7010c35e389d57596b3b22454f0d1d6a1fc))
+* **schema:** describe every attribute and review mandatory ones ([#631](https://github.com/les-enovateurs/unlock-my-data/issues/631)) ([766965a](https://github.com/les-enovateurs/unlock-my-data/commit/766965a0172c7d9ad6d63c52e9f4d9a36920e903))
+* **schema:** describe every attribute and review mandatory ones ([#631](https://github.com/les-enovateurs/unlock-my-data/issues/631)) ([6a78bf5](https://github.com/les-enovateurs/unlock-my-data/commit/6a78bf557c21859cb44a5651d5c5a9dadf53a8da))
+
+
+### Bug Fixes
+
+* **data:** rename privacy policy url fields in cdiscount ([c6b1909](https://github.com/les-enovateurs/unlock-my-data/commit/c6b190914b9dbe4c7a49c08eaab166bed225dbe0))
+* **data:** rename privacy policy url fields in dropbox ([48026fa](https://github.com/les-enovateurs/unlock-my-data/commit/48026fa55f3bd04cb3b372879c8829e4ff48a150))
+* **data:** rename privacy policy url fields in ebay ([117f6e1](https://github.com/les-enovateurs/unlock-my-data/commit/117f6e1c7e7032531ba025338b7e3bbe4cf3c48c))
+* **data:** rename privacy policy url fields in proton-mail ([7e87fd1](https://github.com/les-enovateurs/unlock-my-data/commit/7e87fd143d7c7d40c05f94af3d7e7abc946f8def))
+* **data:** rename privacy policy url fields in yuka ([d7c0207](https://github.com/les-enovateurs/unlock-my-data/commit/d7c02070dfadba173a17884f7da424e823857051))
+* **fiches:** show the real policy analysis date and drop the human review claim ([d72001b](https://github.com/les-enovateurs/unlock-my-data/commit/d72001b95379d1f19dfead4772ed5dc366b5b21e))
+* **fiches:** show the real policy analysis date and drop the human review claim ([ba49fd8](https://github.com/les-enovateurs/unlock-my-data/commit/ba49fd8c804847345d105c237233cab636f55410))
+
 ## [1.5.0](https://github.com/les-enovateurs/unlock-my-data/compare/v1.4.0...v1.5.0) (2026-12-22)
 
 
