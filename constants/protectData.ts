@@ -1,3 +1,4 @@
+import categories from "@/public/data/categories.json";
 import type { ServiceContact } from "@/lib/contacts";
 
 // Unified localStorage key for both protect-my-data and delete-my-data features
@@ -6,34 +7,10 @@ export const PROTECT_DATA_SELECTION_KEY = "protect-data-selection";
 // Legacy key for backward compatibility (used by delete-my-data)
 export const RISK_SELECTION_KEY = "risk_analysis_selection";
 
-export const SERVICE_CATEGORIES: Record<string, string[]> = {
-  messaging: ["whatsapp", "telegram", "signal", "messenger", "discord", "skype", "slack", "mattermost", "rocketchat", "wechat"],
-  social: ["facebook", "instagram", "tiktok", "snapchat", "x-twitter", "linkedin", "pinterest", "reddit", "mastodon", "bereal", "bluesky", "threads"],
-  dating: ["tinder", "bumble", "badoo", "meetic", "happn", "fruitz", "okcupid", "grindr", "elite-singles", "disons-demain", "amours-bio"],
-  streaming: ["netflix", "disneyplus", "amazon-prime-video", "youtube", "twitch", "spotify", "deezer", "appletv", "shazam"],
-  media: ["tf1", "france-television", "bfm-tv"],
-  cloud: ["google-drive", "dropbox", "onedrive", "icloud", "mega", "box", "proton-drive", "swisstransfert", "transfernow", "free-transfert", "smash", "wormhole", "blueflies"],
-  email: ["gmail", "outlook", "yahoo", "protonmail", "tutanota"],
-  gps: ["google-maps", "waze", "apple-maps", "citymapper", "osmand", "strava"],
-  search: ["google", "bing", "duckduckgo", "qwant", "ecosia"],
-  browser: ["chrome", "firefox", "edge", "safari", "brave", "opera"],
-  shopping: ["amazon", "aliexpress", "ebay", "leboncoin", "vinted", "alibaba", "boulanger", "carrefour", "ikea", "rue-du-commerce", "shein", "temu", "zalando", "fnac", "mano-mano", "zara", "bershka", "hm-hennes-mauritz", "kiabi", "action", "aldi", "lidl", "auchan", "leclerc", "intermarche", "super-u", "app-store"],
-  meeting: ["zoom", "teams", "google-meet", "microsoft-teams"],
-  work: ["indeed", "canva", "trello", "jetbrains"],
-  ai: ["chatgpt", "claude", "gemini", "mistral", "perplexity", "copilot", "clearview-ai"],
-  travel: ["booking", "airbnb-inc", "opodo", "ryanair"],
-  transport: ["uber", "bolt", "heetch", "blablacar", "ratp-smart-system", "chronopost", "mondial-relay", "la-poste"],
-  health: ["doctolib", "caisse-nationale-dassurance-maladie", "mon-espace-sante", "carte-vitale", "maiia", "qare", "medadom", "point-vision", "biogroup", "cerballiance", "groupe-inovie-labosud", "cegedim", "flo-health-inc", "drip", "medtimer-rappel-de-pilules", "withings"],
-  sport: ["basic-fit", "decathlon-coach", "trainme", "myfitnesspal", "stade-rochelais"],
-  finance: ["revolut", "paypal", "lydia", "klarna", "boursorama", "macif", "generali", "direct-assurance"],
-  telecom: ["orange", "bouygues-telecom", "free-mobile", "rglo-mobile"],
-  public: ["service-public-fr", "impotsgouv", "franceconnect", "identite-numerique", "france-titres-ants", "france-travail", "parcoursup", "passsport", "masecurite-gouv", "commission-nationale-informatique-et-libertes"],
-  victims: ["app-elles", "the-sorority", "umay", "wandersafe", "monsherif", "flag", "mmo-de-vie", "classes-sans-suite", "coabuse", "comment-on-s-aime", "weblame", "quivive-app", "la-plateforme-d-accompagnement-des-victimes-pnav"],
-  kids: ["vtech-bear", "vtech-kidicom-chat", "vtech-kidiconnect", "lexibook-elo", "clementoni-airo", "curio", "miko", "loona", "kinder-usa", "famileo"],
-  education: ["kahoot", "moodle", "pronote", "duolingo"],
-  gaming: ["candy-crush", "playstation", "pokemon-go", "rockstar-games", "steam", "fortnite", "genshin-impact", "block-blast", "nintendo", "epic-games-store", "gogcom"],
-  food: ["marmiton", "jowfr", "deliveroo", "mcdonalds"]
-};
+// The published JSON is the only list: the SDK and other reusers read the same file.
+export const SERVICE_CATEGORIES: Record<string, string[]> = Object.fromEntries(
+  Object.entries(categories).map(([key, category]) => [key, category.slugs])
+);
 
 // Public services nobody can opt out of: rating them "high risk" would push
 // people towards an exit that does not exist.
