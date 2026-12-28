@@ -1,0 +1,63 @@
+{
+  "name": "iLovePDF",
+  "logo": "/img/logos/ilovepdf.webp",
+  "country_code": "es",
+  "belongs_to_group": false,
+  "contacts": [
+    {
+      "type": "email",
+      "value": "privacy@ilovepdf.com",
+      "purposes": [
+        "export",
+        "delete"
+      ],
+      "comment_fr": "De même, en cas de réclamation liée au traitement de vos données à caractère personnel, vous pouvez contacter l’Agence espagnole de protection des données (https://www.aepd.es/)..",
+      "comment_en": "Likewise, if you have any complaint arising from the processing of your personal data, you can contact the Spanish Data Protection Agency (https://www.aepd.es/)."
+    },
+    {
+      "type": "postal",
+      "value": "Carlos Tortajada, C/Sabino Arana 60, Local 2, 08028, Barcelone, Espagne",
+      "purposes": [
+        "export",
+        "delete"
+      ],
+      "comment_fr": "ILOVEPDF a nommé un délégué à la protection des données. Vous pouvez le contacter pour toute question relative au traitement des données à caractère personnel et à l’exercice de vos droits.",
+      "comment_en": "ILOVEPDF has appointed a Data Protection Officer, who may be contacted for any matter related to the processing of personal data and the exercise of rights."
+    }
+  ],
+  "easy_access_data": 3,
+  "need_id_card": false,
+  "details_required_documents_fr": "Aucun",
+  "privacy_policy_url_fr": "https://www.ilovepdf.com/fr/aide/privacite",
+  "privacy_policy_url_en": "https://www.ilovepdf.com/help/privacy",
+  "data_access_via_postal": true,
+  "data_access_via_form": false,
+  "data_access_type_fr": "Envoyer un mail ou un courrier",
+  "data_access_type_en": "Send an email or letter",
+  "data_access_via_email": true,
+  "data_access_via_other": false,
+  "leaks": [
+    {
+      "date": "2026-12-03",
+      "type_fr": "Exposition de données à caractère personnel",
+      "type_en": "Personal data exposure",
+      "proof_url": "https://www.it-connect.fr/ilovepdf-cyberattaque-noms-adresses-email/",
+      "media_link": "https://frenchbreaches.com/blog/ilovepdf-cyberattaque-fuite-donnees-utilisateurs",
+      "contributor": "Gildas Kiendrebéogo"
+    }
+  ],
+  "sanctioned_by_cnil": false,
+  "data_transfer_policy": true,
+  "privacy_policy_quote_fr": "En règle générale, sauf décision contraire de l’utilisateur, nous traitons vos données à caractère personnel au sein de l’Espace économique européen. Nonobstant ce qui précède et en ce qui concerne les utilisateurs situés en dehors de l’Espace économique européen, ILOVEPDF peut traiter vos données à caractère personnel dans des zones géographiques plus proches de vous afin d’optimiser les performances et l’efficacité de nos services.",
+  "privacy_policy_quote_en": "As a general rule, and except the user has selected otherwise, we process your personal data within the European Economic Area. Notwithstanding the above, and for users from outside European Economic Area, in order to optimize the performance and efficiency of our services, ILOVEPDF may process your personal data in geographic areas closer to your location.",
+  "comments_fr": "iLovePDF précise que les informations figurant sur les fichiers qu'elle traite ne seraient pas concernés par cette cyberattaque, a priori.",
+  "comments_en": "iLovePDF states that, as far as it can tell, the information contained in the files it processes was not affected by this cyberattack.",
+  "better_alternative": false,
+  "created_at": "2026-12-27",
+  "created_by": "Gildas Kiendrebéogo",
+  "status": "draft",
+  "playstore": {
+    "id": "com.ilovepdf.www",
+    "name": "iLovePDF Éditeur PDF & Scanner"
+  }
+}
