@@ -123,7 +123,9 @@ Nos données proviennent de plusieurs sources fiables :
 
 ## 📝 Licence
 
-Ce projet est sous licence **MIT**.
+Le code est sous licence **MIT**.
+
+Les fiches des services, les contacts RGPD et les groupes de services sont sous licence **CC BY 4.0** : réutilisez-les librement, en citant Unlock My Data. Voir [LICENSE-DATA.md](LICENSE-DATA.md) pour le périmètre et la mention à reprendre. Vos corrections sont les bienvenues : elles aident tous les projets qui utilisent ces données.
 
 Les données de `public/data/enforcement/` sont sous licence CC BY-NC-SA 4.0, et non MIT —
 source : enforcementtracker.com, fourni par CMS. Voir `public/data/enforcement/README.md`.
