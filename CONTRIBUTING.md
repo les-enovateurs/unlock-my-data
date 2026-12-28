@@ -202,3 +202,9 @@ Only the blocking goes away; comments are preserved either way.
 - Provide a summary of what you updated or added for easy review.
 
 **Thank you for contributing!**
+
+---
+
+## Licence of your contributions
+
+By contributing, you agree that your code is published under the [MIT License](LICENSE), and your contributions to the data listed in [LICENSE-DATA.md](LICENSE-DATA.md) under CC BY 4.0.

@@ -201,3 +201,9 @@ Pour les mainteneurs ou les contributeurs travaillant en local, une interface de
 - Écrivez un résumé indiquant ce que vous avez mis à jour ou ajouté pour faciliter la revue.
 
 **Merci pour votre contribution !**
+
+---
+
+## Licence de vos contributions
+
+En contribuant, vous acceptez que votre code soit publié sous [licence MIT](LICENSE), et vos apports aux données listées dans [LICENSE-DATA.md](LICENSE-DATA.md) sous CC BY 4.0.
