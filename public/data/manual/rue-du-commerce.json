@@ -13,10 +13,6 @@
   "outside_eu_storage": false,
   "created_at": "2025-09-14",
   "created_by": "Unlock My Data Team",
-  "playstore": {
-    "id": "com.rueducommerce.mobile",
-    "name": "Rue du Commerce"
-  },
   "privacy_policy_url_fr": "https://marketplace.rueducommerce.com/politique-de-confidentialite/",
   "data_breaches": [
     {
@@ -42,5 +38,13 @@
       "source_name": "Bonjour la Fuite",
       "processor": "rue du commerce"
     }
-  ]
+  ],
+  "data_access_via_other": false,
+  "better_alternative": false,
+  "updated_at": "2026-12-29",
+  "updated_by": "Lionel",
+  "playstore": {
+    "id": "com.groupeldlc.rdcapp",
+    "name": "Rue du Commerce"
+  }
 }
