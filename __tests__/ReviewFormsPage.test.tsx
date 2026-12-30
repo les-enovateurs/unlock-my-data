@@ -49,16 +49,9 @@ jest.mock("@/components/tools/t", () => {
 });
 
 const createGitHubPR = jest.fn(async () => "https://github.com/example/pr");
-const notifyPublished = jest.fn(async () => undefined);
-const notifyReview = jest.fn(async () => undefined);
 
 jest.mock("@/tools/github", () => ({
   createGitHubPR: (...args: unknown[]) => createGitHubPR(...args)
-}));
-
-jest.mock("@/lib/notifications/mattermost", () => ({
-  notifyPublished: (...args: unknown[]) => notifyPublished(...args),
-  notifyReview: (...args: unknown[]) => notifyReview(...args)
 }));
 
 describe("ReviewFormsPage", () => {
@@ -66,9 +59,6 @@ describe("ReviewFormsPage", () => {
     // The reviewer name is remembered in sessionStorage between visits — start clean.
     sessionStorage.clear();
     createGitHubPR.mockClear();
-    notifyPublished.mockClear();
-    notifyReview.mockClear();
-    process.env.NEXT_PUBLIC_GITHUB_TOKEN = "test-token";
     global.fetch = jest.fn().mockResolvedValue({
       ok: true,
       json: async () => [

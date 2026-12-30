@@ -93,7 +93,6 @@ export default function PolicyReviewPage({ lang }: { lang: "fr" | "en" }) {
   const [plainEdit, setPlainEdit] = useState<{ key: string; fr: string; en: string } | null>(null);
   const [saving, setSaving] = useState(false);
   const [saved, setSaved] = useState<{ prUrl?: string } | null>(null);
-  const [authError, setAuthError] = useState(false);
   const [nameError, setNameError] = useState(false);
   const [policyText, setPolicyText] = useState<PolicyText | null>(null);
   const [activeKey, setActiveKey] = useState<string | null>(null);
@@ -130,7 +129,7 @@ export default function PolicyReviewPage({ lang }: { lang: "fr" | "en" }) {
     }
     setSelected(slug); setView("detail");
     setRejectingKey(null); setNoteDraft(""); setQuoteDraft(""); setEditingKey(null);
-    setSaved(null); setAuthError(false); setNameError(false);
+    setSaved(null); setNameError(false);
     const grab = <T,>(url: string, fallback: T): Promise<T> =>
       fetch(url).then((r) => (r.ok ? r.json() : fallback)).catch(() => fallback);
     const [a, s, kq, h] = await Promise.all([
@@ -275,7 +274,7 @@ export default function PolicyReviewPage({ lang }: { lang: "fr" | "en" }) {
    *  afternoon's work now that nothing is written server-side as you go. */
   /** The only thing that talks to the network: one save, one pull request. */
   const send = useCallback(async (next: ReviewSidecar) => {
-    setSaving(true); setSaved(null); setAuthError(false); setNameError(false);
+    setSaving(true); setSaved(null); setNameError(false);
     try {
       if (isDev) {
         const r = await fetch(`${reviewSaveBase()}/save-review`, {
@@ -285,7 +284,6 @@ export default function PolicyReviewPage({ lang }: { lang: "fr" | "en" }) {
         if (!r.ok) throw new Error(await r.text());
         setSaved({});
       } else {
-        if (!process.env.NEXT_PUBLIC_GITHUB_TOKEN) { setAuthError(true); return; }
         const prUrl = await createReviewPR(
           next, next.slug, name,
           `🔍 Review: ${svc?.service_name || next.slug}`,
@@ -317,7 +315,7 @@ export default function PolicyReviewPage({ lang }: { lang: "fr" | "en" }) {
     setSidecar({ ...next });
     if (nextVendors) setVendors(nextVendors);
     setDirty(true);
-    setSaved(null); setAuthError(false);
+    setSaved(null);
     try {
       window.localStorage.setItem(draftKey(next.slug),
         JSON.stringify({ sidecar: next, vendors: nextVendors ?? vendors }));
@@ -765,11 +763,6 @@ export default function PolicyReviewPage({ lang }: { lang: "fr" | "en" }) {
           <div className="umd-wrap" style={{ padding: "24px 24px 8px" }}>
             <button className="umd-btn umd-btn-ghost umd-btn-sm" onClick={() => backToQueue()} style={{ paddingLeft: 6, marginBottom: 14 }}>← {tt("backToQueue")}</button>
 
-            {authError && (
-              <div className="umd-alert umd-alert-danger" style={{ marginBottom: 12 }}>
-                <div style={{ flex: 1 }}><p className="umd-alert-desc" style={{ margin: 0 }}>{tt("authError")}</p></div>
-              </div>
-            )}
             {nameError && (
               <div className="umd-alert umd-alert-danger" style={{ marginBottom: 12 }}>
                 <div style={{ flex: 1 }}><p className="umd-alert-desc" style={{ margin: 0 }}>{tt("nameRequired")}</p></div>
