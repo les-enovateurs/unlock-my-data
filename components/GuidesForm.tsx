@@ -74,6 +74,11 @@ export default function GuidesForm({ lang }: GuidesFormProps) {
     // Dual content
     const [contentFr, setContentFr] = useState("");
     const [contentEn, setContentEn] = useState("");
+    // Texts as published, to send only the language that was edited
+    const [loadedFr, setLoadedFr] = useState("");
+    const [loadedEn, setLoadedEn] = useState("");
+    const changedFr = Boolean(contentFr) && contentFr !== loadedFr;
+    const changedEn = Boolean(contentEn) && contentEn !== loadedEn;
     
     const [author, setAuthor] = useState("");
     
@@ -267,6 +272,8 @@ export default function GuidesForm({ lang }: GuidesFormProps) {
                 
                 setContentFr(finalFr);
                 setContentEn(finalEn);
+                setLoadedFr(finalFr);
+                setLoadedEn(finalEn);
             } catch (err) {
                 console.error("Error loading guides", err);
                 setContentFr("");
@@ -293,7 +300,7 @@ export default function GuidesForm({ lang }: GuidesFormProps) {
 
             // Submit FR if content changed
             const prs = [];
-            if (contentFr) {
+            if (changedFr) {
                 prs.push(createGuidePR(
                     author,
                     originService!.slug,
@@ -308,7 +315,7 @@ export default function GuidesForm({ lang }: GuidesFormProps) {
             }
             
             // Submit EN if content changed
-            if (contentEn) {
+            if (changedEn) {
                 prs.push(createGuidePR(
                     author,
                     originService!.slug,
@@ -524,7 +531,7 @@ export default function GuidesForm({ lang }: GuidesFormProps) {
                                         <MarkdownEditor
                                             key={`fr-${currentPaths.fr}-${loadingGuide}`}
                                             value={contentFr}
-                                            onChange={setContentFr}
+                                            onChange={(value, initial) => { setContentFr(value); if (initial) setLoadedFr(value); }}
                                             placeholder={t.guidePlaceholder}
                                             showCounter
                                             maxLength={8000}
@@ -551,7 +558,7 @@ export default function GuidesForm({ lang }: GuidesFormProps) {
                                         <MarkdownEditor
                                             key={`en-${currentPaths.en}-${loadingGuide}`}
                                             value={contentEn}
-                                            onChange={setContentEn}
+                                            onChange={(value, initial) => { setContentEn(value); if (initial) setLoadedEn(value); }}
                                             placeholder={t.guidePlaceholder}
                                             showCounter
                                             maxLength={8000}
@@ -571,8 +578,8 @@ export default function GuidesForm({ lang }: GuidesFormProps) {
                                     type="button"
                                     onClick={() => setShowConfirmModal(true)}
                                     className="umd-btn umd-btn-primary umd-btn-lg"
-                                    disabled={(!contentFr && !contentEn) || !author || loading}
-                                    style={{ opacity: ((!contentFr && !contentEn) || !author || loading) ? 0.6 : 1, cursor: ((!contentFr && !contentEn) || !author || loading) ? "not-allowed" : "pointer" }}
+                                    disabled={(!changedFr && !changedEn) || !author || loading}
+                                    style={{ opacity: ((!changedFr && !changedEn) || !author || loading) ? 0.6 : 1, cursor: ((!changedFr && !changedEn) || !author || loading) ? "not-allowed" : "pointer" }}
                                 >
                                     {loading ? t.submitting : t.submit}
                                 </button>
