@@ -55,7 +55,9 @@
   "better_alternative": false,
   "created_at": "2026-12-27",
   "created_by": "Gildas Kiendrebéogo",
-  "status": "draft",
+  "status": "published",
+  "updated_by": "dominique_usa",
+  "updated_at": "2026-12-28",
   "playstore": {
     "id": "com.ilovepdf.www",
     "name": "iLovePDF Éditeur PDF & Scanner"
