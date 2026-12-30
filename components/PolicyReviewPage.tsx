@@ -10,15 +10,9 @@ import type { PolicyChange } from "@/components/company/PolicyHistory";
 import type { ReviewSidecar, RejectReason } from "@/components/review/reviewTypes";
 import { REJECT_REASONS } from "@/components/review/reviewTypes";
 import {
-  invGroup, untreatedCount, normalizeSidecar,
-  resolveSpan, nextUntreatedKey, redirectTargets,
-  quoteRef, staleVerdicts, type InvItem,
+  untreatedCount, normalizeSidecar, resolveSpan, nextUntreatedKey,
+  quoteRef, staleVerdicts, type ReviewCard,
 } from "@/components/review/policyReviewModel";
-import { hintForItem } from "@/components/review/reviewHints";
-import {
-  loadVendors, lookupVendor, recordVendorVerdict,
-  vendorUpdateFor, type VendorRegistry,
-} from "@/components/review/vendors";
 import PolicySourcePane from "@/components/review/PolicySourcePane";
 import { ficheHref } from "@/components/company/ficheTabs";
 import { loadPolicyText, type PolicyText } from "@/components/review/policyText";
@@ -29,18 +23,12 @@ import { createReviewPR } from "@/tools/github";
 import {
   normalizeReviewerName, reviewSaveBase, localSaveErrorMessage,
 } from "@/components/review/reviewerIdentity";
-import {
-  CATEGORY_ORDER, CATEGORY_META,
-} from "@/components/review/policyTaxonomy";
 
 type IndexRow = {
-  slug: string; service_name: string; ia_status: string; has_inventory: boolean;
-  analyzed_at: string | null; review_status: ReviewSidecar["status"]; needs_count: number;
+  slug: string; service_name: string;
   key_quotes?: number; key_quotes_pending?: number;
   history?: number; history_pending?: number;
 };
-
-const CAT_META_INPUT = { CATEGORY_ORDER: [...CATEGORY_ORDER], CATEGORY_META };
 
 /** Unsent verdicts survive a refresh: nothing reaches the server until submit. */
 const draftKey = (slug: string) => `umd-policy-review-draft:${slug}`;
@@ -60,17 +48,6 @@ function cleanQuote(q: string): string {
   return (q || "").replace(/[*_`]/g, "").replace(/\s+/g, " ").trim();
 }
 
-/** The citation to show: a reviewer correction wins over the IA extraction. */
-function shownQuote(key: string, iaQuote: string, sidecar: ReviewSidecar | null): string {
-  return sidecar?.items[key]?.corrected_quote || iaQuote;
-}
-
-function FieldHint({ itemKey, criterion, label }: { itemKey: string; criterion?: string; label: string }) {
-  const hint = hintForItem(itemKey, criterion);
-  if (!hint) return null;
-  return <p className="prv-hint"><b>{label}</b> — {hint}</p>;
-}
-
 export default function PolicyReviewPage({ lang }: { lang: "fr" | "en" }) {
   const t = useMemo(() => new Translator(dict as any, lang), [lang]);
   const tt = useCallback((k: string) => t.t(k), [t]);
@@ -88,18 +65,12 @@ export default function PolicyReviewPage({ lang }: { lang: "fr" | "en" }) {
   const [sidecar, setSidecar] = useState<ReviewSidecar | null>(null);
   const [rejectingKey, setRejectingKey] = useState<string | null>(null);
   const [noteDraft, setNoteDraft] = useState("");
-  const [quoteDraft, setQuoteDraft] = useState("");
-  const [editingKey, setEditingKey] = useState<string | null>(null);
   const [plainEdit, setPlainEdit] = useState<{ key: string; fr: string; en: string } | null>(null);
   const [saving, setSaving] = useState(false);
   const [saved, setSaved] = useState<{ prUrl?: string } | null>(null);
   const [nameError, setNameError] = useState(false);
   const [policyText, setPolicyText] = useState<PolicyText | null>(null);
   const [activeKey, setActiveKey] = useState<string | null>(null);
-  // "Right passage, wrong section" asks where it belonged before it submits.
-  const [redirectingKey, setRedirectingKey] = useState<string | null>(null);
-  const [redirectDraft, setRedirectDraft] = useState("");
-  const [vendors, setVendors] = useState<VendorRegistry>({});
   const [dirty, setDirty] = useState(false);
   const nameFieldRef = useRef<HTMLDivElement | null>(null);
 
@@ -112,8 +83,6 @@ export default function PolicyReviewPage({ lang }: { lang: "fr" | "en" }) {
       fetch(url).then((r) => (r.ok ? r.json() : fallback)).catch(() => fallback);
     grab<{ services: IndexRow[] }>("/data/policy-analysis/_index.json", { services: [] })
       .then((d) => setServices(d.services || []));
-    // A vendor already ruled on elsewhere is not asked about again (lot E).
-    loadVendors().then(setVendors);
   }, []);
 
   /** The open service lives in the URL (`?service=<slug>`).
@@ -128,7 +97,7 @@ export default function PolicyReviewPage({ lang }: { lang: "fr" | "en" }) {
         `${window.location.pathname}?service=${encodeURIComponent(slug)}`);
     }
     setSelected(slug); setView("detail");
-    setRejectingKey(null); setNoteDraft(""); setQuoteDraft(""); setEditingKey(null);
+    setRejectingKey(null); setNoteDraft("");
     setSaved(null); setNameError(false);
     const grab = <T,>(url: string, fallback: T): Promise<T> =>
       fetch(url).then((r) => (r.ok ? r.json() : fallback)).catch(() => fallback);
@@ -147,9 +116,7 @@ export default function PolicyReviewPage({ lang }: { lang: "fr" | "en" }) {
     try {
       const raw = window.localStorage.getItem(draftKey(slug));
       if (raw) {
-        const d = JSON.parse(raw);
-        restored = d?.sidecar || null;
-        if (d?.vendors) setVendors(d.vendors);
+        restored = JSON.parse(raw)?.sidecar || null;
       }
     } catch { /* unreadable draft: fall back to disk */ }
     setSidecar(restored ? normalizeSidecar(slug, restored) : normalizeSidecar(slug, s));
@@ -189,30 +156,22 @@ export default function PolicyReviewPage({ lang }: { lang: "fr" | "en" }) {
   }, [services, view, selected, backToQueue]);
 
   // ---- derived (detail) ----
-  const items: InvItem[] = useMemo(
+  const items: ReviewCard[] = useMemo(
     () => (sidecar ? [
-      ...(keyQuotes ? keyQuoteOrder(keyQuotes, sidecar) : []).map((i: number): InvItem => {
+      ...(keyQuotes ? keyQuoteOrder(keyQuotes, sidecar) : []).map((i: number): ReviewCard => {
         const q = keyQuotes!.quotes[i];
         return {
-        key: keyQuoteKey(i), axis: "signalement",
-        kind: "",
+        key: keyQuoteKey(i), kind: "",
         label: KEY_QUOTE_TOPICS[q.topic]?.[lang] ?? tt("keyQuoteKind"), quote: q.quote,
-        // verify-policy-quotes already proved it verbatim on the committed text.
-        origVerified: true, span: null, verifyReason: null,
       }; }),
       // The memo is what the reviewer rules on: a rewritten memo makes the verdict stale.
-      ...changes.map((c, i): InvItem => ({
-        key: historyKey(i), axis: "signalement", kind: tt("changeKind"),
+      ...changes.map((c, i): ReviewCard => ({
+        key: historyKey(i), kind: tt("changeKind"),
         label: t.t("changeLabel", { a: c.agent || tt("keyQuoteAgentUnknown"), d: c.detected_at }),
-        quote: `${c.memo.fr}\n${c.memo.en}`, origVerified: true, span: null, verifyReason: null,
+        quote: `${c.memo.fr}\n${c.memo.en}`,
       })),
     ] : []),
     [sidecar, keyQuotes, changes, lang, t, tt]);
-
-  // What the screen opens on. A company settled on an earlier service drops out
-  // of the essentials here — that is what makes the workload fall from one
-  // service to the next. An absent registry simply means nothing is settled yet.
-  const essential = items;
 
   // Verdicts cast on a citation the pipeline has since rewritten. Positional
   // keys make this silent otherwise: doctolib's signal/2 went from
@@ -221,22 +180,17 @@ export default function PolicyReviewPage({ lang }: { lang: "fr" | "en" }) {
     () => (sidecar ? staleVerdicts(items, sidecar) : new Set<string>()),
     [items, sidecar]);
 
-  // The counter follows the essentials, not the full inventory: 0/40 tells a
-  // volunteer the job is hopeless, 0/15 tells them it is finishable.
   // A verdict cast on a citation that has since changed counts as untreated:
   // the volunteer never ruled on what is on screen now.
   const remaining = sidecar
-    ? untreatedCount(essential, sidecar) + essential.filter((it) => stale.has(it.key)).length
+    ? untreatedCount(items, sidecar) + items.filter((it) => stale.has(it.key)).length
     : 0;
-  const treated = essential.length - remaining;
+  const treated = items.length - remaining;
 
-  // The passage to highlight follows the clicked item, and follows a reviewer's
-  // correction rather than the IA quote it replaced.
+  // The passage to highlight follows the clicked item.
   const activeItem = items.find((it) => it.key === activeKey) || null;
   const activeSpan = activeItem && policyText
-    ? resolveSpan(
-        { quote: shownQuote(activeItem.key, activeItem.quote, sidecar), span: activeItem.span },
-        policyText.text)
+    ? resolveSpan({ quote: activeItem.quote, span: null }, policyText.text)
     : null;
 
   // Citations the pane cannot locate. Worth saying *before* the volunteer
@@ -245,10 +199,9 @@ export default function PolicyReviewPage({ lang }: { lang: "fr" | "en" }) {
   const unlocatable = useMemo(() => {
     if (!policyText) return new Set<string>();
     return new Set(items
-      .filter((it) => !isChange(it.key) && !resolveSpan(
-        { quote: shownQuote(it.key, it.quote, sidecar), span: it.span }, policyText.text))
+      .filter((it) => !isChange(it.key) && !resolveSpan({ quote: it.quote, span: null }, policyText.text))
       .map((it) => it.key));
-  }, [items, policyText, sidecar]);
+  }, [items, policyText]);
 
   // ---- persistence ----
 
@@ -279,7 +232,7 @@ export default function PolicyReviewPage({ lang }: { lang: "fr" | "en" }) {
       if (isDev) {
         const r = await fetch(`${reviewSaveBase()}/save-review`, {
           method: "POST", headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ slug: next.slug, sidecar: next, vendors }),
+          body: JSON.stringify({ slug: next.slug, sidecar: next }),
         });
         if (!r.ok) throw new Error(await r.text());
         setSaved({});
@@ -288,17 +241,12 @@ export default function PolicyReviewPage({ lang }: { lang: "fr" | "en" }) {
           next, next.slug, name,
           `🔍 Review: ${svc?.service_name || next.slug}`,
           `Privacy policy review — ${svc?.service_name || next.slug} (status: ${next.status})`,
-          vendors,
         );
         setSaved({ prUrl });
       }
       setSidecar(next);
       setDirty(false);
       try { window.localStorage.removeItem(draftKey(next.slug)); } catch { /* ignore */ }
-      setServices((prevRows) => prevRows.map((r) =>
-        r.slug === next.slug
-          ? { ...r, review_status: next.status, needs_count: untreatedCount(essential, next) }
-          : r));
     } catch (e) {
       console.error("send-review failed:", e);
       // The draft is untouched, so nothing is lost — the volunteer can retry.
@@ -306,32 +254,29 @@ export default function PolicyReviewPage({ lang }: { lang: "fr" | "en" }) {
     } finally {
       setSaving(false);
     }
-  }, [isDev, name, svc, lang, vendors, essential]);
+  }, [isDev, name, svc, lang]);
 
-  const persist = useCallback((next: ReviewSidecar,
-                               nextVendors: VendorRegistry | null = null) => {
+  const persist = useCallback((next: ReviewSidecar) => {
     if (!requireName()) return;
     next.updated_at = new Date().toISOString();
     setSidecar({ ...next });
-    if (nextVendors) setVendors(nextVendors);
     setDirty(true);
     setSaved(null);
     try {
-      window.localStorage.setItem(draftKey(next.slug),
-        JSON.stringify({ sidecar: next, vendors: nextVendors ?? vendors }));
+      window.localStorage.setItem(draftKey(next.slug), JSON.stringify({ sidecar: next }));
     } catch { /* private mode / quota: the in-memory draft still stands */ }
-  }, [requireName, vendors]);
+  }, [requireName]);
 
   /**
    * Send the whole review: one save, one pull request.
    *
-   * The status is derived, not asked: a service with no essential left to rule
+   * The status is derived, not asked: a service with no card left to rule
    * on is "relu", anything less stays "à relire". A button asking the volunteer
    * to declare themselves finished only invites the wrong answer.
    */
   const submitReview = useCallback(async () => {
     if (!requireName() || !sidecar) return;
-    const remainingNow = untreatedCount(essential, sidecar);
+    const remainingNow = untreatedCount(items, sidecar);
     const today = new Date().toISOString().split("T")[0];
     const next: ReviewSidecar = {
       ...sidecar,
@@ -340,45 +285,30 @@ export default function PolicyReviewPage({ lang }: { lang: "fr" | "en" }) {
       updated_at: new Date().toISOString(),
     };
     await send(next);
-  }, [requireName, name, sidecar, essential, send]);
+  }, [requireName, name, sidecar, items, send]);
 
   const setVerdict = useCallback((
     key: string, verdict: "validated" | "rejected", reason: RejectReason | null, note: string,
-    correctedQuote: string | null = null, redirectTo: string | null = null,
   ) => {
     if (!sidecar) return;
     // Before clearing any panel: an unsigned verdict is not going to be saved,
     // and closing the editor first would lose what the volunteer typed.
     if (!requireName()) return;
-    // A correction already stored survives a later verdict that carries none.
-    const corrected = correctedQuote ?? sidecar.items[key]?.corrected_quote ?? null;
     const next: ReviewSidecar = {
       ...sidecar,
       items: {
         ...sidecar.items,
         [key]: {
           verdict, reason, note, by: normalizeReviewerName(name), at: new Date().toISOString(),
-          ...(corrected ? { corrected_quote: corrected } : {}),
-          ...(redirectTo ? { redirect_to: redirectTo } : {}),
           // What was actually on screen when they ruled, so a later
           // re-analysis cannot move this verdict onto another citation.
-          quote_ref: quoteRef(corrected || items.find((i) => i.key === key)?.quote || ""),
+          quote_ref: quoteRef(items.find((i) => i.key === key)?.quote || ""),
         },
       },
     };
-    setRejectingKey(null); setNoteDraft(""); setEditingKey(null);
-    setRedirectingKey(null); setRedirectDraft("");
-
-    // A verdict on a vendor card also settles (or reopens) the company, so the
-    // next service naming it does not ask again. Only vendor items and only
-    // verdicts that speak to the company reach the registry — vendorUpdateFor
-    // decides, and returns null for everything else.
-    const it = items.find((i) => i.key === key);
-    const vu = it && vendorUpdateFor(it, verdict, reason, {
-      service: next.slug, by: normalizeReviewerName(name), at: new Date().toISOString(),
-    });
-    persist(next, vu ? recordVendorVerdict(vendors, vu) : null);
-  }, [sidecar, name, persist, requireName, items, vendors]);
+    setRejectingKey(null); setNoteDraft("");
+    persist(next);
+  }, [sidecar, name, persist, requireName, items]);
 
   /**
    * Take a verdict back.
@@ -387,48 +317,29 @@ export default function PolicyReviewPage({ lang }: { lang: "fr" | "en" }) {
    * re-ruling the other way left the wrong reason and the wrong note attached,
    * and the item never returned to the untreated count. Removing the entry puts
    * the card back exactly where it was.
-   *
-   * The vendor registry is deliberately left alone: it is shared across
-   * services, and one volunteer undoing a click here should not silently
-   * reopen a company another review already settled.
    */
   const clearVerdict = useCallback((key: string) => {
     if (!sidecar) return;
     const items_ = { ...sidecar.items };
     delete items_[key];
-    setRejectingKey(null); setNoteDraft(""); setEditingKey(null);
-    setRedirectingKey(null); setRedirectDraft("");
+    setRejectingKey(null); setNoteDraft("");
     persist({ ...sidecar, items: items_ });
   }, [sidecar, persist]);
 
 
-  // Open inline editor on one card at a time, seeded with the citation
-  // currently shown for it (a previous correction wins over the IA quote).
-  const startEdit = useCallback((it: InvItem) => {
-    setEditingKey(it.key);
-    setQuoteDraft(shownQuote(it.key, it.quote, sidecar));
-    setRejectingKey(null);
-  }, [sidecar]);
-
-  // Verdict on one card, carrying whatever note/quote draft is in flight for it.
-  const submitItem = useCallback((it: InvItem, verdict: "validated" | "rejected",
-                                  reason: RejectReason | null, redirectTo: string | null = null) => {
-    // Guarded here too: closing the editor first would discard a correction the
-    // volunteer just typed for a verdict that was never going to be saved.
+  // Verdict on one card, carrying whatever note draft is in flight for it.
+  const submitItem = useCallback((it: ReviewCard, verdict: "validated" | "rejected",
+                                  reason: RejectReason | null) => {
+    // Guarded here too: an unsigned verdict is not saved, so do not move on.
     if (!requireName()) return;
-    const draft = editingKey === it.key ? quoteDraft.trim() : "";
-    const corrected = draft && draft !== it.quote.trim() ? draft : null;
     const note = rejectingKey === it.key ? noteDraft : (sidecar?.items[it.key]?.note || "");
-    setEditingKey(null);
-    setRedirectingKey(null); setRedirectDraft("");
-    setVerdict(it.key, verdict, reason, note, corrected, redirectTo);
+    setVerdict(it.key, verdict, reason, note);
 
     // Move to the next card to rule on, and highlight its citation: a session
     // is fifteen verdicts, and scrolling back to find where one was is the
-    // slowest part of it. Only the essentials are walked — the rest of the
-    // inventory is not what this screen is asking for.
+    // slowest part of it.
     if (!sidecar) return;
-    const nextKey = nextUntreatedKey(essential, sidecar, it.key);
+    const nextKey = nextUntreatedKey(items, sidecar, it.key);
     setActiveKey(nextKey);
     if (nextKey) {
       // After the re-render that paints the new card as active. "nearest", and
@@ -443,7 +354,7 @@ export default function PolicyReviewPage({ lang }: { lang: "fr" | "en" }) {
         el.scrollIntoView({ behavior: "smooth", block: "nearest" });
       });
     }
-  }, [editingKey, quoteDraft, rejectingKey, noteDraft, sidecar, setVerdict, requireName, essential]);
+  }, [rejectingKey, noteDraft, sidecar, setVerdict, requireName, items]);
 
   const det = view === "detail" ? services.find((r) => r.slug === selected) : undefined;
 
@@ -567,66 +478,32 @@ export default function PolicyReviewPage({ lang }: { lang: "fr" | "en" }) {
   // Plain render function, called directly as renderItemCard(it) — NOT an
   // inner component. A component declared inside PolicyReviewPage would get a
   // new identity on every parent render, so React would unmount/remount its
-  // subtree and the inline-edit <textarea autoFocus> would lose focus on
+  // subtree and the note and "En clair" <textarea> would lose focus on
   // every keystroke.
-  const renderItemCard = (it: InvItem) => {
+  const renderItemCard = (it: ReviewCard) => {
     const v = sidecar!.items[it.key];
-    const isVendor = it.key.startsWith("dest/") || it.key.startsWith("hebergeur/");
-    const inherited = isVendor ? lookupVendor(vendors, it.label) : null;
-    const group = invGroup(it, sidecar!);
-    const shown = shownQuote(it.key, it.quote, sidecar);
-    const editing = editingKey === it.key;
     return (
       <div key={it.key} id={`prv-card-${it.key}`} className="umd-card" style={{ padding: "14px 16px", display: "flex", flexDirection: "column", gap: 8, borderColor: "var(--slate-100)", opacity: v?.verdict === "rejected" ? 0.55 : 1 }}>
         <div style={{ display: "flex", alignItems: "center", gap: 10, flexWrap: "wrap" }}>
           {it.key.startsWith("keyquote/") && renderRank(it.key)}
           <b style={{ fontSize: 13.5 }}>{it.label}</b>
           <span style={{ fontSize: 11.5, color: "var(--slate-600)", flex: 1 }}>{it.kind}</span>
-          {group === "verified" && !it.key.startsWith("keyquote/") && <span className="umd-chip umd-chip-safe" style={{ fontSize: 10 }}>{tt("algoVerified")}</span>}
-          {v?.corrected_quote && <span className="umd-chip umd-chip-warn" style={{ fontSize: 10 }}>{tt("correctedBadge")}</span>}
+          {!v && isChange(it.key) && <span className="umd-chip umd-chip-safe" style={{ fontSize: 10 }}>{tt("algoVerified")}</span>}
           {unlocatable.has(it.key) && <span className="umd-chip umd-chip-danger" style={{ fontSize: 10 }}>{tt("quoteNotFound")}</span>}
           {stale.has(it.key) && <span className="umd-chip umd-chip-warn" style={{ fontSize: 10 }}>{tt("staleVerdict")}</span>}
         </div>
-        <FieldHint itemKey={it.key} criterion={it.criterion} label={tt("expected")} />
-        {inherited && (
-          // Guard 3: an inherited verdict states its provenance rather than
-          // asserting the company is fine. It covers the company, never this
-          // citation — which verify.py checked locally, as always.
-          <p className="prv-hint">
-            {lang === "fr"
-              ? `Prestataire déjà validé par ${inherited.by} sur ${inherited.services[0]} le ${inherited.at.slice(0, 10)}.`
-              : `Vendor already validated by ${inherited.by} on ${inherited.services[0]}, ${inherited.at.slice(0, 10)}.`}
-          </p>
-        )}
-
-        {editing ? (
-          <>
-            <textarea className="umd-input" autoFocus style={{ fontSize: 13, minHeight: 110, lineHeight: 1.5 }}
-              value={quoteDraft} onChange={(e) => setQuoteDraft(e.target.value)} />
-            <p className="prv-hint">{tt("editQuoteHint")}</p>
-            {/* Only worth showing once a correction exists: until then the
-                editor is seeded with the IA quote, so this repeated it. */}
-            {v?.corrected_quote && (
-              <details>
-                <summary className="prv-hint" style={{ cursor: "pointer" }}>{tt("originalQuote")}</summary>
-                <blockquote className="umd-quotebox" style={{ margin: "8px 0 0", fontSize: 12 }}>« {cleanQuote(it.quote)} »</blockquote>
-              </details>
-            )}
-          </>
-        ) : (
-          // Clicking the quote — not the whole card — drives the highlight:
-          // on the card, every button press would move it as a side effect.
-          isChange(it.key) ? renderChange(it.key) : <blockquote className="umd-quotebox" onClick={() => setActiveKey(it.key)}
-            style={{ margin: 0, fontSize: 13, cursor: "pointer",
-                     outline: activeKey === it.key ? "2px solid var(--indigo-300)" : "none" }}>
-            « {cleanQuote(shown)} »
-          </blockquote>
-        )}
+        {/* Clicking the quote — not the whole card — drives the highlight:
+            on the card, every button press would move it as a side effect. */}
+        {isChange(it.key) ? renderChange(it.key) : <blockquote className="umd-quotebox" onClick={() => setActiveKey(it.key)}
+          style={{ margin: 0, fontSize: 13, cursor: "pointer",
+                   outline: activeKey === it.key ? "2px solid var(--indigo-300)" : "none" }}>
+          « {cleanQuote(it.quote)} »
+        </blockquote>}
         {it.key.startsWith("keyquote/") && renderPlain(it.key)}
-        {!editing && unlocatable.has(it.key) && (
+        {unlocatable.has(it.key) && (
           <p className="prv-hint" style={{ color: "var(--red-700, #b91c1c)" }}>{tt("quoteNotFoundHint")}</p>
         )}
-        {!editing && stale.has(it.key) && (
+        {stale.has(it.key) && (
           <p className="prv-hint" style={{ color: "var(--amber-700, #b45309)" }}>{tt("staleVerdictHint")}</p>
         )}
 
@@ -653,54 +530,24 @@ export default function PolicyReviewPage({ lang }: { lang: "fr" | "en" }) {
             <div style={{ display: "flex", gap: 6, flexWrap: "wrap" }}>
               {REJECT_REASONS.map((r) => (
                 <button key={r} className="prv-chip" disabled={saving}
-                  data-active={r === "mauvaise_categorie" && redirectingKey === it.key ? "true" : undefined}
-                  onClick={() => {
-                    // "Wrong section" without saying which section throws away
-                    // the one thing the volunteer knows and the model got wrong.
-                    // Where the axis has no sections, submit as before.
-                    if (r === "mauvaise_categorie" && redirectTargets(it.key, CAT_META_INPUT).length) {
-                      setRedirectingKey(it.key); setRedirectDraft("");
-                      return;
-                    }
-                    submitItem(it, "rejected", r);
-                  }}>{tt(`reason_${r}`)}</button>
+                  onClick={() => submitItem(it, "rejected", r)}>{tt(`reason_${r}`)}</button>
               ))}
               {/* The only screen with no way back: "garder"/"marquer comme faux"
                   are gone while the reasons are up, so a misclick on reject was
                   a dead end. Clears the stored verdict too, when there is one. */}
               <button type="button" className="prv-linkbtn" disabled={saving}
                 onClick={() => (v ? clearVerdict(it.key)
-                                  : (setRejectingKey(null), setNoteDraft(""),
-                                     setRedirectingKey(null), setRedirectDraft("")))}>
+                                  : (setRejectingKey(null), setNoteDraft("")))}>
                 {tt("undoVerdict")}
               </button>
             </div>
-            {redirectingKey === it.key && (
-              <div style={{ display: "flex", gap: 8, alignItems: "center", flexWrap: "wrap", marginTop: 10 }}>
-                <label style={{ fontSize: 12, fontWeight: 700, color: "var(--slate-700)" }}>{tt("redirectLabel")}</label>
-                <select className="umd-input" style={{ fontSize: 12.5, padding: "6px 10px", width: "auto" }}
-                  value={redirectDraft} onChange={(e) => setRedirectDraft(e.target.value)}>
-                  <option value="">{tt("redirectPlaceholder")}</option>
-                  {redirectTargets(it.key, CAT_META_INPUT).map((t) => (
-                    <option key={t.value} value={t.value}>{t.label}</option>
-                  ))}
-                </select>
-                <button className="umd-btn umd-btn-primary umd-btn-sm" disabled={saving || !redirectDraft}
-                  onClick={() => submitItem(it, "rejected", "mauvaise_categorie", redirectDraft)}>
-                  {tt("redirectConfirm")}
-                </button>
-              </div>
-            )}
           </div>
         ) : (
           <div style={{ display: "flex", gap: 8, alignItems: "center", flexWrap: "wrap" }}>
             <button className="prv-chip" disabled={saving} data-active={v?.verdict === "validated" ? "true" : undefined}
               onClick={() => submitItem(it, "validated", null)}>{tt(v?.verdict === "validated" ? "kept" : "keep")}</button>
             <button className="prv-chip" disabled={saving} data-active={v?.verdict === "rejected" ? "true" : undefined}
-              onClick={() => { setRejectingKey(it.key); setNoteDraft(v?.note || ""); setEditingKey(null); }}>{tt("markFalse")}</button>
-            {/* A key quote is published verbatim: a wrong one is rejected and re-proposed, never reworded. */}
-            {!it.key.startsWith("keyquote/") && !isChange(it.key) && <button type="button" className="prv-linkbtn"
-              onClick={() => (editing ? setEditingKey(null) : startEdit(it))}>{editing ? tt("cancelEdit") : tt("editQuote")}</button>}
+              onClick={() => { setRejectingKey(it.key); setNoteDraft(v?.note || ""); }}>{tt("markFalse")}</button>
           </div>
         )}
       </div>

@@ -121,20 +121,12 @@ export const createReviewPR = async (
     slug: string,
     reviewerName: string,
     prTitle: string,
-    prMessage: string,
-    /** Vendor registry, when the review settled a company. Same branch, same PR:
-     *  a verdict on a company and the review that produced it must be reviewable
-     *  — and revertable — as one change. */
-    vendors?: Record<string, any> | null
+    prMessage: string
 ): Promise<string> => {
-    const files = [{ path: `public/data/policy-analysis/reviews/${slug}.json`, content: sidecar }];
-    if (vendors && Object.keys(vendors).length) {
-        files.push({ path: "public/data/policy-analysis/vendors.json", content: vendors });
-    }
     return submitContribution({
         kind: 'review',
         slug,
-        files: files.map(({ path, content }) => ({ path, content: toBase64(JSON.stringify(content, null, 2) + "\n") })),
+        files: [{ path: `public/data/policy-analysis/reviews/${slug}.json`, content: toBase64(JSON.stringify(sidecar, null, 2) + "\n") }],
         title: prTitle,
         message: prMessage,
         body: `${prMessage}\n\nReviewer: ${reviewerName || "Anonymous"}`,

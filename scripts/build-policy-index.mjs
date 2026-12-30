@@ -1,7 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { countEssentials, deriveStatus } from "./policyEssentials.mjs";
 import { pendingHistory, pendingKeyQuotes, publishedHistory, publishedKeyQuotes } from "./policyQuotes.mjs";
 
 // Not `__dirname`: jest transforms .mjs to CJS, where that name already exists.
@@ -11,7 +10,7 @@ const SCRIPT_DIR = path.dirname(fileURLToPath(import.meta.url));
 // They carry no `service_name`, so without this they surfaced in the review
 // queue as two phantom services stuck on "Inventaire non disponible".
 export const NON_SERVICE_FILES = new Set([
-  "comparatif.json", "reviews-feedback.json", "vendors.json",
+  "comparatif.json", "reviews-feedback.json",
 ]);
 
 export default function buildPolicyIndex({ root = path.join(SCRIPT_DIR, ".."), now } = {}) {
@@ -28,11 +27,6 @@ export default function buildPolicyIndex({ root = path.join(SCRIPT_DIR, ".."), n
     }
   }
 
-  let vendors = {};
-  try {
-    vendors = JSON.parse(fs.readFileSync(path.join(paDir, "vendors.json"), "utf8"));
-  } catch { /* no registry yet: nothing is settled, everything is asked */ }
-
   const readProposals = (file) => {
     try { return JSON.parse(fs.readFileSync(path.join(root, "public", "data", file), "utf8")); } catch { return {}; }
   };
@@ -46,23 +40,8 @@ export default function buildPolicyIndex({ root = path.join(SCRIPT_DIR, ".."), n
     let d; try { d = JSON.parse(fs.readFileSync(path.join(paDir, f), "utf8")); } catch { continue; }
     const slug = f.replace(".json", "");
     const side = sidecars[slug];
-    const hasInv = Boolean(d.data_inventory) && (d.source?.markdown_chars ?? 0) >= 500;
-    // Essentials left to rule on — not "rejected items", which counted the
-    // wrong thing entirely: it read 0 on all 113 services, none of which had
-    // been reviewed, and the UI rendered that as "Inventaire vérifié ✓".
-    // Reading vendors.json is what makes this fall from one service to the
-    // next: a company settled elsewhere is no longer anybody's homework.
-    const needsCount = countEssentials(d, side, vendors);
     services.push({
-      slug, service_name: d.service_name || slug, ia_status: d.ia_status || "needs_review",
-      has_inventory: hasInv, analyzed_at: d.analyzed_at || null,
-      // Human-review lifecycle always starts at needs_review regardless of the
-      // AI pipeline's ia_status (e.g. "ia_processed") — never leak a non-review
-      // status into review_status, or the queue stats break.
-      // Five states, not one catch-all: a policy nobody could fetch is not a
-      // review backlog, and the queue must not pretend it is.
-      review_status: deriveStatus(d, side),
-      needs_count: needsCount,
+      slug, service_name: d.service_name || slug,
       key_quotes: proposals[slug]?.quotes.length || 0,
       key_quotes_pending: pendingKeyQuotes(proposals[slug], side),
       history: changes[slug]?.length || 0,
@@ -76,10 +55,7 @@ export default function buildPolicyIndex({ root = path.join(SCRIPT_DIR, ".."), n
     if (indexed.has(slug)) continue;
     const side = sidecars[slug];
     services.push({
-      slug, service_name: proposals[slug]?.name || slug, ia_status: "needs_review",
-      has_inventory: false, analyzed_at: null,
-      review_status: deriveStatus({ source: { url_source: "colle_par_benevole" } }, side),
-      needs_count: 0,
+      slug, service_name: proposals[slug]?.name || slug,
       key_quotes: proposals[slug]?.quotes.length || 0,
       key_quotes_pending: pendingKeyQuotes(proposals[slug], side),
       history: changes[slug]?.length || 0,

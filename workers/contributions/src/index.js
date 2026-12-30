@@ -24,7 +24,7 @@ const ALLOWED_PATHS = {
     ],
     // A fiche can point to the guide of its parent group: the folder is not always the slug.
     guide: () => [/^public\/data\/(migrations|cleanup)\/[a-z0-9-]+\/[a-z0-9-]+\.(fr|en)\.md$/],
-    review: (slug) => [reviewPath(slug), "public/data/policy-analysis/vendors.json"],
+    review: (slug) => [reviewPath(slug)],
     "policy-text": (slug) => [
         `public/data/policy-analysis/text/${slug}.md`,
         `public/data/policy-analysis/text/${slug}.meta.json`,

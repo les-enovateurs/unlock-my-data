@@ -1,5 +1,3 @@
-import type { RecipientKindKey } from "./policyTaxonomy";
-
 /** Rejection reasons, deliberately few: the six-reason grid was never used.
  *  A reason a volunteer cannot explain in one line is a reason nobody picks. */
 export type RejectReason =
@@ -13,23 +11,6 @@ export const REJECT_REASONS: RejectReason[] = [
   "citation_absente", "hors_sujet", "mauvaise_categorie", "hors_perimetre",
   "doublon",
 ];
-
-export type RecipientKind = RecipientKindKey;
-
-/**
- * A vendor the AI missed, typed in by a volunteer with the quote that names it.
- * P1 keeps it as free text carried by its citation — no id, no country, no
- * table: freezing a taxonomy before seeing 20 real services is what produced
- * the 68-criterion grid nobody used. The quote is re-verified in CI on the PR
- * (the source markdown is not shipped to the browser).
- */
-export interface AddedRecipient {
-  name: string;
-  kind: RecipientKind;
-  quote: string;
-  by: string;
-  at: string;
-}
 
 /**
  * Where a service stands. The queue used to file three different situations
@@ -57,15 +38,6 @@ export interface ReviewItemVerdict {
   note: string;
   by: string;
   at: string;
-  /** Reviewer-rewritten citation. Lives here, never in the IA JSON, which the
-   *  pipeline regenerates. Absent/null = the IA quote stands as-is. */
-  corrected_quote?: string | null;
-  /** Where the passage belonged, when the reason is `mauvaise_categorie`. A
-   *  closed-list key (category id, recipient kind, signal criterion) — the
-   *  destination is the one thing "wrong section" used to throw away. Read by
-   *  the feedback aggregation, not by the fiche: moving a citation for real
-   *  means recomputing the score that goes with it. */
-  redirect_to?: string | null;
   /** Fingerprint of the citation this verdict was cast on.
    *
    *  Item keys are positional (`dest/3`, `signal/1`): a re-analysis that
@@ -86,7 +58,6 @@ export interface ReviewSidecar {
   items: Record<string, ReviewItemVerdict>;
   service_note: string;
   updated_at: string;
-  added_recipients: AddedRecipient[];
   /** A reviewer's rewrite of a key quote's "En clair" line, keyed `keyquote/<i>`.
    *  The quote itself is verbatim and never editable; this line is ours. */
   key_quote_plain?: Record<string, { fr: string; en: string; by: string; at: string }>;

@@ -84,6 +84,11 @@ test("a refused file stops before the PR and keeps GitHub's answer private", asy
     assert.ok(!calls.some((c) => c.path === "/pulls"));
 });
 
+test("a review may only write its own sidecar", () => {
+    const files = [...review().files, { path: "public/data/policy-analysis/vendors.json", content: b64({}) }];
+    assert.throws(() => parseContribution(review({ files })), /emplacement de fichier non autorisé/);
+});
+
 test("a second save of a review updates the open PR", async (t) => {
     const pr = { number: 7, head: { ref: "review-zalando-1", repo: { full_name: REPO } } };
     const calls = mockGitHub(t, { pulls: [pr] });
