@@ -64,3 +64,27 @@ test("a leak report is recorded as a report, even when it creates the fiche", as
   await createGitHubPR({ name: "Bouygues", author: "Dan" } as any, "bouygues.json", "{}", "T", "M", "leak-report", false, "bouygues");
   expect(decode(historyPut().body.content)).toEqual([expect.objectContaining({ author: "Dan", type: "leak" })]);
 });
+
+test("an attachment that replaces an existing file carries its sha", async () => {
+  const base = global.fetch as jest.Mock;
+  global.fetch = jest.fn(async (url: any, init: any = {}) =>
+    !init.method && String(url).includes("/contents/public/img/logos/zalando.webp")
+      ? { ok: true, json: async () => ({ sha: "OLDLOGO" }) }
+      : base(url, init)) as any;
+  await createGitHubPR({ name: "Zalando", author: "Bob" } as any, "zalando.json", {}, "T", "M", "update", true, "zalando",
+    [{ path: "public/img/logos/zalando.webp", content: "QUJD", isBinary: true }]);
+  const put = puts.find((p) => p.url.includes("/img/logos/"))!;
+  expect(put.body).toMatchObject({ sha: "OLDLOGO", content: "QUJD" });
+});
+
+test("a refused attachment stops the submission before the PR", async () => {
+  const base = global.fetch as jest.Mock;
+  const fetchMock = jest.fn(async (url: any, init: any = {}) =>
+    init.method === "PUT" && String(url).includes("/proofs/")
+      ? { ok: false, text: async () => "too large" }
+      : base(url, init));
+  global.fetch = fetchMock as any;
+  await expect(createGitHubPR({ name: "Zalando", author: "Bob" } as any, "zalando.json", {}, "T", "M", "leak-report", true, "zalando",
+    [{ path: "public/proofs/p.png", content: "QUJD", isBinary: true }])).rejects.toThrow(/proofs\/p.png/);
+  expect(fetchMock.mock.calls.some(([u]) => String(u).endsWith("/pulls"))).toBe(false);
+});

@@ -245,18 +245,8 @@ export const createGitHubPR = async (
 
         // 3.5 Upload additional files if any
         for (const file of additionalFiles) {
-            await fetch(`https://api.github.com/repos/${owner}/${repo}/contents/${file.path}`, {
-                method: 'PUT',
-                headers: {
-                    Authorization: `Bearer ${token}`,
-                    'Content-Type': 'application/json'
-                },
-                body: JSON.stringify({
-                    message: `Add ${file.path}`,
-                    content: file.isBinary ? file.content : btoa(unescape(encodeURIComponent(file.content))),
-                    branch: branch
-                })
-            });
+            await putFile(owner, repo, { Authorization: `Bearer ${token}`, Accept: 'application/vnd.github+json' }, branch,
+                file.path, file.isBinary ? file.content : btoa(unescape(encodeURIComponent(file.content))), `Add ${file.path}`);
         }
 
         // 4. Créer ou mettre à jour le fichier de la fiche
@@ -361,19 +351,7 @@ export const createFilesPR = async (
     }
 
     for (const f of files) {
-        const body: any = {
-            message: prMessage,
-            content: btoa(unescape(encodeURIComponent(f.content))),
-            branch,
-        };
-        // The blob sha is required to overwrite a file that already exists on the
-        // branch; omitting it is a 422, and sending a stale one is a 409.
-        const existing = await fetch(`https://api.github.com/repos/${owner}/${repo}/contents/${f.path}?ref=${branch}`, { headers: auth });
-        if (existing.ok) body.sha = (await existing.json()).sha;
-        const put = await fetch(`https://api.github.com/repos/${owner}/${repo}/contents/${f.path}`, {
-            method: "PUT", headers: { ...auth, "Content-Type": "application/json" }, body: JSON.stringify(body),
-        });
-        if (!put.ok) throw new Error(`Erreur écriture ${f.path}: ${await put.text()}`);
+        await putFile(owner, repo, auth, branch, f.path, btoa(unescape(encodeURIComponent(f.content))), prMessage);
     }
 
     if (open) {
@@ -391,6 +369,20 @@ export const createFilesPR = async (
     if (!prResponse.ok) throw new Error(`Erreur création PR: ${await prResponse.text()}`);
     return (await prResponse.json()).html_url;
 };
+
+/** Create or replace one file on the branch; `content` is base64. Throws if GitHub refuses it. */
+async function putFile(owner: string, repo: string, auth: Record<string, string>, branch: string, path: string, content: string, message: string): Promise<void> {
+    const url = `https://api.github.com/repos/${owner}/${repo}/contents/${path}`;
+    const body: any = { message, content, branch };
+    // The blob sha is required to overwrite a file that already exists on the
+    // branch; omitting it is a 422, and sending a stale one is a 409.
+    const existing = await fetch(`${url}?ref=${branch}`, { headers: auth });
+    if (existing.ok) body.sha = (await existing.json()).sha;
+    const put = await fetch(url, {
+        method: "PUT", headers: { ...auth, "Content-Type": "application/json" }, body: JSON.stringify(body),
+    });
+    if (!put.ok) throw new Error(`Erreur écriture ${path}: ${await put.text()}`);
+}
 
 /** Branch names truncate the slug to 10 chars, so two services can share a
  *  prefix: the PR must also touch the same file to count as the same review. */
