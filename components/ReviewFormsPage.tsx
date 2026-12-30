@@ -14,7 +14,6 @@ import {
   reviewSaveBase,
   localSaveErrorMessage,
 } from "@/components/review/reviewerIdentity";
-import { notifyPublished, notifyReview } from "@/lib/notifications/mattermost";
 import { ucfirst } from "@/lib/text";
 import FieldWithComments from "./review/FieldWithComments";
 import { buildFieldCommentEntries } from "@/components/review/reviewComments";
@@ -225,7 +224,6 @@ export default function ReviewFormsPage({ lang, contributePath }: ReviewFormsPag
   const [submitting, setSubmitting] = useState(false);
   const [submittingAction, setSubmittingAction] = useState<"approve" | "request_changes" | "modify" | "publish" | "draft" | null>(null);
   const [successMessage, setSuccessMessage] = useState<{ slug: string; action: 'approve' | 'request_changes' | 'modify' | 'publish' | 'draft'; prUrl?: string; isLocal?: boolean } | null>(null);
-  const [authError, setAuthError] = useState<string | null>(null);
   const [validationErrors, setValidationErrors] = useState<Record<string, string[]>>({});
   const [readyToPublish, setReadyToPublish] = useState<Record<string, boolean>>({});
 
@@ -601,14 +599,6 @@ export default function ReviewFormsPage({ lang, contributePath }: ReviewFormsPag
       return;
     }
 
-    const githubToken = process.env.NEXT_PUBLIC_GITHUB_TOKEN;
-
-    if (!githubToken) {
-      setAuthError(service.slug);
-      return;
-    }
-    setAuthError(null);
-
     // Validate before saving edits or publishing.
     if ((action === "modify" || action === "publish") && !skipValidation) {
       setValidationErrors(prev => ({ ...prev, [service.slug]: [] }));
@@ -718,7 +708,7 @@ export default function ReviewFormsPage({ lang, contributePath }: ReviewFormsPag
           ? `✏️ Review: ${service.name}\n\nEdits submitted (status: ${nextStatus})\n\nReviewer: ${reviewerName || "Anonymous"}\nFields edited: ${changedFields.length}\nTotal replies: ${serviceReplies}`
           : `📝 Review: ${service.name}\n\nReviewer: ${reviewerName || "Anonymous"}\nFields edited: ${changedFields.length}\nTotal replies: ${serviceReplies}`;
 
-      const prType = (isPublish || action === "approve") ? "Approval" : (action === "modify" || action === "draft") ? "Update" : "Request changes";
+      const prType = (isPublish || action === "approve") ? "Approval" : (action === "modify" || action === "draft") ? "Review update" : "Request changes";
 
       // Create GitHub PR
       const prUrl = await createGitHubPR(
@@ -731,18 +721,6 @@ export default function ReviewFormsPage({ lang, contributePath }: ReviewFormsPag
         true, // isUpdate
         service.slug
       );
-
-      // Notify Mattermost
-      try {
-        if (isPublish || action === "approve") {
-          await notifyPublished(service.name, reviewerName || "Anonymous", new Date().toISOString());
-        } else {
-          await notifyReview(service.name, changedFields.length, reviewerName || "Anonymous", new Date().toISOString());
-        }
-      } catch (mmError) {
-        console.error("Mattermost notification failed:", mmError);
-        // Don't fail the whole process if Mattermost fails
-      }
 
       setSuccessMessage({ slug: service.slug, action, prUrl });
       setExpandedService(null);
@@ -1065,20 +1043,6 @@ export default function ReviewFormsPage({ lang, contributePath }: ReviewFormsPag
             const service = activeService;
             return (
               <div id={`review-${service.slug}`}>
-                {/* Auth Error Message */}
-                {authError === service.slug && (
-                  <div className="umd-alert umd-alert-danger" style={{ marginBottom: 14 }}>
-                    <div className="umd-alert-ic"><AlertCircle /></div>
-                    <div>
-                      <p className="umd-alert-title">{tt("authErrorTitle")}</p>
-                      <p className="umd-alert-desc">
-                        {tt("authErrorMessage")}{" "}
-                        <a href={`mailto:${tt("contactEmail")}`} style={{ color: "var(--indigo-700)", fontWeight: 600 }}>{tt("contactEmail")}</a>
-                      </p>
-                    </div>
-                  </div>
-                )}
-
                 {/* Detail header card */}
                 <div className="umd-card" style={{ padding: "20px 24px", marginBottom: 14, display: "flex", alignItems: "center", gap: 16, flexWrap: "wrap" }}>
                   {service.logo ? (
