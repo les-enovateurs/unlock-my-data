@@ -57,11 +57,13 @@ test("weekly digest posts the week's real counts, resets them, keeps totals, the
     await vote(DB, "uber");
     await vote(DB, "temu");
     const posts = [];
+    const fetched = [];
     t.mock.method(globalThis, "fetch", async (url, init) => {
         const u = String(url);
         if (u === "https://hook") return posts.push(JSON.parse(init.body).text), new Response("");
-        if (u.endsWith("/contributor-aliases.json")) return Response.json({ "Charlotte L": "Charlotte Leriche" });
-        if (u.endsWith("/uber.json")) return Response.json([{ author: "Charlotte L" }, { author: "Charlotte Leriche" }]);
+        fetched.push(u);
+        if (u.endsWith("/services.json")) return Response.json([{ slug: "uber", name: "Uber" }, { slug: "temu", name: "Temu" }]);
+        if (u.endsWith("/contributors-stats.json")) return Response.json({ allContributions: [{ company: "Uber", allContributors: ["Charlotte Leriche"] }] });
         return Response.json([]);
     });
     const run = async () => {
@@ -72,8 +74,11 @@ test("weekly digest posts the week's real counts, resets them, keeps totals, the
 
     await run();
     assert.equal(posts.length, 1);
+    // Same requests whatever the number of voted fiches.
+    assert.equal(fetched.filter((u) => u.endsWith("/contributors-stats.json")).length, 1);
+    assert.ok(!fetched.some((u) => u.includes("/contributions-history/")));
     assert.match(posts[0], /^\*\*3 mercis/);
-    assert.match(posts[0], /- uber : 2 \(merci Charlotte Leriche\)/);
+    assert.match(posts[0], /- Uber : 2 \(merci Charlotte Leriche\)/);
     assert.deepEqual(DB.rows.get("uber"), { count: 2, week: 0 });
 
     await run();
