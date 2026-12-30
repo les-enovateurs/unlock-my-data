@@ -5,6 +5,7 @@
 @import "./header-nav.css"; /* header + nav + mobile menu (kit) */
 
 @plugin "daisyui";
+@plugin "@tailwindcss/typography";
 
 /* Brand fonts (self-hosted, see design-tokens.css @font-face) and namespaced
    brand colors exposed as Tailwind utilities (e.g. bg-umd-indigo-800,
