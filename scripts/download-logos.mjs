@@ -1,7 +1,6 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import fetch from 'node-fetch';
 import sharp from 'sharp';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -103,7 +102,7 @@ async function processManualFiles() {
     }
 
     let localPath;
-    // "Copy image address" on an inline SVG yields a data: URI; node-fetch decodes it.
+    // "Copy image address" on an inline SVG yields a data: URI; fetch decodes it.
     if (content.logo.startsWith('http') || content.logo.startsWith('data:image/')) {
       // A URL means a new logo, even when a webp exists: a converted fiche holds the local path.
       localPath = await downloadLogo(content.logo, slug);
