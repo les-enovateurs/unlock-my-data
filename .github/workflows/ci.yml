@@ -63,8 +63,6 @@ jobs:
         run: npm run download-logos
       - name: Check fiches against schemas/
         run: npm run check-schema
-      - name: Test the checker
-        run: npm run test:check-data
 
   data:
     name: Data
@@ -89,12 +87,12 @@ jobs:
         run: |
           if [[ "${{ github.ref }}" == refs/heads/fiche-* ]] || [[ "${{ github.head_ref }}" == fiche-* ]]; then
             echo "Running strict validation for fiche branch..."
-            output=$(node scripts/validate-data.js 2>&1)
-            echo "$output"
+            set -o pipefail
+            node scripts/validate-data.js 2>&1 | tee validation.txt
             
             # For fiche-* branches, we enforce stricter rules
             # No warnings allowed - they must be fixed
-            if echo "$output" | grep -q "⚠️"; then
+            if grep -q "⚠️" validation.txt; then
               echo "❌ Fiche branches cannot have validation warnings - please fix them"
               exit 1
             fi
@@ -132,6 +130,8 @@ jobs:
       - uses: ./.github/actions/setup
       - run: npm run generate-data
       - run: npm run test
+      - name: Test the scripts and the worker
+        run: node --test scripts/*.test.mjs workers/useful-counter/src/*.test.mjs
 
   e2e:
     name: E2E tests
