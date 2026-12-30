@@ -1,7 +1,6 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import fetch from 'node-fetch';
 import sharp from 'sharp';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -103,7 +102,7 @@ async function processManualFiles() {
     }
 
     let localPath;
-    // "Copy image address" on an inline SVG yields a data: URI; node-fetch decodes it.
+    // "Copy image address" on an inline SVG yields a data: URI; fetch decodes it.
     if (content.logo.startsWith('http') || content.logo.startsWith('data:image/')) {
       // If it's a URL but the webp already exists, we might want to skip 
       // unless the user specifically wants to refresh it by deleting the local file.
