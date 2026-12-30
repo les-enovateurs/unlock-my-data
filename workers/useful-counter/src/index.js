@@ -37,13 +37,11 @@ async function digest(env) {
     if (!rows.length) return;
     const services = (await fetchJson(`${env.SITE_URL}/data/services.json`)) ?? [];
     const names = Object.fromEntries(services.map((s) => [s.slug, s.name]));
-    // One person, several spellings (same table as scripts/analyze-contributors.js).
-    const aliases = (await fetchJson(`${env.SITE_URL}/data/contributor-aliases.json`)) ?? {};
-    const volunteers = {};
-    for (const { slug } of rows) {
-        const history = (await fetchJson(`${env.SITE_URL}/data/contributions-history/${slug}.json`)) ?? [];
-        volunteers[slug] = [...new Set(history.map((e) => aliases[e.author?.trim()] ?? e.author?.trim()).filter(Boolean))];
-    }
+    // One file for all services: one request per voted fiche can exceed Cloudflare's limit per run.
+    // Built by scripts/analyze-contributors.js, which already merges the spellings of a name.
+    const stats = await fetchJson(`${env.SITE_URL}/data/contributors-stats.json`);
+    const byName = Object.fromEntries((stats?.allContributions ?? []).map((c) => [c.company, c.allContributors]));
+    const volunteers = Object.fromEntries(rows.map(({ slug }) => [slug, (byName[names[slug]] ?? []).filter(Boolean)]));
     await postToMattermost(env, digestText(rows, names, volunteers));
     // Subtract what was posted rather than zeroing: a vote cast during the post stays for next week.
     await env.DB.batch(rows.map((r) => env.DB.prepare("UPDATE useful SET week = week - ?2 WHERE slug = ?1").bind(r.slug, r.week)));

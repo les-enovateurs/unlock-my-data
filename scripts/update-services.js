@@ -165,6 +165,9 @@ function transformToServiceFormat(slug, manualData, compareData) {
         country_code: baseData.country_code || additional.country_code || '',
         // Same rule as reportFor (lib/playstore.ts): a report of another package does not count.
         exodus: Boolean(baseData.playstore?.id && additional.handle === baseData.playstore.id),
+        // Omitted when unknown. Read by hooks/useRiskData.ts.
+        sanctioned_by_cnil: baseData.sanctioned_by_cnil,
+        outside_eu_storage: baseData.outside_eu_storage,
         better_alternative: baseData.better_alternative || false,
         better_alternative_explanation_fr: baseData.better_alternative_explanation_fr || '',
         better_alternative_explanation_en: baseData.better_alternative_explanation_en || '',

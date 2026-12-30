@@ -1,0 +1,19 @@
+name = "umd-contributions"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+routes = [
+    { pattern = "unlock-my-data.com/api/contributions", zone_name = "unlock-my-data.com" },
+]
+
+# Secrets, not here:
+#   npx wrangler secret put GITHUB_TOKEN             fine-grained, this repository only,
+#                                                    Contents + Pull requests, never an admin account
+#   npx wrangler secret put MATTERMOST_WEBHOOK_URL
+
+[[ratelimits]]
+name = "RATE_LIMITER"
+namespace_id = "1001"
+
+  [ratelimits.simple]
+  limit = 10
+  period = 60

@@ -1,0 +1,148 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import worker, { parseContribution } from "./index.js";
+
+const REPO = "les-enovateurs/unlock-my-data";
+const b64 = (v) => Buffer.from(typeof v === "string" ? v : JSON.stringify(v)).toString("base64");
+const unb64 = (s) => JSON.parse(Buffer.from(s, "base64").toString("utf8"));
+
+const fiche = (over = {}) => ({
+    kind: "fiche", slug: "zalando", title: "T", message: "M", body: "B",
+    files: [{ path: "public/data/manual/zalando.json", content: b64({ name: "Zalando — é" }) }],
+    history: { author: "Bob", type: "update" },
+    ...over,
+});
+const review = (over = {}) => fiche({
+    kind: "review", files: [{ path: "public/data/policy-analysis/reviews/zalando.json", content: b64({}) }], ...over,
+});
+const withFile = (path, content = "QUJD") => fiche({ files: [...fiche().files, { path, content }] });
+
+/** Fake GitHub: `stored` maps a path to its content, `pulls` lists the open PRs. */
+function mockGitHub(t, { stored = {}, pulls = [], refuse } = {}) {
+    const calls = [];
+    t.mock.method(console, "error", () => {});
+    t.mock.method(globalThis, "fetch", async (url, init = {}) => {
+        const path = String(url).replace(`https://api.github.com/repos/${REPO}`, "");
+        const method = init.method ?? "GET";
+        calls.push({ method, path, headers: init.headers, body: init.body ? JSON.parse(init.body) : null });
+        if (refuse?.(method, path)) return new Response("secret detail", { status: 422 });
+        if (path === "/git/ref/heads/master") return Response.json({ object: { sha: "MASTER" } });
+        if (path.startsWith("/pulls?")) return Response.json(pulls);
+        if (/^\/pulls\/\d+\/files/.test(path)) return Response.json([{ filename: "public/data/policy-analysis/reviews/zalando.json" }]);
+        if (path.startsWith("/contents/") && method === "GET") {
+            const file = path.slice(10).split("?")[0];
+            return file in stored ? Response.json({ sha: `sha:${file}`, content: b64(stored[file]) }) : new Response("", { status: 404 });
+        }
+        return Response.json({ html_url: "https://pr/1" });
+    });
+    return calls;
+}
+
+async function send(body, { origin = "https://unlock-my-data.com", method = "POST", allowed = true } = {}) {
+    const waiting = [];
+    const request = new Request("https://unlock-my-data.com/api/contributions", {
+        method, headers: { Origin: origin }, body: method === "POST" ? (typeof body === "string" ? body : JSON.stringify(body)) : undefined,
+    });
+    const env = { GITHUB_TOKEN: "tok", MATTERMOST_WEBHOOK_URL: "https://hook", RATE_LIMITER: { limit: async () => ({ success: allowed }) } };
+    const r = await worker.fetch(request, env, { waitUntil: (p) => waiting.push(p) });
+    await Promise.all(waiting);
+    return { status: r.status, ...(await r.json()) };
+}
+const puts = (calls) => calls.filter((c) => c.method === "PUT");
+
+test("an update writes the fiche and its history on a new branch, then opens the PR", async (t) => {
+    const history = "public/data/contributions-history/zalando.json";
+    const calls = mockGitHub(t, { stored: { "public/data/manual/zalando.json": {}, [history]: [{ author: "Alice" }] } });
+    assert.deepEqual(await send(fiche()), { status: 200, url: "https://pr/1" });
+    const branch = calls.find((c) => c.path === "/git/refs").body.ref.replace("refs/heads/", "");
+    assert.match(branch, /^fiche-zalando-\d{13}-/);
+    assert.deepEqual(puts(calls).map((c) => c.body.branch), [branch, branch]);
+    assert.equal(puts(calls)[0].body.sha, "sha:public/data/manual/zalando.json");
+    assert.deepEqual(unb64(puts(calls)[1].body.content).map((e) => e.author), ["Alice", "Bob"]);
+    const pr = calls.at(-1);
+    assert.deepEqual([pr.path, pr.body.head, pr.body.base], ["/pulls", branch, "master"]);
+});
+
+test("a new fiche joins the sorted slug index", async (t) => {
+    const calls = mockGitHub(t, { stored: { "public/data/manual/slugs.json": [{ slug: "amazon" }, { slug: "zoom" }] } });
+    assert.equal((await send(fiche({ create: true }))).status, 200);
+    const index = puts(calls).find((c) => c.path.endsWith("/slugs.json"));
+    assert.deepEqual(unb64(index.body.content).map((e) => e.slug), ["amazon", "zalando", "zoom"]);
+});
+
+test("a new fiche never overwrites a published one", async (t) => {
+    const calls = mockGitHub(t, { stored: { "public/data/manual/zalando.json": {} } });
+    assert.equal((await send(fiche({ create: true }))).status, 409);
+    assert.ok(calls.every((c) => c.method === "GET"));
+});
+
+test("a refused file stops before the PR and keeps GitHub's answer private", async (t) => {
+    const calls = mockGitHub(t, { refuse: (method) => method === "PUT" });
+    const r = await send(fiche());
+    assert.equal(r.status, 502);
+    assert.doesNotMatch(r.error, /secret detail/);
+    assert.ok(!calls.some((c) => c.path === "/pulls"));
+});
+
+test("a second save of a review updates the open PR", async (t) => {
+    const pr = { number: 7, head: { ref: "review-zalando-1", repo: { full_name: REPO } } };
+    const calls = mockGitHub(t, { pulls: [pr] });
+    assert.equal((await send(review())).status, 200);
+    assert.ok(!calls.some((c) => c.path === "/git/refs"));
+    assert.equal(puts(calls)[0].body.branch, "review-zalando-1");
+    assert.equal(calls.at(-1).method, "PATCH");
+});
+
+test("a fork's branch with the same name is not reused", async (t) => {
+    const calls = mockGitHub(t, { pulls: [{ number: 7, head: { ref: "review-zalando-1", repo: { full_name: "x/fork" } } }] });
+    await send(review());
+    assert.ok(calls.some((c) => c.path === "/git/refs"));
+});
+
+test("only files a form can write are accepted", () => {
+    for (const path of [
+        ".github/workflows/ci.yml", "package.json", "scripts/download-logos.mjs", "public/data/manual/amazon.json",
+        "public/data/manual/../../../package.json", "public/export/zalando/../../x.png", "public/export/zalando/..png",
+        "public/proofs/proof-zalando-1.svg", "public/proofs/proof-zalando-1.html", "public/img/logos/amazon.png",
+        "public/img/logos/zalando.png?ref=master", "public/img/logos/zalando.png\n",
+    ]) assert.throws(() => parseContribution(withFile(path)), /non autorisé/, path);
+    for (const path of [
+        "public/proofs/proof-zalando-1798.JPG", "public/img/logos/zalando.svg", "public/export/zalando/mon_export.v2.pdf",
+    ]) assert.ok(parseContribution(withFile(path)), path);
+    const guide = (path) => fiche({ kind: "guide", files: [{ path, content: "QUJD" }] });
+    assert.ok(parseContribution(guide("public/data/cleanup/meta/volume.fr.md")));
+    assert.throws(() => parseContribution(guide("public/data/manual/zalando.json")), /non autorisé/);
+});
+
+test("malformed contributions are refused", () => {
+    for (const bad of [
+        null, {}, fiche({ kind: "constructor" }), fiche({ slug: "../x" }), fiche({ slug: ["zalando"] }), fiche({ title: "" }),
+        fiche({ files: [] }), fiche({ files: [null] }), fiche({ history: { author: "Bob", type: "admin" } }), fiche({ history: undefined }),
+        fiche({ files: [{ path: "public/data/manual/zalando.json", content: b64("not json") }] }),
+        fiche({ files: [{ path: "public/data/manual/zalando.json", content: "%%%" }] }),
+    ]) assert.throws(() => parseContribution(bad), (e) => e.status === 400);
+});
+
+test("mentions do not notify GitHub users", () => {
+    assert.ok(!parseContribution(fiche({ title: "hello @someone" })).title.includes("@s"));
+});
+
+test("other sites, other methods, floods and oversized bodies never reach GitHub", async (t) => {
+    const calls = mockGitHub(t);
+    assert.equal((await send(fiche(), { origin: "https://evil.example" })).status, 403);
+    assert.equal((await send(null, { method: "GET" })).status, 405);
+    assert.equal((await send(fiche(), { allowed: false })).status, 429);
+    assert.equal((await send("x".repeat(15_000_001))).status, 413);
+    assert.equal((await send("{oops")).status, 400);
+    assert.equal(calls.length, 0);
+});
+
+test("only announced contributions reach Mattermost, without the GitHub token", async (t) => {
+    const calls = mockGitHub(t);
+    await send(fiche());
+    assert.ok(!calls.some((c) => c.path === "https://hook"));
+    await send(fiche({ announce: true, title: "Publish: [Zalando](x) @all" }));
+    const post = calls.find((c) => c.path === "https://hook");
+    assert.equal(post.headers.Authorization, undefined);
+    assert.doesNotMatch(post.body.text, /@all|\[/);
+});

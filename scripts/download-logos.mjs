@@ -104,14 +104,8 @@ async function processManualFiles() {
     let localPath;
     // "Copy image address" on an inline SVG yields a data: URI; fetch decodes it.
     if (content.logo.startsWith('http') || content.logo.startsWith('data:image/')) {
-      // If it's a URL but the webp already exists, we might want to skip 
-      // unless the user specifically wants to refresh it by deleting the local file.
-      if (exists) {
-        console.log(`⏩ Skipping download for ${slug} - local webp already exists`);
-        localPath = `/img/logos/${webpFileName}`;
-      } else {
-        localPath = await downloadLogo(content.logo, slug);
-      }
+      // A URL means a new logo, even when a webp exists: a converted fiche holds the local path.
+      localPath = await downloadLogo(content.logo, slug);
     } else if (content.logo.startsWith('/img/logos/')) {
       // Already local path in JSON
       if (exists && content.logo.endsWith('.webp')) {

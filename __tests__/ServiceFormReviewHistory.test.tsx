@@ -29,12 +29,6 @@ jest.mock("@/tools/github", () => ({
   generateSlug: (name: string) => name.toLowerCase().replace(/\s+/g, "-")
 }));
 
-jest.mock("@/lib/notifications/mattermost", () => ({
-  notifyPublished: jest.fn(async () => undefined),
-  notifyReview: jest.fn(async () => undefined),
-  notifyNewCard: jest.fn(async () => undefined)
-}));
-
 const reviewThread = [
   {
     field: "contacts",

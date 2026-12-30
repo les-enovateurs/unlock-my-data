@@ -14,7 +14,7 @@ describe('useRiskData() Hook', () => {
         // Return unresolved promise simply to test initial state
         (global.fetch as jest.Mock).mockImplementation(() => new Promise(() => { }));
 
-        const { result } = renderHook(() => useRiskData(mockServices, 'en'));
+        const { result } = renderHook(() => useRiskData(mockServices));
 
         expect(result.current.loading).toBe(true);
         expect(result.current.manualData).toEqual({});
@@ -23,43 +23,18 @@ describe('useRiskData() Hook', () => {
         expect(result.current.breachData).toEqual({});
     });
 
-    it('should fetch data successfully and populate manualData with alternatives', async () => {
-        (global.fetch as jest.Mock).mockImplementation(async (url: string) => {
-            if (url.includes('slugs.json')) {
-                return {
-                    ok: true,
-                    json: async () => ([{ slug: 'whatsapp' }])
-                };
-            } else if (url.includes('/data/manual/')) {
-                return {
-                    ok: true,
-                    json: async () => ({
-                        slug: 'whatsapp',
-                        alternatives: ['signal', 'telegram'],
-                        easy_access_data: "2/5",
-                        sanctioned_by_cnil: false,
-                        outside_eu_storage: false
-                    })
-                };
-            } else if (url.includes('breach-mapping.json')) {
-                return {
-                    ok: true,
-                    json: async () => ({})
-                };
-            }
-            return { ok: false };
-        });
+    it('should read the risk fields from the services, without one request per fiche', async () => {
+        (global.fetch as jest.Mock).mockResolvedValue({ ok: true, json: async () => ({}) });
+        const services = [{ ...mockServices[0], sanctioned_by_cnil: true, outside_eu_storage: false }];
 
-        const { result } = renderHook(() => useRiskData(mockServices, 'en'));
+        const { result } = renderHook(() => useRiskData(services));
 
         await waitFor(() => {
             expect(result.current.loading).toBe(false);
         });
 
-        // Assert that the manualData was populated properly including alternatives
-        expect(result.current.manualData['whatsapp']).toBeDefined();
-        expect(result.current.manualData['whatsapp'].alternatives).toEqual(['signal', 'telegram']);
-        expect(result.current.manualData['whatsapp'].sanctioned_by_cnil).toBe(false);
+        expect(result.current.manualData['whatsapp']).toEqual({ sanctioned_by_cnil: true, outside_eu_storage: false });
+        expect((global.fetch as jest.Mock).mock.calls).toEqual([['/data/compare/breach-mapping.json']]);
     });
 
     it('should handle fetch errors gracefully', async () => {
@@ -68,7 +43,7 @@ describe('useRiskData() Hook', () => {
 
         let result: any;
         await act(async () => {
-            const hook = renderHook(() => useRiskData(mockServices, 'en'));
+            const hook = renderHook(() => useRiskData(mockServices));
             result = hook.result;
         });
 
@@ -76,7 +51,7 @@ describe('useRiskData() Hook', () => {
             expect(result.current.loading).toBe(false);
         });
 
-        expect(result.current.manualData).toEqual({});
+        expect(result.current.breachData).toEqual({});
         consoleSpy.mockRestore();
     });
 });
