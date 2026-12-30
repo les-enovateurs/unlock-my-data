@@ -27,7 +27,8 @@ import "@mdxeditor/editor/style.css";
 import { limitText } from "@/lib/textLimits";
 interface Props {
     value: string;
-    onChange: (value: string) => void;
+    /** `initial` is true when the editor only reformatted the markdown it was given. */
+    onChange: (value: string, initial: boolean) => void;
     placeholder?: string;
     preview?: string;
     maxLength?: number;
@@ -50,7 +51,7 @@ const MarkdownEditor = ({  value,
         }
     }, [value]);
     
-    const handleChange = (nextValue: string) => {
+    const handleChange = (nextValue: string, initial: boolean) => {
         // MDXEditor often calls onChange on mount when it normalizes the markdown.
         // We want to ignore this first call if it's just normalization.
         if (isFirstChangeRef.current) {
@@ -61,7 +62,7 @@ const MarkdownEditor = ({  value,
             }
         }
         
-        onChange(nextValue);
+        onChange(nextValue, initial);
     };
 
     const currentLength = value?.length || 0;
