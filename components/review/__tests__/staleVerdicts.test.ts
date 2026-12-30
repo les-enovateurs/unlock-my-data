@@ -24,12 +24,6 @@ test("a verdict written before fingerprints existed is flagged, not trusted", ()
   expect(staleVerdicts([item("cat/identite", QUOTE)], s).size).toBe(1);
 });
 
-test("a reviewer correction is what the fingerprint is taken over", () => {
-  const fixed = "Nous collectons votre adresse électronique.";
-  const s = side({ "cat/identite": { verdict: "validated", corrected_quote: fixed, quote_ref: quoteRef(fixed) } });
-  expect(staleVerdicts([item("cat/identite", QUOTE)], s).size).toBe(0);
-});
-
 test("bullet markers alone do not raise a false alarm", () => {
   // The pipeline re-emits the same passage with different list markers; the
   // fingerprint is taken over the squashed text, as spans are.

@@ -43,12 +43,10 @@ test("a guide without a published path gets the default one", async () => {
   expect(paths()).toEqual(["public/data/migrations/spotify/deezer.en.md"]);
 });
 
-test("a review ships the vendor registry only when it holds something", async () => {
-  await createReviewPR({ slug: "z" }, "z", "A", "T", "M", {});
+test("a review ships its sidecar and nothing else", async () => {
+  await createReviewPR({ slug: "z" }, "z", "A", "T", "M");
   expect(paths()).toEqual(["public/data/policy-analysis/reviews/z.json"]);
-  reply(200, { url: "u" });
-  await createReviewPR({ slug: "z" }, "z", "A", "T", "M", { adyen: {} });
-  expect(paths()).toHaveLength(2);
+  expect(JSON.parse(decode(sent().files[0].content))).toEqual({ slug: "z" });
 });
 
 test("a pasted policy ships the exact text and its provenance together", async () => {
