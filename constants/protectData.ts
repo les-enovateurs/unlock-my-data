@@ -32,6 +32,8 @@ export interface Service {
   need_id_card?: boolean | null;
   easy_access_data?: string | number;
   alternatives?: string[];
+  sanctioned_by_cnil?: boolean;
+  outside_eu_storage?: boolean;
 }
 
 export interface ServiceDetails {

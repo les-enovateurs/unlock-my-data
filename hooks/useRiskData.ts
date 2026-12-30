@@ -10,17 +10,6 @@ interface BreachInfo {
 interface ManualServiceData {
   sanctioned_by_cnil?: boolean;
   outside_eu_storage?: boolean;
-  alternatives?: string[];
-  volume_guide_fr?: string;
-  volume_guide_en?: string;
-  clean_guide_fr?: string;
-  clean_guide_en?: string;
-  migrations?: Array<{
-    name: string;
-    slug?: string;
-    link_fr: string;
-    link_en: string;
-  }>;
 }
 
 /**
@@ -39,7 +28,10 @@ export function useRiskData(services: Service[]) {
 
     setLoading(true);
     let breaches: Record<string, BreachInfo[]> = {};
-    const manualCache: Record<string, ManualServiceData> = {};
+    // services.json already carries these two fields: no request per fiche.
+    const manualCache: Record<string, ManualServiceData> = Object.fromEntries(
+      services.map(({ slug, sanctioned_by_cnil, outside_eu_storage }) => [slug, { sanctioned_by_cnil, outside_eu_storage }])
+    );
 
     try {
       // Load breach data (single fetch)
@@ -50,46 +42,6 @@ export function useRiskData(services: Service[]) {
       }
     } catch (error) {
       console.error("Failed to load breach data:", error);
-    }
-
-    try {
-      // Load available manual slugs to avoid 404s
-      const slugsRes = await fetch("/data/manual/slugs.json");
-      let availableSlugs: string[] = [];
-      if (slugsRes.ok) {
-        const slugsData = await slugsRes.json();
-        if (Array.isArray(slugsData)) {
-          availableSlugs = slugsData.map((s: { slug: string }) => s.slug);
-        }
-      }
-
-      // Load manual data in parallel for available services
-      const safeServices = Array.isArray(services) ? services : [];
-      const servicesToFetch = safeServices.filter(s => availableSlugs.includes(s.slug));
-      
-      const promises = servicesToFetch.map(async (service) => {
-        try {
-          const res = await fetch(`/data/manual/${service.slug}.json`);
-          if (res.ok) {
-            const data = await res.json();
-            manualCache[service.slug] = {
-              sanctioned_by_cnil: data.sanctioned_by_cnil,
-              outside_eu_storage: data.outside_eu_storage,
-              alternatives: data.alternatives,
-              volume_guide_fr: data.volume_guide_fr,
-              volume_guide_en: data.volume_guide_en,
-              clean_guide_fr: data.clean_guide_fr,
-              clean_guide_en: data.clean_guide_en,
-              migrations: data.migrations,
-            };
-          }
-        } catch (error) {
-          // Silently fail for individual services
-        }
-      });
-      await Promise.all(promises);
-    } catch (error) {
-      console.error("Failed to load manual data:", error);
     }
 
     setManualData(manualCache);
