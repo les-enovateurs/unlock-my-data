@@ -744,6 +744,7 @@ export default function ServiceForm({
             }> = [];
 
             // Process Logo file if uploaded
+            let logo = formData.logo;
             if ((formData as any)._logoFile) {
                 const file = (formData as any)._logoFile as File;
                 const readFileAsBase64 = (file: File): Promise<string> => {
@@ -762,6 +763,8 @@ export default function ServiceForm({
                 const content = await readFileAsBase64(file);
                 const ext = file.name.split('.').pop();
                 const filePath = `public/img/logos/${slug}.${ext}`;
+                // The field was filled when the file was picked, before the name was final.
+                logo = `/img/logos/${slug}.${ext}`;
 
                 additionalFiles.push({
                     path: filePath,
@@ -843,7 +846,7 @@ export default function ServiceForm({
                     ? formData.originalData
                     : {}),
                 name: formData.name,
-                logo: formData.logo,
+                logo,
                 country_code: formData.country_code,
                 belongs_to_group: formData.belongs_to_group,
                 group_name: formData.group_name,
@@ -1306,7 +1309,7 @@ export default function ServiceForm({
                                                             onChange={async (e) => {
                                                                 if (e.target.files && e.target.files[0]) {
                                                                     const file = e.target.files[0];
-                                                                    const slug = mode === "new" ? generateSlug(formData.name) : (propSlug || searchParams.get("slug") || "service");
+                                                                    const slug = mode === "new" ? generateSlug(formData.name) : selectedService?.slug;
                                                                     const ext = file.name.split('.').pop();
                                                                     const fileName = `${slug}.${ext}`;
                                                                     
