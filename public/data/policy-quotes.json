@@ -1103,9 +1103,9 @@
     "created_by": "Jérémy Pastouret",
     "created_at": "2026-11-27",
     "policy_url": "https://www.jointhesorority.com/mentions-legales-polique-confid-cgu-appli",
-    "text_sha256": "87530f12201405904499516f1ecbef8498bd9d2fd2ca9577716975174f2b2820",
+    "text_sha256": "41075d8b9acceb3535f850a5e3ad903567ce3b6ccef50b3a5f0e5c48a7772c13",
     "live_check": {
-      "at": "2026-11-27T19:36:19+00:00",
+      "at": "2026-12-21T11:04:54+00:00",
       "reachable": true,
       "found": [
         true,
@@ -1127,7 +1127,7 @@
         }
       },
       {
-        "quote": "prise en considération de certaines problématiques de santé, comme le handicap ou les troubles psychiatriques en cas de demande d'intervention ou de soutien : transmis aux équipes médicales et aux autorités mobilisées pour assurer une prise en charge adaptée",
+        "quote": "prise en considération de certaines problématiques de santé, comme le handicap ou les troubles psychiatriques en cas de demande d’intervention ou de soutien : transmis aux équipes médicales et aux autorités mobilisées pour assurer une prise en charge adaptée",
         "topic": "biometrie",
         "plain": {
           "fr": "Si vous indiquez un handicap ou un trouble psychiatrique, il peut être transmis aux secours et aux autorités quand une aide est demandée.",
@@ -1135,7 +1135,7 @@
         }
       },
       {
-        "quote": "La Personne Utilisatrice mineures de plus de 15 ans fournit, en plus des informations de l’article 5, l’adresse e-mail d’un parent/tuteur légal, que THE SORORITY peut être amenée à contacter en cas de besoin : profil banni, comportement ou propos suspect, enquête.",
+        "quote": "La Personne Utilisatrice mineure de plus de 15 ans fournit, en plus des informations de l’article 5, l’adresse e-mail d’un parent/tuteur légal, que THE SORORITY peut être amenée à contacter en cas de besoin : profil banni, comportement ou propos suspect, enquête.",
         "topic": "mineurs",
         "plain": {
           "fr": "Les mineurs de plus de 15 ans donnent l'e-mail d'un parent, que l'appli peut contacter en cas de propos jugés suspects ou d'enquête.",
@@ -1159,7 +1159,7 @@
         }
       },
       {
-        "quote": "S’agissant de Personnes Utilisatrices situées dans l’Espace Économique Européen (ci-après l’« EEE »), la Personne Utilisatrice reconnaît et convient que les Données Personnelles peuvent être transférées ou stockées en dehors de l’EEE, dans le but d’exécuter les Services prévus par les présentes CGU (services d’authentification, entraide à l'échelle internationale sans limitation géographique : alerte, carte, profils, échanges, etc.).",
+        "quote": "S’agissant de Personnes Utilisatrices situées dans l’Espace Économique Européen (ci-après l’« EEE »), la Personne Utilisatrice reconnaît et convient que les Données Personnelles peuvent être transférées ou stockées en dehors de l’EEE, dans le but d’exécuter les Services prévus par les présentes CGU (services d’authentification, entraide à l’échelle internationale sans limitation géographique : alerte, carte, profils, échanges, etc.).",
         "topic": "transferts",
         "plain": {
           "fr": "Malgré un hébergement en France, vos données peuvent être envoyées ou stockées hors d'Europe.",
@@ -1190,7 +1190,9 @@
       },
       "estimated_at": "2026-11-27",
       "source": "https://api.ecologits.ai/v1beta/estimations"
-    }
+    },
+    "updated_by": "Jérémy Pastouret",
+    "updated_at": "2026-12-21"
   },
   "umay": {
     "name": "Umay",
