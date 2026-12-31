@@ -1,0 +1,6 @@
+{
+  "almerys": { "name": "Almerys" },
+  "maileva": { "name": "Maileva", "service": "maileva" },
+  "shipup": { "name": "Shipup" },
+  "yotpo": { "name": "Yotpo" }
+}

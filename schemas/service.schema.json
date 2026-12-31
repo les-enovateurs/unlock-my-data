@@ -464,6 +464,10 @@
                         }
                     ]
                 },
+                "provider": {
+                    "description": "Provider where the breach happened, when it is not the service itself: a key of `public/data/providers.json`",
+                    "$ref": "#/$defs/slug"
+                },
                 "replaces_breach_date": {
                     "description": "Date of the automatically collected breach this report replaces, to avoid showing it twice",
                     "$ref": "#/$defs/date"

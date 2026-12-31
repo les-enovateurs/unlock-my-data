@@ -1265,6 +1265,50 @@
   },
   {
     "mode": 1,
+    "slug": "cdiscount",
+    "name": "Cdiscount",
+    "logo": "/img/logos/cdiscount.webp",
+    "easy_access_data": 4,
+    "contacts": [
+      {
+        "type": "email",
+        "value": "informatique-et-libertes@cdiscount.com",
+        "purposes": [
+          "export",
+          "delete"
+        ],
+        "comment_fr": "Indiquer l'adresse e-mail du compte client ainsi que ses nom et prénom.",
+        "comment_en": "Give the email address linked to your customer account and your full name."
+      },
+      {
+        "type": "postal",
+        "value": "Cdiscount, Délégué à la protection des données personnelles, 120-126 quai de Bacalan, 33000 Bordeaux",
+        "purposes": [
+          "export",
+          "delete"
+        ],
+        "comment_fr": "Délégué à la protection des données (DPD) de Cdiscount.",
+        "comment_en": "Cdiscount Data Protection Officer (DPO)."
+      }
+    ],
+    "recipient_address": null,
+    "how_to_export": "",
+    "need_id_card": null,
+    "data_access_via_postal": true,
+    "data_access_via_form": null,
+    "data_access_via_email": true,
+    "url_export": "",
+    "last_update_breach": null,
+    "country_code": "fr",
+    "exodus": true,
+    "sanctioned_by_cnil": true,
+    "better_alternative": false,
+    "better_alternative_explanation_fr": "",
+    "better_alternative_explanation_en": "",
+    "alternatives": []
+  },
+  {
+    "mode": 1,
     "slug": "cegedim",
     "name": "Cegedim",
     "logo": "/img/logos/cegedim.webp",
@@ -3179,6 +3223,50 @@
     "country_code": "se",
     "exodus": true,
     "sanctioned_by_cnil": true,
+    "better_alternative": false,
+    "better_alternative_explanation_fr": "",
+    "better_alternative_explanation_en": "",
+    "alternatives": []
+  },
+  {
+    "mode": 1,
+    "slug": "ilovepdf",
+    "name": "iLovePDF",
+    "logo": "/img/logos/ilovepdf.webp",
+    "easy_access_data": 3,
+    "contacts": [
+      {
+        "type": "email",
+        "value": "privacy@ilovepdf.com",
+        "purposes": [
+          "export",
+          "delete"
+        ],
+        "comment_fr": "De même, en cas de réclamation liée au traitement de vos données à caractère personnel, vous pouvez contacter l’Agence espagnole de protection des données (https://www.aepd.es/)..",
+        "comment_en": "Likewise, if you have any complaint arising from the processing of your personal data, you can contact the Spanish Data Protection Agency (https://www.aepd.es/)."
+      },
+      {
+        "type": "postal",
+        "value": "Carlos Tortajada, C/Sabino Arana 60, Local 2, 08028, Barcelone, Espagne",
+        "purposes": [
+          "export",
+          "delete"
+        ],
+        "comment_fr": "ILOVEPDF a nommé un délégué à la protection des données. Vous pouvez le contacter pour toute question relative au traitement des données à caractère personnel et à l’exercice de vos droits.",
+        "comment_en": "ILOVEPDF has appointed a Data Protection Officer, who may be contacted for any matter related to the processing of personal data and the exercise of rights."
+      }
+    ],
+    "recipient_address": null,
+    "how_to_export": "",
+    "need_id_card": null,
+    "data_access_via_postal": true,
+    "data_access_via_form": null,
+    "data_access_via_email": true,
+    "url_export": "",
+    "last_update_breach": null,
+    "country_code": "es",
+    "exodus": false,
+    "sanctioned_by_cnil": false,
     "better_alternative": false,
     "better_alternative_explanation_fr": "",
     "better_alternative_explanation_en": "",
@@ -5824,7 +5912,7 @@
     "url_export": "",
     "last_update_breach": null,
     "country_code": "fr",
-    "exodus": true,
+    "exodus": false,
     "sanctioned_by_cnil": false,
     "outside_eu_storage": false,
     "better_alternative": false,

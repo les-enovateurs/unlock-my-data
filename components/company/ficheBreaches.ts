@@ -1,6 +1,7 @@
 import type { FicheBreach } from "./FicheAvancee";
 import { pickLang } from "@/lib/pickLang";
 import type { Leak } from "@/types/form";
+import type { BreachProvider } from "./providerLinks";
 
 type HibpBreach = { title?: string; name?: string; breachDate: string; pwnCount?: number; description?: string; dataClasses?: string[] };
 type BlfBreach = {
@@ -27,6 +28,7 @@ export function mergeBreaches(
     blf: BlfBreach[] | null | undefined,
     leaks: ContributedLeak[] | null | undefined,
     stripHtml: (s: string) => string,
+    providerOf: (key: string | undefined) => BreachProvider | undefined = () => undefined,
 ): FicheBreach[] {
     const replaced = new Set((leaks ?? []).map((l) => l.replaces_breach_date).filter(Boolean).map((d) => day(d!)));
     const leakLinks = (l: ContributedLeak) => [l.media_link, l.proof_url].filter((u): u is string => Boolean(u));
@@ -44,6 +46,7 @@ export function mergeBreaches(
             desc: b.description ? stripHtml(b.description) : "",
             links: leak ? leakLinks(leak) : [],
             contributor: leak?.contributor,
+            provider: providerOf(leak?.provider),
         };
     });
     const fromBlf = (blf ?? [])
@@ -66,6 +69,7 @@ export function mergeBreaches(
         desc: pickLang(l, "type", lang) || "",
         links: leakLinks(l),
         contributor: l.contributor,
+        provider: providerOf(l.provider),
     }));
     return [...fromHibp, ...fromBlf, ...fromLeaks].sort((a, b) => (a.date < b.date ? 1 : -1));
 }

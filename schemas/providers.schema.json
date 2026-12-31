@@ -1,0 +1,28 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "title": "Providers hit by a data breach that reached other services (public/data/providers.json)",
+    "description": "Keyed by identifier, the value of `provider` in the `leaks` of a service",
+    "type": "object",
+    "propertyNames": {
+        "pattern": "^([a-z0-9]+-)*[a-z0-9]+$"
+    },
+    "additionalProperties": {
+        "type": "object",
+        "properties": {
+            "name": {
+                "description": "Name of the provider, as shown on the site",
+                "type": "string",
+                "pattern": "^\\S(?:[\\s\\S]*\\S)?(?!\\s)$"
+            },
+            "service": {
+                "description": "Slug of the provider's own service file, when it has one",
+                "type": "string",
+                "pattern": "^([a-z0-9]+-)*[a-z0-9]+$"
+            }
+        },
+        "additionalProperties": false,
+        "required": [
+            "name"
+        ]
+    }
+}
