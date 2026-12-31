@@ -55,6 +55,7 @@
       "date": "2026-12-17",
       "type_fr": "Fuite de données chez Yotpo, le prestataire qui gère les avis clients d'IKEA, confirmée par Ingka, principal franchisé d'IKEA. Données : nom ou pseudonyme et e-mail de personnes ayant publié un avis en 2024 ou avant, dans plusieurs pays. Le nombre de personnes touchées n'est pas connu.",
       "type_en": "Data breach at Yotpo, the provider that handles IKEA customer reviews, confirmed by Ingka, the main IKEA franchisee. Data: name or username and e-mail of people who posted a review in 2024 or earlier, in several countries. The number of people affected is not known.",
+      "provider": "yotpo",
       "proof_url": "https://www.ingka.com/newsroom/corporate-statements/third-party-data-security-incident-yotpo/",
       "media_link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/les-donnees-personnelles-de-clients-d-ikea-exposees-apres-une-cyberattaque_8338727.html",
       "contributor": "Jérémy Pastouret"

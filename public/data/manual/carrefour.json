@@ -104,6 +104,15 @@
   ],
   "leaks": [
     {
+      "date": "2026-09-01",
+      "type_fr": "Incident de sécurité chez un prestataire de Carrefour en France : nom, prénom, e-mail et numéro de téléphone de certains clients. Pas de mot de passe ni de donnée bancaire selon Carrefour. Carrefour n'a pas nommé le prestataire : ce sont des médias spécialisés qui désignent Shipup. Le nombre de personnes touchées n'est pas connu.",
+      "type_en": "Security incident at a provider of Carrefour in France: name, email and phone number of some customers. No passwords or bank data according to Carrefour. Carrefour did not name the provider: specialised media identify it as Shipup. The number of people affected is not known.",
+      "provider": "shipup",
+      "proof_url": "https://www.lemondeinformatique.fr/actualites/lire-carrefour-alerte-ses-clients-apres-une-fuite-de-donnees-chez-le-prestataire-shipup-100822.html",
+      "contributor": "Jérémy Pastouret",
+      "replaces_breach_date": "2026-09-01"
+    },
+    {
       "date": "2026-12-20",
       "type_fr": "Incident en Belgique : accès non autorisé aux données du programme de fidélité Carrefour Bonus Card. Données peut-être copiées : prénom, nom, adresse, langue, date de naissance, téléphone, e-mail et numéro de carte. Pas de mot de passe ni de donnée bancaire selon Carrefour. Le nombre de personnes touchées n'est pas indiqué.",
       "type_en": "Incident in Belgium: unauthorised access to data from the Carrefour Bonus Card loyalty programme. Data possibly copied: first name, last name, address, language, date of birth, phone number, e-mail and card number. No passwords or bank data according to Carrefour. The number of people affected is not stated.",
