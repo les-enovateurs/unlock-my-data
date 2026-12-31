@@ -172,6 +172,22 @@ test("a visitor cannot steer release-please nor hide text from the reviewer", ()
     }
 });
 
+test("a visitor cannot close an issue when the PR is merged", () => {
+    const keyword = /(?<![a-z0-9])(close[sd]?|fix(e[sd])?|resolve[sd]?)(?![a-z0-9\u200b])/i;
+    for (const trick of [
+        "Closes #12", "fixed: #12", "Resolve GH-12", "close les-enovateurs/unlock-my-data#12",
+        "FIXES https://github.com/les-enovateurs/unlock-my-data/issues/12",
+        "_Closes #12_", "__Fixes #12__", "Closes **#12**", "Closes&#32;#12", "&#67;loses #12", "Closes &num;12",
+    ]) {
+        const { title, body } = parseContribution(fiche({ title: trick, message: trick }));
+        for (const text of [title, body]) {
+            assert.doesNotMatch(text, keyword, trick);
+            assert.doesNotMatch(text, /#\d|&(#|\w+;)/, trick);
+            assert.ok(text.replaceAll("\u200b", "").includes(trick), `${trick} stays readable`);
+        }
+    }
+});
+
 test("the volunteer's message stays readable in the PR", async (t) => {
     const calls = mockGitHub(t);
     await send(fiche({ message: "Fields edited: 3", body: "Approval: Zalando." }));

@@ -45,6 +45,8 @@ const isText = (value, max) => typeof value === "string" && value.trim() !== "" 
 const COMMANDS = new RegExp([
     "@", // notifies a user
     "\\[|skip(?=-checks)", // [skip ci], skip-checks: true
+    "(?<![a-z0-9])(?:close[sd]?|fix(?:e[sd])?|resolve[sd]?)(?![a-z0-9])|#(?=\\d)", // "Closes #12" closes an issue on merge
+    "&(?=#|\\w+;)", // an HTML entity would rebuild any of these
     "<(?=!--)", // hides text from the reviewer
     "(?:BEGIN|END)(?=_)|Release(?=-As)|BREAKING(?=[ -]CHANGE)", // release-please
     "\\b(?:feat(?:ure)?|fix|docs|style|refactor|perf|test|build|ci|chore|revert|deps)(?=(?:\\([^)\\n]*\\))?!?:)|!(?=:)", // conventional commits

@@ -13,7 +13,7 @@ Keep these rules when you change the code:
 | Accept only the files listed in `ALLOWED_PATHS`. | A form has no reason to touch code or workflows. |
 | Open a new branch and a new pull request for each submission. | The worker cannot tell who sends a review. On a shared branch, one sender could replace the work of another. |
 | Write the commit messages in the worker. | `[skip ci]` or `chore(release):` in a commit message skips CI jobs. |
-| Pass the title and the description through `inert()`. | They can reach the merge commit, where `feat:` or `BEGIN_COMMIT_OVERRIDE` changes the release and `[skip ci]` skips the CI. `@name` notifies people. |
+| Pass the title and the description through `inert()`. | They can reach the merge commit, where `feat:` or `BEGIN_COMMIT_OVERRIDE` changes the release, `[skip ci]` skips the CI and `Closes #12` closes an issue. `@name` notifies people. |
 | Write the Mattermost text in the worker. | A sender could post a false message or a harmful link in the team channel. |
 
 ## Reviewing the pull requests
