@@ -193,6 +193,10 @@ Pour les mainteneurs ou les contributeurs travaillant en local, une interface de
 5. **Finalisation**
    Une fois vos modifications locales terminées et vérifiées, vous pouvez faire un seul commit global et une Pull Request.
 
+### Pull requests ouvertes par les formulaires
+
+Les formulaires envoient leurs contributions à un worker. Lisez [sa documentation](./workers/contributions/README.md) (en anglais) avant de relire ces pull requests ou de modifier le worker.
+
 ---
 
 ## 5. Étapes finales

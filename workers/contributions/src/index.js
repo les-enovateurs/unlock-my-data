@@ -40,8 +40,19 @@ class Refused extends Error {
 }
 
 const isText = (value, max) => typeof value === "string" && value.trim() !== "" && value.length <= max;
-// A zero-width space keeps "@name" readable without notifying that GitHub user.
-const withoutMentions = (text) => text.replace(/@/g, "@\u200b");
+/** Text that GitHub or a tool would obey. The title and the description can reach the merge
+ *  commit, and release-please reads both to write the changelog and pick the version. */
+const COMMANDS = new RegExp([
+    "@", // notifies a user
+    "\\[|skip(?=-checks)", // [skip ci], skip-checks: true
+    "(?<![a-z0-9])(?:close[sd]?|fix(?:e[sd])?|resolve[sd]?)(?![a-z0-9])|#(?=\\d)", // "Closes #12" closes an issue on merge
+    "&(?=#|\\w+;)", // an HTML entity would rebuild any of these
+    "<(?=!--)", // hides text from the reviewer
+    "(?:BEGIN|END)(?=_)|Release(?=-As)|BREAKING(?=[ -]CHANGE)", // release-please
+    "\\b(?:feat(?:ure)?|fix|docs|style|refactor|perf|test|build|ci|chore|revert|deps)(?=(?:\\([^)\\n]*\\))?!?:)|!(?=:)", // conventional commits
+].join("|"), "gi");
+/** A zero-width space after the first word keeps the text readable and breaks the command. */
+const inert = (text) => text.replace(COMMANDS, "$&\u200b");
 
 const decode = (base64) => new TextDecoder().decode(Uint8Array.from(atob(base64), (c) => c.charCodeAt(0)));
 const encode = (text) => btoa(Array.from(new TextEncoder().encode(text), (b) => String.fromCharCode(b)).join(""));
@@ -81,12 +92,12 @@ export function parseContribution(input) {
 
     return {
         kind, slug, files,
-        title: withoutMentions(title),
-        message: withoutMentions(message),
-        body: withoutMentions(body),
+        title: inert(title),
+        // Some forms already repeat the message in the body.
+        body: inert(body.includes(message) ? body : `${message}\n\n${body}`),
         create: kind === "fiche" && create === true,
         history: kind === "fiche" ? { author: history.author.trim(), type: history.type } : null,
-        announce: announce === true,
+        announce: announce === true && kind === "fiche" && create !== true && history.type === "update",
     };
 }
 
@@ -123,7 +134,8 @@ function github(token) {
 // Slugs are cut to 10 characters: two services can share a prefix.
 const branchPrefix = ({ kind, slug }) => `${kind}-${slug.slice(0, 10).replace(/-+$/, "")}-`;
 
-/** The open PR of the same review, so that saving twice does not open two PRs.
+/** The open PR of the same review, to mention it. Never write on its branch: nothing
+ *  proves that the sender is its author, and the new file would replace their work.
  *  Forks are skipped: anyone can name a branch "review-…" in theirs. */
 async function findOpenPR(gh, contribution) {
     const prefix = branchPrefix(contribution);
@@ -156,19 +168,19 @@ async function addToHistory(gh, branch, slug, { author, type }) {
 }
 
 export async function openPullRequest(gh, contribution) {
-    const { kind, slug, files, title, message, body, create, history } = contribution;
+    const { kind, slug, files, title, body, create, history } = contribution;
     if (create && (await gh.read(fichePath(slug), "master"))) {
         throw new Refused(409, `La fiche ${slug} existe déjà : modifiez-la au lieu d'en créer une nouvelle.`);
     }
 
     const open = kind === "review" || kind === "policy-text" ? await findOpenPR(gh, contribution) : null;
     // The French and English guides leave in the same millisecond: the time alone is not unique.
-    const branch = open?.head.ref ?? `${branchPrefix(contribution)}${Date.now()}-${crypto.randomUUID().slice(0, 4)}`;
-    if (!open) {
-        const master = await gh.must("GET", "/git/ref/heads/master");
-        await gh.must("POST", "/git/refs", { ref: `refs/heads/${branch}`, sha: master.object.sha });
-    }
+    const branch = `${branchPrefix(contribution)}${Date.now()}-${crypto.randomUUID().slice(0, 4)}`;
+    const master = await gh.must("GET", "/git/ref/heads/master");
+    await gh.must("POST", "/git/refs", { ref: `refs/heads/${branch}`, sha: master.object.sha });
 
+    // Never the visitor's words: "[skip ci]" or "chore(release):" in a commit switches the CI off.
+    const message = `Update ${slug} (${kind})`;
     for (const { path, content } of files) {
         const existing = await gh.read(path, branch);
         await gh.write(path, branch, content, message, existing?.sha);
@@ -176,19 +188,27 @@ export async function openPullRequest(gh, contribution) {
     if (create) await addToSlugIndex(gh, branch, slug);
     if (history) await addToHistory(gh, branch, slug, history);
 
-    const pr = open
-        ? await gh.must("PATCH", `/pulls/${open.number}`, { title, body })
-        : await gh.must("POST", "/pulls", { title, head: branch, base: "master", body });
+    const pr = await gh.must("POST", "/pulls", {
+        title, head: branch, base: "master",
+        body: open ? `${body}\n\n⚠️ Une autre PR est ouverte pour ce service : #${open.number}. À comparer avant de fusionner.` : body,
+    });
     return pr.html_url;
 }
 
-async function announceOnMattermost(env, title, url) {
-    if (!env.MATTERMOST_WEBHOOK_URL) return;
-    const plain = title.replace(/[[\]()<>*_`~|#]/g, "");
+const ANNOUNCEMENTS = new Map([
+    ["published", "✅ Publication proposée"],
+    ["changes_requested", "📝 Modifications demandées"],
+]);
+
+/** The visitor picks neither the words nor the link. The slug must exist on master,
+ *  otherwise it could carry a message of its own. */
+async function announceOnMattermost(env, gh, { slug, files }, url) {
+    if (!env.MATTERMOST_WEBHOOK_URL || !(await gh.read(fichePath(slug), "master"))) return;
+    const { status } = JSON.parse(decode(files.find((f) => f.path === fichePath(slug)).content));
     const r = await fetch(env.MATTERMOST_WEBHOOK_URL, {
         method: "POST",
         headers: { "content-type": "application/json" },
-        body: JSON.stringify({ text: `**${plain}**\n${url}` }),
+        body: JSON.stringify({ text: `**${ANNOUNCEMENTS.get(status) ?? "✏️ Fiche relue"} : ${slug}**\n${url}` }),
     });
     if (!r.ok) console.error(`Mattermost webhook ${r.status}`);
 }
@@ -216,9 +236,10 @@ export default {
             if (!success) throw new Refused(429, "Trop d'envois en peu de temps : réessayez dans une minute.");
 
             const contribution = parseContribution(await readBody(request));
-            const url = await openPullRequest(github(env.GITHUB_TOKEN), contribution);
+            const gh = github(env.GITHUB_TOKEN);
+            const url = await openPullRequest(gh, contribution);
             if (contribution.announce) {
-                ctx.waitUntil(announceOnMattermost(env, contribution.title, url).catch((e) => console.error(e.message)));
+                ctx.waitUntil(announceOnMattermost(env, gh, contribution, url).catch((e) => console.error(e.message)));
             }
             return reply(200, { url });
         } catch (error) {
