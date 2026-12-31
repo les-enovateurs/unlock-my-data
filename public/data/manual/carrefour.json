@@ -101,5 +101,14 @@
   ],
   "enforcement_aliases": [
     "Carrefour France"
+  ],
+  "leaks": [
+    {
+      "date": "2026-12-20",
+      "type_fr": "Incident en Belgique : accès non autorisé aux données du programme de fidélité Carrefour Bonus Card. Données peut-être copiées : prénom, nom, adresse, langue, date de naissance, téléphone, e-mail et numéro de carte. Pas de mot de passe ni de donnée bancaire selon Carrefour. Le nombre de personnes touchées n'est pas indiqué.",
+      "type_en": "Incident in Belgium: unauthorised access to data from the Carrefour Bonus Card loyalty programme. Data possibly copied: first name, last name, address, language, date of birth, phone number, e-mail and card number. No passwords or bank data according to Carrefour. The number of people affected is not stated.",
+      "proof_url": "https://support.carrefour.be/hc/nl/articles/54277313817233-IT-beveiligheidsincident",
+      "contributor": "Jérémy Pastouret"
+    }
   ]
 }

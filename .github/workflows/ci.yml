@@ -130,8 +130,8 @@ jobs:
       - uses: ./.github/actions/setup
       - run: npm run generate-data
       - run: npm run test
-      - name: Test the scripts and the worker
-        run: node --test scripts/*.test.mjs workers/useful-counter/src/*.test.mjs
+      - name: Test the scripts and the workers
+        run: node --test scripts/*.test.mjs workers/*/src/*.test.mjs
 
   e2e:
     name: E2E tests

@@ -194,6 +194,10 @@ NEXT_PUBLIC_REVIEW_REQUIRE_EXPLANATION=false
 
 Only the blocking goes away; comments are preserved either way.
 
+### Pull requests opened by the forms
+
+The forms send their contributions through a worker. Read [its documentation](./workers/contributions/README.md) before you review these pull requests or change the worker.
+
 ---
 
 ## 5. Final Steps
