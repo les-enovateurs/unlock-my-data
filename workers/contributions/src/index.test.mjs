@@ -156,6 +156,22 @@ test("a visitor cannot switch the CI off", async (t) => {
     }
 });
 
+test("a visitor cannot steer release-please nor hide text from the reviewer", () => {
+    for (const trick of [
+        "feat: x", "fix(ui): x", "Feat!: x", "x!: y", "Release-As: 9.0.0", "BREAKING CHANGE: x", "BREAKING-CHANGE: x",
+        "BEGIN_COMMIT_OVERRIDE", "END_COMMIT_OVERRIDE", "BEGIN_VERSION_OVERRIDE", "BEGIN_NESTED_COMMIT", "<!-- x -->",
+    ]) {
+        const { title, body } = parseContribution(fiche({ title: trick, message: `A\n\n${trick}` }));
+        for (const text of [title, body]) {
+            assert.ok(!text.includes(trick), trick);
+            assert.ok(text.replaceAll("\u200b", "").includes(trick), `${trick} stays readable`);
+        }
+    }
+    for (const title of ["Update service: Zalando", "✅ Publish: Cdiscount", "Guide clean: Meta (FR)"]) {
+        assert.equal(parseContribution(fiche({ title })).title, title);
+    }
+});
+
 test("the volunteer's message stays readable in the PR", async (t) => {
     const calls = mockGitHub(t);
     await send(fiche({ message: "Fields edited: 3", body: "Approval: Zalando." }));

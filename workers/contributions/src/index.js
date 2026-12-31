@@ -40,9 +40,17 @@ class Refused extends Error {
 }
 
 const isText = (value, max) => typeof value === "string" && value.trim() !== "" && value.length <= max;
-// A zero-width space keeps the text readable, but "@name" notifies nobody. GitHub copies the title
-// into the merge commit, where "[skip ci]", "skip-checks: true" or "chore(release):" would skip the CI.
-const inert = (text) => text.replace(/@|\[|skip(?=-checks)|chore(?=\()/gi, "$&\u200b");
+/** Text that GitHub or a tool would obey. The title and the description can reach the merge
+ *  commit, and release-please reads both to write the changelog and pick the version. */
+const COMMANDS = new RegExp([
+    "@", // notifies a user
+    "\\[|skip(?=-checks)", // [skip ci], skip-checks: true
+    "<(?=!--)", // hides text from the reviewer
+    "(?:BEGIN|END)(?=_)|Release(?=-As)|BREAKING(?=[ -]CHANGE)", // release-please
+    "\\b(?:feat|fix|docs|style|refactor|perf|test|build|ci|chore|revert|deps)(?=(?:\\([^)\\n]*\\))?!?:)|!(?=:)", // conventional commits
+].join("|"), "gi");
+/** A zero-width space after the first word keeps the text readable and breaks the command. */
+const inert = (text) => text.replace(COMMANDS, "$&\u200b");
 
 const decode = (base64) => new TextDecoder().decode(Uint8Array.from(atob(base64), (c) => c.charCodeAt(0)));
 const encode = (text) => btoa(Array.from(new TextEncoder().encode(text), (b) => String.fromCharCode(b)).join(""));
