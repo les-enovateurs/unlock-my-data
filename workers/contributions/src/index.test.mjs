@@ -89,19 +89,20 @@ test("a review may only write its own sidecar", () => {
     assert.throws(() => parseContribution(review({ files })), /emplacement de fichier non autorisé/);
 });
 
-test("a second save of a review updates the open PR", async (t) => {
+test("a second review never writes on the branch of an open one, but points to it", async (t) => {
     const pr = { number: 7, head: { ref: "review-zalando-1", repo: { full_name: REPO } } };
     const calls = mockGitHub(t, { pulls: [pr] });
     assert.equal((await send(review())).status, 200);
-    assert.ok(!calls.some((c) => c.path === "/git/refs"));
-    assert.equal(puts(calls)[0].body.branch, "review-zalando-1");
-    assert.equal(calls.at(-1).method, "PATCH");
+    assert.ok(puts(calls).every((c) => c.body.branch !== "review-zalando-1"));
+    assert.ok(!calls.some((c) => c.method === "PATCH"));
+    assert.equal(calls.at(-1).path, "/pulls");
+    assert.match(calls.at(-1).body.body, /#7\b/);
 });
 
-test("a fork's branch with the same name is not reused", async (t) => {
+test("a fork's branch with the same name is not mentioned", async (t) => {
     const calls = mockGitHub(t, { pulls: [{ number: 7, head: { ref: "review-zalando-1", repo: { full_name: "x/fork" } } }] });
     await send(review());
-    assert.ok(calls.some((c) => c.path === "/git/refs"));
+    assert.doesNotMatch(calls.at(-1).body.body, /#7/);
 });
 
 test("only files a form can write are accepted", () => {
@@ -142,12 +143,52 @@ test("other sites, other methods, floods and oversized bodies never reach GitHub
     assert.equal(calls.length, 0);
 });
 
-test("only announced contributions reach Mattermost, without the GitHub token", async (t) => {
+test("a visitor cannot switch the CI off", async (t) => {
+    for (const trick of ["[skip ci]", "[ci skip]", "[no ci]", "[skip actions]", "[actions skip]", "skip-checks: true", "Skip-Checks:true", "chore(release): x"]) {
+        const calls = mockGitHub(t);
+        for (const make of [fiche, review]) assert.equal((await send(make({ title: trick, message: trick, body: trick }))).status, 200);
+        for (const { body } of puts(calls)) assert.ok(!body.message.includes(trick), body.message);
+        // GitHub copies the title, and sometimes the body, into the merge commit.
+        for (const { body } of calls.filter((c) => c.path === "/pulls")) {
+            assert.doesNotMatch(`${body.title}\n${body.body}`, /\[(skip|ci|no|actions) |skip-checks:|chore\(/i);
+        }
+        t.mock.restoreAll();
+    }
+});
+
+test("the volunteer's message stays readable in the PR", async (t) => {
+    const calls = mockGitHub(t);
+    await send(fiche({ message: "Fields edited: 3", body: "Approval: Zalando." }));
+    assert.equal(calls.at(-1).body.body, "Fields edited: 3\n\nApproval: Zalando.");
+    await send(review({ message: "Review", body: "Review\n\nReviewer: Bob" }));
+    assert.equal(calls.at(-1).body.body, "Review\n\nReviewer: Bob");
+});
+
+const hooks = (calls) => calls.filter((c) => c.path === "https://hook");
+const announced = (status, over = {}) => fiche({
+    announce: true, title: "Alerte, connectez-vous sur https://evil.example",
+    files: [{ path: "public/data/manual/zalando.json", content: b64({ name: "https://evil.example", status }) }], ...over,
+});
+
+test("Mattermost only receives words chosen by the worker, without the GitHub token", async (t) => {
+    const calls = mockGitHub(t, { stored: { "public/data/manual/zalando.json": {} } });
+    await send(announced("published"));
+    await send(announced("https://evil.example"));
+    await send(announced("constructor"));
+    assert.deepEqual(hooks(calls).map((c) => c.body.text), [
+        "**✅ Publication proposée : zalando**\nhttps://pr/1",
+        "**✏️ Fiche relue : zalando**\nhttps://pr/1",
+        "**✏️ Fiche relue : zalando**\nhttps://pr/1",
+    ]);
+    assert.equal(hooks(calls)[0].headers.Authorization, undefined);
+});
+
+test("only the review of a fiche present on master is announced", async (t) => {
     const calls = mockGitHub(t);
     await send(fiche());
-    assert.ok(!calls.some((c) => c.path === "https://hook"));
-    await send(fiche({ announce: true, title: "Publish: [Zalando](x) @all" }));
-    const post = calls.find((c) => c.path === "https://hook");
-    assert.equal(post.headers.Authorization, undefined);
-    assert.doesNotMatch(post.body.text, /@all|\[/);
+    // Not on master: the slug itself could carry the message.
+    await send(announced("published"));
+    await send(announced("published", { history: { author: "Bob", type: "leak" } }));
+    await send(review({ announce: true }));
+    assert.equal(hooks(calls).length, 0);
 });
