@@ -51,5 +51,15 @@
   "enforcement_aliases": [
     "FNAC DIRECT",
     "FNAC DARTY PARTICIPATIONS ET SERVICES"
+  ],
+  "leaks": [
+    {
+      "date": "2026-12-21",
+      "type_fr": "Cyberattaque contre un serveur du groupe Fnac Darty, annoncée par e-mail aux clients. Données copiées : nom, prénom, e-mail et adresse postale. Pas de mot de passe ni de donnée bancaire selon le groupe. Le message connu vient de Darty : on ne sait pas si les clients Fnac sont aussi touchés, ni combien de personnes le sont.",
+      "type_en": "Cyberattack on a Fnac Darty group server, announced to customers by e-mail. Data copied: name, e-mail and postal address. No passwords or bank data according to the group. The known message comes from Darty: it is not known whether Fnac customers are also affected, or how many people are.",
+      "proof_url": "https://www.generation-nt.com/actualites/fnac-darty-cyberattaque-fuite-donnees-clients-2086540",
+      "media_link": "https://www.boursorama.com/bourse/actualites/fnac-darty-vise-par-une-cyberattaque-des-coordonnees-susceptibles-d-etre-compromises-515381cdde6881319cd2bfa6ebdf29e6",
+      "contributor": "Jérémy Pastouret"
+    }
   ]
 }
