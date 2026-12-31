@@ -10,6 +10,7 @@ const SERVICES_FILE = './public/data/services.json';
 const SERVICES_DRAFT_FILE = './public/data/services-draft.json';
 const REVIEWS_FILE = './public/data/reviews.json';
 const REVIEWS_HISTORY_FILE = './public/data/reviews-history.json';
+const INCOMPLETE_FILE = './public/data/incomplete.json';
 const SLUGS_FILE = path.join(MANUAL_DIR, 'slugs.json');
 
 /**
@@ -207,6 +208,21 @@ async function generateServicesFile(filePath, manualData, compareData) {
 }
 
 /**
+ * Génère incomplete.json : les fiches fusionnées que generateServicesFile écarte
+ * faute de logo. Sans cette liste, personne ne les voit sur le site (#867).
+ */
+async function generateIncompleteFile(manualData, services) {
+    const shown = new Set(services.map(s => s.slug));
+    const incomplete = Object.entries(manualData)
+        .filter(([slug]) => !shown.has(slug))
+        .map(([slug, { name }]) => ({ slug, name: name || slug }))
+        .sort((a, b) => a.name.localeCompare(b.name));
+
+    await fs.writeFile(INCOMPLETE_FILE, JSON.stringify(incomplete, null, 2), 'utf8');
+    console.log(`✅ incomplete.json mis à jour avec ${incomplete.length} fiche(s) à compléter`);
+}
+
+/**
  * Fonction principale
  */
 async function updateServices() {
@@ -232,6 +248,8 @@ async function updateServices() {
         console.log('💾 Écriture du fichier services.json...');
         const services = await generateServicesFile(SERVICES_FILE, manualData, compareData);
         console.log(`✅ services.json mis à jour avec ${services.length} services`);
+
+        await generateIncompleteFile(manualData, services);
 
         // Génération de services-draft.json (tous les services)
         console.log('💾 Écriture du fichier services-draft.json...');
