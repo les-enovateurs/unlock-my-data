@@ -29,5 +29,15 @@
     "id": "ai.mistral.chat",
     "name": "Le Chat by Mistral AI"
   },
-  "privacy_policy_url_fr": "https://legal.mistral.ai/terms/privacy-policy"
+  "privacy_policy_url_fr": "https://legal.mistral.ai/terms/privacy-policy",
+  "leaks": [
+    {
+      "date": "2026-12-24",
+      "type_fr": "Accès non autorisé, en novembre 2026, à un nombre limité d'espaces de travail Vibe créés les 3 et 4 novembre. Clients concernés prévenus par e-mail le 24 décembre. Mistral dit ne pas pouvoir confirmer quelles données s'y trouvaient ni ce qui a été copié. Le nombre de personnes touchées n'est pas connu.",
+      "type_en": "Unauthorised access, in November 2026, to a limited number of Vibe workspaces created on 3 and 4 November. Affected customers were notified by e-mail on 24 December. Mistral says it cannot confirm which data they contained or what was copied. The number of people affected is not known.",
+      "proof_url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/mistral-ai-confirme-avoir-ete-victime-d-une-cyberattaque-avec-des-intrusions-dans-certains-de-ses-espaces-de-travail_8346209.html",
+      "media_link": "https://www.cyberattaque.org/cyberattaque-mistral-ai-confirme-une-intrusion-dans-vibe/",
+      "contributor": "Jérémy Pastouret"
+    }
+  ]
 }
