@@ -168,6 +168,15 @@ export default function ReviewFormsPage({ lang, contributePath }: ReviewFormsPag
   const [fullServiceData, setFullServiceData] = useState<Record<string, FullServiceData>>({});
   const [loading, setLoading] = useState(true);
 
+  // Merged fiches that the site does not show, for lack of a logo
+  const [incomplete, setIncomplete] = useState<{ slug: string; name: string }[]>([]);
+  useEffect(() => {
+    fetch("/data/incomplete.json")
+      .then((r) => (r.ok ? r.json() : []))
+      .then(setIncomplete)
+      .catch((err) => console.warn("Could not load incomplete forms:", err));
+  }, []);
+
   // Refs for latest state to use in callbacks without recreating them
   const servicesRef = useRef(services);
   const fullServiceDataRef = useRef(fullServiceData);
@@ -883,6 +892,30 @@ export default function ReviewFormsPage({ lang, contributePath }: ReviewFormsPag
             </button>
           </div>
         </div>
+      )}
+
+      {incomplete.length > 0 && (
+        <section className="umd-wrap" style={{ padding: "28px 24px 0" }} aria-labelledby="incomplete-title">
+          <div className="umd-alert umd-alert-danger" style={{ alignItems: "flex-start" }}>
+            <div className="umd-alert-ic"><AlertCircle aria-hidden="true" /></div>
+            <div>
+              <h2 id="incomplete-title" className="umd-alert-title">{tt("incompleteTitle")} ({incomplete.length})</h2>
+              <p className="umd-alert-desc">{tt("incompleteDesc")}</p>
+              <ul style={{ display: "flex", flexWrap: "wrap", gap: 8, margin: "12px 0 0", padding: 0, listStyle: "none" }}>
+                {incomplete.map(({ slug, name }) => (
+                  <li key={slug}>
+                    <Link
+                      href={`${lang === "fr" ? "/contribuer/modifier-fiche" : "/contribute/update-form"}?slug=${slug}`}
+                      className="umd-btn umd-btn-outline umd-btn-sm"
+                    >
+                      {name}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
+        </section>
       )}
 
       <div

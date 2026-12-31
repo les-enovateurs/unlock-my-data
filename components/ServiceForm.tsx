@@ -477,6 +477,15 @@ export default function ServiceForm({
             );
             if (serviceToSelect) {
                 handleServiceSelect(serviceToSelect);
+            } else {
+                // A fiche without a logo is not in services.json (#867).
+                fetch("/data/incomplete.json")
+                    .then((r) => (r.ok ? r.json() : []))
+                    .then((incomplete: Service[]) => {
+                        const found = incomplete.find((s) => s.slug === slugParam);
+                        if (found) handleServiceSelect(found);
+                    })
+                    .catch((e) => console.error("Failed to fetch incomplete.json", e));
             }
         }
         // eslint-disable-next-line react-hooks/exhaustive-deps
