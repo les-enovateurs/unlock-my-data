@@ -158,7 +158,7 @@ test("a visitor cannot switch the CI off", async (t) => {
 
 test("a visitor cannot steer release-please nor hide text from the reviewer", () => {
     for (const trick of [
-        "feat: x", "fix(ui): x", "Feat!: x", "x!: y", "Release-As: 9.0.0", "BREAKING CHANGE: x", "BREAKING-CHANGE: x",
+        "feat: x", "feature: x", "fix(ui): x", "Feat!: x", "x!: y", "Release-As: 9.0.0", "BREAKING CHANGE: x", "BREAKING-CHANGE: x",
         "BEGIN_COMMIT_OVERRIDE", "END_COMMIT_OVERRIDE", "BEGIN_VERSION_OVERRIDE", "BEGIN_NESTED_COMMIT", "<!-- x -->",
     ]) {
         const { title, body } = parseContribution(fiche({ title: trick, message: `A\n\n${trick}` }));

@@ -47,7 +47,7 @@ const COMMANDS = new RegExp([
     "\\[|skip(?=-checks)", // [skip ci], skip-checks: true
     "<(?=!--)", // hides text from the reviewer
     "(?:BEGIN|END)(?=_)|Release(?=-As)|BREAKING(?=[ -]CHANGE)", // release-please
-    "\\b(?:feat|fix|docs|style|refactor|perf|test|build|ci|chore|revert|deps)(?=(?:\\([^)\\n]*\\))?!?:)|!(?=:)", // conventional commits
+    "\\b(?:feat(?:ure)?|fix|docs|style|refactor|perf|test|build|ci|chore|revert|deps)(?=(?:\\([^)\\n]*\\))?!?:)|!(?=:)", // conventional commits
 ].join("|"), "gi");
 /** A zero-width space after the first word keeps the text readable and breaks the command. */
 const inert = (text) => text.replace(COMMANDS, "$&\u200b");
