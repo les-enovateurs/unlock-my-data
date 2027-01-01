@@ -14,7 +14,8 @@
 .nav { display: flex; align-items: center; gap: 4px; }
 .nav-link { padding: 9px 14px; border-radius: var(--umd-radius-md); font-size: 14.5px; font-weight: 600; color: var(--fg2); white-space: nowrap; cursor: pointer; }
 .nav-link:hover { color: var(--indigo-700); background: var(--indigo-50); }
-.nav-link.active { color: var(--indigo-800); background: var(--indigo-50); }
+/* Underline, not a filled background: Soutenir must stay the only button-looking entry. */
+.nav-link.active:not(.nav-support), .nav-trigger.active { color: var(--indigo-800); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 7px; }
 .nav-link.nav-support { color: #7a5a00; background: var(--gold-100); }
 .nav-link.nav-support:hover, .nav-link.nav-support.active { color: #5c4300; background: var(--gold-300); }
 .mnav-row.mnav-support { color: #7a5a00; }
@@ -28,7 +29,6 @@
 .nav-drop { position: relative; display: flex; }
 .nav-trigger { display: inline-flex; align-items: center; gap: 6px; padding: 9px 14px; border-radius: var(--umd-radius-md); font-size: 14.5px; font-weight: 600; color: var(--fg2); background: none; border: none; font-family: inherit; white-space: nowrap; cursor: pointer; }
 .nav-trigger:hover { color: var(--indigo-700); background: var(--indigo-50); }
-.nav-trigger.active { color: var(--indigo-800); background: var(--indigo-50); }
 .nav-trigger:focus-visible { outline: none; box-shadow: var(--umd-shadow-focus); }
 .nav-trigger svg { opacity: .7; }
 .nav-menu { position: absolute; top: calc(100% + 7px); right: 0; z-index: 60; min-width: 308px; background: #fff; border: 1px solid var(--slate-200); border-radius: var(--umd-radius-lg); box-shadow: 0 16px 40px rgba(15, 18, 40, .16); padding: 6px; }
