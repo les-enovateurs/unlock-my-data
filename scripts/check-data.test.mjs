@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import Ajv from 'ajv/dist/2020.js';
 import addFormats from 'ajv-formats';
-import { checkUniqueAppIds, detectLanguage, findPairs } from './check-data.mjs';
+import { checkProviders, checkUniqueAppIds, detectLanguage, findPairs } from './check-data.mjs';
 
 test('detectLanguage', () => {
   assert.equal(detectLanguage('Vous pouvez demander la suppression de vos données par email'), 'fr');
@@ -49,6 +49,16 @@ test('checkUniqueAppIds flags a Play Store id used by two fiches', () => {
 const schema = JSON.parse(fs.readFileSync(new URL('../schemas/service.schema.json', import.meta.url), 'utf8'));
 
 // The documentation is generated from these descriptions (#631).
+test('checkProviders flags unknown providers and missing fiches', () => {
+  const found = [];
+  checkProviders(
+    { ikea: { leaks: [{ provider: 'yotpo' }, {}] }, macif: { leaks: [{ provider: 'almeris' }] } },
+    { yotpo: { name: 'Yotpo' }, maileva: { name: 'Maileva', service: 'maileva' } },
+    (rule, where) => found.push(where),
+  );
+  assert.deepEqual(found, ['macif: almeris', 'maileva: maileva']);
+});
+
 test('every schema attribute is described', () => {
   const missing = [];
   const visit = (node, at) => {

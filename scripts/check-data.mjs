@@ -109,6 +109,10 @@ const SCHEMAS = [
     schema: 'schemas/service.schema.json',
     files: (rel) => path.dirname(rel) === 'public/data/manual' && path.basename(rel) !== 'slugs.json',
   },
+  {
+    schema: 'schemas/providers.schema.json',
+    files: (rel) => rel === 'public/data/providers.json',
+  },
 ];
 
 function displayName(rel) {
@@ -150,6 +154,17 @@ export function checkUniqueAppIds(fiches, report) {
   for (const [id, slugs] of owners) if (slugs.length > 1) report('playstore.id shared by several fiches', `${id}: ${slugs.join(', ')}`);
 }
 
+export function checkProviders(fiches, providers, report) {
+  for (const [slug, data] of Object.entries(fiches)) {
+    for (const { provider } of data?.leaks ?? []) {
+      if (provider && !providers[provider]) report('leaks.provider missing from providers.json', `${slug}: ${provider}`);
+    }
+  }
+  for (const [key, { service }] of Object.entries(providers)) {
+    if (service && !fiches[service]) report('providers.json points to a missing fiche', `${key}: ${service}`);
+  }
+}
+
 function main() {
   const findings = new Map();
   const report = (rule, where) => {
@@ -173,10 +188,9 @@ function main() {
   }
   checkSchemas(parsed, report);
   checkSlugIndex(parsed, report);
-  checkUniqueAppIds(
-    Object.fromEntries(Object.entries(parsed).filter(([rel]) => SCHEMAS[0].files(rel)).map(([rel, d]) => [displayName(rel), d])),
-    report,
-  );
+  const fiches = Object.fromEntries(Object.entries(parsed).filter(([rel]) => SCHEMAS[0].files(rel)).map(([rel, d]) => [displayName(rel), d]));
+  checkUniqueAppIds(fiches, report);
+  checkProviders(fiches, parsed['public/data/providers.json'] ?? {}, report);
 
   const red = (s) => `\x1b[31m${s}\x1b[0m`;
   const green = (s) => `\x1b[32m${s}\x1b[0m`;

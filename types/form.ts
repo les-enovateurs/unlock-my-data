@@ -61,6 +61,8 @@ export interface Leak {
     // Optional URL to an external media article or source about the leak
     media_link?: string;
     replaces_breach_date?: string;
+    /** Key of public/data/providers.json, when the breach happened at a provider. */
+    provider?: string;
 }
 
 export interface ExampleDataExport {

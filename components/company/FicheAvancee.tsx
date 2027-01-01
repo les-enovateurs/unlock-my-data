@@ -18,6 +18,7 @@ import {
     Send, Shield, ShieldAlert, ShieldCheck, Smartphone, Trash2,
     Users, X,
 } from "lucide-react";
+import type { BreachProvider, ServiceLink } from "./providerLinks";
 import { FICHE_TAB_LABELS, analysisExtractionFailed, ficheHref, ficheTabIds, hasPolicyAnalysis, type FicheTabId } from "./ficheTabs";
 import { ApkCompositionBar, ApkWeightChart, comparableSeries, type ApkSizePoint } from "./ApkCharts";
 import { translateDataClass } from "./manual-components/helpers";
@@ -72,6 +73,7 @@ export type FicheBreach = {
     desc: string;       // plain text
     links: string[];
     contributor?: string;
+    provider?: BreachProvider;
 };
 
 export type FicheVulnerability = {
@@ -253,6 +255,8 @@ export type FicheProps = {
     trackers: FicheTracker[];
     perms: FichePerm[];
     breaches: FicheBreach[];
+    /** Services whose breach happened at this one, acting as their provider. */
+    servicesHitThrough: ServiceLink[];
     vulnerabilities: FicheVulnerability[];
     memos: FicheMemo[];
     apk: FicheApk;
@@ -448,6 +452,9 @@ const TR: Record<string, Record<string, string>> = {
         srcBlf: "Source : Bonjour la Fuite",
         srcContributor: "Signalée par {name}",
         srcContributorAnon: "Signalée par un contributeur",
+        atProvider: "Fuite chez un prestataire :",
+        sameProvider: "Autres services touchés chez ce prestataire :",
+        hitThroughTitle: "Services touchés par une fuite chez {name}",
         sensitive: "Données sensibles",
         linkN: "Lien {n}",
         vulnsTitle: "Failles signalées",
@@ -714,6 +721,9 @@ const TR: Record<string, Record<string, string>> = {
         srcBlf: "Source: Bonjour la Fuite",
         srcContributor: "Reported by {name}",
         srcContributorAnon: "Reported by a contributor",
+        atProvider: "Breach at a provider:",
+        sameProvider: "Other services hit at this provider:",
+        hitThroughTitle: "Services hit by a breach at {name}",
         sensitive: "Sensitive data",
         linkN: "Link {n}",
         vulnsTitle: "Reported flaws",
@@ -1891,6 +1901,22 @@ function TabDroits({ p, t }: { p: FicheProps; t: ReturnType<typeof useT> }) {
     );
 }
 
+function ServiceLinks({ services, lang }: { services: ServiceLink[]; lang: string }) {
+    return services.map((s, i) => (
+        <span key={s.slug}>{i > 0 && ", "}<Link href={ficheHref(lang, s.slug)} className="underline hover:text-umd-indigo-700">{s.name}</Link></span>
+    ));
+}
+
+function ProviderNote({ provider, lang, t }: { provider: BreachProvider; lang: string; t: ReturnType<typeof useT> }) {
+    const { name, slug, others } = provider;
+    return (
+        <p className="text-umd-slate-600 text-[13px] m-0">
+            {t("atProvider")} {slug ? <ServiceLinks services={[{ slug, name }]} lang={lang} /> : <b>{name}</b>}.
+            {others.length > 0 && <> {t("sameProvider")} <ServiceLinks services={others} lang={lang} />.</>}
+        </p>
+    );
+}
+
 function TabFuites({ p, t }: { p: FicheProps; t: ReturnType<typeof useT> }) {
     const lang = p.lang;
     return (
@@ -1916,6 +1942,7 @@ function TabFuites({ p, t }: { p: FicheProps; t: ReturnType<typeof useT> }) {
                                     <b className="text-sm">{b.name}</b>
                                 </div>
                                 {b.desc && <p className="umd-bdesc">{b.desc}</p>}
+                                {b.provider && <ProviderNote provider={b.provider} lang={lang} t={t} />}
                                 <div className="umd-bclasses">
                                     {b.classes.map((c) => <span className="umd-bclass" key={c}>{b.source === "hibp" ? translateDataClass(c, lang) : c}</span>)}
                                 </div>
@@ -1941,6 +1968,13 @@ function TabFuites({ p, t }: { p: FicheProps; t: ReturnType<typeof useT> }) {
                 </>
             ) : (
                 <p className="text-umd-slate-600 text-sm">{t("noBreaches")}</p>
+            )}
+
+            {p.servicesHitThrough.length > 0 && (
+                <>
+                    <SecHead title={t("hitThroughTitle", { name: p.name })} />
+                    <p className="text-sm m-0"><ServiceLinks services={p.servicesHitThrough} lang={lang} /></p>
+                </>
             )}
 
             {p.vulnerabilities.length > 0 && (
