@@ -2,8 +2,7 @@
   "name": "Proton Drive",
   "logo": "/img/logos/proton-drive.webp",
   "country_code": "ch",
-  "belongs_to_group": true,
-  "group_name": "Proton AG",
+  "group": "proton",
   "contacts": [
     {
       "type": "email",

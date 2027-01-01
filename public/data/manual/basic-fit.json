@@ -2,7 +2,6 @@
   "name": "Basic-Fit",
   "logo": "/img/logos/basic-fit.webp",
   "country_code": "nl",
-  "belongs_to_group": false,
   "contacts": [
     {
       "type": "email",

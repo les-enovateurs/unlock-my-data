@@ -2,8 +2,7 @@
   "name": "Impots.gouv",
   "logo": "/img/logos/impotsgouv.webp",
   "country_code": "fr",
-  "belongs_to_group": true,
-  "group_name": "Direction générale des Finances publiques - Ministère de l'économie, des finances et des comptes publics",
+  "group": "dgfip",
   "contacts": [
     {
       "type": "email",

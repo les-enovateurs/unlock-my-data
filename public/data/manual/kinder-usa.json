@@ -2,8 +2,7 @@
   "name": "Kinder (USA)",
   "logo": "/img/logos/kinder-usa.webp",
   "country_code": "us",
-  "belongs_to_group": true,
-  "group_name": "Ferrero",
+  "group": "ferrero",
   "contacts": [
     {
       "type": "email",

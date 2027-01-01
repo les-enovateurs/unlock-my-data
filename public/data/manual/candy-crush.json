@@ -2,8 +2,7 @@
   "name": "Candy Crush",
   "logo": "/img/logos/candy-crush.webp",
   "country_code": "se",
-  "belongs_to_group": true,
-  "group_name": "Activision Blizzard",
+  "group": "microsoft",
   "contacts": [
     {
       "type": "email",

@@ -2,8 +2,7 @@
   "name": "Alibaba",
   "logo": "/img/logos/alibaba.webp",
   "country_code": "cn",
-  "belongs_to_group": true,
-  "group_name": "Alibaba Group",
+  "group": "alibaba",
   "contacts": [
     {
       "type": "email",

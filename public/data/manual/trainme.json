@@ -2,8 +2,7 @@
   "name": "TrainMe",
   "logo": "/img/logos/trainme.webp",
   "country_code": "fr",
-  "belongs_to_group": true,
-  "group_name": "Decathlon",
+  "group": "decathlon",
   "contacts": [
     {
       "type": "email",

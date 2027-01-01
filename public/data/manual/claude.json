@@ -2,8 +2,7 @@
   "name": "Claude",
   "logo": "/img/logos/claude.webp",
   "country_code": "us",
-  "belongs_to_group": true,
-  "group_name": "Anthropic",
+  "group": "anthropic",
   "contacts": [
     {
       "type": "email",

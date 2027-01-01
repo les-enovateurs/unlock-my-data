@@ -2,8 +2,7 @@
   "name": "Facebook",
   "logo": "/img/logos/facebook.webp",
   "country_code": "us",
-  "belongs_to_group": true,
-  "group_name": "Meta",
+  "group": "meta",
   "contacts": [
     {
       "type": "email",
@@ -59,9 +58,5 @@
     "Facebook Germany GmbH",
     "Facebook Ireland Limited",
     "Facebook Ireland Ltd."
-  ],
-  "enforcement_group_aliases": [
-    "Meta Platforms Ireland Limited",
-    "Meta Platforms, Inc."
   ]
 }

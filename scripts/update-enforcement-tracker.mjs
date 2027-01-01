@@ -88,6 +88,10 @@ async function checkSourceLinks(records, matchedIds) {
   return verdicts;
 }
 
+function loadGroups() {
+  return JSON.parse(fs.readFileSync(path.join(ROOT, "public", "data", "groups.json"), "utf8"));
+}
+
 function loadFiches() {
   const fiches = {};
   for (const file of fs.readdirSync(MANUAL_DIR)) {
@@ -165,7 +169,7 @@ async function main() {
   const retrieved_at = new Date().toISOString().slice(0, 10);
   console.log(`  ${all.length} records`);
 
-  const aliasMap = buildAliasMap(loadFiches());
+  const aliasMap = buildAliasMap(loadFiches(), loadGroups());
   const { matched, candidates, skipped } = matchRecords(all, aliasMap, rejectedMatches());
   console.log(`  ${matched.length} exact matches, ${candidates.length} to review, ${skipped.length} anonymised`);
 

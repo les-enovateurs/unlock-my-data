@@ -2,8 +2,7 @@
   "name": "Ticketmaster",
   "logo": "/img/logos/ticketmaster.webp",
   "country_code": "us",
-  "belongs_to_group": true,
-  "group_name": "Live Nation Entertainment, Inc.",
+  "group": "live-nation",
   "contacts": [
     {
       "type": "email",

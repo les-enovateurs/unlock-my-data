@@ -2,8 +2,7 @@
   "name": "Epic Games Store",
   "logo": "/img/logos/epic-games-store.webp",
   "country_code": "us",
-  "belongs_to_group": true,
-  "group_name": "Epic Games, Inc.",
+  "group": "epic-games",
   "contacts": [
     {
       "type": "email",

@@ -2,7 +2,6 @@
   "name": "iLovePDF",
   "logo": "/img/logos/ilovepdf.webp",
   "country_code": "es",
-  "belongs_to_group": false,
   "contacts": [
     {
       "type": "email",

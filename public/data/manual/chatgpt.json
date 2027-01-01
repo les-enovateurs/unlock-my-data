@@ -8,8 +8,7 @@
   ],
   "logo": "/img/logos/chatgpt.webp",
   "country_code": "us",
-  "belongs_to_group": true,
-  "group_name": "Open AI",
+  "group": "openai",
   "contacts": [
     {
       "type": "email",

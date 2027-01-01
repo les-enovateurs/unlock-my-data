@@ -2,7 +2,6 @@
   "name": "CoAbuse",
   "logo": "/img/logos/coabuse.webp",
   "country_code": "fr",
-  "belongs_to_group": false,
   "contacts": [
     {
       "type": "email",

@@ -2,7 +2,6 @@
   "name": "Ryanair",
   "logo": "/img/logos/ryanair.webp",
   "country_code": "ie",
-  "belongs_to_group": false,
   "contacts": [
     {
       "type": "email",

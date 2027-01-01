@@ -2,7 +2,6 @@
   "name": "QuiVive App",
   "logo": "/img/logos/quivive-app.webp",
   "country_code": "fr",
-  "belongs_to_group": false,
   "contacts": [
     {
       "type": "email",

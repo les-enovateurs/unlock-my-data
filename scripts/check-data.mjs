@@ -113,6 +113,10 @@ const SCHEMAS = [
     schema: 'schemas/providers.schema.json',
     files: (rel) => rel === 'public/data/providers.json',
   },
+  {
+    schema: 'schemas/groups.schema.json',
+    files: (rel) => rel === 'public/data/groups.json',
+  },
 ];
 
 function displayName(rel) {
@@ -165,6 +169,12 @@ export function checkProviders(fiches, providers, report) {
   }
 }
 
+export function checkGroups(fiches, groups, report) {
+  for (const [slug, data] of Object.entries(fiches)) {
+    if (data?.group && !groups[data.group]) report('group missing from groups.json', `${slug}: ${data.group}`);
+  }
+}
+
 function main() {
   const findings = new Map();
   const report = (rule, where) => {
@@ -191,6 +201,7 @@ function main() {
   const fiches = Object.fromEntries(Object.entries(parsed).filter(([rel]) => SCHEMAS[0].files(rel)).map(([rel, d]) => [displayName(rel), d]));
   checkUniqueAppIds(fiches, report);
   checkProviders(fiches, parsed['public/data/providers.json'] ?? {}, report);
+  checkGroups(fiches, parsed['public/data/groups.json'] ?? {}, report);
 
   const red = (s) => `\x1b[31m${s}\x1b[0m`;
   const green = (s) => `\x1b[32m${s}\x1b[0m`;

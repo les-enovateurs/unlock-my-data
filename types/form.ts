@@ -7,8 +7,7 @@ export interface FormData {
     logo: string;
     _logoFile?: File | null;
     country_code: string;
-    belongs_to_group: boolean;
-    group_name: string;
+    group: string;
     contacts: ServiceContact[];
     easy_access_data: number | null;
     need_id_card: boolean;

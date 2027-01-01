@@ -2,8 +2,7 @@
   "name": "Amazon Prime Vidéo",
   "logo": "/img/logos/amazon-prime-video.webp",
   "country_code": "us",
-  "belongs_to_group": true,
-  "group_name": "Amazon",
+  "group": "amazon",
   "contacts": [
     {
       "type": "email",

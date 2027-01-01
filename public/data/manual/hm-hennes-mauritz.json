@@ -2,8 +2,7 @@
   "name": "H&M (Hennes & Mauritz)",
   "logo": "/img/logos/hm-hennes-mauritz.webp",
   "country_code": "se",
-  "belongs_to_group": true,
-  "group_name": "H&M Group",
+  "group": "h-m",
   "contacts": [
     {
       "type": "email",

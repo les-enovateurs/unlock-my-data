@@ -2,8 +2,7 @@
   "name": "Twitch",
   "logo": "/img/logos/twitch.webp",
   "country_code": "us",
-  "belongs_to_group": true,
-  "group_name": "Amazon Corporation",
+  "group": "amazon",
   "contacts": [
     {
       "type": "email",

@@ -2,8 +2,7 @@
   "name": "Disons demain",
   "logo": "/img/logos/disons-demain.webp",
   "country_code": "fr",
-  "belongs_to_group": true,
-  "group_name": "Match group, groupe meetic",
+  "group": "match-group",
   "contacts": [
     {
       "type": "email",

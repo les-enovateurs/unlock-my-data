@@ -2,8 +2,7 @@
   "name": "Fortnite",
   "logo": "/img/logos/fortnite.webp",
   "country_code": "us",
-  "belongs_to_group": true,
-  "group_name": "EpicGames, Inc",
+  "group": "epic-games",
   "contacts": [
     {
       "type": "email",

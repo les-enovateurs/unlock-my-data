@@ -2,8 +2,7 @@
   "name": "Kahoot!",
   "logo": "/img/logos/kahoot.webp",
   "country_code": "no",
-  "belongs_to_group": true,
-  "group_name": "KAHOOT! ASA",
+  "group": "kahoot",
   "contacts": [
     {
       "type": "email",

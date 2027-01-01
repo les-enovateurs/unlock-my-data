@@ -2,8 +2,7 @@
   "name": "Drip",
   "logo": "/img/logos/drip.webp",
   "country_code": "de",
-  "belongs_to_group": true,
-  "group_name": "Heart of Code e.V",
+  "group": "heart-of-code",
   "contacts": [
     {
       "type": "email",

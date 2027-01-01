@@ -2,7 +2,6 @@
   "name": "Rocket.Chat",
   "logo": "/img/logos/rocketchat.webp",
   "country_code": "us",
-  "belongs_to_group": false,
   "contacts": [
     {
       "type": "email",

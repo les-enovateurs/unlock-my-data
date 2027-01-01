@@ -2,7 +2,6 @@
   "name": "Viamedis",
   "logo": "/img/logos/viamedis.webp",
   "country_code": "fr",
-  "belongs_to_group": true,
   "contacts": [
     {
       "type": "email",
@@ -53,7 +52,7 @@
   "created_at": "2026-11-19",
   "created_by": "wassym",
   "status": "published",
-  "group_name": "Malakoff Humanis",
+  "group": "malakoff-humanis",
   "address_export": "Viamedis -Données Personnelles | 1-11 rue Brillat-Savarin | 75634 Paris Cedex 13",
   "response_delay_en": "1 month in accordance with the GDPR",
   "privacy_policy_quote_en": "Generally speaking, we prioritize processing your personal data in France or in a European Union country. However, in the event that a transfer of personal data outside the European Union is necessary, you will be provided with additional information regarding your personal data  \\[...].\n\nNo personal health data is transferred to a country outside the European Economic Area.",

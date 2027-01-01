@@ -2,8 +2,7 @@
   "name": "Uber",
   "logo": "/img/logos/uber.webp",
   "country_code": "us",
-  "belongs_to_group": true,
-  "group_name": "Uber Technologies, Inc",
+  "group": "uber",
   "contacts": [
     {
       "type": "email",

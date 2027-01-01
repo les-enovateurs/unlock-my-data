@@ -2,8 +2,7 @@
   "name": "Carrefour",
   "logo": "/img/logos/carrefour.webp",
   "country_code": "fr",
-  "belongs_to_group": true,
-  "group_name": "Carrefour Groupe",
+  "group": "carrefour",
   "contacts": [
     {
       "type": "email",
@@ -77,11 +76,6 @@
     "name": "Carrefour"
   },
   "privacy_policy_url_fr": "https://www.carrefour.fr/articles/politique-generale-protection-donnees-personnelles",
-  "enforcement_group_aliases": [
-    "CENTROS COMERCIALES CARREFOUR, S.A.",
-    "SERVICIOS FINANCIEROS CARREFOUR, E.F.C.",
-    "Carrefour Banque"
-  ],
   "data_breaches": [
     {
       "date": "2026-09-01",

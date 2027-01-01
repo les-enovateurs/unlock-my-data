@@ -2,8 +2,7 @@
   "name": "Place des salariés",
   "logo": "/img/logos/place-des-salaries.webp",
   "country_code": "fr",
-  "belongs_to_group": true,
-  "group_name": "HAXONEO",
+  "group": "haxoneo",
   "contacts": [
     {
       "type": "email",

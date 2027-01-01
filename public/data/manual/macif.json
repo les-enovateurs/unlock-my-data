@@ -2,8 +2,7 @@
   "name": "Macif",
   "logo": "/img/logos/macif.webp",
   "country_code": "fr",
-  "belongs_to_group": true,
-  "group_name": "Aéma Groupe",
+  "group": "aema-groupe",
   "contacts": [
     {
       "type": "postal",

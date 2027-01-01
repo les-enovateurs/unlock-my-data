@@ -2,8 +2,7 @@
   "name": "Free mobile",
   "logo": "/img/logos/free-mobile.webp",
   "country_code": "fr",
-  "belongs_to_group": true,
-  "group_name": "Iliade",
+  "group": "iliad",
   "contacts": [
     {
       "type": "email",

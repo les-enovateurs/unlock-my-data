@@ -2,8 +2,7 @@
   "name": "Bumble",
   "logo": "/img/logos/bumble.webp",
   "country_code": "us",
-  "belongs_to_group": true,
-  "group_name": "Bumble Inc",
+  "group": "bumble",
   "contacts": [
     {
       "type": "email",

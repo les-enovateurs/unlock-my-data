@@ -2,8 +2,7 @@
   "name": "Free Transfert",
   "logo": "/img/logos/free-transfert.webp",
   "country_code": "fr",
-  "belongs_to_group": true,
-  "group_name": "Iliad",
+  "group": "iliad",
   "contacts": [
     {
       "type": "email",

@@ -2,7 +2,6 @@
   "name": "ENGIE",
   "logo": "/img/logos/engie.webp",
   "country_code": "fr",
-  "belongs_to_group": false,
   "contacts": [
     {
       "type": "postal",

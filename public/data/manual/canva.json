@@ -2,7 +2,6 @@
   "name": "Canva",
   "logo": "/img/logos/canva.webp",
   "country_code": "au",
-  "belongs_to_group": false,
   "contacts": [
     {
       "type": "email",

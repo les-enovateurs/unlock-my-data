@@ -2,8 +2,7 @@
   "name": "Chronopost",
   "logo": "/img/logos/chronopost.webp",
   "country_code": "fr",
-  "belongs_to_group": true,
-  "group_name": "La Poste",
+  "group": "la-poste",
   "contacts": [
     {
       "type": "postal",

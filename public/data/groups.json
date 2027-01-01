@@ -1,0 +1,428 @@
+{
+  "adevinta": {
+    "name": "Adevinta"
+  },
+  "aema-groupe": {
+    "name": "Aéma Groupe"
+  },
+  "agence-nationale-des-titres-securises": {
+    "name": "Agence Nationale des Titres Sécurisés"
+  },
+  "air-liquide": {
+    "name": "Air Liquide"
+  },
+  "aldi": {
+    "name": "Aldi"
+  },
+  "alibaba": {
+    "name": "Alibaba Group"
+  },
+  "altice-france-e-leclerc": {
+    "name": "Altice France & E.Leclerc"
+  },
+  "amazon": {
+    "name": "Amazon"
+  },
+  "anthropic": {
+    "name": "Anthropic"
+  },
+  "anysphere": {
+    "name": "Anysphere, Inc."
+  },
+  "apple": {
+    "name": "Apple"
+  },
+  "ardian": {
+    "name": "Ardian"
+  },
+  "aretis": {
+    "name": "ARETIS LIMITED"
+  },
+  "assurance-maladie": {
+    "name": "Assurance Maladie"
+  },
+  "atlassian": {
+    "name": "Atlassian"
+  },
+  "axa": {
+    "name": "Axa"
+  },
+  "bandai-namco": {
+    "name": "Bandai Namco Holdings"
+  },
+  "bl-holding": {
+    "name": "BL Holding"
+  },
+  "bolt": {
+    "name": "Bolt Group"
+  },
+  "booking-holdings": {
+    "name": "Booking Holdings"
+  },
+  "bumble": {
+    "name": "Bumble Inc."
+  },
+  "bytedance": {
+    "name": "ByteDance Ltd."
+  },
+  "carrefour": {
+    "name": "Carrefour Groupe",
+    "enforcement_aliases": [
+      "CENTROS COMERCIALES CARREFOUR, S.A.",
+      "SERVICIOS FINANCIEROS CARREFOUR, E.F.C.",
+      "Carrefour Banque"
+    ]
+  },
+  "casino": {
+    "name": "Groupe Casino (actionnaire)"
+  },
+  "cd-projekt": {
+    "name": "CD Projekt S.A."
+  },
+  "cegedim-sante": {
+    "name": "Cegedim Santé"
+  },
+  "cerba-healthcare": {
+    "name": "Cerba HealthCare"
+  },
+  "clementoni": {
+    "name": "Clementoni S.p.A."
+  },
+  "cma-cgm": {
+    "name": "CMA CGM"
+  },
+  "cnam": {
+    "name": "Caisse Nationale de l'Assurance Maladie"
+  },
+  "cognism": {
+    "name": "Cognism"
+  },
+  "colibri": {
+    "name": "Colibri SAS"
+  },
+  "comuto": {
+    "name": "Comuto"
+  },
+  "cooperative-u": {
+    "name": "Coopérative U"
+  },
+  "credit-agricole": {
+    "name": "Groupe Crédit Agricole"
+  },
+  "curio-interactive": {
+    "name": "Curio Interactive Inc."
+  },
+  "decathlon": {
+    "name": "Decathlon"
+  },
+  "dgfip": {
+    "name": "Direction générale des Finances publiques - Ministère de l'économie, des finances et des comptes publics"
+  },
+  "dila": {
+    "name": "DILA (Direction de l'information légale et administrative, services du Premier ministre)"
+  },
+  "dinum": {
+    "name": "DINUM (Direction interministérielle du numérique, État français)"
+  },
+  "disney": {
+    "name": "The Walt Disney Company"
+  },
+  "doordash": {
+    "name": "DoorDash"
+  },
+  "dropbox": {
+    "name": "Dropbox, Inc."
+  },
+  "duolingo": {
+    "name": "Duolingo Inc"
+  },
+  "easy-cash": {
+    "name": "EASY CASH GROUPE"
+  },
+  "ebay": {
+    "name": "eBay Inc."
+  },
+  "edreams-odigeo": {
+    "name": "eDreams Odigeo"
+  },
+  "en-avant-toutes": {
+    "name": "Association en avant toute(s)"
+  },
+  "entourage-solutions": {
+    "name": "Entourage Solutions"
+  },
+  "epic-games": {
+    "name": "Epic Games, Inc."
+  },
+  "eurazeo": {
+    "name": "Eurazeo"
+  },
+  "ferrero": {
+    "name": "Ferrero"
+  },
+  "france-televisions": {
+    "name": "France Télévisions"
+  },
+  "france-victimes": {
+    "name": "Fédération France Victimes"
+  },
+  "francisco-partners": {
+    "name": "Francisco Partners"
+  },
+  "generali": {
+    "name": "Assicurazioni Generali"
+  },
+  "gls": {
+    "name": "GLS (General Logistics Systems)"
+  },
+  "google": {
+    "name": "Alphabet (Google)"
+  },
+  "h-m": {
+    "name": "H&M Group"
+  },
+  "haxoneo": {
+    "name": "HAXONEO"
+  },
+  "healthhero": {
+    "name": "Healthhero"
+  },
+  "heart-of-code": {
+    "name": "Heart of Code e.V"
+  },
+  "hello-group": {
+    "name": "Hello group"
+  },
+  "hig-capital": {
+    "name": "H.I.G. Capital"
+  },
+  "highsens": {
+    "name": "Highsens"
+  },
+  "iliad": {
+    "name": "Iliad"
+  },
+  "inditex": {
+    "name": "Inditex"
+  },
+  "infinite-styles": {
+    "name": "Infinite Styles Services Co., Limited"
+  },
+  "infomaniak": {
+    "name": "Infomaniak"
+  },
+  "inpost": {
+    "name": "InPost"
+  },
+  "inter-ikea": {
+    "name": "Inter Ikea Systems BV"
+  },
+  "itm-alimentaire": {
+    "name": "ITM ALIMENTAIRE INTERNATIONAL"
+  },
+  "kahoot": {
+    "name": "KAHOOT! ASA"
+  },
+  "keyi-technology": {
+    "name": "Beijing KEYi Technology Co., Ltd."
+  },
+  "klarna": {
+    "name": "Klarna Holding"
+  },
+  "la-poste": {
+    "name": "Groupe La Poste"
+  },
+  "ldlc": {
+    "name": "Groupe LDLC"
+  },
+  "lexibook": {
+    "name": "Lexibook SA"
+  },
+  "live-nation": {
+    "name": "Live Nation Entertainment, Inc."
+  },
+  "malakoff-humanis": {
+    "name": "Malakoff Humanis"
+  },
+  "marianne-formation": {
+    "name": "Marianne Formation"
+  },
+  "match-group": {
+    "name": "Match Group"
+  },
+  "mcdonalds": {
+    "name": "McDonald's Corporation"
+  },
+  "meta": {
+    "name": "Meta",
+    "enforcement_aliases": [
+      "Meta Platforms Ireland Limited",
+      "Meta Platforms, Inc."
+    ]
+  },
+  "microsoft": {
+    "name": "Microsoft"
+  },
+  "mihoyo": {
+    "name": "MiHoYo Co."
+  },
+  "ministere-enseignement-superieur-recherche": {
+    "name": "Ministère de l'Enseignement Supérieur et de la Recherche (MESR)"
+  },
+  "ministere-interieur": {
+    "name": "Ministère de l'Intérieur (ANTS)"
+  },
+  "ministere-sports-jeunesse-vie-associative": {
+    "name": "Ministère des Sports, de la Jeunesse et de la vie associative"
+  },
+  "mozilla": {
+    "name": "Mozilla Foundation"
+  },
+  "mulliez": {
+    "name": "Association familiale Mulliez"
+  },
+  "nintendo": {
+    "name": "Nintendo Co., Ltd."
+  },
+  "ocean-pink": {
+    "name": "OCEAN PINK"
+  },
+  "openai": {
+    "name": "OpenAI"
+  },
+  "paypal": {
+    "name": "PayPal Holdings, Inc."
+  },
+  "pdd-holdings": {
+    "name": "PDD Holdings Inc."
+  },
+  "pinterest": {
+    "name": "Pinterest Inc."
+  },
+  "plesio": {
+    "name": "Plesio"
+  },
+  "point-vision": {
+    "name": "Groupe Point Vision"
+  },
+  "proton": {
+    "name": "Proton AG"
+  },
+  "ratp": {
+    "name": "Groupe RATP",
+    "enforcement_aliases": [
+      "Régie autonome des transports parisiens"
+    ]
+  },
+  "recruit-holdings": {
+    "name": "Recruit Holdings Co. Ltd."
+  },
+  "region-occitanie": {
+    "name": "Région Occitanie / Pyrénées-Méditerranée"
+  },
+  "resonantes": {
+    "name": "Association Résonantes"
+  },
+  "revolut": {
+    "name": "Revolut Group Holdings Ltd"
+  },
+  "reworld-media": {
+    "name": "Reworld Media"
+  },
+  "rn-chidakashi": {
+    "name": "RN Chidakashi Technologies Pvt. Ltd."
+  },
+  "salesforce": {
+    "name": "Salesforce"
+  },
+  "savvy-games": {
+    "name": "Savvy Games Group"
+  },
+  "schwarz": {
+    "name": "Groupe Schwarz"
+  },
+  "signal": {
+    "name": "Signal Messenger LLC"
+  },
+  "silver-lake": {
+    "name": "Silver Lake"
+  },
+  "snap": {
+    "name": "Snap Inc."
+  },
+  "sncf": {
+    "name": "SNCF"
+  },
+  "societe-generale": {
+    "name": "Société Générale"
+  },
+  "sony": {
+    "name": "Sony"
+  },
+  "spark-networks": {
+    "name": "Spark Networks"
+  },
+  "spotify": {
+    "name": "Spotify Technology S.A."
+  },
+  "suno": {
+    "name": "Suno"
+  },
+  "synapse": {
+    "name": "Synapse"
+  },
+  "synfonium": {
+    "name": "Synfonium"
+  },
+  "take-two": {
+    "name": "Take-Two Interactive Software, Inc."
+  },
+  "tedco": {
+    "name": "Ted&Co SAS"
+  },
+  "tencent": {
+    "name": "Tencent"
+  },
+  "tf1": {
+    "name": "Groupe TF1"
+  },
+  "the-knot-worldwide": {
+    "name": "The Knot Worldwide"
+  },
+  "the-sorority-foundation": {
+    "name": "Association THE SORORITY FOUNDATION"
+  },
+  "uber": {
+    "name": "Uber Technologies, Inc."
+  },
+  "united-b": {
+    "name": "United.b group"
+  },
+  "urssaf": {
+    "name": "Urssaf Caisse nationale (Acoss)"
+  },
+  "valve": {
+    "name": "Valve"
+  },
+  "voodoo": {
+    "name": "Voodoo"
+  },
+  "vtech": {
+    "name": "VTech Holdings Limited"
+  },
+  "wandersafe": {
+    "name": "WanderSafe Pty Ltd"
+  },
+  "webtorrent": {
+    "name": "WebTorrent, LLC"
+  },
+  "wizz-air": {
+    "name": "Wizz Air Holdings Plc"
+  },
+  "x-corp": {
+    "name": "X Corp"
+  },
+  "zoom": {
+    "name": "Zoom Video Communications"
+  }
+}

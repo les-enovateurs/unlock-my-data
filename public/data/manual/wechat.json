@@ -2,8 +2,7 @@
   "name": "WeChat",
   "logo": "/img/logos/wechat.webp",
   "country_code": "cn",
-  "belongs_to_group": true,
-  "group_name": "Tencent",
+  "group": "tencent",
   "contacts": [
     {
       "type": "email",

@@ -16,8 +16,7 @@ Below are the fields with explanations:
 | `nationality`                    | Nationality of the company (e.g., `Américaine`).                                                                |
 | `country_name`                   | Country where the company is based.                                                                             |
 | `country_code`                   | ISO country code (e.g., `us`).                                                                                  |
-| `belongs_to_group`               | Boolean: does the company belong to a group? (`true` or `false`)                                                |
-| `group_name`                     | Name of the parent group, if applicable.                                                                        |
+| `group`                          | Slug of the group that controls the service, taken from `public/data/groups.json`. Leave out if independent. |
 | `permissions`                    | Data access permissions required or granted. Don't update it manually, we have dedicated script to this         |
 | `contacts`                       | List of GDPR contacts: `type` (`email` or `postal`), `value`, `purposes` (`export` and/or `delete`), optional `comment_fr` / `comment_en`. |
 | `easy_access_data`               | Information about easy access to data (if any).                                                                 |
@@ -98,8 +97,7 @@ Below are the fields with explanations:
      "nationality": "",
      "country_name": "",
      "country_code": "",
-     "belongs_to_group": false,
-     "group_name": "",
+     "group": "",
      "Applications": "",
      "permissions": "",
      "contacts": [

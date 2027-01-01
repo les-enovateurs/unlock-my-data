@@ -2,8 +2,7 @@
   "name": "SNCF Connect",
   "logo": "/img/logos/sncf-connect.webp",
   "country_code": "fr",
-  "belongs_to_group": true,
-  "group_name": "SNCF",
+  "group": "sncf",
   "contacts": [
     {
       "type": "email",

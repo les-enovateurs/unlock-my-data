@@ -2,8 +2,7 @@
   "name": "WhatsApp",
   "logo": "/img/logos/whatsapp.webp",
   "country_code": "us",
-  "belongs_to_group": true,
-  "group_name": "Meta",
+  "group": "meta",
   "easy_access_data": 2,
   "need_id_card": false,
   "details_required_documents_fr": "Etre connecté",
@@ -49,9 +48,5 @@
   "privacy_policy_url_fr": "https://www.whatsapp.com/legal/privacy-policy-eea?lang=fr_FR",
   "enforcement_aliases": [
     "WhatsApp Ireland Ltd."
-  ],
-  "enforcement_group_aliases": [
-    "Meta Platforms Ireland Limited",
-    "Meta Platforms, Inc."
   ]
 }

@@ -2,8 +2,7 @@
   "name": "Inovie Labosud",
   "logo": "/img/logos/groupe-inovie-labosud.webp",
   "country_code": "fr",
-  "belongs_to_group": true,
-  "group_name": "Ardian",
+  "group": "ardian",
   "contacts": [
     {
       "type": "email",

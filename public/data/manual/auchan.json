@@ -2,8 +2,7 @@
   "name": "Auchan",
   "logo": "/img/logos/auchan.webp",
   "country_code": "fr",
-  "belongs_to_group": true,
-  "group_name": "Association familiale Mulliez",
+  "group": "mulliez",
   "contacts": [
     {
       "type": "email",

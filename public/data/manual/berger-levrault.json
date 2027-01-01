@@ -2,7 +2,6 @@
   "name": "Berger-Levrault",
   "logo": "/img/logos/berger-levrault.webp",
   "country_code": "fr",
-  "belongs_to_group": true,
   "contacts": [
     {
       "type": "postal",
@@ -76,7 +75,7 @@
   ],
   "updated_by": "Charlotte L",
   "updated_at": "2026-12-06",
-  "group_name": "BL Holding",
+  "group": "bl-holding",
   "details_required_documents_en": "proof of identity",
   "address_export": "Berger‑Levrault, Direction juridique, 64 rue Jean Rostand, 31670 Labège",
   "transfer_destination_countries": [

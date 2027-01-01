@@ -2,8 +2,7 @@
   "name": "RATP Smart System",
   "logo": "/img/logos/ratp-smart-system.webp",
   "country_code": "fr",
-  "belongs_to_group": true,
-  "group_name": "Groupe RATP",
+  "group": "ratp",
   "contacts": [
     {
       "type": "email",
@@ -42,8 +41,5 @@
   },
   "details_required_documents_en": "Last name, first name, email address, ID card",
   "response_delay_en": "1 mont in accordance with the GDPR",
-  "privacy_policy_quote_en": "RATP is committed to processing your data within the European Economic Area, in which the protection of your data is governed by the GDPR. This requirement is reflected in the choice of its service providers. Nevertheless, in the context of the use of certain tools, personal data may be transferred outside this area.",
-  "enforcement_group_aliases": [
-    "Régie autonome des transports parisiens"
-  ]
+  "privacy_policy_quote_en": "RATP is committed to processing your data within the European Economic Area, in which the protection of your data is governed by the GDPR. This requirement is reflected in the choice of its service providers. Nevertheless, in the context of the use of certain tools, personal data may be transferred outside this area."
 }

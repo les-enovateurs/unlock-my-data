@@ -2,7 +2,6 @@
   "name": "ASOS",
   "logo": "/img/logos/asos.webp",
   "country_code": "gb",
-  "belongs_to_group": false,
   "contacts": [
     {
       "type": "email",

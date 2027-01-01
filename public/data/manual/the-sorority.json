@@ -2,8 +2,7 @@
   "name": "The Sorority",
   "logo": "/img/logos/the-sorority.webp",
   "country_code": "fr",
-  "belongs_to_group": true,
-  "group_name": "Association THE SORORITY FOUNDATION",
+  "group": "the-sorority-foundation",
   "contacts": [
     {
       "type": "email",

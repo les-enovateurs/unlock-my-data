@@ -2,8 +2,7 @@
   "name": "Boulanger",
   "logo": "/img/logos/boulanger.webp",
   "country_code": "fr",
-  "belongs_to_group": true,
-  "group_name": "United. b group",
+  "group": "united-b",
   "contacts": [
     {
       "type": "email",

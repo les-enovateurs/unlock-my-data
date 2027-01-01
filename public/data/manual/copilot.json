@@ -2,8 +2,7 @@
   "name": "Copilot",
   "logo": "/img/logos/copilot.webp",
   "country_code": "us",
-  "belongs_to_group": true,
-  "group_name": "Microsoft Corporation",
+  "group": "microsoft",
   "contacts": [
     {
       "type": "email",

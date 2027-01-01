@@ -16,8 +16,7 @@ Voici la liste des champs et leur explication :
 | `nationality`                    | Nationalité de l’entreprise (ex. : `Américaine`).                                                                                   |
 | `country_name`                   | Pays où se trouve le siège de l’entreprise.                                                                                         |
 | `country_code`                   | Code pays ISO (ex. : `us`).                                                                                                         |
-| `belongs_to_group`               | Booléen : l’entreprise appartient-elle à un groupe ? (`true` ou `false`)                                                            |
-| `group_name`                     | Nom du groupe parent, si applicable.                                                                                                |
+| `group`                          | Slug du groupe qui contrôle le service, pris dans `public/data/groups.json`. À omettre si le service est indépendant. |
 | `permissions`                    | Permissions d’accès aux données demandées ou accordées. NE PAS METTRE A JOUR MANUELLEMENT / SCRIPT D'AUTOMATISATION EXISTANT        |
 | `contacts`                       | Liste des contacts RGPD : `type` (`email` ou `postal`), `value`, `purposes` (`export` et/ou `delete`), `comment_fr` / `comment_en` facultatifs. |
 | `easy_access_data`               | Infos concernant un accès facilité aux données, si existant.                                                                        |
@@ -113,8 +112,7 @@ Voici la liste des champs et leur explication :
      "nationality": "",
      "country_name": "",
      "country_code": "",
-     "belongs_to_group": false,
-     "group_name": "",
+     "group": "",
      "permissions": "",
      "contacts": [
        { "type": "email", "value": "dpo@example.com", "purposes": ["export", "delete"] }

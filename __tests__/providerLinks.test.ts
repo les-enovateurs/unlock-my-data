@@ -1,4 +1,4 @@
-import { breachProvider, servicesByProvider, servicesHitThrough } from "@/components/company/providerLinks";
+import { breachProvider, servicesByGroup, servicesByProvider, servicesHitThrough } from "@/components/company/providerLinks";
 
 const providers = { yotpo: { name: "Yotpo" }, maileva: { name: "Maileva", service: "maileva" } };
 const affected = servicesByProvider({
@@ -22,4 +22,13 @@ test("a breach names its provider and the other services hit there", () => {
 test("a provider's own fiche lists the services hit through it", () => {
     expect(servicesHitThrough("maileva", providers, affected)).toEqual([{ slug: "sia", name: "Sia" }]);
     expect(servicesHitThrough("ikea", providers, affected)).toEqual([]);
+});
+
+test("lists the published services of each group, by name", () => {
+    expect(servicesByGroup({
+        waze: { name: "Waze", group: "google" },
+        gmail: { name: "Gmail", group: "google" },
+        hidden: { name: "Hidden", group: "google", status: "draft" },
+        vinted: { name: "Vinted" },
+    })).toEqual({ google: [{ slug: "gmail", name: "Gmail" }, { slug: "waze", name: "Waze" }] });
 });

@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import Ajv from 'ajv/dist/2020.js';
 import addFormats from 'ajv-formats';
-import { checkProviders, checkUniqueAppIds, detectLanguage, findPairs } from './check-data.mjs';
+import { checkGroups, checkProviders, checkUniqueAppIds, detectLanguage, findPairs } from './check-data.mjs';
 
 test('detectLanguage', () => {
   assert.equal(detectLanguage('Vous pouvez demander la suppression de vos données par email'), 'fr');
@@ -57,6 +57,12 @@ test('checkProviders flags unknown providers and missing fiches', () => {
     (rule, where) => found.push(where),
   );
   assert.deepEqual(found, ['macif: almeris', 'maileva: maileva']);
+});
+
+test('checkGroups flags a group missing from groups.json', () => {
+  const found = [];
+  checkGroups({ gmail: { group: 'google' }, waze: { group: 'gogle' }, vinted: {} }, { google: { name: 'Google' } }, (rule, where) => found.push(where));
+  assert.deepEqual(found, ['waze: gogle']);
 });
 
 test('every schema attribute is described', () => {

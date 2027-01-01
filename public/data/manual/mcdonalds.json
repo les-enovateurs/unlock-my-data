@@ -2,8 +2,7 @@
   "name": "McDonald's",
   "logo": "/img/logos/mcdonalds.webp",
   "country_code": "us",
-  "belongs_to_group": true,
-  "group_name": "McDonald's Corporation",
+  "group": "mcdonalds",
   "contacts": [
     {
       "type": "email",

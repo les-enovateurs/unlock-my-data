@@ -2,8 +2,7 @@
   "name": "Bershka",
   "logo": "/img/logos/bershka.webp",
   "country_code": "es",
-  "belongs_to_group": true,
-  "group_name": "Inditex",
+  "group": "inditex",
   "contacts": [
     {
       "type": "email",

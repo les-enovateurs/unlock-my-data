@@ -2,7 +2,6 @@
   "name": "Delko",
   "logo": "/img/logos/delko.webp",
   "country_code": "fr",
-  "belongs_to_group": false,
   "contacts": [
     {
       "type": "email",

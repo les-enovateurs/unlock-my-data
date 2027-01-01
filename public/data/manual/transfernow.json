@@ -2,8 +2,7 @@
   "name": "TransferNow",
   "logo": "/img/logos/transfernow.webp",
   "country_code": "fr",
-  "belongs_to_group": false,
-  "group_name": "Highsens",
+  "group": "highsens",
   "contacts": [
     {
       "type": "email",

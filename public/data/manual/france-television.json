@@ -2,8 +2,7 @@
   "name": "France Télévision",
   "logo": "/img/logos/france-television.webp",
   "country_code": "fr",
-  "belongs_to_group": true,
-  "group_name": "France Télévisions",
+  "group": "france-televisions",
   "contacts": [
     {
       "type": "email",

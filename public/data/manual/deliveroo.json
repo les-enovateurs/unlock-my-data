@@ -2,8 +2,7 @@
   "name": "Deliveroo",
   "logo": "/img/logos/deliveroo.webp",
   "country_code": "gb",
-  "belongs_to_group": true,
-  "group_name": "DoorDash",
+  "group": "doordash",
   "contacts": [
     {
       "type": "email",

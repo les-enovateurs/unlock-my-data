@@ -2,8 +2,7 @@
   "name": "Loona",
   "logo": "/img/logos/loona.webp",
   "country_code": "cn",
-  "belongs_to_group": true,
-  "group_name": "Beijing KEYi Technology Co., Ltd.",
+  "group": "keyi-technology",
   "contacts": [
     {
       "type": "email",
@@ -32,7 +31,7 @@
   "privacy_policy_url_fr": "https://loonaweb.keyirobot.cn/web/protocol/index?lan=fr",
   "review": [
     {
-      "field": "group_name",
+      "field": "group",
       "message": "La politique ne donne ni forme juridique, ni adresse, ni pays : seul « KEYi Tech » apparaît, avec un numéro +1 (201) 977-8886. La page LinkedIn de l'entreprise (https://www.linkedin.com/company/loonaofficial/about/, relevée le 2026-09-18) déclare un siège principal aux États-Unis — 8 The Green, Dover, Delaware 19901, adresse de domiciliation — et date la fondation de KEYi Technology à Pékin en 2014, pour la recherche sur les servo-actionneurs à couple élevé (origine du robot ClicBot). Fiche laissée en nationalité chinoise : l'activité et les sous-traitants relevés dans l'application sont chinois.",
       "reviewer_name": "Jérémy Pastouret",
       "timestamp": "2026-09-18T00:00:00.000Z",

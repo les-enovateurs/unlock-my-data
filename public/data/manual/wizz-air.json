@@ -2,8 +2,7 @@
   "name": "Wizz Air",
   "logo": "/img/logos/wizz-air.webp",
   "country_code": "hu",
-  "belongs_to_group": true,
-  "group_name": "Wizz Air Holdings Plc",
+  "group": "wizz-air",
   "easy_access_data": 4,
   "need_id_card": false,
   "privacy_policy_url_en": "https://www.wizzair.com/cms/api/docs/default-source/downloadable-documents/privacy-notices/wizz-air---customer-privacy-notice---5-october-2026.pdf",
@@ -49,7 +48,7 @@
       "resolved": false
     },
     {
-      "field": "belongs_to_group",
+      "field": "group",
       "message": "À vérifier : Indigo Partners est un actionnaire (fonds d'investissement), pas la maison mère. La société cotée qui chapeaute la compagnie est Wizz Air Holdings Plc.",
       "reviewer_name": "wassym",
       "timestamp": "2026-11-24T18:27:01.505Z",

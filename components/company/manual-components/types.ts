@@ -14,8 +14,7 @@ export type EntrepriseData = {
     name: string;
     logo?: string;
     country_code: string;
-    belongs_to_group?: boolean;
-    group_name?: string;
+    group?: string;
     contacts?: ServiceContact[];
     easy_access_data?: string;
     need_id_card?: boolean;

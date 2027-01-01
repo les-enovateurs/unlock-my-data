@@ -2,7 +2,6 @@
   "name": "Bluesky Social, PBC",
   "logo": "/img/logos/bluesky.webp",
   "country_code": "us",
-  "belongs_to_group": false,
   "contacts": [
     {
       "type": "email",

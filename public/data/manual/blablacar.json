@@ -2,8 +2,7 @@
   "name": "Blablacar",
   "logo": "/img/logos/blablacar.webp",
   "country_code": "fr",
-  "belongs_to_group": true,
-  "group_name": "Comuto",
+  "group": "comuto",
   "contacts": [
     {
       "type": "email",

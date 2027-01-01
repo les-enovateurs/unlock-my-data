@@ -5,6 +5,7 @@ import path from 'node:path';
 import slugs from '../../public/data/manual/slugs.json';
 import servicesData from '../../public/data/services.json';
 import providersData from '../../public/data/providers.json';
+import { groupNameOf } from '@/lib/groups';
 import publishedQuotes from '../../public/data/policy-analysis/_quotes.json';
 import publishedHistory from '../../public/data/policy-analysis/_history.json';
 import { notFound } from 'next/navigation';
@@ -43,7 +44,7 @@ import FicheAvancee, {
     FicheVulnerability
 } from './FicheAvancee';
 import { mergeBreaches } from './ficheBreaches';
-import { breachProvider, servicesByProvider, servicesHitThrough, type Providers, type ServiceLink } from './providerLinks';
+import { breachProvider, servicesByGroup, servicesByProvider, servicesHitThrough, type Providers, type ServiceLink } from './providerLinks';
 import { FICHE_TAB_LABELS, ficheHref, ficheTabIds, type FicheTabId } from './ficheTabs';
 import type { ReviewSidecar } from '@/components/review/reviewTypes';
 import { contactsFor } from '@/lib/contacts';
@@ -149,13 +150,18 @@ async function loadJsonFile<T>(relativePath: string): Promise<T | null> {
 
 const providers: Providers = providersData;
 
-let affectedServices: Promise<Record<string, ServiceLink[]>> | undefined;
+type LinkedServices = Record<'byProvider' | 'byGroup', Record<string, ServiceLink[]>>;
+
+let linkedServices: Promise<LinkedServices> | undefined;
 
 /** Reads every fiche, so once per build worker rather than once per page. */
-function loadAffectedServices() {
-    affectedServices ??= Promise.all(slugs.map(async ({ slug }) => [slug, await getEntrepriseData(slug)] as const))
-        .then((fiches) => servicesByProvider(Object.fromEntries(fiches.flatMap(([slug, f]) => (f ? [[slug, f]] : [])))));
-    return affectedServices;
+function loadLinkedServices() {
+    linkedServices ??= Promise.all(slugs.map(async ({ slug }) => [slug, await getEntrepriseData(slug)] as const))
+        .then((entries) => {
+            const fiches = Object.fromEntries(entries.flatMap(([slug, f]) => (f ? [[slug, f]] : [])));
+            return { byProvider: servicesByProvider(fiches), byGroup: servicesByGroup(fiches) };
+        });
+    return linkedServices;
 }
 
 export default async function Manual({ slug, lang = 'fr', tab = 'ess' }: { slug: string, lang: string, tab?: FicheTabId }) {
@@ -433,7 +439,7 @@ export async function buildFicheProps(slug: string, lang: string): Promise<Fiche
     } : null;
 
     /* ---- Breaches: Have I Been Pwned, Bonjour la Fuite, contributor reports ---- */
-    const affected = await loadAffectedServices();
+    const { byProvider: affected, byGroup } = await loadLinkedServices();
     const breaches = mergeBreaches(entreprise.name, lang, await getBreachData(slug),
         entreprise.data_breaches, entreprise.leaks, stripHtml,
         (key) => breachProvider(key, slug, providers, affected));
@@ -521,8 +527,8 @@ export async function buildFicheProps(slug: string, lang: string): Promise<Fiche
         logo: entreprise.logo,
         countryCode: entreprise.country_code,
         countryName: localizedCountry(lang, entreprise.country_code),
-        groupName: entreprise.group_name,
-        belongsToGroup: entreprise.belongs_to_group,
+        groupName: groupNameOf(entreprise.group),
+        groupServices: (byGroup[entreprise.group ?? ''] ?? []).filter((s) => s.slug !== slug),
         createdAt: entreprise.created_at,
         createdBy: entreprise.created_by,
         updatedAt: entreprise.updated_at,

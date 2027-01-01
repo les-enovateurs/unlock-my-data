@@ -2,8 +2,7 @@
   "name": "Nintendo",
   "logo": "/img/logos/nintendo.webp",
   "country_code": "jp",
-  "belongs_to_group": true,
-  "group_name": "Nintendo Co., Ltd.",
+  "group": "nintendo",
   "contacts": [
     {
       "type": "email",

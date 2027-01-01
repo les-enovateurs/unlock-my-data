@@ -1,0 +1,38 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "title": "Groups that control the services (public/data/groups.json)",
+    "description": "Keyed by identifier, the value of `group` in a service file",
+    "type": "object",
+    "propertyNames": {
+        "pattern": "^([a-z0-9]+-)*[a-z0-9]+$"
+    },
+    "additionalProperties": {
+        "type": "object",
+        "properties": {
+            "name": {
+                "description": "Name of the group, as shown on the site",
+                "$ref": "#/$defs/string"
+            },
+            "enforcement_aliases": {
+                "description": "Legal names of the group, as written on enforcementtracker.com. Fines found this way are shown as targeting the group, not its services",
+                "type": "array",
+                "items": {
+                    "$ref": "#/$defs/string"
+                },
+                "minItems": 1,
+                "uniqueItems": true
+            }
+        },
+        "additionalProperties": false,
+        "required": [
+            "name"
+        ]
+    },
+    "$defs": {
+        "string": {
+            "description": "Text without leading or trailing spaces",
+            "type": "string",
+            "pattern": "^\\S(?:[\\s\\S]*\\S)?(?!\\s)$"
+        }
+    }
+}

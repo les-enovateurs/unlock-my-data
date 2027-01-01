@@ -2,8 +2,7 @@
   "name": "LDLC",
   "logo": "/img/logos/ldlc.webp",
   "country_code": "fr",
-  "belongs_to_group": true,
-  "group_name": "Groupe LDLC",
+  "group": "ldlc",
   "contacts": [
     {
       "type": "email",

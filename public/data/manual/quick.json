@@ -2,7 +2,6 @@
   "name": "Quick",
   "logo": "/img/logos/quick.webp",
   "country_code": "us",
-  "belongs_to_group": true,
   "contacts": [
     {
       "type": "email",
@@ -76,7 +75,7 @@
       "manual_contributor": "wassym"
     }
   ],
-  "group_name": "Fond d'investissement H.I.G Capital ( rachat de l'enseigne en 2021 au Groupe Bertrand)",
+  "group": "hig-capital",
   "address_export": "QUICK GESTION  Service Juridique – Données Personnelles   45, avenue Victor Hugo, Bâtiment 264  93300 Aubervilliers",
   "privacy_policy_quote_en": "We do not transfer your data outside the European Union, except in situations where it is necessary to respond to your request or provide you with the requested services. Only in such cases may your personal data be transferred outside the European Union \\[...]",
   "transfer_destination_countries": [

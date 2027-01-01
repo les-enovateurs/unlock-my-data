@@ -2,8 +2,7 @@
   "name": "Parcoursup",
   "logo": "/img/logos/parcoursup.webp",
   "country_code": "fr",
-  "belongs_to_group": true,
-  "group_name": "Ministère de l'Enseignement Supérieur et de la Recherche (MESR)",
+  "group": "ministere-enseignement-superieur-recherche",
   "contacts": [
     {
       "type": "email",

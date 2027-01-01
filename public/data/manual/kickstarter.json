@@ -2,7 +2,6 @@
   "name": "Kickstarter",
   "logo": "/img/logos/kickstarter.webp",
   "country_code": "us",
-  "belongs_to_group": false,
   "contacts": [
     {
       "type": "email",

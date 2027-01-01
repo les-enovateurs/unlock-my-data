@@ -2,7 +2,6 @@
   "name": "Zalando",
   "logo": "/img/logos/zalando.webp",
   "country_code": "de",
-  "belongs_to_group": false,
   "contacts": [
     {
       "type": "email",

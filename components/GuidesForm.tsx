@@ -90,7 +90,7 @@ export default function GuidesForm({ lang }: GuidesFormProps) {
     const [showConfirmModal, setShowConfirmModal] = useState(false);
 
     // Parent group info
-    const [parentGroup, setParentGroup] = useState<{ name: string, slug: string } | null>(null);
+    const [parentGroup, setParentGroup] = useState<string | null>(null);
 
     // Helper to get guide paths
     const getPaths = (slug: string, type: GuideType, target?: Service | null, fullData?: any) => {
@@ -176,13 +176,8 @@ export default function GuidesForm({ lang }: GuidesFormProps) {
                     const data = await response.json();
                     setFullServiceData(data);
                     
-                    if (data.belongs_to_group && data.group_name) {
-                        const knownGroups = ["google", "meta", "microsoft", "apple", "amazon"];
-                        const matchedGroup = knownGroups.find(g => data.group_name.toLowerCase().includes(g));
-                        if (matchedGroup) {
-                            setParentGroup({ name: data.group_name, slug: matchedGroup });
-                        }
-                    }
+                    // Guides shared by a whole group live in cleanup/<group>/.
+                    setParentGroup(data.group ?? null);
                 }
             } catch (err) {
                 console.warn("Could not load service data");
@@ -252,8 +247,8 @@ export default function GuidesForm({ lang }: GuidesFormProps) {
                 // 2. If BOTH guides missing and parent exists, attempt fallback (Cleanup only)
                 if (guideType !== "migration" && parentGroup && !frOk && !enOk) {
                     const parentPaths = {
-                        fr: `/data/cleanup/${parentGroup.slug}/${guideType}.fr.md`,
-                        en: `/data/cleanup/${parentGroup.slug}/${guideType}.en.md`
+                        fr: `/data/cleanup/${parentGroup}/${guideType}.fr.md`,
+                        en: `/data/cleanup/${parentGroup}/${guideType}.en.md`
                     };
                     const [pResFr, pResEn] = await Promise.all([
                         fetch(parentPaths.fr),
@@ -262,7 +257,7 @@ export default function GuidesForm({ lang }: GuidesFormProps) {
 
                     if (pResFr.ok || pResEn.ok) {
                         // Switch to parent service automatically
-                        const groupService = (allServices as unknown as Service[]).find(s => s.slug === parentGroup.slug);
+                        const groupService = (allServices as unknown as Service[]).find(s => s.slug === parentGroup);
                         if (groupService) {
                             setOriginService(groupService);
                             return; // The useEffect will re-run with the parent service

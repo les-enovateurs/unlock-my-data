@@ -7,6 +7,7 @@ const read = (p: string) => JSON.parse(fs.readFileSync(path.join(DATA, p), "utf8
 const readIfAny = (p: string) => (fs.existsSync(path.join(DATA, p)) ? read(p) : {});
 
 const services: { slug: string; name: string; country_code?: string; last_update_breach?: string | null; alternatives?: string[] }[] = read("services.json");
+const groups: Record<string, { name: string }> = read("groups.json");
 const enforcement = read("enforcement/index-by-slug.json");
 
 const models: Record<string, VerdictInput> = {};
@@ -16,7 +17,7 @@ for (const s of services) {
         name: s.name,
         countryCode: s.country_code,
         lastBreach: s.last_update_breach,
-        groupName: manual.group_name,
+        groupName: groups[manual.group]?.name,
         outsideEuStorage: manual.outside_eu_storage,
         sanctionedByCnil: manual.sanctioned_by_cnil,
         trackers: readIfAny(`compare/${s.slug}.json`).trackers,
@@ -24,7 +25,7 @@ for (const s of services) {
     });
 }
 
-test("Amazon counts as a tech giant even without a parent group", () => {
+test("Amazon counts as a tech giant", () => {
     expect(models.amazon.bigTech).toBe(true);
 });
 

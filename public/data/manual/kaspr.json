@@ -2,8 +2,7 @@
   "name": "Kaspr",
   "logo": "/img/logos/kaspr.webp",
   "country_code": "fr",
-  "belongs_to_group": true,
-  "group_name": "Cognism",
+  "group": "cognism",
   "contacts": [
     {
       "type": "email",

@@ -2,8 +2,7 @@
   "name": "Maiia",
   "logo": "/img/logos/maiia.webp",
   "country_code": "fr",
-  "belongs_to_group": true,
-  "group_name": "Cegedim Santé",
+  "group": "cegedim-sante",
   "contacts": [
     {
       "type": "email",

@@ -2,8 +2,7 @@
   "name": "Miko",
   "logo": "/img/logos/miko.webp",
   "country_code": "in",
-  "belongs_to_group": true,
-  "group_name": "RN Chidakashi Technologies Pvt. Ltd.",
+  "group": "rn-chidakashi",
   "contacts": [
     {
       "type": "email",
@@ -38,7 +37,7 @@
   "privacy_policy_url_fr": "https://miko.ai/pages/privacy-policy",
   "review": [
     {
-      "field": "group_name",
+      "field": "group",
       "message": "RN Chidakashi Technologies Pvt. Ltd., Flat No. 4, Plot No. 82, Stambhtirth, Rafi Ahmed Kidwai Marg, Wadala (West), Mumbai 400031, Inde. Téléphone indiqué dans la politique : +1 415 854 5954 (numéro américain). Source : politique de confidentialité, section IX, relevée le 2026-09-18.",
       "reviewer_name": "Jérémy Pastouret",
       "timestamp": "2026-09-18T00:00:00.000Z",

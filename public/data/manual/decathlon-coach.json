@@ -2,8 +2,7 @@
   "name": "Decathlon coach",
   "logo": "/img/logos/decathlon-coach.webp",
   "country_code": "fr",
-  "belongs_to_group": true,
-  "group_name": "DECATHLON SE",
+  "group": "decathlon",
   "contacts": [
     {
       "type": "email",

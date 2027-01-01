@@ -2,8 +2,7 @@
   "name": "Pinterest",
   "logo": "/img/logos/pinterest.webp",
   "country_code": "us",
-  "belongs_to_group": true,
-  "group_name": "Pinterest Inc.",
+  "group": "pinterest",
   "contacts": [
     {
       "type": "email",

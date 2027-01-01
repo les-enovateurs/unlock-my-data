@@ -2,7 +2,6 @@
   "name": "JetBrains",
   "logo": "/img/logos/jetbrains.webp",
   "country_code": "cz",
-  "belongs_to_group": false,
   "contacts": [
     {
       "type": "email",

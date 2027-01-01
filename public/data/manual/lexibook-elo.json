@@ -2,8 +2,7 @@
   "name": "Lexibook ELO A.I.",
   "logo": "/img/logos/lexibook-elo.webp",
   "country_code": "fr",
-  "belongs_to_group": true,
-  "group_name": "Lexibook SA",
+  "group": "lexibook",
   "contacts": [
     {
       "type": "email",
@@ -41,7 +40,7 @@
   "privacy_policy_url_fr": "https://qin.tuyacn.com/app-agreement/auto/1420969975/latest/1/2/smart/app/package/1420969975/privacyUrl_1759482460436.html",
   "review": [
     {
-      "field": "group_name",
+      "field": "group",
       "message": "Lexibook SA, 6 avenue des Andes, bâtiment 11, 91940 Les Ulis — 323 036 921 RCS Evry, capital 3 412 909,50 €. Source : https://lexibook.ai/policies/legal-notice (relevé le 2026-09-18).",
       "reviewer_name": "Jérémy Pastouret",
       "timestamp": "2026-09-18T00:00:00.000Z",

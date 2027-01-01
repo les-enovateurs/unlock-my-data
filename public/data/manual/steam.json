@@ -2,8 +2,7 @@
   "name": "Steam",
   "logo": "/img/logos/steam.webp",
   "country_code": "us",
-  "belongs_to_group": true,
-  "group_name": "Valve",
+  "group": "valve",
   "contacts": [
     {
       "type": "email",

@@ -2,8 +2,7 @@
   "name": "Sofinco",
   "logo": "/img/logos/sofinco.webp",
   "country_code": "fr",
-  "belongs_to_group": true,
-  "group_name": "CA Consumer Finance (Groupe Crédit Agricole)",
+  "group": "credit-agricole",
   "contacts": [
     {
       "type": "email",

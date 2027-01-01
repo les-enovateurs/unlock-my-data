@@ -2,7 +2,7 @@
   "name": "Proton Mail",
   "logo": "/img/logos/proton-mail.webp",
   "country_code": "ch",
-  "belongs_to_group": false,
+  "group": "proton",
   "easy_access_data": 5,
   "need_id_card": false,
   "details_required_documents_fr": "Aucun",

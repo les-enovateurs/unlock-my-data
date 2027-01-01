@@ -2,8 +2,7 @@
   "name": "Ted&Co",
   "logo": "/img/logos/tedco.webp",
   "country_code": "fr",
-  "belongs_to_group": true,
-  "group_name": "Ted&Co SAS",
+  "group": "tedco",
   "contacts": [
     {
       "type": "email",
@@ -33,7 +32,7 @@
   "privacy_policy_quote_en": "Operational cloud data retention is limited to seven (7) days.",
   "review": [
     {
-      "field": "group_name",
+      "field": "group",
       "message": "TED&CO, SAS, SIREN 989 461 215, créée le 2025-07-17, siège 100 rue Saint-Dominique 75007 Paris, code NAF 71.12B (ingénierie). Source : recherche-entreprises.api.gouv.fr, relevé le 2026-12-12. Même adresse dans la politique (section 1) et dans les données structurées de tedco.ai. Fondateurs non relevés.",
       "resolved": false,
       "reviewer_name": "Jérémy Pastouret",

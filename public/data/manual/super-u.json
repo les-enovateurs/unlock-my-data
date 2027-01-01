@@ -2,8 +2,7 @@
   "name": "Super U",
   "logo": "/img/logos/super-u.webp",
   "country_code": "fr",
-  "belongs_to_group": true,
-  "group_name": "Coopérative U",
+  "group": "cooperative-u",
   "contacts": [
     {
       "type": "email",

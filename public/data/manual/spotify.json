@@ -2,8 +2,7 @@
   "name": "Spotify",
   "logo": "/img/logos/spotify.webp",
   "country_code": "se",
-  "belongs_to_group": true,
-  "group_name": "Spotify Technology S.A.",
+  "group": "spotify",
   "contacts": [
     {
       "type": "email",

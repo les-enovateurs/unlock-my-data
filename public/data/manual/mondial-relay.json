@@ -2,8 +2,7 @@
   "name": "Mondial Relay",
   "logo": "/img/logos/mondial-relay.webp",
   "country_code": "pl",
-  "belongs_to_group": true,
-  "group_name": "InPost",
+  "group": "inpost",
   "contacts": [
     {
       "type": "email",

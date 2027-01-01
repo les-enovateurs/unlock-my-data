@@ -2,8 +2,7 @@
   "name": "ProNote",
   "logo": "/img/logos/pronote.webp",
   "country_code": "fr",
-  "belongs_to_group": true,
-  "group_name": "Index Education filiale du Groupe DOCAPOSTE",
+  "group": "la-poste",
   "contacts": [
     {
       "type": "email",

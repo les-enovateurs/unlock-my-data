@@ -2,7 +2,6 @@
   "name": "France Travail",
   "logo": "/img/logos/france-travail.webp",
   "country_code": "fr",
-  "belongs_to_group": false,
   "contacts": [
     {
       "type": "email",

@@ -2,7 +2,6 @@
   "name": "Telegram",
   "logo": "/img/logos/telegram.webp",
   "country_code": "ru",
-  "belongs_to_group": false,
   "contacts": [
     {
       "type": "email",

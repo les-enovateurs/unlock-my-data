@@ -34,8 +34,7 @@
   "updated_by": "Charlotte.L",
   "logo": "/img/logos/mano-mano.webp",
   "country_code": "fr",
-  "belongs_to_group": true,
-  "group_name": "Colibri SAS",
+  "group": "colibri",
   "contacts": [
     {
       "type": "email",

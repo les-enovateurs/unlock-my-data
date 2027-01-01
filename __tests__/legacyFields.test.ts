@@ -35,6 +35,13 @@ describe("renameLegacyFields", () => {
     ]);
   });
 
+  it("turns a known group name into its slug and keeps an unknown one for review", () => {
+    expect(renameLegacyFields({ belongs_to_group: true, group_name: "Meta" })).toEqual({ group: "meta" });
+    expect(renameLegacyFields({ belongs_to_group: true, group_name: "Acme" })).toEqual({ group_name: "Acme" });
+    expect(renameLegacyFields({ group: "google", group_name: "Acme" })).toEqual({ group: "google" });
+    expect(renameLegacyFields({ belongs_to_group: false, group_name: "" })).toEqual({});
+  });
+
   it("leaves a current fiche untouched", () => {
     const fiche = { name: "Umay", data_access_type_fr: "x" };
     expect(renameLegacyFields(fiche)).toEqual(fiche);

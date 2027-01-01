@@ -7,7 +7,7 @@
   ],
   "logo": "/img/logos/amazon.webp",
   "country_code": "us",
-  "belongs_to_group": false,
+  "group": "amazon",
   "contacts": [
     {
       "type": "email",

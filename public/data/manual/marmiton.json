@@ -2,8 +2,7 @@
   "name": "Marmiton",
   "logo": "/img/logos/marmiton.webp",
   "country_code": "fr",
-  "belongs_to_group": true,
-  "group_name": "Reworld Media",
+  "group": "reworld-media",
   "contacts": [
     {
       "type": "email",

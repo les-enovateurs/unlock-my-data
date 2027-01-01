@@ -2,8 +2,7 @@
   "name": "Boursorama",
   "logo": "/img/logos/boursorama.webp",
   "country_code": "fr",
-  "belongs_to_group": true,
-  "group_name": "Société Générale (actionnaire à 100%)",
+  "group": "societe-generale",
   "contacts": [
     {
       "type": "email",

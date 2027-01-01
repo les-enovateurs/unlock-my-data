@@ -2,8 +2,7 @@
   "name": "Duolingo",
   "logo": "/img/logos/duolingo.webp",
   "country_code": "us",
-  "belongs_to_group": true,
-  "group_name": "Duolingo Inc",
+  "group": "duolingo",
   "contacts": [
     {
       "type": "email",

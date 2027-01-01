@@ -2,7 +2,6 @@
   "name": "moodle",
   "logo": "/img/logos/moodle.webp",
   "country_code": "au",
-  "belongs_to_group": false,
   "contacts": [
     {
       "type": "email",

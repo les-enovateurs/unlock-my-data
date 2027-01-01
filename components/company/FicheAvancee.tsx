@@ -14,7 +14,7 @@ import {
     AlertTriangle, ArrowLeft, ArrowRight, Building2, Calendar, Camera, Check,
     ChevronDown, Clock, Compass, Copy, Database,
     Download, ExternalLink, Eye, FileText, Fingerprint, Flag, FolderOpen, Globe, HeartPulse, History, IdCard,
-    Landmark, Lock, Mail, MapPin, Mic, Monitor, Network, PenLine, Radar,
+    Landmark, Layers, Lock, Mail, MapPin, Mic, Monitor, Network, PenLine, Radar,
     Send, Shield, ShieldAlert, ShieldCheck, Smartphone, Trash2,
     Users, X,
 } from "lucide-react";
@@ -215,7 +215,8 @@ export type FicheProps = {
     countryCode?: string;
     countryName?: string;
     groupName?: string;
-    belongsToGroup?: boolean;
+    /** Other published services controlled by the same group. */
+    groupServices: ServiceLink[];
     updatedAt?: string;
     updatedBy?: string;
     lastChangeAt?: string;
@@ -275,6 +276,7 @@ const TR: Record<string, Record<string, string>> = {
     fr: {
         back: "Retour au catalogue",
         group: "Groupe",
+    sameGroup: "Autres services du même groupe",
         getData: "Récupérer mes données",
         exposure: "Mon exposition",
         alternative: "Une alternative ?",
@@ -544,6 +546,7 @@ const TR: Record<string, Record<string, string>> = {
     en: {
         back: "Back to the catalog",
         group: "Group",
+    sameGroup: "Other services from this group",
         getData: "Get my data",
         exposure: "My exposure",
         alternative: "An alternative?",
@@ -2085,8 +2088,11 @@ function TabGouv({ p, t }: { p: FicheProps; t: ReturnType<typeof useT> }) {
             <SecHead title={t("whoTitle")} />
             <div className="umd-card px-6 py-1.5">
                 <div className="umd-cond-row"><Building2 aria-hidden="true" /><span className="umd-cond-label">{t("company")}</span><span className="umd-chip umd-chip-neutral">{p.name}</span></div>
-                {p.belongsToGroup && p.groupName && (
+                {p.groupName && (
                     <div className="umd-cond-row"><Network aria-hidden="true" /><span className="umd-cond-label">{t("group")}</span><span className="umd-chip umd-chip-neutral">{p.groupName}</span></div>
+                )}
+                {p.groupServices.length > 0 && (
+                    <div className="umd-cond-row"><Layers aria-hidden="true" /><span className="umd-cond-label">{t("sameGroup")}</span><span className="text-sm text-right"><ServiceLinks services={p.groupServices} lang={p.lang} /></span></div>
                 )}
                 {p.countryName && (
                     <div className="umd-cond-row"><Flag aria-hidden="true" /><span className="umd-cond-label">{t("countryLabel")}</span><span className="umd-chip umd-chip-neutral">{p.countryName}</span></div>
@@ -2361,7 +2367,7 @@ export default function FicheAvancee({ tab = "ess", ...p }: FicheProps & { tab?:
                 <div className="flex-1 min-w-55">
                     <h1 className="umd-heading-1 !text-[33px]">{p.name}</h1>
                     <p className="text-umd-slate-600 text-[14.5px] m-0 mt-1">
-                        {[p.countryName, p.belongsToGroup && p.groupName ? `${t("group")} ${p.groupName}` : null].filter(Boolean).join(" · ")}
+                        {[p.countryName, p.groupName ? `${t("group")} ${p.groupName}` : null].filter(Boolean).join(" · ")}
                     </p>
                 </div>
             </div>

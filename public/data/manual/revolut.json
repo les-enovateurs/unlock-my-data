@@ -2,8 +2,7 @@
   "name": "Revolut",
   "logo": "/img/logos/revolut.webp",
   "country_code": "gb",
-  "belongs_to_group": true,
-  "group_name": "Revolut Group Holdings Ltd",
+  "group": "revolut",
   "contacts": [
     {
       "type": "email",

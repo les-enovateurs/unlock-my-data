@@ -2,8 +2,7 @@
   "name": "Kiabi",
   "logo": "/img/logos/kiabi.webp",
   "country_code": "fr",
-  "belongs_to_group": true,
-  "group_name": "AFM (Association Familiale Mulliez)",
+  "group": "mulliez",
   "contacts": [
     {
       "type": "email",

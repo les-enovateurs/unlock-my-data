@@ -2,8 +2,7 @@
   "name": "Maileva",
   "logo": "/img/logos/maileva.webp",
   "country_code": "fr",
-  "belongs_to_group": true,
-  "group_name": "Docaposte (groupe La Poste)",
+  "group": "la-poste",
   "contacts": [
     {
       "type": "email",

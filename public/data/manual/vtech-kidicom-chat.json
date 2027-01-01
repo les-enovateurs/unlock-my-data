@@ -2,8 +2,7 @@
   "name": "VTech KidiCom Chat",
   "logo": "/img/logos/vtech-kidicom-chat.webp",
   "country_code": "hk",
-  "belongs_to_group": true,
-  "group_name": "VTech Holdings Limited",
+  "group": "vtech",
   "easy_access_data": 2,
   "need_id_card": false,
   "data_access_via_postal": false,
@@ -35,7 +34,7 @@
   "privacy_policy_url_fr": "https://www.vtech-jouets.com/politique-de-confidentialite",
   "review": [
     {
-      "field": "group_name",
+      "field": "group",
       "message": "VTech Holdings Limited est un groupe d'électronique grand public dont le siège est à Hong Kong (source : Wikipédia). Le responsable de traitement pour l'Europe, nommé en préambule de la politique et dans l'information précontractuelle Data Act (règlement UE 2023/2854) du 31 octobre 2025, est VTech Electronics Europe B.V., PO Box 10042, 6000 GA Weert, Pays-Bas. La fiche retient la nationalité du groupe, pas celle de la filiale de facturation.",
       "reviewer_name": "Jérémy Pastouret",
       "timestamp": "2026-09-18T00:00:00.000Z",

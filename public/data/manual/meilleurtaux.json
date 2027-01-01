@@ -2,7 +2,6 @@
   "name": "Meilleurtaux",
   "logo": "/img/logos/meilleurtaux.webp",
   "country_code": "us",
-  "belongs_to_group": true,
   "contacts": [
     {
       "type": "postal",
@@ -71,7 +70,7 @@
       "manual_contributor": "wassym"
     }
   ],
-  "group_name": "Silver Lake",
+  "group": "silver-lake",
   "updated_by": "Charlotte L",
   "updated_at": "2026-12-06",
   "playstore": {

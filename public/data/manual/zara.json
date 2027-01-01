@@ -2,8 +2,7 @@
   "name": "Zara",
   "logo": "/img/logos/zara.webp",
   "country_code": "es",
-  "belongs_to_group": true,
-  "group_name": "Inditex",
+  "group": "inditex",
   "contacts": [
     {
       "type": "email",
