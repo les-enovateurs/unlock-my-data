@@ -12,6 +12,7 @@ const SITE_URL = "https://unlock-my-data.com";
 const STATIC_PAIRS: [string, string][] = [
     ["/", "/en/"],
     ["/liste-applications/", "/list-app/"],
+    ["/groupes/", "/groups/"],
     ["/supprimer-mes-donnees/", "/delete-my-data/"],
     ["/proteger-mes-donnees/", "/protect-my-data/"],
     ["/nettoyage-numerique/", "/digital-clean-up/"],

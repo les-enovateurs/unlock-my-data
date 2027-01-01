@@ -68,7 +68,7 @@ type NavigationItem = {
 type ContribTab = { name: string; href: string };
 type ContribAction = { name: string; sub: string; icon: LucideIcon; href: string };
 
-const FR_TO_EN_MAPPING: Record<string, string> = {
+export const FR_TO_EN_MAPPING: Record<string, string> = {
     '/liste-applications': '/list-app',
     '/groupes': '/groups',
     '/proteger-mes-donnees': '/protect-my-data',
@@ -151,6 +151,7 @@ export default function Header() {
         {
             name: ht.t("explore"),
             icon: Compass,
+            routes: [isFr ? "/groupes" : "/groups"],
             leaves: [
                 { name: ht.t("catalogApps"), sub: ht.t("catalogAppsSub"), icon: LayoutGrid, href: isFr ? "/liste-applications" : "/list-app" },
                 { name: ht.t("compareServicesPlain"), sub: ht.t("compareServicesSub"), icon: Scale, href: isFr ? "/comparer" : "/compare" },

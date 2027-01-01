@@ -4,7 +4,7 @@ import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { flagEmoji, localizedCountry } from "@/lib/geo/serviceGeo";
-import { Radar, Search, ShieldAlert, ShieldCheck, Sparkles } from "lucide-react";
+import { ArrowRight, Radar, Search, ShieldAlert, ShieldCheck, Sparkles } from "lucide-react";
 import type { PermissionCategoryId } from "@/data/permissionLabels";
 
 export type CatalogService = {
@@ -35,6 +35,7 @@ const TR: Record<string, Record<string, string>> = {
         searchPlaceholder: "Rechercher une application…",
         allCountries: "Tous les pays",
         countryAria: "Filtrer par pays",
+        allGroups: "Tous les groupes",
         found: "services trouvés",
         foundOne: "service trouvé",
         noTracker: "Sans traceur",
@@ -53,6 +54,7 @@ const TR: Record<string, Record<string, string>> = {
         searchPlaceholder: "Search for an application…",
         allCountries: "All countries",
         countryAria: "Filter by country",
+        allGroups: "All groups",
         found: "services found",
         foundOne: "service found",
         noTracker: "No tracker",
@@ -130,9 +132,14 @@ export default function CatalogContent({ lang, services }: Props) {
                 </select>
             </div>
 
-            <p className="text-umd-slate-500 text-sm mb-4">
-                {filtered.length} {filtered.length === 1 ? t("foundOne") : t("found")}
-            </p>
+            <div className="flex flex-wrap items-center justify-between gap-x-4 mb-4">
+                <p className="text-umd-slate-500 text-sm m-0">
+                    {filtered.length} {filtered.length === 1 ? t("foundOne") : t("found")}
+                </p>
+                <Link href={lang === "fr" ? "/groupes" : "/groups"} className="umd-ess-link">
+                    {t("allGroups")}<ArrowRight aria-hidden="true" />
+                </Link>
+            </div>
 
             {/* Phone: one dense row per service instead of a card per screen-width. */}
             <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2 sm:gap-4 list-none p-0 m-0">

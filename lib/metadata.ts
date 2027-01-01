@@ -101,6 +101,17 @@ export function groupMetadata(lang: Lang, group: string): Metadata {
     });
 }
 
+export function groupsIndexMetadata(lang: Lang): Metadata {
+    return localizedMetadata({
+        lang,
+        title: lang === "fr" ? "Tous les groupes : à qui appartiennent vos applications | Unlock My Data" : "All groups: who owns your apps | Unlock My Data",
+        description: lang === "fr"
+            ? "Les groupes qui possèdent plusieurs services de notre catalogue, avec une source publique pour chaque lien."
+            : "The groups that own several services in our catalog, with a public source for each link.",
+        paths: { fr: "/groupes", en: "/groups" },
+    });
+}
+
 export function breadcrumbJsonLd(items: [name: string, path: string][]) {
     return {
         "@context": "https://schema.org",

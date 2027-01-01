@@ -2060,7 +2060,7 @@ function TabGouv({ p, t }: { p: FicheProps; t: ReturnType<typeof useT> }) {
                 <div className="umd-cond-row"><Building2 aria-hidden="true" /><span className="umd-cond-label">{t("company")}</span><span className="umd-chip umd-chip-neutral">{p.name}</span></div>
                 {p.groupName && (
                     <div className="umd-cond-row"><Network aria-hidden="true" /><span className="umd-cond-label">{t("group")}</span>{p.groupPage
-                        ? <Link href={p.groupPage.href} className="umd-chip umd-chip-neutral hover:underline">{p.groupName} · {t("groupSee", { n: p.groupPage.count })}<ChevronRight aria-hidden="true" /></Link>
+                        ? <Link href={p.groupPage.href} className="umd-chip umd-chip-neutral no-underline hover:text-umd-indigo-700">{p.groupName} · {t("groupSee", { n: p.groupPage.count })}<ChevronRight aria-hidden="true" /></Link>
                         : <span className="umd-chip umd-chip-neutral">{p.groupName}</span>}</div>
                 )}
                 {p.countryName && (
@@ -2317,6 +2317,9 @@ export default function FicheAvancee({ tab = "ess", ...p }: FicheProps & { tab?:
     const tabsRef = useRef<HTMLElement>(null);
     useActiveTabInView(tabsRef, ".umd-ftab.active", tab);
 
+    // Some names already hold the word: "Groupe La Poste", "Match Group".
+    const groupLabel = p.groupName && (/\bgroupe?\b/i.test(p.groupName) ? p.groupName : `${t("group")} ${p.groupName}`);
+
     /* `w-full` is load-bearing: this is a flex item of the layout's column
        container, and without an explicit width the tab strip's max-content
        width sizes the whole page, which then scrolls sideways. */
@@ -2336,7 +2339,12 @@ export default function FicheAvancee({ tab = "ess", ...p }: FicheProps & { tab?:
                 <div className="flex-1 min-w-55">
                     <h1 className="umd-heading-1 !text-[33px]">{p.name}</h1>
                     <p className="text-umd-slate-600 text-[14.5px] m-0 mt-1">
-                        {[p.countryName, p.groupName ? `${t("group")} ${p.groupName}` : null].filter(Boolean).join(" · ")}
+                        {p.countryName}{p.countryName && groupLabel && " · "}
+                        {p.groupPage ? (
+                            <Link href={p.groupPage.href} className="font-semibold text-umd-indigo-800 no-underline hover:text-umd-indigo-600">
+                                {groupLabel} · {t("groupSee", { n: p.groupPage.count })}<ChevronRight aria-hidden="true" className="inline h-4 w-4 align-[-3px]" />
+                            </Link>
+                        ) : groupLabel}
                     </p>
                 </div>
             </div>

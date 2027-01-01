@@ -32,11 +32,13 @@ function writeCookie(name: string, value: string, maxAgeSeconds = 60 * 60 * 24 *
 const EN_ROUTE_PREFIXES = [
     '/en',
     '/list-app',
+    '/groups',
     '/protect-my-data',
     '/evaluate-my-risks',
     '/compare',
     '/transfers',
     '/press',
+    '/integrate',
     '/delete-my-data',
     '/digital-clean-up',
     '/contribute',
@@ -53,7 +55,7 @@ function pathStartsWith(path: string, prefix: string): boolean {
     return path === prefix || path.startsWith(prefix + '/')
 }
 
-function detectLangFromPath(path: string): Lang | null {
+export function detectLangFromPath(path: string): Lang | null {
     if (EN_ROUTE_PREFIXES.some((p) => pathStartsWith(path, p))) return 'en'
     return 'fr'
 }
