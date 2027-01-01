@@ -1,8 +1,10 @@
 export type ServiceLink = { slug: string; name: string };
 export type BreachProvider = { name: string; slug?: string; others: ServiceLink[] };
 
+export type GroupProof = { type: "legal" | "technical"; title: string; url: string; quote: string; checked_at: string };
+
 export type Providers = Record<string, { name: string; service?: string }>;
-export type LinkedFiche = { name: string; status?: string; group?: string; leaks?: { provider?: string }[] };
+export type LinkedFiche = { name: string; status?: string; group?: string; group_proofs?: GroupProof[]; leaks?: { provider?: string }[] };
 
 const HIDDEN_STATUSES = new Set(["draft", "changes_requested"]);
 
@@ -23,9 +25,13 @@ function servicesByKey(fiches: Record<string, LinkedFiche>, keysOf: (fiche: Link
 export const servicesByProvider = (fiches: Record<string, LinkedFiche>) =>
     servicesByKey(fiches, (f) => (f.leaks ?? []).map((l) => l.provider));
 
-/** Published services of each group, by group key. */
+/** A shared developer account or certificate is a hint, not proof of control. */
+export const isGroupProven = (fiche: { group_proofs?: GroupProof[] }) =>
+    (fiche.group_proofs ?? []).some((p) => p.type === "legal");
+
+/** Published services whose group is proven, by group key. */
 export const servicesByGroup = (fiches: Record<string, LinkedFiche>) =>
-    servicesByKey(fiches, (f) => [f.group]);
+    servicesByKey(fiches, (f) => [isGroupProven(f) ? f.group : undefined]);
 
 /** What a fiche shows next to a breach that happened at `key`. */
 export function breachProvider(key: string | undefined, currentSlug: string, providers: Providers, affected: Record<string, ServiceLink[]>): BreachProvider | undefined {

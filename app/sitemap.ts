@@ -1,8 +1,8 @@
 import type { MetadataRoute } from "next";
 import services from "@/public/data/services.json";
 import { PUBLISHED_RELEASES } from "@/data/pressReleases";
-import { ficheLastChangeAt, ficheTabStaticParams } from "@/components/company/manual";
-import { ficheHref } from "@/components/company/ficheTabs";
+import { ficheLastChangeAt, ficheTabStaticParams, groupPages } from "@/components/company/manual";
+import { ficheHref, groupHref } from "@/components/company/ficheTabs";
 
 export const dynamic = "force-static";
 
@@ -42,6 +42,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         }
         sitemap.push(...entries([`/supprimer-mes-donnees/${slug}/`, `/delete-my-data/${slug}/`]));
     }
+    for (const { group } of await groupPages()) sitemap.push(...entries([groupHref("fr", group), groupHref("en", group)]));
     for (const { slug, iso } of PUBLISHED_RELEASES) {
         sitemap.push(...entries([`/presse/${slug}/`, `/press/${slug}/`], iso));
     }

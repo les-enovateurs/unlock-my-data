@@ -1,3 +1,4 @@
+import type { GroupProof } from "@/components/company/providerLinks";
 import type { ServiceContact } from "@/lib/contacts";
 import type { Playstore } from "@/lib/playstore";
 import type { Leak, Vulnerability } from "@/types/form";
@@ -15,6 +16,7 @@ export type EntrepriseData = {
     logo?: string;
     country_code: string;
     group?: string;
+    group_proofs?: GroupProof[];
     contacts?: ServiceContact[];
     easy_access_data?: string;
     need_id_card?: boolean;

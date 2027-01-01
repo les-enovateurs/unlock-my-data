@@ -3,6 +3,15 @@
   "logo": "/img/logos/identite-numerique.webp",
   "country_code": "fr",
   "group": "la-poste",
+  "group_proofs": [
+    {
+      "title": "L’Identité Numérique, mentions légales",
+      "type": "legal",
+      "url": "https://lidentitenumerique.laposte.fr/mentions-legales",
+      "quote": "Programme Identité Numérique, Branche Numérique, La Poste.",
+      "checked_at": "2027-01-01"
+    }
+  ],
   "contacts": [
     {
       "type": "email",

@@ -3,6 +3,15 @@
   "logo": "/img/logos/gmail.webp",
   "country_code": "us",
   "group": "google",
+  "group_proofs": [
+    {
+      "title": "Alphabet, annual report 2025",
+      "type": "legal",
+      "url": "https://s206.q4cdn.com/479360582/files/doc_financials/2025/q4/GOOG-10-K-2025.pdf",
+      "quote": "Google owned and operated properties like Gmail, Google Maps",
+      "checked_at": "2027-01-01"
+    }
+  ],
   "easy_access_data": 5,
   "need_id_card": false,
   "details_required_documents_fr": "être connecté",

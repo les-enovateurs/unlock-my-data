@@ -3,6 +3,15 @@
   "logo": "/img/logos/decathlon-coach.webp",
   "country_code": "fr",
   "group": "decathlon",
+  "group_proofs": [
+    {
+      "title": "Decathlon Coach, mentions légales",
+      "type": "legal",
+      "url": "https://www.decathloncoach.com/fr/home/disclaimers",
+      "quote": "Le groupe DECATHLON SE et/ou ses partenaires reste(nt) propriétaire(s) de l’ensemble",
+      "checked_at": "2027-01-01"
+    }
+  ],
   "contacts": [
     {
       "type": "email",

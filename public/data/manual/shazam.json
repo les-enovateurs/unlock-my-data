@@ -3,6 +3,15 @@
   "logo": "/img/logos/shazam.webp",
   "country_code": "us",
   "group": "apple",
+  "group_proofs": [
+    {
+      "title": "Apple, press release, September 2018",
+      "type": "legal",
+      "url": "https://www.apple.com/newsroom/2018/09/apple-acquires-shazam-offering-more-ways-to-discover-and-enjoy-music/",
+      "quote": "Apple today announced it has completed its acquisition of Shazam",
+      "checked_at": "2027-01-01"
+    }
+  ],
   "easy_access_data": 3,
   "need_id_card": false,
   "details_required_documents_fr": "Aucun",

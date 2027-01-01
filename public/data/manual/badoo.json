@@ -3,6 +3,15 @@
   "logo": "/img/logos/badoo.webp",
   "country_code": "us",
   "group": "bumble",
+  "group_proofs": [
+    {
+      "title": "Bumble Inc., annual report 2025",
+      "type": "legal",
+      "url": "https://s202.q4cdn.com/372973788/files/doc_financials/2025/ar/Bumble-Inc-Annual-Report-2025.pdf",
+      "quote": "Bumble operates a family of apps, including Bumble, BFF, and Badoo",
+      "checked_at": "2027-01-01"
+    }
+  ],
   "contacts": [
     {
       "type": "email",

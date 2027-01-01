@@ -3,6 +3,29 @@
   "logo": "/img/logos/vtech-kidiconnect.webp",
   "country_code": "hk",
   "group": "vtech",
+  "group_proofs": [
+    {
+      "title": "VTech, politique de confidentialité",
+      "type": "legal",
+      "url": "https://www.vtech-jouets.com/politique-de-confidentialite",
+      "quote": "Kid Connect/Kidi Connect/KidiCom Chat",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "title": "VTech, politique de confidentialité",
+      "type": "legal",
+      "url": "https://www.vtech-jouets.com/politique-de-confidentialite",
+      "quote": "VTech Electronics Europe B.V., PO Box 10042",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "title": "VTech Holdings, annual report 2026",
+      "type": "legal",
+      "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0618/2026061800748.pdf",
+      "quote": "VTech Electronics Europe B.V.",
+      "checked_at": "2027-01-01"
+    }
+  ],
   "easy_access_data": 2,
   "need_id_card": false,
   "data_access_via_postal": false,

@@ -3,6 +3,16 @@
   "logo": "/img/logos/disons-demain.webp",
   "country_code": "fr",
   "group": "match-group",
+  "group_proofs": [
+    {
+      "title": "DisonsDemain, politique de confidentialité",
+      "title": "DisonsDemain, politique de confidentialité",
+      "type": "legal",
+      "url": "https://www.disonsdemain.fr/pages/misc/privacy",
+      "quote": "Nous faisons partie de la famille d’entreprises de Match Group.",
+      "checked_at": "2027-01-01"
+    }
+  ],
   "contacts": [
     {
       "type": "email",

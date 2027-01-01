@@ -70,6 +70,7 @@ type ContribAction = { name: string; sub: string; icon: LucideIcon; href: string
 
 const FR_TO_EN_MAPPING: Record<string, string> = {
     '/liste-applications': '/list-app',
+    '/groupes': '/groups',
     '/proteger-mes-donnees': '/protect-my-data',
     '/evaluer-mes-risques': '/evaluate-my-risks',
     '/comparer': '/compare',

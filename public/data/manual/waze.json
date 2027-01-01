@@ -3,6 +3,15 @@
   "logo": "/img/logos/waze.webp",
   "country_code": "us",
   "group": "google",
+  "group_proofs": [
+    {
+      "title": "Waze, terms of use",
+      "type": "legal",
+      "url": "https://www.waze.com/legal/tos",
+      "quote": "Waze Mobile Ltd. including its Google affiliates and subsidiaries",
+      "checked_at": "2027-01-01"
+    }
+  ],
   "contacts": [
     {
       "type": "email",

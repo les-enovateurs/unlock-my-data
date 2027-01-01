@@ -3,6 +3,15 @@
   "logo": "/img/logos/fortnite.webp",
   "country_code": "us",
   "group": "epic-games",
+  "group_proofs": [
+    {
+      "title": "Epic Games, terms of service",
+      "type": "legal",
+      "url": "https://legal.epicgames.com/epicgames/tos",
+      "quote": "Our games (including Fall Guys, Fortnite, and Rocket League)",
+      "checked_at": "2027-01-01"
+    }
+  ],
   "contacts": [
     {
       "type": "email",

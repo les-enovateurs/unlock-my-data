@@ -3,6 +3,22 @@
   "logo": "/img/logos/pronote.webp",
   "country_code": "fr",
   "group": "la-poste",
+  "group_proofs": [
+    {
+      "title": "Index Éducation, page d’accueil",
+      "type": "legal",
+      "url": "https://www.index-education.com/fr/",
+      "quote": "Filiale de Docaposte du groupe La Poste depuis 2020",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "title": "La Poste, document d’enregistrement universel 2025",
+      "type": "legal",
+      "url": "https://www.lapostegroupe.com/assets/media/le-groupe-laposte/ah1HHgeQX7-eWeOy_LAPO_DEU_2025_eAccess_FR_PDF_UA_V2.pdf",
+      "quote": "Index Education France France 90,00 90,00",
+      "checked_at": "2027-01-01"
+    }
+  ],
   "contacts": [
     {
       "type": "email",

@@ -3,6 +3,16 @@
   "logo": "/img/logos/bershka.webp",
   "country_code": "es",
   "group": "inditex",
+  "group_proofs": [
+    {
+      "title": "Inditex, annual accounts",
+      "title": "Inditex, annual accounts",
+      "type": "legal",
+      "url": "https://www.inditex.com/itxcomweb/api/media/50ba1fc0-3862-4408-8da2-4f973f1be18e/AnnualAccountsDirectorsReportandAuditReportconsolidated.pdf?t=1785169856929",
+      "quote": "Inditex Group Bershka BSK España S.A.",
+      "checked_at": "2027-01-01"
+    }
+  ],
   "contacts": [
     {
       "type": "email",

@@ -14,7 +14,7 @@ import {
     AlertTriangle, ArrowLeft, ArrowRight, Building2, Calendar, Camera, Check,
     ChevronDown, Clock, Compass, Copy, Database,
     Download, ExternalLink, Eye, FileText, Fingerprint, Flag, FolderOpen, Globe, HeartPulse, History, IdCard,
-    Landmark, Layers, Lock, Mail, MapPin, Mic, Monitor, Network, PenLine, Radar,
+    ChevronRight, Landmark, Lock, Mail, MapPin, Mic, Monitor, Network, PenLine, Radar,
     Send, Shield, ShieldAlert, ShieldCheck, Smartphone, Trash2,
     Users, X,
 } from "lucide-react";
@@ -24,6 +24,7 @@ import { ApkCompositionBar, ApkWeightChart, comparableSeries, type ApkSizePoint 
 import { translateDataClass } from "./manual-components/helpers";
 import ReactMarkdown from "react-markdown";
 import { isFineInText } from "./manual-components/fineInText";
+import { fmtDate, fmtEuro, fmtFineDate } from "./format";
 import { ENFORCEMENT_COUNTRY_CODE, type EnforcementFine } from "./manual-components/data";
 import { localizedCountry } from "@/lib/geo/serviceGeo";
 import { getEmailTemplate, webmailLinks } from "../../constants/emailTemplates";
@@ -215,8 +216,8 @@ export type FicheProps = {
     countryCode?: string;
     countryName?: string;
     groupName?: string;
-    /** Other published services controlled by the same group. */
-    groupServices: ServiceLink[];
+    /** Page of the group, when its link to this service is proven and it has other services. */
+    groupPage?: { href: string; count: number };
     updatedAt?: string;
     updatedBy?: string;
     lastChangeAt?: string;
@@ -276,7 +277,7 @@ const TR: Record<string, Record<string, string>> = {
     fr: {
         back: "Retour au catalogue",
         group: "Groupe",
-    sameGroup: "Autres services du même groupe",
+        groupSee: "voir les {n} services",
         getData: "Récupérer mes données",
         exposure: "Mon exposition",
         alternative: "Une alternative ?",
@@ -546,7 +547,7 @@ const TR: Record<string, Record<string, string>> = {
     en: {
         back: "Back to the catalog",
         group: "Group",
-    sameGroup: "Other services from this group",
+        groupSee: "see its {n} services",
         getData: "Get my data",
         exposure: "My exposure",
         alternative: "An alternative?",
@@ -823,12 +824,6 @@ function useT(lang: string) {
     };
 }
 
-function fmtDate(iso: string | undefined, lang: string) {
-    if (!iso) return "";
-    const d = new Date(iso);
-    if (isNaN(d.getTime())) return iso;
-    return d.toLocaleDateString(lang === "fr" ? "fr-FR" : "en-US", { year: "numeric", month: "short", day: "numeric" });
-}
 
 /* Readings range from a few MB to 175 MB. One decimal under 100, none above — beyond
    that the digit is noise on a measurement that varies build to build. */
@@ -843,31 +838,6 @@ function fmtBytes(n: number | undefined, lang: string) {
 function fmtCount(n: number, lang: string) {
     const locale = lang === "fr" ? "fr-FR" : "en-US";
     return n >= 1e6 ? (n / 1e6).toLocaleString(locale, { maximumFractionDigits: 1 }) + " M" : n.toLocaleString(locale);
-}
-
-/* Enforcement-tracker dates come in three precisions: "2019", "2019-07" and
-   "2019-07-22". Passing the first two to fmtDate would invent a day and a month
-   that the regulator never published, so each precision is formatted as-is. */
-function fmtFineDate(raw: string | undefined, lang: string) {
-    if (!raw) return "";
-    const locale = lang === "fr" ? "fr-FR" : "en-US";
-    if (/^\d{4}$/.test(raw)) return raw;
-    const ym = /^(\d{4})-(\d{2})$/.exec(raw);
-    if (ym) {
-        return new Date(Number(ym[1]), Number(ym[2]) - 1, 1)
-            .toLocaleDateString(locale, { year: "numeric", month: "long" });
-    }
-    return fmtDate(raw, lang);
-}
-
-function fmtEuro(n: number, lang: string) {
-    return new Intl.NumberFormat(lang === "en" ? "en-GB" : "fr-FR", {
-        style: "currency", currency: "EUR", maximumFractionDigits: 0,
-    })
-        .format(n)
-        // fr-FR groups with U+202F (narrow no-break space), which the display
-        // font renders so tight that "2 619 051 000" reads as one digit run.
-        .replace(/\u202f/g, "\u00a0");
 }
 
 /* Authorities ranked by number of fines against this service, most active
@@ -2089,10 +2059,9 @@ function TabGouv({ p, t }: { p: FicheProps; t: ReturnType<typeof useT> }) {
             <div className="umd-card px-6 py-1.5">
                 <div className="umd-cond-row"><Building2 aria-hidden="true" /><span className="umd-cond-label">{t("company")}</span><span className="umd-chip umd-chip-neutral">{p.name}</span></div>
                 {p.groupName && (
-                    <div className="umd-cond-row"><Network aria-hidden="true" /><span className="umd-cond-label">{t("group")}</span><span className="umd-chip umd-chip-neutral">{p.groupName}</span></div>
-                )}
-                {p.groupServices.length > 0 && (
-                    <div className="umd-cond-row"><Layers aria-hidden="true" /><span className="umd-cond-label">{t("sameGroup")}</span><span className="text-sm text-right"><ServiceLinks services={p.groupServices} lang={p.lang} /></span></div>
+                    <div className="umd-cond-row"><Network aria-hidden="true" /><span className="umd-cond-label">{t("group")}</span>{p.groupPage
+                        ? <Link href={p.groupPage.href} className="umd-chip umd-chip-neutral hover:underline">{p.groupName} · {t("groupSee", { n: p.groupPage.count })}<ChevronRight aria-hidden="true" /></Link>
+                        : <span className="umd-chip umd-chip-neutral">{p.groupName}</span>}</div>
                 )}
                 {p.countryName && (
                     <div className="umd-cond-row"><Flag aria-hidden="true" /><span className="umd-cond-label">{t("countryLabel")}</span><span className="umd-chip umd-chip-neutral">{p.countryName}</span></div>

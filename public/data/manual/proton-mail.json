@@ -3,6 +3,15 @@
   "logo": "/img/logos/proton-mail.webp",
   "country_code": "ch",
   "group": "proton",
+  "group_proofs": [
+    {
+      "title": "Proton, terms of service",
+      "type": "legal",
+      "url": "https://proton.me/legal/terms",
+      "quote": "The Services are operated by Proton AG",
+      "checked_at": "2027-01-01"
+    }
+  ],
   "easy_access_data": 5,
   "need_id_card": false,
   "details_required_documents_fr": "Aucun",

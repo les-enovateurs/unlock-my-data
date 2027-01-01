@@ -3,6 +3,15 @@
   "logo": "/img/logos/auchan.webp",
   "country_code": "fr",
   "group": "mulliez",
+  "group_proofs": [
+    {
+      "title": "ELO, communiqué de mai 2025",
+      "type": "legal",
+      "url": "https://groupe-elo.com/app/uploads/2025/05/Nomination-Fabien-Derville.pdf",
+      "quote": "AUCHAN : L’ASSOCIATION FAMILIALE MULLIEZ NOMME UN NOUVEAU CONSEIL D’ADMINISTRATION",
+      "checked_at": "2027-01-01"
+    }
+  ],
   "contacts": [
     {
       "type": "email",

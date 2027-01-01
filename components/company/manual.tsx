@@ -45,7 +45,7 @@ import FicheAvancee, {
 } from './FicheAvancee';
 import { mergeBreaches } from './ficheBreaches';
 import { breachProvider, servicesByGroup, servicesByProvider, servicesHitThrough, type Providers, type ServiceLink } from './providerLinks';
-import { FICHE_TAB_LABELS, ficheHref, ficheTabIds, type FicheTabId } from './ficheTabs';
+import { FICHE_TAB_LABELS, ficheHref, ficheTabIds, groupHref, type FicheTabId } from './ficheTabs';
 import type { ReviewSidecar } from '@/components/review/reviewTypes';
 import { contactsFor } from '@/lib/contacts';
 import { pickLang } from '@/lib/pickLang';
@@ -162,6 +162,12 @@ function loadLinkedServices() {
             return { byProvider: servicesByProvider(fiches), byGroup: servicesByGroup(fiches) };
         });
     return linkedServices;
+}
+
+/** Groups with their own page: at least two published services, each with a legal proof. */
+export async function groupPages() {
+    const { byGroup } = await loadLinkedServices();
+    return Object.entries(byGroup).filter(([, services]) => services.length > 1).map(([group, services]) => ({ group, services }));
 }
 
 export default async function Manual({ slug, lang = 'fr', tab = 'ess' }: { slug: string, lang: string, tab?: FicheTabId }) {
@@ -440,6 +446,8 @@ export async function buildFicheProps(slug: string, lang: string): Promise<Fiche
 
     /* ---- Breaches: Have I Been Pwned, Bonjour la Fuite, contributor reports ---- */
     const { byProvider: affected, byGroup } = await loadLinkedServices();
+    const group = entreprise.group ?? '';
+    const groupPage = byGroup[group]?.length > 1 && byGroup[group].some((s) => s.slug === slug) ? byGroup[group] : undefined;
     const breaches = mergeBreaches(entreprise.name, lang, await getBreachData(slug),
         entreprise.data_breaches, entreprise.leaks, stripHtml,
         (key) => breachProvider(key, slug, providers, affected));
@@ -528,7 +536,7 @@ export async function buildFicheProps(slug: string, lang: string): Promise<Fiche
         countryCode: entreprise.country_code,
         countryName: localizedCountry(lang, entreprise.country_code),
         groupName: groupNameOf(entreprise.group),
-        groupServices: (byGroup[entreprise.group ?? ''] ?? []).filter((s) => s.slug !== slug),
+        groupPage: groupPage && { href: groupHref(lang, group), count: groupPage.length },
         createdAt: entreprise.created_at,
         createdBy: entreprise.created_by,
         updatedAt: entreprise.updated_at,

@@ -3,6 +3,15 @@
   "logo": "/img/logos/facebook.webp",
   "country_code": "us",
   "group": "meta",
+  "group_proofs": [
+    {
+      "title": "Meta, annual report 2025",
+      "type": "legal",
+      "url": "https://materials.proxyvote.com/Approved/30303M/20260401/AR_633982.PDF",
+      "quote": "our Facebook, Instagram, Messenger, and WhatsApp products",
+      "checked_at": "2027-01-01"
+    }
+  ],
   "contacts": [
     {
       "type": "email",

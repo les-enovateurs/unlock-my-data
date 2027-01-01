@@ -3,6 +3,15 @@
   "logo": "/img/logos/copilot.webp",
   "country_code": "us",
   "group": "microsoft",
+  "group_proofs": [
+    {
+      "title": "Microsoft, privacy statement",
+      "type": "legal",
+      "url": "https://privacy.microsoft.com/en-us/privacystatement",
+      "quote": "signed into Microsoft Copilot with your Microsoft account",
+      "checked_at": "2027-01-01"
+    }
+  ],
   "contacts": [
     {
       "type": "email",

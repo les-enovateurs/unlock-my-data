@@ -2,7 +2,6 @@
   "name": "Caisse nationale d'Assurance maladie",
   "logo": "/img/logos/caisse-nationale-dassurance-maladie.webp",
   "country_code": "fr",
-  "group": "cnam",
   "easy_access_data": 2,
   "need_id_card": false,
   "details_required_documents_fr": "Etre connecté",

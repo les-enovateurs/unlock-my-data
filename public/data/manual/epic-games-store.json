@@ -3,6 +3,15 @@
   "logo": "/img/logos/epic-games-store.webp",
   "country_code": "us",
   "group": "epic-games",
+  "group_proofs": [
+    {
+      "title": "Epic Games Store, licence agreement",
+      "type": "legal",
+      "url": "https://legal.epicgames.com/store/eula",
+      "quote": "Epic entity entering into this Agreement with you is Epic Games, Inc.",
+      "checked_at": "2027-01-01"
+    }
+  ],
   "contacts": [
     {
       "type": "email",

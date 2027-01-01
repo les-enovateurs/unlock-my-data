@@ -3,6 +3,15 @@
   "logo": "/img/logos/candy-crush.webp",
   "country_code": "se",
   "group": "microsoft",
+  "group_proofs": [
+    {
+      "title": "Microsoft, annual report 2024",
+      "type": "legal",
+      "url": "https://www.microsoft.com/investor/reports/ar24/index.html",
+      "quote": "We now have 20 franchises that have generated over $1 billion in lifetime revenue—from Candy Crush",
+      "checked_at": "2027-01-01"
+    }
+  ],
   "contacts": [
     {
       "type": "email",

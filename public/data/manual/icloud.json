@@ -3,6 +3,15 @@
   "logo": "/img/logos/icloud.webp",
   "country_code": "us",
   "group": "apple",
+  "group_proofs": [
+    {
+      "title": "Apple, iCloud terms",
+      "type": "legal",
+      "url": "https://www.apple.com/legal/internet-services/icloud/en/terms.html",
+      "quote": "APPLE (THE “AGREEMENT”) GOVERNS THE USE OF YOUR APPLE ACCOUNT AND THE iCLOUD",
+      "checked_at": "2027-01-01"
+    }
+  ],
   "easy_access_data": 5,
   "need_id_card": false,
   "details_required_documents_fr": "Etre connecté à son compte icloud",

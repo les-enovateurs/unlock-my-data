@@ -123,6 +123,14 @@
             "description": "Group that controls the service: a key of `public/data/groups.json`",
             "$ref": "#/$defs/slug"
         },
+        "group_proofs": {
+            "description": "Sources showing that `group` controls the service. The other services of the group are only linked once there is a `legal` one",
+            "type": "array",
+            "items": {
+                "$ref": "#/$defs/group_proof"
+            },
+            "minItems": 1
+        },
         "leaks": {
             "description": "Data breaches reported by contributors, with a proof. Those collected automatically are in `data_breaches`",
             "$ref": "#/$defs/leaks"
@@ -251,6 +259,7 @@
         "name"
     ],
     "dependentRequired": {
+        "group_proofs": ["group"],
         "status": ["logo"],
         "updated_at": ["updated_by"],
         "updated_by": ["updated_at"]
@@ -574,6 +583,34 @@
                 "id",
                 "name"
             ]
+        },
+        "group_proof": {
+            "description": "Source showing that a group controls the service",
+            "type": "object",
+            "properties": {
+                "checked_at": {
+                    "description": "Date the source was last read",
+                    "$ref": "#/$defs/date"
+                },
+                "quote": {
+                    "description": "Short excerpt of the source naming the service, or its company, and the group. Copied word for word, never translated",
+                    "$ref": "#/$defs/string"
+                },
+                "title": {
+                    "description": "Publisher and name of the document, as shown on the site",
+                    "$ref": "#/$defs/string"
+                },
+                "type": {
+                    "description": "`legal`: annual report, company register, legal notice, official announcement. `technical`: same store account, signing certificate or domain. A technical source alone does not prove control",
+                    "enum": ["legal", "technical"]
+                },
+                "url": {
+                    "description": "Web address of the source",
+                    "$ref": "#/$defs/url"
+                }
+            },
+            "additionalProperties": false,
+            "required": ["checked_at", "quote", "title", "type", "url"]
         },
         "record": {
             "description": "File shared as an example",

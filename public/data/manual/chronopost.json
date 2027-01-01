@@ -3,6 +3,22 @@
   "logo": "/img/logos/chronopost.webp",
   "country_code": "fr",
   "group": "la-poste",
+  "group_proofs": [
+    {
+      "title": "La Poste, document d’enregistrement universel 2025",
+      "type": "legal",
+      "url": "https://www.lapostegroupe.com/assets/media/le-groupe-laposte/ah1HHgeQX7-eWeOy_LAPO_DEU_2025_eAccess_FR_PDF_UA_V2.pdf",
+      "quote": "Geopost (filiale à 100% de La Poste), dont Chronopost devient filiale",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "title": "La Poste, document d’enregistrement universel 2025",
+      "type": "legal",
+      "url": "https://www.lapostegroupe.com/assets/media/le-groupe-laposte/ah1HHgeQX7-eWeOy_LAPO_DEU_2025_eAccess_FR_PDF_UA_V2.pdf",
+      "quote": "Chronopost, filiale de Geopost",
+      "checked_at": "2027-01-01"
+    }
+  ],
   "contacts": [
     {
       "type": "postal",

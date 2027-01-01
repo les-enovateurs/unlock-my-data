@@ -3,6 +3,16 @@
   "logo": "/img/logos/alibaba.webp",
   "country_code": "cn",
   "group": "alibaba",
+  "group_proofs": [
+    {
+      "title": "Alibaba Group, annual report 2026",
+      "title": "Alibaba Group, annual report 2026",
+      "type": "legal",
+      "url": "https://data.alibabagroup.com/ecms-files/1514386754/5448240a-cb3c-4903-89e9-6013ab725fe4/2026%20SEC%20Form%2020-F.pdf",
+      "quote": "Alibaba International Digital Commerce Group, which includes AliExpress, Trendyol, Lazada, Alibaba.com",
+      "checked_at": "2027-01-01"
+    }
+  ],
   "contacts": [
     {
       "type": "email",

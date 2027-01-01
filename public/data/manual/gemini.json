@@ -3,6 +3,15 @@
   "logo": "/img/logos/gemini.webp",
   "country_code": "us",
   "group": "google",
+  "group_proofs": [
+    {
+      "title": "Google, Gemini Apps privacy hub",
+      "type": "legal",
+      "url": "https://support.google.com/gemini/answer/13594961?hl=en",
+      "quote": "Gemini Apps are provided by Google Ireland Limited",
+      "checked_at": "2027-01-01"
+    }
+  ],
   "easy_access_data": 4,
   "need_id_card": false,
   "details_required_documents_fr": "Aucun document requis",

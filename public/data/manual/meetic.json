@@ -3,6 +3,16 @@
   "logo": "/img/logos/meetic.webp",
   "country_code": "us",
   "group": "match-group",
+  "group_proofs": [
+    {
+      "title": "Match Group, annual report 2025",
+      "title": "Match Group, annual report 2025",
+      "type": "legal",
+      "url": "https://s203.q4cdn.com/993464185/files/doc_financials/2025/q4/MTCH-10-K-2025-12-31-Final-1.pdf",
+      "quote": "Our global portfolio of brands includes Tinder®, Hinge®, Match®, Meetic®, OkCupid®",
+      "checked_at": "2027-01-01"
+    }
+  ],
   "easy_access_data": 5,
   "need_id_card": false,
   "details_required_documents_fr": "Aucun",

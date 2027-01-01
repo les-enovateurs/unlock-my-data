@@ -3,6 +3,15 @@
   "logo": "/img/logos/free-mobile.webp",
   "country_code": "fr",
   "group": "iliad",
+  "group_proofs": [
+    {
+      "title": "iliad, document d’enregistrement universel 2024",
+      "type": "legal",
+      "url": "https://www.iliad.fr/media/ILIAD_DEU_24042025_FR_7aae442c70.pdf",
+      "quote": "Groupe iliad, via sa filiale Free Mobile",
+      "checked_at": "2027-01-01"
+    }
+  ],
   "contacts": [
     {
       "type": "email",

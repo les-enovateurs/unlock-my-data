@@ -856,6 +856,8 @@ export default function ServiceForm({
                 logo,
                 country_code: formData.country_code,
                 group: formData.group,
+                // A proof only holds for the group it was collected for.
+                group_proofs: formData.group === formData.originalData?.group ? formData.originalData?.group_proofs : undefined,
                 contacts: formData.contacts.map((c) => ({ ...c, value: c.value.trim() })),
                 easy_access_data: formData.easy_access_data,
                 need_id_card: formData.need_id_card,

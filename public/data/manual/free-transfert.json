@@ -3,6 +3,24 @@
   "logo": "/img/logos/free-transfert.webp",
   "country_code": "fr",
   "group": "iliad",
+  "group_proofs": [
+    {
+      "title": "Free Transfert, conditions d’utilisation",
+      "title": "Free Transfert, conditions d’utilisation",
+      "type": "legal",
+      "url": "https://transfert.free.fr/data/CGU_FREE_TRANSFERT_080223.pdf",
+      "quote": "Free met à la disposition des internautes utilisant",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "title": "iliad, document d’enregistrement universel 2024",
+      "title": "iliad, document d’enregistrement universel 2024",
+      "type": "legal",
+      "url": "https://www.iliad.fr/media/ILIAD_DEU_24042025_FR_7aae442c70.pdf",
+      "quote": "société mère du Groupe iliad présent sous plusieurs marques commerciales, notamment Free",
+      "checked_at": "2027-01-01"
+    }
+  ],
   "contacts": [
     {
       "type": "email",
