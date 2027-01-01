@@ -1036,9 +1036,9 @@ export default function ReviewFormsPage({ lang, contributePath }: ReviewFormsPag
                       <span style={{ display: "block", fontSize: 12, color: "var(--fg3)", marginTop: 2 }}>
                         {lang === "fr" ? "par" : "by"} {s.created_by} · {formatDate(s.created_at)}
                       </span>
-                    </span>
-                    <span className={`umd-chip ${statusChipClass(s.status)}`} style={{ fontSize: 11, padding: "3px 10px" }}>
-                      {getStatusLabel(s.status)}
+                      <span className={`umd-chip ${statusChipClass(s.status)}`} style={{ fontSize: 11, padding: "3px 10px", marginTop: 8 }}>
+                        {getStatusLabel(s.status)}
+                      </span>
                     </span>
                   </button>
                 );
