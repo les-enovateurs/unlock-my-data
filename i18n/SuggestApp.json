@@ -1,0 +1,40 @@
+{
+  "fr": {
+    "title": "Suggérer une application",
+    "subtitle": "Votre organisation a besoin d'une analyse qui n'existe pas encore ? Dites-nous laquelle.",
+    "back": "Toutes les façons de contribuer",
+    "name": "Nom de l'application",
+    "url": "Lien vers son site ou sa page de téléchargement (facultatif)",
+    "mission": "Catégorie",
+    "missionPlaceholder": "Choisissez une catégorie",
+    "organisation": "Votre organisation",
+    "organisationHint": "Le nom de votre association, média, institution ou entreprise. N'indiquez pas le nom d'une personne : la demande est publique.",
+    "reason": "Pourquoi cette application compte pour vous (facultatif)",
+    "reasonHint": "Une ou deux phrases, sans information personnelle.",
+    "submit": "Envoyer la suggestion",
+    "submitting": "Envoi en cours…",
+    "success": "Merci ! Nous relisons votre suggestion avant de l'ajouter aux missions.",
+    "view": "Suivre la demande",
+    "nameError": "Écrivez le nom de l'application avec au moins une lettre latine ou un chiffre.",
+    "error": "L'envoi n'a pas fonctionné. Réessayez dans quelques minutes."
+  },
+  "en": {
+    "title": "Suggest an app",
+    "subtitle": "Does your organisation need an analysis that does not exist yet? Tell us which one.",
+    "back": "All the ways to contribute",
+    "name": "App name",
+    "url": "Link to its website or download page (optional)",
+    "mission": "Category",
+    "missionPlaceholder": "Choose a category",
+    "organisation": "Your organisation",
+    "organisationHint": "The name of your non-profit, newsroom, institution or company. Do not enter a person's name: the request is public.",
+    "reason": "Why this app matters to you (optional)",
+    "reasonHint": "One or two sentences, with no personal information.",
+    "submit": "Send the suggestion",
+    "submitting": "Sending…",
+    "success": "Thank you! We review your suggestion before adding it to the missions.",
+    "view": "Follow the request",
+    "nameError": "Write the app name with at least one Latin letter or digit.",
+    "error": "Your suggestion could not be sent. Try again in a few minutes."
+  }
+}

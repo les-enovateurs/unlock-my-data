@@ -21,6 +21,8 @@ test.describe('Accessibility Checks', () => {
         { name: 'Ateliers', url: '/ateliers' },
         { name: 'Contribuer', url: '/contribuer' },
         { name: 'Missions', url: '/contribuer/missions' },
+        { name: 'Suggérer une app (FR)', url: '/contribuer/suggerer-app' },
+        { name: 'Suggérer une app (EN)', url: '/contribute/suggest-app' },
         { name: 'Transferts', url: '/transferts' },
         { name: 'Intégrer', url: '/integrer' },
     ];

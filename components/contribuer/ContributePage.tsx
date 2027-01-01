@@ -2,7 +2,7 @@ import Link from 'next/link';
 import {
     HeartHandshake, Compass, FilePlus2, Target, Map, ArrowUpRight, ListTodo,
     ShieldCheck, FileSearch, FilePen, BookOpen, ArrowRight, ShieldAlert,
-    AlertTriangle, Bug, MessagesSquare, Trophy, Award, Code2,
+    AlertTriangle, Bug, MessagesSquare, Trophy, Award, Code2, Lightbulb,
 } from 'lucide-react';
 import Translator from '@/components/tools/t';
 import dict from '@/i18n/Contribute.json';
@@ -29,6 +29,7 @@ export default function ContributePage({ lang }: { lang: string }) {
         review: isFr ? '/contribuer/fiches-a-revoir' : '/contribute/forms-to-review',
         editForm: isFr ? '/contribuer/modifier-fiche' : '/contribute/update-form',
         guides: isFr ? '/contribuer/modifier-guides' : '/contribute/update-guides',
+        suggest: isFr ? '/contribuer/suggerer-app' : '/contribute/suggest-app',
         embed: isFr ? '/integrer' : '/integrate',
         guide: isFr ? '/contribuer/guide' : '/contribute/guide',
         missions: isFr ? '/contribuer/missions' : '/contribute/missions',
@@ -44,6 +45,7 @@ export default function ContributePage({ lang }: { lang: string }) {
         { Ic: FilePen, t: t.t('action2Title'), pts: "+3 pts", tag: null, to: r.editForm, d: t.t('action2Desc') },
         { Ic: BookOpen, t: t.t('action3Title'), pts: "+3 pts", tag: null, to: r.guides, d: t.t('action3Desc') },
         { Ic: Code2, t: t.t('action4Title'), pts: null, tag: null, to: r.embed, d: t.t('action4Desc') },
+        { Ic: Lightbulb, t: t.t('action5Title'), pts: null, tag: null, to: r.suggest, d: t.t('action5Desc') },
     ];
 
     const security = [

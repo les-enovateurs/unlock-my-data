@@ -29,6 +29,7 @@ const ALLOWED_PATHS = {
         `public/data/policy-analysis/text/${slug}.md`,
         `public/data/policy-analysis/text/${slug}.meta.json`,
     ],
+    suggestion: (slug) => [new RegExp(`^public/data/suggestions/${slug}-\\d{13}\\.json$`)],
 };
 
 /** An error whose message can be shown to the volunteer. */
@@ -66,6 +67,18 @@ function isJson(base64) {
     }
 }
 
+const SUGGESTION_LIMITS = { name: 80, mission: 40, requested_by: 100, url: 300, reason: 300 };
+const SUGGESTION_REQUIRED = ["name", "mission", "requested_by"];
+
+/** These values end up in missions.json, and the link becomes clickable on the site. */
+function isSuggestion(base64) {
+    const value = JSON.parse(decode(base64));
+    return SUGGESTION_REQUIRED.every((key) => Object.hasOwn(value, key))
+        && Object.entries(value).every(([key, v]) => Object.hasOwn(SUGGESTION_LIMITS, key) && isText(v, SUGGESTION_LIMITS[key]))
+        && SLUG.test(value.mission)
+        && (value.url === undefined || (/^https?:\/\//i.test(value.url) && URL.canParse(value.url)));
+}
+
 export function parseContribution(input) {
     const { kind, slug, files, title, message, body, create, history, announce } = input ?? {};
     const bad = (why) => new Refused(400, `Contribution refusée : ${why}.`);
@@ -85,6 +98,7 @@ export function parseContribution(input) {
         if (path.endsWith(".json") && !isJson(file.content)) throw bad("données illisibles");
     }
     if (new Set(files.map((f) => f.path)).size !== files.length) throw bad("fichier en double");
+    if (kind === "suggestion" && (files.length !== 1 || !isSuggestion(files[0].content))) throw bad("suggestion invalide");
     if (kind === "fiche") {
         if (!files.some((f) => f.path === fichePath(slug))) throw bad("fiche absente");
         if (!isText(history?.author, 100) || !HISTORY_TYPES.includes(history?.type)) throw bad("auteur invalide");
