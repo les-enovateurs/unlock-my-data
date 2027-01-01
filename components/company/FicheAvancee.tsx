@@ -14,7 +14,7 @@ import {
     AlertTriangle, ArrowLeft, ArrowRight, Building2, Calendar, Camera, Check,
     ChevronDown, Clock, Compass, Copy, Database,
     Download, ExternalLink, Eye, FileText, Fingerprint, Flag, FolderOpen, Globe, HeartPulse, History, IdCard,
-    Landmark, Lock, Mail, MapPin, Mic, Monitor, Network, PenLine, Radar,
+    ChevronRight, Landmark, Lock, Mail, MapPin, Mic, Monitor, Network, PenLine, Radar,
     Send, Shield, ShieldAlert, ShieldCheck, Smartphone, Trash2,
     Users, X,
 } from "lucide-react";
@@ -24,6 +24,7 @@ import { ApkCompositionBar, ApkWeightChart, comparableSeries, type ApkSizePoint 
 import { translateDataClass } from "./manual-components/helpers";
 import ReactMarkdown from "react-markdown";
 import { isFineInText } from "./manual-components/fineInText";
+import { fmtDate, fmtEuro, fmtFineDate } from "./format";
 import { ENFORCEMENT_COUNTRY_CODE, type EnforcementFine } from "./manual-components/data";
 import { localizedCountry } from "@/lib/geo/serviceGeo";
 import { getEmailTemplate, webmailLinks } from "../../constants/emailTemplates";
@@ -215,7 +216,8 @@ export type FicheProps = {
     countryCode?: string;
     countryName?: string;
     groupName?: string;
-    belongsToGroup?: boolean;
+    /** Page of the group, when its link to this service is proven and it has other services. */
+    groupPage?: { href: string; count: number };
     updatedAt?: string;
     updatedBy?: string;
     lastChangeAt?: string;
@@ -275,6 +277,7 @@ const TR: Record<string, Record<string, string>> = {
     fr: {
         back: "Retour au catalogue",
         group: "Groupe",
+        groupSee: "voir les {n} services",
         getData: "Récupérer mes données",
         exposure: "Mon exposition",
         alternative: "Une alternative ?",
@@ -544,6 +547,7 @@ const TR: Record<string, Record<string, string>> = {
     en: {
         back: "Back to the catalog",
         group: "Group",
+        groupSee: "see its {n} services",
         getData: "Get my data",
         exposure: "My exposure",
         alternative: "An alternative?",
@@ -820,12 +824,6 @@ function useT(lang: string) {
     };
 }
 
-function fmtDate(iso: string | undefined, lang: string) {
-    if (!iso) return "";
-    const d = new Date(iso);
-    if (isNaN(d.getTime())) return iso;
-    return d.toLocaleDateString(lang === "fr" ? "fr-FR" : "en-US", { year: "numeric", month: "short", day: "numeric" });
-}
 
 /* Readings range from a few MB to 175 MB. One decimal under 100, none above — beyond
    that the digit is noise on a measurement that varies build to build. */
@@ -840,31 +838,6 @@ function fmtBytes(n: number | undefined, lang: string) {
 function fmtCount(n: number, lang: string) {
     const locale = lang === "fr" ? "fr-FR" : "en-US";
     return n >= 1e6 ? (n / 1e6).toLocaleString(locale, { maximumFractionDigits: 1 }) + " M" : n.toLocaleString(locale);
-}
-
-/* Enforcement-tracker dates come in three precisions: "2019", "2019-07" and
-   "2019-07-22". Passing the first two to fmtDate would invent a day and a month
-   that the regulator never published, so each precision is formatted as-is. */
-function fmtFineDate(raw: string | undefined, lang: string) {
-    if (!raw) return "";
-    const locale = lang === "fr" ? "fr-FR" : "en-US";
-    if (/^\d{4}$/.test(raw)) return raw;
-    const ym = /^(\d{4})-(\d{2})$/.exec(raw);
-    if (ym) {
-        return new Date(Number(ym[1]), Number(ym[2]) - 1, 1)
-            .toLocaleDateString(locale, { year: "numeric", month: "long" });
-    }
-    return fmtDate(raw, lang);
-}
-
-function fmtEuro(n: number, lang: string) {
-    return new Intl.NumberFormat(lang === "en" ? "en-GB" : "fr-FR", {
-        style: "currency", currency: "EUR", maximumFractionDigits: 0,
-    })
-        .format(n)
-        // fr-FR groups with U+202F (narrow no-break space), which the display
-        // font renders so tight that "2 619 051 000" reads as one digit run.
-        .replace(/\u202f/g, "\u00a0");
 }
 
 /* Authorities ranked by number of fines against this service, most active
@@ -2085,8 +2058,10 @@ function TabGouv({ p, t }: { p: FicheProps; t: ReturnType<typeof useT> }) {
             <SecHead title={t("whoTitle")} />
             <div className="umd-card px-6 py-1.5">
                 <div className="umd-cond-row"><Building2 aria-hidden="true" /><span className="umd-cond-label">{t("company")}</span><span className="umd-chip umd-chip-neutral">{p.name}</span></div>
-                {p.belongsToGroup && p.groupName && (
-                    <div className="umd-cond-row"><Network aria-hidden="true" /><span className="umd-cond-label">{t("group")}</span><span className="umd-chip umd-chip-neutral">{p.groupName}</span></div>
+                {p.groupName && (
+                    <div className="umd-cond-row"><Network aria-hidden="true" /><span className="umd-cond-label">{t("group")}</span>{p.groupPage
+                        ? <Link href={p.groupPage.href} className="umd-chip umd-chip-neutral no-underline hover:text-umd-indigo-700">{p.groupName} · {t("groupSee", { n: p.groupPage.count })}<ChevronRight aria-hidden="true" /></Link>
+                        : <span className="umd-chip umd-chip-neutral">{p.groupName}</span>}</div>
                 )}
                 {p.countryName && (
                     <div className="umd-cond-row"><Flag aria-hidden="true" /><span className="umd-cond-label">{t("countryLabel")}</span><span className="umd-chip umd-chip-neutral">{p.countryName}</span></div>
@@ -2342,6 +2317,9 @@ export default function FicheAvancee({ tab = "ess", ...p }: FicheProps & { tab?:
     const tabsRef = useRef<HTMLElement>(null);
     useActiveTabInView(tabsRef, ".umd-ftab.active", tab);
 
+    // Some names already hold the word: "Groupe La Poste", "Match Group".
+    const groupLabel = p.groupName && (/\bgroupe?\b/i.test(p.groupName) ? p.groupName : `${t("group")} ${p.groupName}`);
+
     /* `w-full` is load-bearing: this is a flex item of the layout's column
        container, and without an explicit width the tab strip's max-content
        width sizes the whole page, which then scrolls sideways. */
@@ -2361,7 +2339,12 @@ export default function FicheAvancee({ tab = "ess", ...p }: FicheProps & { tab?:
                 <div className="flex-1 min-w-55">
                     <h1 className="umd-heading-1 !text-[33px]">{p.name}</h1>
                     <p className="text-umd-slate-600 text-[14.5px] m-0 mt-1">
-                        {[p.countryName, p.belongsToGroup && p.groupName ? `${t("group")} ${p.groupName}` : null].filter(Boolean).join(" · ")}
+                        {p.countryName}{p.countryName && groupLabel && " · "}
+                        {p.groupPage ? (
+                            <Link href={p.groupPage.href} className="font-semibold text-umd-indigo-800 no-underline hover:text-umd-indigo-600">
+                                {groupLabel} · {t("groupSee", { n: p.groupPage.count })}<ChevronRight aria-hidden="true" className="inline h-4 w-4 align-[-3px]" />
+                            </Link>
+                        ) : groupLabel}
                     </p>
                 </div>
             </div>

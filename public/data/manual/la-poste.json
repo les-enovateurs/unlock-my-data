@@ -2,8 +2,16 @@
   "name": "La Poste",
   "logo": "/img/logos/la-poste.webp",
   "country_code": "fr",
-  "belongs_to_group": true,
-  "group_name": "Groupe La Poste",
+  "group": "la-poste",
+  "group_proofs": [
+    {
+      "title": "La Poste, mentions légales",
+      "type": "legal",
+      "url": "https://www.laposte.fr/mentions-legales",
+      "quote": "Site édité par La Poste SA au capital de",
+      "checked_at": "2027-01-01"
+    }
+  ],
   "contacts": [
     {
       "type": "email",

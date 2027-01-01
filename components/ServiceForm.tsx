@@ -94,8 +94,7 @@ const initialFormData: FormData = {
     name: "",
     logo: "",
     country_code: "",
-    belongs_to_group: false,
-    group_name: "",
+    group: "",
     contacts: [],
     easy_access_data: null,
     need_id_card: false,
@@ -382,8 +381,7 @@ export default function ServiceForm({
                     name: data.name || "",
                     logo: data.logo || "",
                     country_code: (data.country_code || "").toLowerCase(),
-                    belongs_to_group: data.belongs_to_group || false,
-                    group_name: data.group_name || "",
+                    group: data.group || "",
                     contacts: Array.isArray(data.contacts) ? data.contacts : [],
                     easy_access_data: toEasyAccess(data.easy_access_data),
                     need_id_card: data.need_id_card || false,
@@ -857,8 +855,9 @@ export default function ServiceForm({
                 name: formData.name,
                 logo,
                 country_code: formData.country_code,
-                belongs_to_group: formData.belongs_to_group,
-                group_name: formData.group_name,
+                group: formData.group,
+                // A proof only holds for the group it was collected for.
+                group_proofs: formData.group === formData.originalData?.group ? formData.originalData?.group_proofs : undefined,
                 contacts: formData.contacts.map((c) => ({ ...c, value: c.value.trim() })),
                 easy_access_data: formData.easy_access_data,
                 need_id_card: formData.need_id_card,
@@ -1403,33 +1402,24 @@ export default function ServiceForm({
 
                                         <div className="umd-divider"></div>
 
-                                        <label className="umd-switch-line">
-                                            <input
-                                                type="checkbox"
-                                                name="belongs_to_group"
-                                                checked={formData?.belongs_to_group || false}
-                                                onChange={handleInputChange}
-                                            />
-                                            {t.belongsToGroup}
+                                        <label htmlFor="group">
+                                            <span className="umd-label">{t.group}</span>
                                         </label>
-
-                                        {formData?.belongs_to_group && (
-                                            <div className="mt-4">
-                                                <label>
-                                                    <span className="umd-label">
-                                                        {t.groupName}
-                                                    </span>
-                                                </label>
-                                                <input
-                                                    type="text"
-                                                    name="group_name"
-                                                    value={formData?.group_name || ""}
-                                                    onChange={handleInputChange}
-                                                    className="umd-input"
-                                                    placeholder={t.placeholderGroupName}
-                                                />
-                                            </div>
-                                        )}
+                                        <Select
+                                            instanceId="group-select"
+                                            inputId="group"
+                                            options={FORM_OPTIONS.groups}
+                                            value={FORM_OPTIONS.groups.find((g) => g.value === formData?.group) || null}
+                                            onChange={(selected) =>
+                                                setFormData((prev) => (prev ? { ...prev, group: selected?.value || "" } : prev))
+                                            }
+                                            placeholder={t.searchGroup}
+                                            isClearable
+                                            aria-describedby="group-hint"
+                                            menuPortalTarget={typeof window !== "undefined" ? document.body : null}
+                                            styles={umdSelectStyles}
+                                        />
+                                        <p id="group-hint" className="umd-form-hint">{t.groupHint}</p>
                                 </UmdSection>
 
                                 {/* Data Access */}

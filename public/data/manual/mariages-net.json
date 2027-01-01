@@ -2,8 +2,7 @@
   "name": "Mariages.net",
   "logo": "/img/logos/mariages-net.webp",
   "country_code": "es",
-  "belongs_to_group": true,
-  "group_name": "The Knot Worldwide",
+  "group": "the-knot-worldwide",
   "contacts": [
     {
       "type": "email",

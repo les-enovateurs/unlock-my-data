@@ -20,7 +20,6 @@ export const REVIEW_MARKDOWN_FIELDS = new Set([
 ]);
 
 export const REVIEW_BOOLEAN_FIELDS = new Set([
-  "belongs_to_group",
   "need_id_card",
   "data_access_via_postal",
   "data_access_via_form",
@@ -33,6 +32,10 @@ export const REVIEW_BOOLEAN_FIELDS = new Set([
 ]);
 
 const SELECT_FIELDS: Record<string, ReviewFieldDefinition> = {
+  group: {
+    type: "select",
+    options: FORM_OPTIONS.groups
+  },
   country_code: {
     type: "select",
     options: FORM_OPTIONS.countries

@@ -15,6 +15,8 @@ test.describe('Accessibility Checks', () => {
         { name: 'Supprimer mes données', url: '/supprimer-mes-donnees' },
         { name: 'Catalogue', url: '/liste-applications' },
         { name: 'Fiche WhatsApp', url: '/liste-applications/whatsapp' },
+        { name: 'Tous les groupes', url: '/groupes' },
+        { name: 'Groupe Meta', url: '/groupes/meta' },
         { name: 'Presse', url: '/presse' },
         { name: 'Ateliers', url: '/ateliers' },
         { name: 'Contribuer', url: '/contribuer' },

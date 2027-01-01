@@ -2,8 +2,7 @@
   "name": "FranceConnect",
   "logo": "/img/logos/franceconnect.webp",
   "country_code": "fr",
-  "belongs_to_group": true,
-  "group_name": "DINUM (Direction interministérielle du numérique, État français)",
+  "group": "dinum",
   "contacts": [
     {
       "type": "email",

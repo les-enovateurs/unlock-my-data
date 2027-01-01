@@ -2,7 +2,6 @@
   "name": "OsmAnd",
   "logo": "/img/logos/osmand.webp",
   "country_code": "nl",
-  "belongs_to_group": false,
   "need_id_card": false,
   "data_access_via_postal": false,
   "data_access_via_form": true,

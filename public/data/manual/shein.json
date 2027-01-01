@@ -7,8 +7,7 @@
   ],
   "logo": "/img/logos/shein.webp",
   "country_code": "cn",
-  "belongs_to_group": true,
-  "group_name": "Infinite Styles Services Co., Limited",
+  "group": "infinite-styles",
   "contacts": [
     {
       "type": "email",

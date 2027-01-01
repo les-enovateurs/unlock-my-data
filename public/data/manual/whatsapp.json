@@ -2,8 +2,16 @@
   "name": "WhatsApp",
   "logo": "/img/logos/whatsapp.webp",
   "country_code": "us",
-  "belongs_to_group": true,
-  "group_name": "Meta",
+  "group": "meta",
+  "group_proofs": [
+    {
+      "title": "Meta, annual report 2025",
+      "type": "legal",
+      "url": "https://materials.proxyvote.com/Approved/30303M/20260401/AR_633982.PDF",
+      "quote": "our Facebook, Instagram, Messenger, and WhatsApp products",
+      "checked_at": "2027-01-01"
+    }
+  ],
   "easy_access_data": 2,
   "need_id_card": false,
   "details_required_documents_fr": "Etre connecté",
@@ -49,9 +57,5 @@
   "privacy_policy_url_fr": "https://www.whatsapp.com/legal/privacy-policy-eea?lang=fr_FR",
   "enforcement_aliases": [
     "WhatsApp Ireland Ltd."
-  ],
-  "enforcement_group_aliases": [
-    "Meta Platforms Ireland Limited",
-    "Meta Platforms, Inc."
   ]
 }

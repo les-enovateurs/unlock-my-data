@@ -2,7 +2,6 @@
   "name": "Leclerc",
   "logo": "/img/logos/leclerc.webp",
   "country_code": "fr",
-  "belongs_to_group": false,
   "contacts": [
     {
       "type": "email",

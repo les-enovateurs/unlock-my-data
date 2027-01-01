@@ -223,12 +223,13 @@ export default memo(function FieldWithComments({
       );
     }
 
-    if (field === "country_code") {
+    if (field === "country_code" || field === "group") {
+      const options = field === "group" ? FORM_OPTIONS.groups : FORM_OPTIONS.countries;
       return (
         <Select
           instanceId={selectId}
-          options={FORM_OPTIONS.countries}
-          value={FORM_OPTIONS.countries.find(n => n.value === normalizedValue) || null}
+          options={options}
+          value={options.find(n => n.value === normalizedValue) || null}
           onChange={selected => onValueChange(selected?.value || "")}
           placeholder={fieldLabel}
           isClearable

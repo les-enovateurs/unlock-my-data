@@ -2,8 +2,7 @@
   "name": "Relais Colis",
   "logo": "/img/logos/relais-colis.webp",
   "country_code": "fr",
-  "belongs_to_group": true,
-  "group_name": "GLS (General Logistics Systems)",
+  "group": "gls",
   "contacts": [
     {
       "type": "email",

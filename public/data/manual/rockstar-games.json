@@ -2,8 +2,7 @@
   "name": "Rockstar Games",
   "logo": "/img/logos/rockstar-games.webp",
   "country_code": "us",
-  "belongs_to_group": true,
-  "group_name": "Take-Two Interactive Software, Inc",
+  "group": "take-two",
   "contacts": [
     {
       "type": "email",

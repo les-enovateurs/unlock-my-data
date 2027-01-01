@@ -2,8 +2,6 @@
   "name": "Klarna",
   "logo": "/img/logos/klarna.webp",
   "country_code": "se",
-  "belongs_to_group": true,
-  "group_name": "Klarna Holding",
   "contacts": [
     {
       "type": "email",

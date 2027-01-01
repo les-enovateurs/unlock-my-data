@@ -2,7 +2,6 @@
   "name": "Orange",
   "logo": "/img/logos/orange.webp",
   "country_code": "fr",
-  "belongs_to_group": false,
   "contacts": [
     {
       "type": "postal",

@@ -2,7 +2,6 @@
   "name": "Airbnb",
   "logo": "/img/logos/airbnb-inc.webp",
   "country_code": "us",
-  "belongs_to_group": false,
   "contacts": [
     {
       "type": "email",

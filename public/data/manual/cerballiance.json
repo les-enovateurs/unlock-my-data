@@ -2,8 +2,7 @@
   "name": "Cerballiance",
   "logo": "/img/logos/cerballiance.webp",
   "country_code": "fr",
-  "belongs_to_group": true,
-  "group_name": "Cerba HealthCare",
+  "group": "cerba-healthcare",
   "contacts": [
     {
       "type": "email",

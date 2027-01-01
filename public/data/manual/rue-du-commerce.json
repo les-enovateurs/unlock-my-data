@@ -2,8 +2,17 @@
   "name": "Rue du Commerce",
   "logo": "/img/logos/rue-du-commerce.webp",
   "country_code": "fr",
-  "belongs_to_group": true,
-  "group_name": "LDLC",
+  "group": "ldlc",
+  "group_proofs": [
+    {
+      "title": "Groupe LDLC, rapport annuel 2025-2026",
+      "title": "Groupe LDLC, rapport annuel 2025-2026",
+      "type": "legal",
+      "url": "https://www.groupe-ldlc.com/wp-content/uploads/2026/07/GROUPE-LDLC-RA-2025-2026-VDEF.pdf",
+      "quote": "Depuis son intégration au sein du Groupe LDLC en juillet 2024, Rue du Commerce",
+      "checked_at": "2027-01-01"
+    }
+  ],
   "need_id_card": false,
   "data_access_via_postal": false,
   "data_access_via_form": true,

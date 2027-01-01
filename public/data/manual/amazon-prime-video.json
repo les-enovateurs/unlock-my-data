@@ -2,8 +2,17 @@
   "name": "Amazon Prime Vidéo",
   "logo": "/img/logos/amazon-prime-video.webp",
   "country_code": "us",
-  "belongs_to_group": true,
-  "group_name": "Amazon",
+  "group": "amazon",
+  "group_proofs": [
+    {
+      "title": "Prime Video, terms of use",
+      "title": "Prime Video, terms of use",
+      "type": "legal",
+      "url": "https://www.primevideo.com/help?nodeId=202095490",
+      "quote": "Amazon Prime Video service to you, which may be, depending on your location, Amazon.com",
+      "checked_at": "2027-01-01"
+    }
+  ],
   "contacts": [
     {
       "type": "email",

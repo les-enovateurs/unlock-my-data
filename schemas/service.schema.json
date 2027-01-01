@@ -11,10 +11,6 @@
             "description": "Slugs of the services suggested instead of this one. A slug may point to a service that has no file yet",
             "$ref": "#/$defs/slugs"
         },
-        "belongs_to_group": {
-            "description": "Does the company belong to a larger group? If so, `group_name` names it",
-            "type": "boolean"
-        },
         "better_alternative": {
             "description": "Is this service itself recommended as a more privacy-friendly choice?",
             "type": "boolean"
@@ -109,10 +105,6 @@
             "description": "Other legal names of the company, as written on enforcementtracker.com. Used to link GDPR fines to this service",
             "$ref": "#/$defs/strings"
         },
-        "enforcement_group_aliases": {
-            "description": "Legal names of the parent group, as written on enforcementtracker.com. Fines found this way are shown as targeting the group, not this service",
-            "$ref": "#/$defs/strings"
-        },
         "easy_access_data": {
             "description": "How easy it is to get a copy of your data, from 1 (ID card and proof of identity by postal mail) to 5 (one-click export in the account)",
             "type": "integer",
@@ -127,9 +119,17 @@
             "description": "Forms or instructions provided by the company to request a copy of your data",
             "$ref": "#/$defs/records"
         },
-        "group_name": {
-            "description": "Name of the parent group",
-            "$ref": "#/$defs/string"
+        "group": {
+            "description": "Group that controls the service: a key of `public/data/groups.json`",
+            "$ref": "#/$defs/slug"
+        },
+        "group_proofs": {
+            "description": "Sources showing that `group` controls the service. The other services of the group are only linked once there is a `legal` one",
+            "type": "array",
+            "items": {
+                "$ref": "#/$defs/group_proof"
+            },
+            "minItems": 1
         },
         "leaks": {
             "description": "Data breaches reported by contributors, with a proof. Those collected automatically are in `data_breaches`",
@@ -259,6 +259,7 @@
         "name"
     ],
     "dependentRequired": {
+        "group_proofs": ["group"],
         "status": ["logo"],
         "updated_at": ["updated_by"],
         "updated_by": ["updated_at"]
@@ -582,6 +583,34 @@
                 "id",
                 "name"
             ]
+        },
+        "group_proof": {
+            "description": "Source showing that a group controls the service",
+            "type": "object",
+            "properties": {
+                "checked_at": {
+                    "description": "Date the source was last read",
+                    "$ref": "#/$defs/date"
+                },
+                "quote": {
+                    "description": "Short excerpt of the source naming the service, or its company, and the group. Copied word for word, never translated",
+                    "$ref": "#/$defs/string"
+                },
+                "title": {
+                    "description": "Publisher and name of the document, as shown on the site",
+                    "$ref": "#/$defs/string"
+                },
+                "type": {
+                    "description": "`legal`: annual report, company register, legal notice, official announcement. `technical`: same store account, signing certificate or domain. A technical source alone does not prove control",
+                    "enum": ["legal", "technical"]
+                },
+                "url": {
+                    "description": "Web address of the source",
+                    "$ref": "#/$defs/url"
+                }
+            },
+            "additionalProperties": false,
+            "required": ["checked_at", "quote", "title", "type", "url"]
         },
         "record": {
             "description": "File shared as an example",

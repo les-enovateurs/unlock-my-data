@@ -2,8 +2,6 @@
   "name": "Aldi",
   "logo": "/img/logos/aldi.webp",
   "country_code": "de",
-  "belongs_to_group": true,
-  "group_name": "Aldi",
   "easy_access_data": 3,
   "need_id_card": false,
   "details_required_documents_fr": "Aucun",

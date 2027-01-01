@@ -2,8 +2,7 @@
   "name": "France Identité",
   "logo": "/img/logos/france-identite.webp",
   "country_code": "fr",
-  "belongs_to_group": true,
-  "group_name": "Ministère de l'Intérieur (ANTS)",
+  "group": "ministere-interieur",
   "contacts": [
     {
       "type": "email",

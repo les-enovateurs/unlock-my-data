@@ -2,8 +2,6 @@
   "name": "Signal",
   "logo": "/img/logos/signal.webp",
   "country_code": "us",
-  "belongs_to_group": true,
-  "group_name": "Signal Messenger LLC",
   "contacts": [
     {
       "type": "email",

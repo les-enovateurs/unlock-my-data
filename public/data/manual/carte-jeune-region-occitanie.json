@@ -2,8 +2,7 @@
   "name": "Carte Jeune Région Occitanie",
   "logo": "/img/logos/carte-jeune-region-occitanie.webp",
   "country_code": "fr",
-  "belongs_to_group": true,
-  "group_name": "Région Occitanie / Pyrénées-Méditerranée",
+  "group": "region-occitanie",
   "contacts": [
     {
       "type": "email",

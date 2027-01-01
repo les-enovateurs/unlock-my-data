@@ -2,8 +2,7 @@
   "name": "Booking",
   "logo": "/img/logos/booking.webp",
   "country_code": "nl",
-  "belongs_to_group": true,
-  "group_name": "Booking Holdings",
+  "group": "booking-holdings",
   "contacts": [
     {
       "type": "email",

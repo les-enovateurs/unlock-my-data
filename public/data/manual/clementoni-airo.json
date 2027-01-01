@@ -2,8 +2,7 @@
   "name": "Clementoni AIRO",
   "logo": "/img/logos/clementoni-airo.webp",
   "country_code": "it",
-  "belongs_to_group": true,
-  "group_name": "Clementoni S.p.A.",
+  "group": "clementoni",
   "contacts": [
     {
       "type": "email",

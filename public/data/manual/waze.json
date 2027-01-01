@@ -2,8 +2,16 @@
   "name": "Waze",
   "logo": "/img/logos/waze.webp",
   "country_code": "us",
-  "belongs_to_group": true,
-  "group_name": "Alphabet (Google)",
+  "group": "google",
+  "group_proofs": [
+    {
+      "title": "Waze, terms of use",
+      "type": "legal",
+      "url": "https://www.waze.com/legal/tos",
+      "quote": "Waze Mobile Ltd. including its Google affiliates and subsidiaries",
+      "checked_at": "2027-01-01"
+    }
+  ],
   "contacts": [
     {
       "type": "email",

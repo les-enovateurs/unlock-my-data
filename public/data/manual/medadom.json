@@ -2,8 +2,7 @@
   "name": "Medadom",
   "logo": "/img/logos/medadom.webp",
   "country_code": "fr",
-  "belongs_to_group": true,
-  "group_name": "Synapse",
+  "group": "synapse",
   "contacts": [
     {
       "type": "email",

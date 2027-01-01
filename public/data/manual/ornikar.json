@@ -2,8 +2,7 @@
   "name": "Ornikar",
   "logo": "/img/logos/ornikar.webp",
   "country_code": "fr",
-  "belongs_to_group": true,
-  "group_name": "Marianne Formation",
+  "group": "marianne-formation",
   "contacts": [
     {
       "type": "email",

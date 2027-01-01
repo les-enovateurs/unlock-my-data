@@ -2,8 +2,6 @@
   "name": "Paypal",
   "logo": "/img/logos/paypal.webp",
   "country_code": "us",
-  "belongs_to_group": true,
-  "group_name": "PayPal Holdings, Inc.",
   "easy_access_data": 5,
   "need_id_card": false,
   "details_required_documents_fr": "Aucun",

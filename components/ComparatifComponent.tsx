@@ -19,6 +19,7 @@ import { toVerdictInput, trackersGood, BreachKind, VerdictInput } from "./compar
 import enforcementIndex from "../public/data/enforcement/index-by-slug.json";
 import ProtectActionDrawer from "./protect-my-data/ProtectActionDrawer";
 import { localizedCountry } from "@/lib/geo/serviceGeo";
+import { groupNameOf } from "@/lib/groups";
 import { ficheHref } from "@/components/company/ficheTabs";
 import { altLabel } from "@/components/company/manual-components/altLabels";
 import { toTransferCode, transferCountryName } from "@/lib/map/country-coordinates";
@@ -85,8 +86,7 @@ const DOMAIN_COMPARISONS: { key: string; icon: string; a: string; b: string }[] 
 
 // Manual record shape (only the fields we read)
 interface ManualData {
-    belongs_to_group?: boolean;
-    group_name?: string | null;
+    group?: string;
     outside_eu_storage?: boolean;
     sanctioned_by_cnil?: boolean;
     migrations?: { name: string; link_fr?: string; link_en?: string }[];
@@ -279,11 +279,12 @@ export default function ComparatifComponent({ locale }: ComparatifComponentProps
         if (!svc) return null;
         const manual = manualCache[slug];
         const category = SLUG_TO_CATEGORY[slug] || 'other';
+        const groupName = groupNameOf(manual?.group);
         const verdict = toVerdictInput({
             name: svc.name,
             countryCode: svc.country_code,
             lastBreach: svc.last_update_breach,
-            groupName: manual?.group_name,
+            groupName,
             outsideEuStorage: manual?.outside_eu_storage,
             sanctionedByCnil: manual?.sanctioned_by_cnil,
             trackers: compareCache[slug]?.trackers,
@@ -291,7 +292,7 @@ export default function ComparatifComponent({ locale }: ComparatifComponentProps
         });
         const migration = manual?.migrations?.[0] || null;
         const destinations = manual?.transfer_destination_countries?.map(toTransferCode) ?? null;
-        return { svc, slug, category, ...verdict, groupName: manual?.group_name || null, migration, destinations };
+        return { svc, slug, category, ...verdict, groupName: groupName ?? null, migration, destinations };
     }, [byId, manualCache, compareCache]);
 
     const a = buildModel(aId);

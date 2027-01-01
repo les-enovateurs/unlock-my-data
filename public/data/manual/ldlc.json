@@ -2,8 +2,16 @@
   "name": "LDLC",
   "logo": "/img/logos/ldlc.webp",
   "country_code": "fr",
-  "belongs_to_group": true,
-  "group_name": "Groupe LDLC",
+  "group": "ldlc",
+  "group_proofs": [
+    {
+      "title": "Groupe LDLC, rapport annuel 2025-2026",
+      "type": "legal",
+      "url": "https://www.groupe-ldlc.com/wp-content/uploads/2026/07/GROUPE-LDLC-RA-2025-2026-VDEF.pdf",
+      "quote": "portefeuille de marques du Groupe (LDLC.com, Materiel.net, TopAchat,",
+      "checked_at": "2027-01-01"
+    }
+  ],
   "contacts": [
     {
       "type": "email",

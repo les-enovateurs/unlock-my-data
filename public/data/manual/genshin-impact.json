@@ -2,8 +2,7 @@
   "name": "Genshin Impact",
   "logo": "/img/logos/genshin-impact.webp",
   "country_code": "sg",
-  "belongs_to_group": true,
-  "group_name": "MiHoYo Co.",
+  "group": "mihoyo",
   "contacts": [
     {
       "type": "email",

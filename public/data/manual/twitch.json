@@ -2,8 +2,16 @@
   "name": "Twitch",
   "logo": "/img/logos/twitch.webp",
   "country_code": "us",
-  "belongs_to_group": true,
-  "group_name": "Amazon Corporation",
+  "group": "amazon",
+  "group_proofs": [
+    {
+      "title": "Twitch, privacy notice",
+      "type": "legal",
+      "url": "https://www.twitch.tv/p/en/legal/privacy-notice/",
+      "quote": "Twitch Interactive Inc. and its affiliates are subsidiaries of Amazon.com, Inc.",
+      "checked_at": "2027-01-01"
+    }
+  ],
   "contacts": [
     {
       "type": "email",

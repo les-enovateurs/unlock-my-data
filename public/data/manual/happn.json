@@ -2,8 +2,7 @@
   "name": "Happn",
   "logo": "/img/logos/happn.webp",
   "country_code": "cn",
-  "belongs_to_group": true,
-  "group_name": "Hello group",
+  "group": "hello-group",
   "contacts": [
     {
       "type": "email",

@@ -2,8 +2,7 @@
   "name": "Indeed",
   "logo": "/img/logos/indeed.webp",
   "country_code": "us",
-  "belongs_to_group": true,
-  "group_name": "Recruit Holdings Co. Ltd.",
+  "group": "recruit-holdings",
   "contacts": [
     {
       "type": "email",

@@ -2,8 +2,7 @@
   "name": "PlayStation",
   "logo": "/img/logos/playstation.webp",
   "country_code": "jp",
-  "belongs_to_group": true,
-  "group_name": "Sony",
+  "group": "sony",
   "contacts": [
     {
       "type": "email",

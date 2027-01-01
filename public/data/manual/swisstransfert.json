@@ -2,8 +2,7 @@
   "name": "SwissTransfert",
   "logo": "/img/logos/swisstransfert.webp",
   "country_code": "ch",
-  "belongs_to_group": true,
-  "group_name": "Infomaniak",
+  "group": "infomaniak",
   "contacts": [
     {
       "type": "email",

@@ -2,8 +2,7 @@
   "name": "Lidl",
   "logo": "/img/logos/lidl.webp",
   "country_code": "de",
-  "belongs_to_group": true,
-  "group_name": "Groupe Schwarz",
+  "group": "schwarz",
   "contacts": [
     {
       "type": "email",

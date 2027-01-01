@@ -2,8 +2,7 @@
   "name": "Generali",
   "logo": "/img/logos/generali.webp",
   "country_code": "it",
-  "belongs_to_group": true,
-  "group_name": "Assicurazioni Generali (Generali France)",
+  "group": "generali",
   "contacts": [
     {
       "type": "email",

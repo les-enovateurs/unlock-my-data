@@ -2,8 +2,17 @@
   "name": "Okcupid",
   "logo": "/img/logos/okcupid.webp",
   "country_code": "ie",
-  "belongs_to_group": true,
-  "group_name": "Match group",
+  "group": "match-group",
+  "group_proofs": [
+    {
+      "title": "Match Group, annual report 2025",
+      "title": "Match Group, annual report 2025",
+      "type": "legal",
+      "url": "https://s203.q4cdn.com/993464185/files/doc_financials/2025/q4/MTCH-10-K-2025-12-31-Final-1.pdf",
+      "quote": "Our global portfolio of brands includes Tinder®, Hinge®, Match®, Meetic®, OkCupid®",
+      "checked_at": "2027-01-01"
+    }
+  ],
   "easy_access_data": 3,
   "need_id_card": true,
   "privacy_policy_url_fr": "https://okcupid-app.zendesk.com/hc/fr/articles/44307421281179-Politique-de-confidentialit%C3%A9",

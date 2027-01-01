@@ -100,7 +100,7 @@ export function parseCasesBootstrap(html) {
 
 const MIN_ALIAS_LENGTH = 3;
 
-export function buildAliasMap(fiches) {
+export function buildAliasMap(fiches, groups = {}) {
   const map = new Map();
   const add = (raw, slug, viaGroup) => {
     if (typeof raw !== "string") return;
@@ -116,12 +116,12 @@ export function buildAliasMap(fiches) {
     if (!fiche || typeof fiche !== "object" || Array.isArray(fiche)) continue;
     add(fiche.name, slug, false);
     add(slug, slug, false);
-    add(fiche.group_name, slug, true);
     for (const a of fiche.cnil_aliases || []) add(a, slug, false);
     for (const a of fiche.enforcement_aliases || []) add(a, slug, false);
     // Group-level: the fine targets the parent company, so the fiche shows it
     // as such rather than claiming this particular service was sanctioned.
-    for (const a of fiche.enforcement_group_aliases || []) add(a, slug, true);
+    const group = groups[fiche.group];
+    for (const a of group ? [group.name, ...(group.enforcement_aliases || [])] : []) add(a, slug, true);
   }
   return map;
 }

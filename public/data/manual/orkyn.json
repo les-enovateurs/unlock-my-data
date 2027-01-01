@@ -2,8 +2,7 @@
   "name": "Orkyn",
   "logo": "/img/logos/orkyn.webp",
   "country_code": "fr",
-  "belongs_to_group": true,
-  "group_name": "Air Liquide",
+  "group": "air-liquide",
   "contacts": [
     {
       "type": "postal",

@@ -2,8 +2,7 @@
   "name": "Mémo de Vie",
   "logo": "/img/logos/mmo-de-vie.webp",
   "country_code": "fr",
-  "belongs_to_group": true,
-  "group_name": "Fédération France Victimes",
+  "group": "france-victimes",
   "contacts": [
     {
       "type": "email",

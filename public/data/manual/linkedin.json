@@ -2,8 +2,16 @@
   "name": "LinkedIn",
   "logo": "/img/logos/linkedin.webp",
   "country_code": "us",
-  "belongs_to_group": true,
-  "group_name": "Microsoft",
+  "group": "microsoft",
+  "group_proofs": [
+    {
+      "title": "Microsoft, annual report 2024",
+      "type": "legal",
+      "url": "https://www.microsoft.com/investor/reports/ar24/index.html",
+      "quote": "our leading productivity and collaboration tools and services, including Microsoft 365, LinkedIn",
+      "checked_at": "2027-01-01"
+    }
+  ],
   "easy_access_data": 3,
   "need_id_card": false,
   "details_required_documents_fr": "Nécessité d'être connecté",

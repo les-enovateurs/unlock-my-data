@@ -2,7 +2,6 @@
   "name": "Bankin'",
   "logo": "/img/logos/bankin.webp",
   "country_code": "fr",
-  "belongs_to_group": true,
   "contacts": [
     {
       "type": "email",
@@ -35,7 +34,6 @@
   "created_at": "2026-11-19",
   "created_by": "wassym",
   "status": "published",
-  "group_name": "Groupe Casino (actionnaire)",
   "response_delay_en": "1  month in accordance with the GDPR",
   "privacy_policy_quote_en": "Your Personal Data is stored within the European Economic Area (hereinafter “EEA”) for the intended purposes. If applicable, you will be informed of any transfer of your Personal Data to a recipient located in a country outside the EEA and of the terms of such transfer in the absence of appropriate safeguards.",
   "transfer_destination_countries": [

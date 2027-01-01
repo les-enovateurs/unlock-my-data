@@ -2,8 +2,7 @@
   "name": "Qwant",
   "logo": "/img/logos/qwant.webp",
   "country_code": "fr",
-  "belongs_to_group": true,
-  "group_name": "Synfonium",
+  "group": "synfonium",
   "contacts": [
     {
       "type": "email",

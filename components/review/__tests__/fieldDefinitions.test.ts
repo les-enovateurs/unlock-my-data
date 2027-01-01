@@ -7,11 +7,12 @@ describe("review field definitions", () => {
   });
 
   test("maps boolean fields correctly", () => {
-    expect(REVIEW_BOOLEAN_FIELDS.has("belongs_to_group")).toBe(true);
-    expect(getReviewFieldDefinition("belongs_to_group").type).toBe("checkbox");
+    expect(REVIEW_BOOLEAN_FIELDS.has("need_id_card")).toBe(true);
+    expect(getReviewFieldDefinition("need_id_card").type).toBe("checkbox");
   });
 
   test("maps select fields correctly", () => {
+    expect(getReviewFieldDefinition("group").type).toBe("select");
     expect(getReviewFieldDefinition("response_format_fr").type).toBe("select");
     expect(getReviewFieldDefinition("transfer_destination_countries").type).toBe("multiselect");
   });

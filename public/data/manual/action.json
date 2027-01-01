@@ -2,7 +2,6 @@
   "name": "Action",
   "logo": "/img/logos/action.webp",
   "country_code": "nl",
-  "belongs_to_group": false,
   "contacts": [
     {
       "type": "email",

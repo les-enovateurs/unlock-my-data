@@ -1,8 +1,7 @@
 import { EU_COUNTRIES } from "@/constants/euCountries";
 
 // Dominant tech giants (US + Chinese). Matched as a substring against the
-// parent group, or the service's own name when it has none: Amazon's fiche
-// has no group_name because Amazon *is* the group.
+// parent group, or the service's own name when it has none.
 const TECH_GIANT_KEYWORDS = [
     "google", "alphabet", "meta", "facebook", "microsoft", "apple", "amazon",
     "alibaba", "bytedance", "tencent", "pdd holdings", "baidu", "xiaomi",

@@ -2,8 +2,7 @@
   "name": "Temu",
   "logo": "/img/logos/temu.webp",
   "country_code": "cn",
-  "belongs_to_group": true,
-  "group_name": "PDD Holdings Inc.",
+  "group": "pdd-holdings",
   "contacts": [
     {
       "type": "email",

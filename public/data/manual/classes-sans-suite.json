@@ -2,7 +2,6 @@
   "name": "Classés sans suite",
   "logo": "/img/logos/classes-sans-suite.webp",
   "country_code": "fr",
-  "belongs_to_group": false,
   "contacts": [
     {
       "type": "email",

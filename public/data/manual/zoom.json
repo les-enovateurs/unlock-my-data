@@ -2,8 +2,6 @@
   "name": "Zoom",
   "logo": "/img/logos/zoom.webp",
   "country_code": "us",
-  "belongs_to_group": true,
-  "group_name": "Zoom Video Communications",
   "contacts": [
     {
       "type": "email",

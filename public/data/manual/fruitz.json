@@ -2,8 +2,6 @@
   "name": "Fruitz",
   "logo": "/img/logos/fruitz.webp",
   "country_code": "fr",
-  "belongs_to_group": true,
-  "group_name": "Bumble Inc.",
   "contacts": [
     {
       "type": "email",

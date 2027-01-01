@@ -39,3 +39,5 @@ export function ficheHref(lang: string, slug: string, tab: FicheTabId = "ess") {
     const base = lang === "fr" ? "/liste-applications" : "/list-app";
     return tab === "ess" ? `${base}/${slug}/` : `${base}/${slug}/${tab}/`;
 }
+
+export const groupHref = (lang: string, group: string) => `${lang === "fr" ? "/groupes" : "/groups"}/${group}/`;

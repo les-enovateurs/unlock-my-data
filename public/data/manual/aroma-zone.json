@@ -2,7 +2,6 @@
   "name": "Aroma-Zone",
   "logo": "/img/logos/aroma-zone.webp",
   "country_code": "fr",
-  "belongs_to_group": true,
   "contacts": [
     {
       "type": "email",
@@ -62,7 +61,7 @@
   ],
   "updated_by": "Charlotte L",
   "updated_at": "2026-12-06",
-  "group_name": "Eurazeo",
+  "group": "eurazeo",
   "privacy_policy_quote_en": "“Your data may be processed outside the European Union, in particular by our email marketing solutions Klaviyo and Cheetah Messaging, social media platforms, or Google. In such cases, Aroma-Zone takes the necessary steps with its processors and/or partners to ensure an adequate level of protection for your data, in full compliance with applicable regulations.”",
   "transfer_destination_countries": [
     "us",

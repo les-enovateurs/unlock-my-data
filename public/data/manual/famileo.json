@@ -2,8 +2,7 @@
   "name": "Famileo",
   "logo": "/img/logos/famileo.webp",
   "country_code": "fr",
-  "belongs_to_group": true,
-  "group_name": "Entourage Solutions",
+  "group": "entourage-solutions",
   "contacts": [
     {
       "type": "email",

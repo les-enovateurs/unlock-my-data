@@ -2,8 +2,7 @@
   "name": "Trello",
   "logo": "/img/logos/trello.webp",
   "country_code": "au",
-  "belongs_to_group": true,
-  "group_name": "Atlassian",
+  "group": "atlassian",
   "contacts": [
     {
       "type": "email",

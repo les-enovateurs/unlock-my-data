@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import type { Lang } from "@/context/LanguageContext";
 import { getRelease } from "@/data/pressReleases";
+import { groupNameOf } from "@/lib/groups";
 import services from "@/public/data/services.json";
 
 const SITE_URL = "https://unlock-my-data.com";
@@ -85,6 +86,29 @@ export function deleteGuideMetadata(lang: Lang, slug: string): Metadata {
             ? `Demandez à ${name} l'effacement de vos données personnelles (RGPD, article 17) : e-mail pré-rédigé, délais de réponse et recours auprès de la CNIL.`
             : `Ask ${name} to erase your personal data (GDPR, article 17): a pre-written email, response deadlines and how to complain to the regulator.`,
         paths: { fr: `/supprimer-mes-donnees/${slug}`, en: `/delete-my-data/${slug}` },
+    });
+}
+
+export function groupMetadata(lang: Lang, group: string): Metadata {
+    const name = groupNameOf(group) ?? group;
+    return localizedMetadata({
+        lang,
+        title: lang === "fr" ? `${name} : les services du groupe | Unlock My Data` : `${name}: the services of the group | Unlock My Data`,
+        description: lang === "fr"
+            ? `Les services qui appartiennent à ${name}, avec une source publique pour chacun, et les amendes RGPD visant le groupe.`
+            : `The services that belong to ${name}, with a public source for each, and the GDPR fines against the group.`,
+        paths: { fr: `/groupes/${group}`, en: `/groups/${group}` },
+    });
+}
+
+export function groupsIndexMetadata(lang: Lang): Metadata {
+    return localizedMetadata({
+        lang,
+        title: lang === "fr" ? "Tous les groupes : à qui appartiennent vos applications | Unlock My Data" : "All groups: who owns your apps | Unlock My Data",
+        description: lang === "fr"
+            ? "Les groupes qui possèdent plusieurs services de notre catalogue, avec une source publique pour chaque lien."
+            : "The groups that own several services in our catalog, with a public source for each link.",
+        paths: { fr: "/groupes", en: "/groups" },
     });
 }
 

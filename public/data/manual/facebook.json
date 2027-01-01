@@ -2,8 +2,16 @@
   "name": "Facebook",
   "logo": "/img/logos/facebook.webp",
   "country_code": "us",
-  "belongs_to_group": true,
-  "group_name": "Meta",
+  "group": "meta",
+  "group_proofs": [
+    {
+      "title": "Meta, annual report 2025",
+      "type": "legal",
+      "url": "https://materials.proxyvote.com/Approved/30303M/20260401/AR_633982.PDF",
+      "quote": "our Facebook, Instagram, Messenger, and WhatsApp products",
+      "checked_at": "2027-01-01"
+    }
+  ],
   "contacts": [
     {
       "type": "email",
@@ -59,9 +67,5 @@
     "Facebook Germany GmbH",
     "Facebook Ireland Limited",
     "Facebook Ireland Ltd."
-  ],
-  "enforcement_group_aliases": [
-    "Meta Platforms Ireland Limited",
-    "Meta Platforms, Inc."
   ]
 }

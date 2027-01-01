@@ -2,8 +2,7 @@
   "name": "Block Blast!",
   "logo": "/img/logos/block-blast.webp",
   "country_code": "cn",
-  "belongs_to_group": true,
-  "group_name": "ARETIS LIMITED",
+  "group": "aretis",
   "contacts": [
     {
       "type": "email",

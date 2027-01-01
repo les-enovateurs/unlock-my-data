@@ -2,8 +2,7 @@
   "name": "Disney+",
   "logo": "/img/logos/disneyplus.webp",
   "country_code": "us",
-  "belongs_to_group": true,
-  "group_name": "The Walt Disney Company",
+  "group": "disney",
   "contacts": [
     {
       "type": "email",

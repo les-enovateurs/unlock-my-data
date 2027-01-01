@@ -2,8 +2,16 @@
   "name": "Proton Drive",
   "logo": "/img/logos/proton-drive.webp",
   "country_code": "ch",
-  "belongs_to_group": true,
-  "group_name": "Proton AG",
+  "group": "proton",
+  "group_proofs": [
+    {
+      "title": "Proton, terms of service",
+      "type": "legal",
+      "url": "https://proton.me/legal/terms",
+      "quote": "The Services are operated by Proton AG",
+      "checked_at": "2027-01-01"
+    }
+  ],
   "contacts": [
     {
       "type": "email",

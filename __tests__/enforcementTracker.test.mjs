@@ -108,10 +108,14 @@ describe("parseCasesBootstrap", () => {
   });
 });
 
+const GROUPS = {
+  meta: { name: "Meta Platforms", enforcement_aliases: ["Meta Platforms Ireland Limited"] },
+};
+
 describe("buildAliasMap", () => {
   test("indexes name, slug, group and both alias lists", () => {
     const map = buildAliasMap({
-      chatgpt: { name: "ChatGPT", group_name: "OpenAI", enforcement_aliases: ["OpenAI OpCo LLC"] },
+      chatgpt: { name: "ChatGPT", enforcement_aliases: ["OpenAI OpCo LLC"] },
       vinted: { name: "Vinted", cnil_aliases: ["Vinted UAB"] },
     });
     expect(map.get("chatgpt").slugs).toEqual(new Set(["chatgpt"]));
@@ -120,23 +124,23 @@ describe("buildAliasMap", () => {
   });
 
   test("flags an entry that only exists because of a group name", () => {
-    const map = buildAliasMap({ instagram: { name: "Instagram", group_name: "Meta Platforms" } });
+    const map = buildAliasMap({ instagram: { name: "Instagram", group: "meta" } }, GROUPS);
     expect(map.get("meta platforms").viaGroup).toBe(true);
     expect(map.get("instagram").viaGroup).toBe(false);
   });
 
-  test("marks enforcement_group_aliases as group-level", () => {
+  test("marks the aliases of a group as group-level", () => {
     const map = buildAliasMap({
-      facebook: { name: "Facebook", group_name: "Meta", enforcement_group_aliases: ["Meta Platforms Ireland Limited"] },
-      whatsapp: { name: "WhatsApp", group_name: "Meta", enforcement_group_aliases: ["Meta Platforms Ireland Limited"] },
-    });
+      facebook: { name: "Facebook", group: "meta" },
+      whatsapp: { name: "WhatsApp", group: "meta" },
+    }, GROUPS);
     const entry = map.get("meta platforms ireland limited");
     expect(entry.slugs).toEqual(new Set(["facebook", "whatsapp"]));
     expect(entry.viaGroup).toBe(true);
   });
 
   test("ignores aliases too short to be discriminating", () => {
-    const map = buildAliasMap({ ok: { name: "OK", group_name: "" } });
+    const map = buildAliasMap({ ok: { name: "OK" } });
     expect(map.has("ok")).toBe(false);
   });
 });
@@ -145,25 +149,25 @@ const FICHES = {
   vinted: { name: "Vinted" },
   action: { name: "Action" },
   whatsapp: { name: "WhatsApp" },
-  instagram: { name: "Instagram", group_name: "Meta Platforms" },
+  instagram: { name: "Instagram", group: "meta" },
 };
 
 describe("matchRecords", () => {
   test("publishes an exact alias hit", () => {
     const { matched } = matchRecords(
-      [{ etid: "ETid-2398", controller: "Vinted" }], buildAliasMap(FICHES));
+      [{ etid: "ETid-2398", controller: "Vinted" }], buildAliasMap(FICHES, GROUPS));
     expect(matched).toEqual([{ etid: "ETid-2398", slug: "vinted", matched_on: "alias" }]);
   });
 
   test("labels a group-only hit so the UI can say so", () => {
     const { matched } = matchRecords(
-      [{ etid: "ETid-1844", controller: "Meta Platforms" }], buildAliasMap(FICHES));
+      [{ etid: "ETid-1844", controller: "Meta Platforms" }], buildAliasMap(FICHES, GROUPS));
     expect(matched[0].matched_on).toBe("group");
   });
 
   test("queues a partial hit instead of publishing it", () => {
     const { matched, candidates } = matchRecords(
-      [{ etid: "ETid-820", controller: "WhatsApp Ireland Ltd." }], buildAliasMap(FICHES));
+      [{ etid: "ETid-820", controller: "WhatsApp Ireland Ltd." }], buildAliasMap(FICHES, GROUPS));
     expect(matched).toHaveLength(0);
     expect(candidates[0]).toMatchObject({ etid: "ETid-820", slugs: ["whatsapp"] });
   });
@@ -173,7 +177,7 @@ describe("matchRecords", () => {
       "Housing Associaction", "PRIME TRANSACTION SA",
       "SC Interactions Marketing SRL", "Noy Business Tranzactions SRL",
     ].map((controller, i) => ({ etid: `ETid-${i}`, controller }));
-    const { matched, candidates } = matchRecords(noise, buildAliasMap(FICHES));
+    const { matched, candidates } = matchRecords(noise, buildAliasMap(FICHES, GROUPS));
     expect(matched).toHaveLength(0);
     expect(candidates).toHaveLength(0);
   });
@@ -183,20 +187,20 @@ describe("matchRecords", () => {
       { etid: "ETid-1073", controller: "WhatsApp Road Transport S.L." },
       { etid: "ETid-820", controller: "WhatsApp Ireland Ltd." },
     ];
-    const { matched, candidates } = matchRecords(records, buildAliasMap(FICHES), new Set(["ETid-1073"]));
+    const { matched, candidates } = matchRecords(records, buildAliasMap(FICHES, GROUPS), new Set(["ETid-1073"]));
     expect(matched).toHaveLength(0);
     expect(candidates.map((c) => c.etid)).toEqual(["ETid-820"]);
   });
 
   test("never lets a rejection hide an exact match", () => {
     const { matched } = matchRecords(
-      [{ etid: "ETid-2398", controller: "Vinted" }], buildAliasMap(FICHES), new Set(["ETid-2398"]));
+      [{ etid: "ETid-2398", controller: "Vinted" }], buildAliasMap(FICHES, GROUPS), new Set(["ETid-2398"]));
     expect(matched).toHaveLength(1);
   });
 
   test("skips anonymised controllers entirely", () => {
     const { matched, candidates, skipped } = matchRecords(
-      [{ etid: "ETid-2200", controller: "Company" }], buildAliasMap(FICHES));
+      [{ etid: "ETid-2200", controller: "Company" }], buildAliasMap(FICHES, GROUPS));
     expect(matched).toHaveLength(0);
     expect(candidates).toHaveLength(0);
     expect(skipped).toHaveLength(1);

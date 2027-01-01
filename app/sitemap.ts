@@ -1,8 +1,8 @@
 import type { MetadataRoute } from "next";
 import services from "@/public/data/services.json";
 import { PUBLISHED_RELEASES } from "@/data/pressReleases";
-import { ficheLastChangeAt, ficheTabStaticParams } from "@/components/company/manual";
-import { ficheHref } from "@/components/company/ficheTabs";
+import { ficheLastChangeAt, ficheTabStaticParams, groupPages } from "@/components/company/manual";
+import { ficheHref, groupHref } from "@/components/company/ficheTabs";
 
 export const dynamic = "force-static";
 
@@ -12,6 +12,7 @@ const SITE_URL = "https://unlock-my-data.com";
 const STATIC_PAIRS: [string, string][] = [
     ["/", "/en/"],
     ["/liste-applications/", "/list-app/"],
+    ["/groupes/", "/groups/"],
     ["/supprimer-mes-donnees/", "/delete-my-data/"],
     ["/proteger-mes-donnees/", "/protect-my-data/"],
     ["/nettoyage-numerique/", "/digital-clean-up/"],
@@ -42,6 +43,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         }
         sitemap.push(...entries([`/supprimer-mes-donnees/${slug}/`, `/delete-my-data/${slug}/`]));
     }
+    for (const { group } of await groupPages()) sitemap.push(...entries([groupHref("fr", group), groupHref("en", group)]));
     for (const { slug, iso } of PUBLISHED_RELEASES) {
         sitemap.push(...entries([`/presse/${slug}/`, `/press/${slug}/`], iso));
     }

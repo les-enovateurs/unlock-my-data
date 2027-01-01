@@ -2,8 +2,7 @@
   "name": "Elite Singles",
   "logo": "/img/logos/elite-singles.webp",
   "country_code": "de",
-  "belongs_to_group": true,
-  "group_name": "Spark Networks",
+  "group": "spark-networks",
   "contacts": [
     {
       "type": "email",

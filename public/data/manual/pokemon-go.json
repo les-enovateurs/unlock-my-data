@@ -2,8 +2,7 @@
   "name": "Pokemon Go",
   "logo": "/img/logos/pokemon-go.webp",
   "country_code": "us",
-  "belongs_to_group": true,
-  "group_name": "Savvy Games Group",
+  "group": "savvy-games",
   "contacts": [
     {
       "type": "email",

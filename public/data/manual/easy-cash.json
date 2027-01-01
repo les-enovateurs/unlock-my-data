@@ -2,7 +2,6 @@
   "name": "Easy Cash",
   "logo": "/img/logos/easy-cash.webp",
   "country_code": "fr",
-  "belongs_to_group": true,
   "contacts": [
     {
       "type": "email",
@@ -96,7 +95,6 @@
       "processor": "EasyCash"
     }
   ],
-  "group_name": "EASY CASH GROUPE",
   "address_export": "EASY CASH S.A.S, Monsieur Valentin Klein Di Giacomo, Directeur Supports Informatique.",
   "details_required_documents_en": "Signed copy of an identification document",
   "privacy_policy_quote_fr": "Les données informatiques sont stockées dans des serveurs appartenant à EASY CASH S.A.S et hébergées sur le territoire Français.",

@@ -2,8 +2,7 @@
   "name": "Pass'Sport",
   "logo": "/img/logos/passsport.webp",
   "country_code": "fr",
-  "belongs_to_group": true,
-  "group_name": "Ministère des Sports, de la Jeunesse et de la vie associative",
+  "group": "ministere-sports-jeunesse-vie-associative",
   "contacts": [
     {
       "type": "email",

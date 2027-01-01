@@ -2,7 +2,6 @@
   "name": "Ti3rs",
   "logo": "/img/logos/ti3rs.webp",
   "country_code": "fr",
-  "belongs_to_group": false,
   "contacts": [
     {
       "type": "email",

@@ -75,6 +75,8 @@ npm run test:check-data   # tests of the FR/EN language detection
 - **FR/EN pairs** (`fr`/`en`, `x`/`x_en`, `x_fr`/`x_en`): same keys on both
   sides, and the text is in the right language (French and English function
   words are counted, no AI). Identical FR and EN text is reported as untranslated.
+- **`group`** in a fiche must be a key of `public/data/groups.json`. Two spellings
+  of one group are merged by hand, never by name similarity.
 - **`manual/slugs.json`** lists exactly the fiches present.
 
 The schema is the reference for service files: it lists every attribute, describes

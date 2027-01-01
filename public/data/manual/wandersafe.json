@@ -2,8 +2,7 @@
   "name": "WanderSafe",
   "logo": "/img/logos/wandersafe.webp",
   "country_code": "au",
-  "belongs_to_group": true,
-  "group_name": "WanderSafe Pty Ltd",
+  "group": "wandersafe",
   "contacts": [
     {
       "type": "email",

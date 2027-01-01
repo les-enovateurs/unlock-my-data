@@ -2,8 +2,7 @@
   "name": "BeReal",
   "logo": "/img/logos/bereal.webp",
   "country_code": "fr",
-  "belongs_to_group": true,
-  "group_name": "Voodoo",
+  "group": "voodoo",
   "contacts": [
     {
       "type": "email",

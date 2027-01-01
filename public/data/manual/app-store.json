@@ -2,8 +2,17 @@
   "name": "App Store",
   "logo": "/img/logos/app-store.webp",
   "country_code": "us",
-  "belongs_to_group": true,
-  "group_name": "Apple",
+  "group": "apple",
+  "group_proofs": [
+    {
+      "title": "Apple, App Store & Privacy",
+      "title": "Apple, App Store & Privacy",
+      "type": "legal",
+      "url": "https://www.apple.com/legal/privacy/data/en/app-store/",
+      "quote": "the App Store or other Apple online stores",
+      "checked_at": "2027-01-01"
+    }
+  ],
   "easy_access_data": 3,
   "need_id_card": false,
   "details_required_documents_fr": "Etre connecté à son compte",

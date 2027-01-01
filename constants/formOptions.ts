@@ -1,3 +1,4 @@
+import { GROUPS } from "@/lib/groups";
 import { COUNTRIES, TRANSFER_EXTRA_CODES } from "@/lib/countries";
 
 export type CountryOption = { value: string; label: string; label_en: string };
@@ -14,6 +15,11 @@ export const FORM_OPTIONS = {
     countries: COUNTRY_OPTIONS,
     /** `transfer_destination_countries`: countries, then regions and special answers. */
     transferDestinations: [...COUNTRY_OPTIONS, ...toOptions(TRANSFER_EXTRA_CODES)],
+
+    /** `group`: a new group is added to groups.json by hand, never typed in a form. */
+    groups: Object.entries(GROUPS)
+        .map(([value, { name }]) => ({ value, label: name, label_en: name }))
+        .sort((a, b) => a.label.localeCompare(b.label, "fr")),
 
     responseFormats: [
         {value: "", label: "Sélectionner un format...", label_en: "Select a format..."},

@@ -2,8 +2,7 @@
   "name": "App-Elles",
   "logo": "/img/logos/app-elles.webp",
   "country_code": "fr",
-  "belongs_to_group": true,
-  "group_name": "Association Résonantes",
+  "group": "resonantes",
   "contacts": [
     {
       "type": "email",
