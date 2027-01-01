@@ -79,6 +79,7 @@ export const FR_TO_EN_MAPPING: Record<string, string> = {
     '/integrer': '/integrate',
     '/supprimer-mes-donnees': '/delete-my-data',
     '/contribuer/missions': '/contribute/missions',
+    '/contribuer/suggerer-app': '/contribute/suggest-app',
     '/contribuer/nouvelle-fiche': '/contribute/new-form',
     '/contribuer/modifier-fiche': '/contribute/update-form',
     '/contribuer/modifier-guides': '/contribute/update-guides',

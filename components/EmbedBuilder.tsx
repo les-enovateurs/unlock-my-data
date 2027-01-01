@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import Image from "next/image";
+import Link from "next/link";
 import { Check, Copy, HeartHandshake, Plus, Search, X } from "lucide-react";
 import { CARD_VARIANTS, type CardVariant } from "@/components/ServiceCardBody";
 import type { CatalogService } from "@/components/CatalogContent";
@@ -60,7 +61,7 @@ const T = {
         faq: [
             ["Dois-je mettre le code à jour quand une analyse change ?", "Non. Le widget affiche toujours la dernière version publiée de chaque fiche."],
             ["Comment modifier ma sélection ?", "Revenez sur cette page, recomposez votre sélection et remplacez l'ancien code par le nouveau."],
-            ["Une application me manque", "Proposez-la depuis la page Contribuer : une bénévole rédige sa fiche, et elle devient disponible dans le widget dès sa publication."],
+            ["Une application me manque", "Dites-nous laquelle : une bénévole rédige sa fiche, et elle devient disponible dans le widget dès sa publication.", "Suggérer une application", "/contribuer/suggerer-app"],
         ],
     },
     en: {
@@ -104,7 +105,7 @@ const T = {
         faq: [
             ["Do I need to update the code when an analysis changes?", "No. The widget always shows the latest published version of each fiche."],
             ["How do I change my selection?", "Come back to this page, rebuild your selection and replace the old code with the new one."],
-            ["An application is missing", "Suggest it from the Contribute page: a volunteer writes its fiche, and it becomes available in the widget as soon as it is published."],
+            ["An application is missing", "Tell us which one: a volunteer writes its fiche, and it becomes available in the widget as soon as it is published.", "Suggest an app", "/contribute/suggest-app"],
         ],
     },
 };
@@ -390,7 +391,7 @@ export default function EmbedBuilder({ lang, services }: { lang: "fr" | "en"; se
             <section aria-labelledby="embed-faq" className="mt-16 max-w-3xl">
                 <h2 id="embed-faq" className="umd-heading-2 mb-6">{t.faqTitle}</h2>
                 <div className="space-y-3">
-                    {t.faq.map(([question, answer], i) => (
+                    {t.faq.map(([question, answer, linkLabel, href], i) => (
                         <details key={question} className="umd-card group" open={i === 0}>
                             <summary className="cursor-pointer list-none flex items-center justify-between gap-4 p-5 font-display font-bold text-lg text-umd-slate-900 [&::-webkit-details-marker]:hidden">
                                 {question}
@@ -398,6 +399,7 @@ export default function EmbedBuilder({ lang, services }: { lang: "fr" | "en"; se
                                 <span aria-hidden="true" className="text-umd-indigo-600 font-mono shrink-0 hidden group-open:inline">−</span>
                             </summary>
                             <p className="px-5 pb-5 m-0 text-umd-slate-600 leading-relaxed">{answer}</p>
+                            {href && <Link href={href} className="umd-btn umd-btn-outline umd-btn-sm mx-5 mb-5">{linkLabel}</Link>}
                         </details>
                     ))}
                 </div>

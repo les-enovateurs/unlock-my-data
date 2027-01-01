@@ -72,6 +72,11 @@
       {
         "name": "Hilly",
         "slug": "hilly"
+      },
+      {
+        "name": "Hinge",
+        "slug": "hinge",
+        "url": "https://hinge.co"
       }
     ]
   },
@@ -229,6 +234,11 @@
           "sensitive": true,
           "last": "2026-06-03"
         }
+      },
+      {
+        "name": "Clue",
+        "slug": "clue",
+        "url": "https://helloclue.com"
       }
     ]
   },

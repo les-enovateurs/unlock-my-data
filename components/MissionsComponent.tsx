@@ -59,6 +59,7 @@ interface App {
     name: string;
     slug: string;
     url?: string;
+    requested_by?: string[];
     alert?: Alert;
 }
 
@@ -104,6 +105,10 @@ const translations = {
         priorityHigh: 'Prioritaire',
         priorityMedium: 'Moyenne',
         priorityLow: 'Faible',
+        requestedBy: 'Demandé par',
+        and: 'et',
+        other: 'autre',
+        others: 'autres',
         toDo: 'à faire',
         complete: 'Complète',
         viewApps: 'Voir les apps',
@@ -147,6 +152,10 @@ const translations = {
         priorityHigh: 'Priority',
         priorityMedium: 'Medium',
         priorityLow: 'Low',
+        requestedBy: 'Requested by',
+        and: 'and',
+        other: 'other',
+        others: 'others',
         toDo: 'to do',
         complete: 'Complete',
         viewApps: 'View apps',
@@ -336,6 +345,13 @@ export default function MissionsComponent({ lang }: MissionsComponentProps) {
     const getCategoryName = (mission: Mission) => lang === 'fr' ? mission.category : mission.category_en;
     const getCategoryDescription = (mission: Mission) => lang === 'fr' ? mission.description : mission.description_en;
 
+    const requestedBy = ({ requested_by: [first, ...rest] = [] }: App) => first && (
+        <span className="w-full break-words text-[12px] leading-[1.4] text-umd-slate-600">
+            {t.requestedBy} {first}
+            {rest.length > 0 && ` ${t.and} ${rest.length} ${rest.length > 1 ? t.others : t.other}`}
+        </span>
+    );
+
     const PriorityBadge = ({ priority }: { priority: string }) => {
         if (priority === 'high') {
             return (
@@ -467,6 +483,7 @@ export default function MissionsComponent({ lang }: MissionsComponentProps) {
                                             </span>
                                         </div>
 
+                                        {requestedBy(app)}
                                         <p className="m-0 text-[12.5px] leading-[1.5] text-umd-slate-600">
                                             {getCategoryName(mission)}
                                             {alert.last && <> · {t.alertSince} {formatAlertDate(alert.last)}</>}
@@ -598,7 +615,8 @@ export default function MissionsComponent({ lang }: MissionsComponentProps) {
                         {(() => {
                             const apps = openM.apps;
                             const done = apps.filter(a => isServiceDone(a.name));
-                            const todo = apps.filter(a => !isServiceDone(a.name));
+                            const todo = apps.filter(a => !isServiceDone(a.name))
+                                .sort((a, b) => Number(Boolean(b.requested_by)) - Number(Boolean(a.requested_by)));
                             const total = apps.length;
                             const pct = total > 0 ? Math.round((done.length / total) * 100) : 0;
                             const high = openM.priority === 'high';
@@ -650,9 +668,9 @@ export default function MissionsComponent({ lang }: MissionsComponentProps) {
                                                     const isPending = pendingPR !== null || isInternalReview(a.name);
 
                                                     return (
-                                                        <div key={a.name} className="flex items-center gap-2 rounded-[10px] border border-umd-slate-200 bg-white px-3 py-2">
+                                                        <div key={a.name} className="flex flex-wrap items-center gap-2 rounded-[10px] border border-umd-slate-200 bg-white px-3 py-2">
                                                             <span className={`h-2 w-2 shrink-0 rounded-full ${isPending ? 'bg-umd-amber-400' : 'bg-umd-gold-400'}`} />
-                                                            <span className="flex-1 truncate text-[13.5px] font-semibold">{a.name}</span>
+                                                            <span className="min-w-0 flex-1 truncate text-[13.5px] font-semibold">{a.name}</span>
                                                             {isPending ? (
                                                                 <Link
                                                                     href={getReviewHref(a.name)}
@@ -668,6 +686,7 @@ export default function MissionsComponent({ lang }: MissionsComponentProps) {
                                                                     <Plus className="h-[13px] w-[13px]" />{t.createSheet}
                                                                 </Link>
                                                             )}
+                                                            {requestedBy(a)}
                                                         </div>
                                                     );
                                                 })}

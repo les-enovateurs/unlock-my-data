@@ -120,6 +120,32 @@ test("only files a form can write are accepted", () => {
     assert.throws(() => parseContribution(guide("public/data/manual/zalando.json")), /non autorisé/);
 });
 
+const suggestion = (data = {}, path = "public/data/suggestions/wedo-1798800000000.json") => ({
+    kind: "suggestion", slug: "wedo", title: "Suggest app: WeDo", message: "M", body: "B",
+    files: [{ path, content: b64({ name: "WeDo", mission: "messaging", requested_by: "Les Chouettes effraient", ...data }) }],
+});
+
+test("a suggestion writes its single file on its own branch", async (t) => {
+    const calls = mockGitHub(t);
+    assert.equal((await send(suggestion({ url: "https://wedo.example", reason: "Utile" }))).status, 200);
+    assert.deepEqual(puts(calls).map((c) => c.path), ["/contents/public/data/suggestions/wedo-1798800000000.json"]);
+    assert.match(puts(calls)[0].body.branch, /^suggestion-wedo-/);
+});
+
+test("a suggestion only carries the expected fields, with a web link", () => {
+    for (const bad of [
+        { url: "javascript:alert(1)" }, { url: "https://" }, { requested_by: " " }, { requested_by: undefined }, { name: "x".repeat(81) },
+        { name: ["WeDo"] }, { mission: "../x" }, { email: "a@b.c" },
+    ]) assert.throws(() => parseContribution(suggestion(bad)), /suggestion invalide/, JSON.stringify(bad));
+    for (const path of [
+        "public/data/missions.json", "public/data/suggestions/other-1798800000000.json",
+        "public/data/suggestions/wedo.json", "public/data/suggestions/../wedo-1798800000000.json",
+    ]) assert.throws(() => parseContribution(suggestion({}, path)), /non autorisé/, path);
+    const two = suggestion();
+    two.files.push({ ...two.files[0], path: "public/data/suggestions/wedo-1798800000001.json" });
+    assert.throws(() => parseContribution(two), /suggestion invalide/);
+});
+
 test("malformed contributions are refused", () => {
     for (const bad of [
         null, {}, fiche({ kind: "constructor" }), fiche({ slug: "../x" }), fiche({ slug: ["zalando"] }), fiche({ title: "" }),

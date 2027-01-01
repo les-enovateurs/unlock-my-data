@@ -21,7 +21,7 @@ const ANNOUNCED_TYPES = ['Approval', 'Request changes', 'Review update'];
 interface EncodedFile { path: string; content: string }
 
 interface Contribution {
-    kind: 'fiche' | 'guide' | 'review' | 'policy-text';
+    kind: 'fiche' | 'guide' | 'review' | 'policy-text' | 'suggestion';
     slug: string;
     files: EncodedFile[];
     title: string;
@@ -159,5 +159,30 @@ export const createPolicyTextPR = async (
         title: `📄 Pasted policy: ${serviceName || slug}`,
         message,
         body: `${message}\n\nReviewer: ${authorName || "Anonymous"}`,
+    });
+};
+
+export interface AppSuggestion {
+    name: string;
+    url?: string;
+    mission: string;
+    requested_by: string;
+    reason?: string;
+}
+
+/** One file per suggestion: two edits of missions.json on the same day would conflict. */
+export const createSuggestionPR = async (suggestion: AppSuggestion): Promise<string> => {
+    const slug = generateSlug(suggestion.name).slice(0, 80);
+    const message = `${suggestion.requested_by} asks for ${suggestion.name} (mission: ${suggestion.mission}).`;
+    return submitContribution({
+        kind: 'suggestion',
+        slug,
+        files: [{
+            path: `public/data/suggestions/${slug}-${Date.now()}.json`,
+            content: toBase64(JSON.stringify(suggestion, null, 2) + "\n"),
+        }],
+        title: `Suggest app: ${suggestion.name}`,
+        message,
+        body: [message, suggestion.url, suggestion.reason].filter(Boolean).join("\n\n"),
     });
 };

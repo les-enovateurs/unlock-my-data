@@ -21,6 +21,16 @@ Uses the Chromium already in the Playwright cache — do not run
 `playwright install`. `SLUG=<service>` changes the example service (it needs
 pending key quotes).
 
+### `merge-suggestions.mjs`
+
+Moves the app suggestions merged in `public/data/suggestions/` into `missions.json`, with the
+organisations that asked for them, then deletes the files. A file it cannot use stays in place and
+the command fails.
+
+```bash
+npm run merge-suggestions
+```
+
 ### `validate-data.js`
 
 Comprehensive data validation for the Unlock My Data project.

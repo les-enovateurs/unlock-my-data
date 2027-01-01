@@ -8,7 +8,7 @@ export const dynamic = "force-static";
 
 const SITE_URL = "https://unlock-my-data.com";
 
-// [fr, en] pairs; contribution forms, embeds and duplicate entry points are left out on purpose.
+// [fr, en] pairs; embeds and duplicate entry points are left out on purpose.
 const STATIC_PAIRS: [string, string][] = [
     ["/", "/en/"],
     ["/liste-applications/", "/list-app/"],
@@ -22,6 +22,17 @@ const STATIC_PAIRS: [string, string][] = [
     ["/ateliers/", "/workshops/"],
     ["/ateliers/urgence-fuite/", "/workshops/data-leak-emergency/"],
     ["/contribuer/", "/contribute/"],
+    ["/contribuer/guide/", "/contribute/guide/"],
+    ["/contribuer/missions/", "/contribute/missions/"],
+    ["/contribuer/suggerer-app/", "/contribute/suggest-app/"],
+    ["/contribuer/nouvelle-fiche/", "/contribute/new-form/"],
+    ["/contribuer/modifier-fiche/", "/contribute/update-form/"],
+    ["/contribuer/modifier-guides/", "/contribute/update-guides/"],
+    ["/contribuer/fiches-a-revoir/", "/contribute/forms-to-review/"],
+    ["/contribuer/revue-confidentialite/", "/contribute/privacy-review/"],
+    ["/contribuer/signaler-fuite/", "/contribute/report-leak/"],
+    ["/contribuer/signaler-vulnerabilite/", "/contribute/report-vulnerability/"],
+    ["/contribuer/attestation-engagement/", "/contribute/engagement-certificate/"],
     ["/contributeurs/", "/contributors/"],
     ["/integrer/", "/integrate/"],
     ["/mentions-legales/", "/legal-notice/"],

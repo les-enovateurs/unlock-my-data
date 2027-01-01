@@ -11,6 +11,7 @@ Keep these rules when you change the code:
 | Rule | Reason |
 |------|--------|
 | Accept only the files listed in `ALLOWED_PATHS`. | A form has no reason to touch code or workflows. |
+| Check every field of a suggestion. | Its values end up in `missions.json`, and its link becomes clickable on the site. |
 | Open a new branch and a new pull request for each submission. | The worker cannot tell who sends a review. On a shared branch, one sender could replace the work of another. |
 | Write the commit messages in the worker. | `[skip ci]` or `chore(release):` in a commit message skips CI jobs. |
 | Pass the title and the description through `inert()`. | They can reach the merge commit, where `feat:` or `BEGIN_COMMIT_OVERRIDE` changes the release, `[skip ci]` skips the CI and `Closes #12` closes an issue. `@name` notifies people. |
@@ -40,6 +41,9 @@ Merging does not deploy the worker. After a merge that changes `src/index.js` or
 cd workers/contributions
 npx wrangler deploy
 ```
+
+When a form needs a new `kind`, deploy the worker from the up-to-date branch just before the merge:
+the merge puts the form online, and the old worker would refuse what it sends.
 
 Deploy a security fix right after the merge: the repository is public, so the diff shows the flaw.
 
