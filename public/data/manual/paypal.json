@@ -2,7 +2,6 @@
   "name": "Paypal",
   "logo": "/img/logos/paypal.webp",
   "country_code": "us",
-  "group": "paypal",
   "easy_access_data": 5,
   "need_id_card": false,
   "details_required_documents_fr": "Aucun",

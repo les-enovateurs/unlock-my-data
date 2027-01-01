@@ -2,7 +2,6 @@
   "name": "Réglo Mobile",
   "logo": "/img/logos/rglo-mobile.webp",
   "country_code": "fr",
-  "group": "altice-france-e-leclerc",
   "easy_access_data": 4,
   "need_id_card": false,
   "details_required_documents_fr": "Non précisé",

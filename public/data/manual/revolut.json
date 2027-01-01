@@ -2,7 +2,6 @@
   "name": "Revolut",
   "logo": "/img/logos/revolut.webp",
   "country_code": "gb",
-  "group": "revolut",
   "contacts": [
     {
       "type": "email",

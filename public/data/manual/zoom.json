@@ -2,7 +2,6 @@
   "name": "Zoom",
   "logo": "/img/logos/zoom.webp",
   "country_code": "us",
-  "group": "zoom",
   "contacts": [
     {
       "type": "email",

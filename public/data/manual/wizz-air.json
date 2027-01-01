@@ -2,7 +2,6 @@
   "name": "Wizz Air",
   "logo": "/img/logos/wizz-air.webp",
   "country_code": "hu",
-  "group": "wizz-air",
   "easy_access_data": 4,
   "need_id_card": false,
   "privacy_policy_url_en": "https://www.wizzair.com/cms/api/docs/default-source/downloadable-documents/privacy-notices/wizz-air---customer-privacy-notice---5-october-2026.pdf",

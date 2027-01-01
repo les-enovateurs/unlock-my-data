@@ -2,7 +2,6 @@
   "name": "Uber",
   "logo": "/img/logos/uber.webp",
   "country_code": "us",
-  "group": "uber",
   "contacts": [
     {
       "type": "email",
@@ -40,6 +39,7 @@
   },
   "privacy_policy_quote_en": "Uber manages and processes user data globally. Consequently, your personal data may be processed in countries, including the United States, whose data protection laws may differ from those of your country of residence or location.",
   "enforcement_aliases": [
-    "Uber Technologies Inc., Uber B.V."
+    "Uber Technologies Inc., Uber B.V.",
+    "Uber Technologies, Inc."
   ]
 }

@@ -2,7 +2,6 @@
   "name": "Kahoot!",
   "logo": "/img/logos/kahoot.webp",
   "country_code": "no",
-  "group": "kahoot",
   "contacts": [
     {
       "type": "email",

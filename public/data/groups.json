@@ -11,14 +11,8 @@
   "air-liquide": {
     "name": "Air Liquide"
   },
-  "aldi": {
-    "name": "Aldi"
-  },
   "alibaba": {
     "name": "Alibaba Group"
-  },
-  "altice-france-e-leclerc": {
-    "name": "Altice France & E.Leclerc"
   },
   "amazon": {
     "name": "Amazon"
@@ -53,9 +47,6 @@
   "bl-holding": {
     "name": "BL Holding"
   },
-  "bolt": {
-    "name": "Bolt Group"
-  },
   "booking-holdings": {
     "name": "Booking Holdings"
   },
@@ -72,9 +63,6 @@
       "SERVICIOS FINANCIEROS CARREFOUR, E.F.C.",
       "Carrefour Banque"
     ]
-  },
-  "casino": {
-    "name": "Groupe Casino (actionnaire)"
   },
   "cd-projekt": {
     "name": "CD Projekt S.A."
@@ -109,9 +97,6 @@
   "credit-agricole": {
     "name": "Groupe Crédit Agricole"
   },
-  "curio-interactive": {
-    "name": "Curio Interactive Inc."
-  },
   "decathlon": {
     "name": "Decathlon"
   },
@@ -129,18 +114,6 @@
   },
   "doordash": {
     "name": "DoorDash"
-  },
-  "dropbox": {
-    "name": "Dropbox, Inc."
-  },
-  "duolingo": {
-    "name": "Duolingo Inc"
-  },
-  "easy-cash": {
-    "name": "EASY CASH GROUPE"
-  },
-  "ebay": {
-    "name": "eBay Inc."
   },
   "edreams-odigeo": {
     "name": "eDreams Odigeo"
@@ -220,14 +193,8 @@
   "itm-alimentaire": {
     "name": "ITM ALIMENTAIRE INTERNATIONAL"
   },
-  "kahoot": {
-    "name": "KAHOOT! ASA"
-  },
   "keyi-technology": {
     "name": "Beijing KEYi Technology Co., Ltd."
-  },
-  "klarna": {
-    "name": "Klarna Holding"
   },
   "la-poste": {
     "name": "Groupe La Poste"
@@ -249,9 +216,6 @@
   },
   "match-group": {
     "name": "Match Group"
-  },
-  "mcdonalds": {
-    "name": "McDonald's Corporation"
   },
   "meta": {
     "name": "Meta",
@@ -281,29 +245,17 @@
   "mulliez": {
     "name": "Association familiale Mulliez"
   },
-  "nintendo": {
-    "name": "Nintendo Co., Ltd."
-  },
   "ocean-pink": {
     "name": "OCEAN PINK"
   },
   "openai": {
     "name": "OpenAI"
   },
-  "paypal": {
-    "name": "PayPal Holdings, Inc."
-  },
   "pdd-holdings": {
     "name": "PDD Holdings Inc."
   },
-  "pinterest": {
-    "name": "Pinterest Inc."
-  },
   "plesio": {
     "name": "Plesio"
-  },
-  "point-vision": {
-    "name": "Groupe Point Vision"
   },
   "proton": {
     "name": "Proton AG"
@@ -323,9 +275,6 @@
   "resonantes": {
     "name": "Association Résonantes"
   },
-  "revolut": {
-    "name": "Revolut Group Holdings Ltd"
-  },
   "reworld-media": {
     "name": "Reworld Media"
   },
@@ -340,9 +289,6 @@
   },
   "schwarz": {
     "name": "Groupe Schwarz"
-  },
-  "signal": {
-    "name": "Signal Messenger LLC"
   },
   "silver-lake": {
     "name": "Silver Lake"
@@ -362,12 +308,6 @@
   "spark-networks": {
     "name": "Spark Networks"
   },
-  "spotify": {
-    "name": "Spotify Technology S.A."
-  },
-  "suno": {
-    "name": "Suno"
-  },
   "synapse": {
     "name": "Synapse"
   },
@@ -377,9 +317,6 @@
   "take-two": {
     "name": "Take-Two Interactive Software, Inc."
   },
-  "tedco": {
-    "name": "Ted&Co SAS"
-  },
   "tencent": {
     "name": "Tencent"
   },
@@ -388,12 +325,6 @@
   },
   "the-knot-worldwide": {
     "name": "The Knot Worldwide"
-  },
-  "the-sorority-foundation": {
-    "name": "Association THE SORORITY FOUNDATION"
-  },
-  "uber": {
-    "name": "Uber Technologies, Inc."
   },
   "united-b": {
     "name": "United.b group"
@@ -416,13 +347,7 @@
   "webtorrent": {
     "name": "WebTorrent, LLC"
   },
-  "wizz-air": {
-    "name": "Wizz Air Holdings Plc"
-  },
   "x-corp": {
     "name": "X Corp"
-  },
-  "zoom": {
-    "name": "Zoom Video Communications"
   }
 }

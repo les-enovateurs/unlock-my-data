@@ -2,7 +2,6 @@
   "name": "Ted&Co",
   "logo": "/img/logos/tedco.webp",
   "country_code": "fr",
-  "group": "tedco",
   "contacts": [
     {
       "type": "email",

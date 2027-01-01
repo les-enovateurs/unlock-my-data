@@ -2,7 +2,6 @@
   "name": "Point Vision",
   "logo": "/img/logos/point-vision.webp",
   "country_code": "fr",
-  "group": "point-vision",
   "contacts": [
     {
       "type": "email",

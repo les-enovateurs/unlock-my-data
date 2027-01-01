@@ -2,7 +2,6 @@
   "name": "Spotify",
   "logo": "/img/logos/spotify.webp",
   "country_code": "se",
-  "group": "spotify",
   "contacts": [
     {
       "type": "email",

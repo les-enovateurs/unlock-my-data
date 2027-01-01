@@ -2,7 +2,6 @@
   "name": "Signal",
   "logo": "/img/logos/signal.webp",
   "country_code": "us",
-  "group": "signal",
   "contacts": [
     {
       "type": "email",

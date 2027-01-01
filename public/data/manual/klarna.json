@@ -2,7 +2,6 @@
   "name": "Klarna",
   "logo": "/img/logos/klarna.webp",
   "country_code": "se",
-  "group": "klarna",
   "contacts": [
     {
       "type": "email",

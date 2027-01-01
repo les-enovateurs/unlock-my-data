@@ -2,7 +2,6 @@
   "name": "BOLT",
   "logo": "/img/logos/bolt.webp",
   "country_code": "ee",
-  "group": "bolt",
   "contacts": [
     {
       "type": "email",

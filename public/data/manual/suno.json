@@ -2,7 +2,6 @@
   "name": "Suno (Songkick)",
   "logo": "/img/logos/suno.webp",
   "country_code": "us",
-  "group": "suno",
   "contacts": [
     {
       "type": "email",

@@ -2,7 +2,6 @@
   "name": "eBay",
   "logo": "/img/logos/ebay.webp",
   "country_code": "us",
-  "group": "ebay",
   "easy_access_data": 4,
   "need_id_card": false,
   "details_required_documents_fr": "Aucun",
