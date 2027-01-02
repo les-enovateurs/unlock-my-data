@@ -1,4 +1,5 @@
-// Moves the suggestions merged in public/data/suggestions/ into missions.json, then deletes them.
+// Runs after `next build`: adds the suggestions of public/data/suggestions/ to the exported missions.json.
+// The sources stay untouched, so there is nothing to commit.
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -6,6 +7,7 @@ import { fileURLToPath } from 'node:url';
 const DATA = path.join(path.dirname(fileURLToPath(import.meta.url)), '../public/data');
 const MISSIONS = path.join(DATA, 'missions.json');
 const SUGGESTIONS = path.join(DATA, 'suggestions');
+const EXPORTED = path.join(DATA, '../../out/data/missions.json');
 
 const norm = (text) => text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]/g, '');
 const isText = (value) => typeof value === 'string' && value.trim() !== '';
@@ -34,21 +36,20 @@ export function mergeSuggestion(missions, slug, { name, url, mission: id, reques
 function main() {
   const files = fs.existsSync(SUGGESTIONS) ? fs.readdirSync(SUGGESTIONS).filter((f) => f.endsWith('.json')).sort() : [];
   const missions = JSON.parse(fs.readFileSync(MISSIONS, 'utf8'));
-  const merged = [];
+  let merged = 0;
   for (const file of files) {
     try {
       const slug = file.match(/^([a-z0-9-]+)-\d{13}\.json$/)?.[1];
       if (!slug) throw new Error('unexpected file name');
       mergeSuggestion(missions, slug, JSON.parse(fs.readFileSync(path.join(SUGGESTIONS, file), 'utf8')));
-      merged.push(file);
+      merged++;
     } catch (error) {
       console.error(`✗ ${file}: ${error.message}`);
       process.exitCode = 1;
     }
   }
-  if (merged.length) fs.writeFileSync(MISSIONS, JSON.stringify(missions, null, 2) + '\n');
-  for (const file of merged) fs.unlinkSync(path.join(SUGGESTIONS, file));
-  console.log(`${merged.length}/${files.length} suggestions merged into missions.json`);
+  fs.writeFileSync(EXPORTED, JSON.stringify(missions, null, 2) + '\n');
+  console.log(`${merged}/${files.length} suggestions added to the exported missions.json`);
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) main();
