@@ -23,13 +23,12 @@ pending key quotes).
 
 ### `merge-suggestions.mjs`
 
-Moves the app suggestions merged in `public/data/suggestions/` into `missions.json`, with the
-organisations that asked for them, then deletes the files. A file it cannot use stays in place and
-the command fails.
+Last step of `npm run build`. Adds the app suggestions merged in `public/data/suggestions/`, with
+the organisations that asked for them, to `out/data/missions.json`. Merging the pull request of a
+suggestion is enough: the next deploy shows the app on the Missions page. Keep the file, deleting
+it removes the request from the site. `npm run dev` does not show suggestions.
 
-```bash
-npm run merge-suggestions
-```
+A file it cannot use fails the build, so the CI of its pull request goes red.
 
 ### `validate-data.js`
 
