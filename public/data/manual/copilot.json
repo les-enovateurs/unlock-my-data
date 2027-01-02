@@ -1,6 +1,6 @@
 {
   "name": "Copilot",
-  "logo": "/img/logos/copilot.webp",
+  "logo": "https://commons.wikimedia.org/wiki/Category:Microsoft_Copilot#/media/File:Microsoft-copilot-2026-seeklogo.svg",
   "country_code": "us",
   "group": "microsoft",
   "group_proofs": [
@@ -16,7 +16,9 @@
     {
       "type": "email",
       "value": "privacy@Microsoft.com",
-      "purposes": ["export"]
+      "purposes": [
+        "export"
+      ]
     }
   ],
   "easy_access_data": 3,
@@ -35,13 +37,15 @@
   "outside_eu_storage": true,
   "created_at": "2026-02-11",
   "created_by": "Alex64121",
-  "updated_at": "2026-02-28",
-  "updated_by": "Jérémy Pastouret",
-  "playstore": {
-    "id": "com.microsoft.copilot",
-    "name": "Microsoft Copilot IA Assistant"
-  },
+  "updated_at": "2027-01-02",
+  "updated_by": "Lionel",
   "alternatives": [
     "mistral"
-  ]
+  ],
+  "data_access_via_other": false,
+  "better_alternative": false,
+  "playstore": {
+    "id": "com.microsoft.office.officehubrow",
+    "name": "Microsoft Copilot"
+  }
 }
