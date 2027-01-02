@@ -1,5 +1,67 @@
 # Changelog
 
+## [1.6.0](https://github.com/les-enovateurs/unlock-my-data/compare/v1.5.0...v1.6.0) (2027-01-02)
+
+
+### Features
+
+* **categories:** make categories.json the single list and classify 26 more services ([3418311](https://github.com/les-enovateurs/unlock-my-data/commit/341831185ae9fdefa11a9dd99cb2f2ee3b063b90))
+* **categories:** single category list for the site and the SDK ([028740b](https://github.com/les-enovateurs/unlock-my-data/commit/028740bd8bbf5e65904af613f9e7423f346fbae8))
+* **fiches:** relier les fuites à leur prestataire ([5db2715](https://github.com/les-enovateurs/unlock-my-data/commit/5db2715c6b4fc28ef432a582bc9c1a5d960e5c9f))
+* **groups:** add groups index and align group pages with the design ([f6fdf73](https://github.com/les-enovateurs/unlock-my-data/commit/f6fdf73e0031e06529b702f3c1d6d5ae942516e5))
+* **groups:** add sourced group pages ([d9add8d](https://github.com/les-enovateurs/unlock-my-data/commit/d9add8da814b16d73d51c87f1add66a257479591))
+* **groups:** add sourced group pages and a shared list of groups ([b316171](https://github.com/les-enovateurs/unlock-my-data/commit/b316171d31223c8dc3220af2b1e9c040415c00cd))
+* lister les fiches à compléter sur la page des fiches à revoir ([7249a01](https://github.com/les-enovateurs/unlock-my-data/commit/7249a01f43e4cf4d1be2cda825780eee98adc814))
+* lister les fiches à compléter sur la page des fiches à revoir ([62d5af6](https://github.com/les-enovateurs/unlock-my-data/commit/62d5af6fab4a4b3d197b2d2c27488a456e88584e)), closes [#867](https://github.com/les-enovateurs/unlock-my-data/issues/867)
+* **missions:** add merged suggestions at build time ([2b50429](https://github.com/les-enovateurs/unlock-my-data/commit/2b50429495558e70ddf77c233ae1eeee9ca8c453))
+* **missions:** add merged suggestions at build time ([b4dbb89](https://github.com/les-enovateurs/unlock-my-data/commit/b4dbb8996ea3bdc8df757c223f92f6879eaf35b2))
+* **missions:** let organisations suggest an app ([686bff6](https://github.com/les-enovateurs/unlock-my-data/commit/686bff6044943ee16c5f566230109e1d70ea71a3))
+* **missions:** let organisations suggest an app ([4f720d9](https://github.com/les-enovateurs/unlock-my-data/commit/4f720d9551155d3b6dd6b561620cd932b72b41fa))
+* **sanctions:** use enforcementtracker for CNIL fines and drop the CNIL import ([059edb9](https://github.com/les-enovateurs/unlock-my-data/commit/059edb9b36d7196331676ba6bc82bf182eb6473c))
+* **sanctions:** use enforcementtracker for CNIL fines and drop the CNIL import ([ce23b70](https://github.com/les-enovateurs/unlock-my-data/commit/ce23b7010c35e389d57596b3b22454f0d1d6a1fc))
+* **schema:** describe every attribute and review mandatory ones ([#631](https://github.com/les-enovateurs/unlock-my-data/issues/631)) ([766965a](https://github.com/les-enovateurs/unlock-my-data/commit/766965a0172c7d9ad6d63c52e9f4d9a36920e903))
+* **schema:** describe every attribute and review mandatory ones ([#631](https://github.com/les-enovateurs/unlock-my-data/issues/631)) ([6a78bf5](https://github.com/les-enovateurs/unlock-my-data/commit/6a78bf557c21859cb44a5651d5c5a9dadf53a8da))
+* **services:** link breaches to their provider ([1a51265](https://github.com/les-enovateurs/unlock-my-data/commit/1a512654825239b0e8be2e15c47f73f10dc33caa))
+* **services:** replace group_name with a shared list of groups ([f73debd](https://github.com/les-enovateurs/unlock-my-data/commit/f73debd8c2b595b317613b4c50750db0472e071c))
+
+
+### Bug Fixes
+
+* **css:** activer le plugin typographie ([8cb1f64](https://github.com/les-enovateurs/unlock-my-data/commit/8cb1f6498220b644a33e98735d609c90599d0c0b))
+* **css:** enable the typography plugin ([f4b55b2](https://github.com/les-enovateurs/unlock-my-data/commit/f4b55b2477389750cfc6a212451490aea27cdd1c))
+* **data:** rename privacy policy url fields in cdiscount ([c6b1909](https://github.com/les-enovateurs/unlock-my-data/commit/c6b190914b9dbe4c7a49c08eaab166bed225dbe0))
+* **data:** rename privacy policy url fields in dropbox ([48026fa](https://github.com/les-enovateurs/unlock-my-data/commit/48026fa55f3bd04cb3b372879c8829e4ff48a150))
+* **data:** rename privacy policy url fields in ebay ([117f6e1](https://github.com/les-enovateurs/unlock-my-data/commit/117f6e1c7e7032531ba025338b7e3bbe4cf3c48c))
+* **data:** rename privacy policy url fields in proton-mail ([7e87fd1](https://github.com/les-enovateurs/unlock-my-data/commit/7e87fd143d7c7d40c05f94af3d7e7abc946f8def))
+* **data:** rename privacy policy url fields in yuka ([d7c0207](https://github.com/les-enovateurs/unlock-my-data/commit/d7c02070dfadba173a17884f7da424e823857051))
+* **fiches:** show the real policy analysis date and drop the human review claim ([d72001b](https://github.com/les-enovateurs/unlock-my-data/commit/d72001b95379d1f19dfead4772ed5dc366b5b21e))
+* **fiches:** show the real policy analysis date and drop the human review claim ([ba49fd8](https://github.com/les-enovateurs/unlock-my-data/commit/ba49fd8c804847345d105c237233cab636f55410))
+* **forms:** arrêter l'envoi quand GitHub refuse un fichier joint ([d86728c](https://github.com/les-enovateurs/unlock-my-data/commit/d86728c3cafe6e2840bf9953e41cf30b89e47a6e))
+* **forms:** point the fiche to the uploaded logo file ([8dee0f0](https://github.com/les-enovateurs/unlock-my-data/commit/8dee0f0502e484641a9c8144d11b5eb0e9863ed6))
+* **forms:** point the fiche to the uploaded logo file ([6fe1d64](https://github.com/les-enovateurs/unlock-my-data/commit/6fe1d64779cfcfdbb9c47ebf9baa6888ef0dfcc9))
+* **forms:** send contributions through a worker that keeps the GitHub token secret ([06b9549](https://github.com/les-enovateurs/unlock-my-data/commit/06b95493f9e028688ec0a9aee11fe39c8ec7df53))
+* **forms:** send contributions through a worker that keeps the token secret ([ec3dc79](https://github.com/les-enovateurs/unlock-my-data/commit/ec3dc79b8938cacf6c09bcef507307d1dd8470fb))
+* **forms:** stop when an attachment upload fails ([be794b3](https://github.com/les-enovateurs/unlock-my-data/commit/be794b3be6540f73481d9c7f0dc94271fc82955b))
+* **guides:** open a pull request only for the edited language ([a770786](https://github.com/les-enovateurs/unlock-my-data/commit/a77078615f00605450c5aee097e211cee07baa11))
+* **guides:** ouvrir une PR pour la seule langue modifiée ([67cc6d3](https://github.com/les-enovateurs/unlock-my-data/commit/67cc6d3f59e8b360138af87af21051d9d1a31518))
+* **logos:** download a new logo URL even when a webp exists ([6abd780](https://github.com/les-enovateurs/unlock-my-data/commit/6abd7805fecdb8246c6762b5b777fe4d2f8070d5))
+* **logos:** télécharger un nouveau logo donné par URL ([28422d5](https://github.com/les-enovateurs/unlock-my-data/commit/28422d5a97bea86c91949b6043595ff23993d4c1))
+* **ui:** keep one main button in the header and stop the review card overlap ([960faec](https://github.com/les-enovateurs/unlock-my-data/commit/960faec8bc8303a48acc9bf67062b185ea0e21da))
+* **ui:** keep one main button in the header and stop the review card overlap ([05d15b2](https://github.com/les-enovateurs/unlock-my-data/commit/05d15b2c5aaf895d2f9a69cfc338b23043947d83))
+* **worker:** lire les contributeurs en une requête dans le bilan ([12a3951](https://github.com/les-enovateurs/unlock-my-data/commit/12a39516a4bdca5082f9e022011376ddf82adab5))
+* **worker:** neutraliser aussi le type feature ([a6e8a00](https://github.com/les-enovateurs/unlock-my-data/commit/a6e8a004da372a99b75cc2d82ec778f3f8428515))
+* **worker:** neutraliser les commandes dans le titre et la description des PR ([810103e](https://github.com/les-enovateurs/unlock-my-data/commit/810103efae798a14bed2d4bc3a23deb71af2ad29))
+* **worker:** neutraliser les mots-clés qui ferment une issue ([d93443a](https://github.com/les-enovateurs/unlock-my-data/commit/d93443a0df1db1ddf19542ff71284c0a43c7d220))
+* **worker:** read contributors once in the weekly digest ([6a44fbe](https://github.com/les-enovateurs/unlock-my-data/commit/6a44fbe9264fe41964197c0e6837c50e94601263))
+* **worker:** rédiger les commits et les annonces côté serveur ([b55bef1](https://github.com/les-enovateurs/unlock-my-data/commit/b55bef11d48c78bf13f54d483330c7d88541e6bd))
+* **worker:** rédiger les commits et les annonces côté serveur ([ef08eff](https://github.com/les-enovateurs/unlock-my-data/commit/ef08eff2550edca597f4618d9743022e85971ceb))
+
+
+### Performance Improvements
+
+* **protect:** lire les risques dans services.json ([4182cba](https://github.com/les-enovateurs/unlock-my-data/commit/4182cba86b872e40565d63eb395a8cd9d5fc8ec2))
+* **protect:** read risk fields from services.json ([cbb478a](https://github.com/les-enovateurs/unlock-my-data/commit/cbb478a1a5a638fb18fe21ebaa9dc69948c1c14a))
+
 ## [1.5.0](https://github.com/les-enovateurs/unlock-my-data/compare/v1.4.0...v1.5.0) (2026-12-22)
 
 
